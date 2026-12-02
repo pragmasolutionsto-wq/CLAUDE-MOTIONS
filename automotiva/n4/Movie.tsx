@@ -331,24 +331,29 @@ export const Movie: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   const k = punchAt(t);
   const sh = shakeAt(t);
+  // tuffo nel finestrino: la camera si lancia verso l'auto insieme a lui, entra nel buio dell'abitacolo
+  // e dal buio si apre l'interno mentre lui atterra sul sedile (un solo gesto, senza effetti grafici)
   const J = T.jump as Any;
-  let jy = 0, js = 0, jb = 0, jflash = 0, jring = -1;
+  let jx = 0, jy = 0, js = 0, jb = 0, jdark = 0;
   if (t >= J.t - J.pre && t < J.t) {
-    const p = eI3(prog(t, J.t - J.pre, J.t));   // stacco: zoom dentro l'auto e caduta verso il basso
-    jy = p * 1150; js = p * 1.25; jb = p * 38;
+    const p = eI3(prog(t, J.t - J.pre, J.t));
+    js = p * 9;                                     // zoom fin dentro la portiera (punto: lui + vano porta)
+    jx = (540 - 713) * js; jy = (960 - 1094) * js;
+    jb = p * 12;
+    jdark = prog(t, J.t - 0.13, J.t);
   } else if (t >= J.t && t < J.t + J.post) {
     const u = t - J.t;
-    const fall = 1 - eO5(prog(u, 0, 0.2));      // arrivo dall'alto
-    const bounce = u > 0.2 ? Math.sin((u - 0.2) * 26) * Math.exp(-(u - 0.2) * 9) * 46 : 0;
-    jy = -fall * 1150 + bounce; js = fall * 1.25; jb = fall * 34;
-    jflash = 1 - prog(u, 0.16, 0.34); jflash = u < 0.16 ? 0 : jflash;
-    jring = prog(u, 0.18, 0.6);
+    const q = eO5(prog(u, 0, 0.32));
+    js = (1 - q) * 2.4;                             // dal buio si allarga l'interno, centrato su di lui
+    jx = (540 - 594) * js; jy = (960 - 883) * js + (u > 0.24 ? Math.sin((u - 0.24) * 24) * Math.exp(-(u - 0.24) * 10) * 26 : 0);
+    jb = (1 - q) * 8;
+    jdark = 1 - prog(u, 0, 0.12);
   }
   const bwr = (T.bw as number[][]).find((r) => t >= r[0] && t < r[1]);
   const bwIn = bwr ? eO5(prog(t, bwr[0], bwr[0] + 0.18)) * (1 - eI3(prog(t, bwr[1] - 0.12, bwr[1]))) : 0;
   return (
     <AbsoluteFill style={{background: NERO}}>
-      <AbsoluteFill style={{filter: `${bwr ? 'grayscale(1) contrast(1.22) brightness(0.96)' : 'contrast(1.08) saturate(1.04) brightness(1.02)'}${k > 0.04 || jb > 0.5 ? ` blur(${k * 9 + jb}px)` : ''}`, transform: `translate(${sh.x}px, ${sh.y + jy}px) scale(${1.02 + k * 0.12 + bwIn * 0.06 + js})`}}>
+      <AbsoluteFill style={{filter: `${bwr ? 'grayscale(1) contrast(1.22) brightness(0.96)' : 'contrast(1.08) saturate(1.04) brightness(1.02)'}${k > 0.04 || jb > 0.5 ? ` blur(${k * 9 + jb}px)` : ''}`, transform: `translate(${sh.x + jx}px, ${sh.y + jy}px) scale(${1.02 + k * 0.12 + bwIn * 0.06 + js})`}}>
         {(T.segs as Any[]).map((s, i) => (
           <Sequence key={`s${i}`} from={fr(s.at)} durationInFrames={fr(s.at + s.d) - fr(s.at)}>
             <Clip src={s.clip} from={s.i} rate={s.rate} z0={s.z} z1={s.z + (s.mute ? 0.1 : 0.04)} />
@@ -362,25 +367,7 @@ export const Movie: React.FC = () => {
           </Sequence>
         ))}
       </AbsoluteFill>
-      {/* atterraggio: lampo, onda d'urto in prospettiva e linee di velocità */}
-      {jflash > 0 ? <AbsoluteFill style={{background: '#FFF6DE', opacity: jflash * 0.55}} /> : null}
-      {jring >= 0 && jring < 1 ? (
-        <AbsoluteFill style={{perspective: 900, pointerEvents: 'none'}}>
-          {[0, 0.16].map((dl, i) => {
-            const r = Math.max(0, jring - dl) / (1 - dl);
-            return <div key={i} style={{position: 'absolute', left: 540 - 520, top: 1180 - 520, width: 1040, height: 1040, borderRadius: '50%', border: `${lerp(26, 2, r)}px solid ${i ? ORO_CHIARO : ORO_ACCESO}`, opacity: (1 - r) * 0.9, transform: `rotateX(68deg) scale(${lerp(0.15, 1.5, eO3(r))})`}} />;
-          })}
-        </AbsoluteFill>
-      ) : null}
-      {t >= J.t - J.pre && t < J.t + 0.2 ? (
-        <AbsoluteFill style={{opacity: 0.75 * (t < J.t ? prog(t, J.t - J.pre, J.t) : 1 - prog(t, J.t, J.t + 0.2))}}>
-          {Array.from({length: 14}).map((_, i) => {
-            const r = rnd(i * 97 + 5);
-            const x = r() * 1080, len = 300 + r() * 700, y = ((t * 5200 + r() * 1920) % 2600) - 500;
-            return <div key={i} style={{position: 'absolute', left: x, top: y, width: 5 + r() * 5, height: len, background: `linear-gradient(180deg, rgba(255,255,255,0), ${i % 3 ? '#fff' : ORO_ACCESO}, rgba(255,255,255,0))`}} />;
-          })}
-        </AbsoluteFill>
-      ) : null}
+      {jdark > 0 ? <AbsoluteFill style={{background: '#000', opacity: jdark}} /> : null}
       {/* bande cinema nei momenti comici */}
       <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 170 * bwIn, background: '#000'}} />
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 170 * bwIn, background: '#000'}} />

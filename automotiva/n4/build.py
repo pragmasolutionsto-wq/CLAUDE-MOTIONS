@@ -84,7 +84,7 @@ for s in segs:
         if bw and abs(bw[-1][1] - a) < 0.05: bw[-1][1] = b
         else: bw.append([a, b])
 nat = [[s['at'], q(s['at'] + s['d'])] for s in segs if s['clip'] == '0019']
-jump = dict(t=land, pre=0.42, post=0.6)
+jump = dict(t=land, pre=0.5, post=0.6)
 # musica in silenzio: gag in b/n, scarico, e il mezzo secondo del volo prima dell'atterraggio
 silence = sorted(bw + nat + [[q(land - 0.5), land]])
 bleeps = [s['bleep'] for s in segs if 'bleep' in s]
