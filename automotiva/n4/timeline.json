@@ -1,0 +1,2717 @@
+{
+ "fps": 30,
+ "total": 98.9334,
+ "dur": 102.3334,
+ "segs": [
+  {
+   "clip": "0013",
+   "i": 1.3333,
+   "o": 3.3,
+   "at": 0.0,
+   "d": 1.9667,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Un'altra così non la trovi due volte."
+  },
+  {
+   "clip": "0003",
+   "i": 0.4,
+   "o": 1.3667,
+   "at": 1.9667,
+   "d": 0.9667,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": true,
+   "nat": false,
+   "bw": false,
+   "txt": ""
+  },
+  {
+   "clip": "0011",
+   "i": 1.6,
+   "o": 2.5667,
+   "at": 2.9334,
+   "d": 0.9667,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": true,
+   "nat": false,
+   "bw": false,
+   "txt": ""
+  },
+  {
+   "clip": "0014",
+   "i": 0.6333,
+   "o": 3.6333,
+   "at": 3.9001,
+   "d": 3.0,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Mini John Cooper Works Challenge Edition."
+  },
+  {
+   "clip": "0016",
+   "i": 0.4333,
+   "o": 2.3,
+   "at": 6.9001,
+   "d": 1.8667,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Cerchi logati John Cooper."
+  },
+  {
+   "clip": "0016",
+   "i": 4.8667,
+   "o": 7.8,
+   "at": 8.7668,
+   "d": 2.9333,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Faretti anteriori per gli abbaglianti:"
+  },
+  {
+   "clip": "0016",
+   "i": 7.9333,
+   "o": 8.9667,
+   "at": 11.7001,
+   "d": 1.0333,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "una chicca."
+  },
+  {
+   "clip": "0018",
+   "i": 1.4667,
+   "o": 5.1667,
+   "at": 12.7334,
+   "d": 3.7,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Che bel retro ha questa vettura."
+  },
+  {
+   "clip": "0018",
+   "i": 6.7,
+   "o": 7.5667,
+   "at": 16.4334,
+   "d": 0.8667,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Spettacolo."
+  },
+  {
+   "clip": "0018",
+   "i": 8.9,
+   "o": 9.7667,
+   "at": 17.3001,
+   "d": 0.8667,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": true,
+   "txt": "Marmitte?"
+  },
+  {
+   "clip": "0018",
+   "i": 10.8333,
+   "o": 12.0,
+   "at": 18.1668,
+   "d": 1.1667,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": true,
+   "txt": "No… scarichi."
+  },
+  {
+   "clip": "0018",
+   "i": 16.8667,
+   "o": 18.5667,
+   "at": 19.3335,
+   "d": 1.7,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Vuoi sentire? Brum brum."
+  },
+  {
+   "clip": "0019",
+   "i": 0.0,
+   "o": 3.2,
+   "at": 21.0335,
+   "d": 3.2,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": true,
+   "bw": false,
+   "txt": ""
+  },
+  {
+   "clip": "0020",
+   "i": 0.0,
+   "o": 3.7667,
+   "at": 24.2335,
+   "d": 3.7667,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Adesso vi farò vedere gli interni: mi butto dentro."
+  },
+  {
+   "clip": "0021",
+   "i": 0.0,
+   "o": 1.7,
+   "at": 28.0002,
+   "d": 1.7,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": true,
+   "bw": false,
+   "txt": ""
+  },
+  {
+   "clip": "0021",
+   "i": 5.5333,
+   "o": 13.1333,
+   "at": 29.7002,
+   "d": 7.6,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Vabbè, c'è poco da dire su questo tipo di vetture, nel senso che non sono gli optional, anche se ce li ha: retrocamera,"
+  },
+  {
+   "clip": "0021",
+   "i": 13.3667,
+   "o": 16.9667,
+   "at": 37.3002,
+   "d": 3.6,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "navigatore, tutto quello che volete."
+  },
+  {
+   "clip": "0021",
+   "i": 17.4,
+   "o": 20.1333,
+   "at": 40.9002,
+   "d": 2.7333,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Però è la bellezza"
+  },
+  {
+   "clip": "0021",
+   "i": 20.8667,
+   "o": 23.3,
+   "at": 43.6335,
+   "d": 2.4333,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "e la potenza che danno queste vetture qua."
+  },
+  {
+   "clip": "0021",
+   "i": 23.5667,
+   "o": 26.2333,
+   "at": 46.0668,
+   "d": 2.6667,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Cioè, guidare questa vettura qua, io che ce l'ho avuta…"
+  },
+  {
+   "clip": "0021",
+   "i": 27.5333,
+   "o": 31.1333,
+   "at": 48.7335,
+   "d": 3.6,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": true,
+   "txt": "nel rispetto delle regole stradali, mi raccomando, signori."
+  },
+  {
+   "clip": "0021",
+   "i": 32.3333,
+   "o": 33.2,
+   "at": 52.3335,
+   "d": 0.8667,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Fantastico."
+  },
+  {
+   "clip": "0021",
+   "i": 35.1,
+   "o": 36.4333,
+   "at": 53.2002,
+   "d": 1.3333,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Palette al volante,"
+  },
+  {
+   "clip": "0021",
+   "i": 36.7,
+   "o": 37.9,
+   "at": 54.5335,
+   "d": 1.2,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "cambio automatico."
+  },
+  {
+   "clip": "0021",
+   "i": 38.8,
+   "o": 40.6333,
+   "at": 55.7335,
+   "d": 1.8333,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "I sedili,"
+  },
+  {
+   "clip": "0021",
+   "i": 40.8333,
+   "o": 41.5333,
+   "at": 57.5668,
+   "d": 0.7,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "guarda qua:"
+  },
+  {
+   "clip": "0021",
+   "i": 42.8,
+   "o": 44.8667,
+   "at": 58.2668,
+   "d": 2.0667,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": true,
+   "txt": "in pelle di giaguaro…"
+  },
+  {
+   "clip": "0021",
+   "i": 47.9,
+   "o": 49.2,
+   "at": 60.3335,
+   "d": 1.3,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": true,
+   "txt": "Sedili in…"
+  },
+  {
+   "clip": "0021",
+   "i": 49.7333,
+   "o": 50.95,
+   "at": 61.6335,
+   "d": 1.2333,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": true,
+   "txt": "che *** sono?",
+   "bleep": [
+    61.92,
+    62.42
+   ]
+  },
+  {
+   "clip": "0021",
+   "i": 53.2,
+   "o": 54.5333,
+   "at": 62.8668,
+   "d": 1.3333,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": true,
+   "txt": "In Alcantara…"
+  },
+  {
+   "clip": "0021",
+   "i": 57.4,
+   "o": 60.3,
+   "at": 64.2001,
+   "d": 2.9,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": true,
+   "txt": "No, non la pelle, perché poi gli animalisti dicono: no, la pelle!"
+  },
+  {
+   "clip": "0021",
+   "i": 60.4667,
+   "o": 61.9667,
+   "at": 67.1001,
+   "d": 1.5,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": true,
+   "txt": "Pelle finta…"
+  },
+  {
+   "clip": "0021",
+   "i": 63.9,
+   "o": 66.7333,
+   "at": 68.6001,
+   "d": 2.8333,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": true,
+   "txt": "Ecopelle! Ecopelle. In ecopelle."
+  },
+  {
+   "clip": "0021",
+   "i": 69.2,
+   "o": 70.7667,
+   "at": 71.4334,
+   "d": 1.5667,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Comunque ha tutto"
+  },
+  {
+   "clip": "0021",
+   "i": 70.9667,
+   "o": 73.6667,
+   "at": 73.0001,
+   "d": 2.7,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "il richiamo dentro del Challenge Edition."
+  },
+  {
+   "clip": "0022",
+   "i": 0.0,
+   "o": 3.3,
+   "at": 75.7001,
+   "d": 3.3,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "231 cavalli di pura potenza."
+  },
+  {
+   "clip": "0022",
+   "i": 3.6667,
+   "o": 6.6,
+   "at": 79.0001,
+   "d": 2.9333,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Sapete, vero? O lo sapevate, lo sapevamo…"
+  },
+  {
+   "clip": "0022",
+   "i": 7.3667,
+   "o": 15.5333,
+   "at": 81.9334,
+   "d": 8.1667,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "che tutte quante le Mini, ma soprattutto le John Cooper Works, sono fatte come un go-kart sotto, hanno la struttura come un go-kart."
+  },
+  {
+   "clip": "0022",
+   "i": 15.6667,
+   "o": 19.5333,
+   "at": 90.1001,
+   "d": 3.8667,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "Quindi hanno una tenuta di strada pazzesca. Questo non vuol dire che bisogna correre."
+  },
+  {
+   "clip": "0024",
+   "i": 1.2667,
+   "o": 4.6,
+   "at": 93.9668,
+   "d": 3.3333,
+   "z": 1.0,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": true,
+   "txt": "Se ti è piaciuta, o ti è piaciuto Manu, anche se non si vede,"
+  },
+  {
+   "clip": "0024",
+   "i": 5.7,
+   "o": 7.3333,
+   "at": 97.3001,
+   "d": 1.6333,
+   "z": 1.14,
+   "rate": 1.0,
+   "mute": false,
+   "nat": false,
+   "bw": false,
+   "txt": "vieni e comprala!"
+  }
+ ],
+ "hook": [],
+ "silence": [
+  [
+   17.3001,
+   19.3333
+  ],
+  [
+   21.0335,
+   24.2333
+  ],
+  [
+   27.5,
+   28.0002
+  ],
+  [
+   48.7335,
+   52.3333
+  ],
+  [
+   58.2668,
+   71.4333
+  ],
+  [
+   93.9668,
+   97.3
+  ]
+ ],
+ "bw": [
+  [
+   17.3001,
+   19.3333
+  ],
+  [
+   48.7335,
+   52.3333
+  ],
+  [
+   58.2668,
+   71.4333
+  ],
+  [
+   93.9668,
+   97.3
+  ]
+ ],
+ "bleeps": [
+  [
+   61.92,
+   62.42
+  ]
+ ],
+ "jump": {
+  "t": 28.0002,
+  "pre": 0.42,
+  "post": 0.6
+ },
+ "broll": [
+  {
+   "s": 7.4667,
+   "e": 8.7668,
+   "src": "0004",
+   "frm": 0.5,
+   "kind": "v",
+   "tr": "whip",
+   "rate": 1
+  },
+  {
+   "s": 9.5667,
+   "e": 11.7001,
+   "src": "0005",
+   "frm": 0.4,
+   "kind": "v",
+   "tr": "zoom",
+   "rate": 1
+  },
+  {
+   "s": 14.1667,
+   "e": 16.4334,
+   "src": "0007",
+   "frm": 0.3,
+   "kind": "v",
+   "tr": "whipL",
+   "rate": 1
+  },
+  {
+   "s": 36.2,
+   "e": 39.9,
+   "src": "0009",
+   "frm": 0.3,
+   "kind": "v",
+   "tr": "slide",
+   "rate": 1
+  },
+  {
+   "s": 53.7333,
+   "e": 55.7335,
+   "src": "0010",
+   "frm": 0.6,
+   "kind": "v",
+   "tr": "whip",
+   "rate": 1
+  },
+  {
+   "s": 73.0,
+   "e": 75.7001,
+   "src": "0012",
+   "frm": 0.0,
+   "rate": 0.62,
+   "kind": "v",
+   "tr": "zoom"
+  },
+  {
+   "s": 77.2333,
+   "e": 79.0001,
+   "src": "0006",
+   "frm": 0.4,
+   "kind": "v",
+   "tr": "whipL",
+   "rate": 1
+  },
+  {
+   "s": 87.8667,
+   "e": 88.6333,
+   "src": "0008",
+   "frm": 0.3,
+   "kind": "v",
+   "tr": "slide",
+   "rate": 1
+  },
+  {
+   "s": 90.5667,
+   "e": 92.4,
+   "src": "0011",
+   "frm": 0.2,
+   "kind": "v",
+   "tr": "whip",
+   "rate": 1
+  }
+ ],
+ "rets": [
+  8.7668,
+  11.7001,
+  16.4334,
+  39.9,
+  55.7335,
+  75.7001,
+  79.0001,
+  88.6333,
+  92.4
+ ],
+ "subs": [
+  {
+   "t": 0.02,
+   "e": 1.14,
+   "words": [
+    {
+     "w": "Un'altra",
+     "t": 0.02,
+     "g": false
+    },
+    {
+     "w": "così",
+     "t": 0.66,
+     "g": true
+    },
+    {
+     "w": "non",
+     "t": 0.98,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 1.14,
+   "e": 1.94,
+   "words": [
+    {
+     "w": "la",
+     "t": 1.14,
+     "g": false
+    },
+    {
+     "w": "trovi",
+     "t": 1.3,
+     "g": false
+    },
+    {
+     "w": "due",
+     "t": 1.7,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 1.94,
+   "e": 1.967,
+   "words": [
+    {
+     "w": "volte.",
+     "t": 1.94,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 4.0,
+   "e": 5.28,
+   "words": [
+    {
+     "w": "Mini",
+     "t": 4.0,
+     "g": true
+    },
+    {
+     "w": "John",
+     "t": 4.56,
+     "g": false
+    },
+    {
+     "w": "Cooper",
+     "t": 4.88,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 5.28,
+   "e": 6.48,
+   "words": [
+    {
+     "w": "Works",
+     "t": 5.28,
+     "g": true
+    },
+    {
+     "w": "Challenge",
+     "t": 5.92,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 6.48,
+   "e": 6.9,
+   "words": [
+    {
+     "w": "Edition.",
+     "t": 6.48,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 6.92,
+   "e": 8.12,
+   "words": [
+    {
+     "w": "Cerchi",
+     "t": 6.92,
+     "g": false
+    },
+    {
+     "w": "logati",
+     "t": 7.56,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 8.12,
+   "e": 8.767,
+   "words": [
+    {
+     "w": "John",
+     "t": 8.12,
+     "g": false
+    },
+    {
+     "w": "Cooper.",
+     "t": 8.44,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 8.947,
+   "e": 10.387,
+   "words": [
+    {
+     "w": "Faretti",
+     "t": 8.947,
+     "g": false
+    },
+    {
+     "w": "anteriori",
+     "t": 9.667,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 10.387,
+   "e": 10.867,
+   "words": [
+    {
+     "w": "per",
+     "t": 10.387,
+     "g": false
+    },
+    {
+     "w": "gli",
+     "t": 10.707,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 10.867,
+   "e": 11.687,
+   "words": [
+    {
+     "w": "abbaglianti",
+     "t": 10.867,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 11.8,
+   "e": 12.733,
+   "words": [
+    {
+     "w": "una",
+     "t": 11.8,
+     "g": false
+    },
+    {
+     "w": "chicca.",
+     "t": 12.2,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 12.833,
+   "e": 15.073,
+   "words": [
+    {
+     "w": "Che",
+     "t": 12.833,
+     "g": false
+    },
+    {
+     "w": "bel",
+     "t": 13.313,
+     "g": false
+    },
+    {
+     "w": "retro",
+     "t": 14.273,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 15.073,
+   "e": 15.953,
+   "words": [
+    {
+     "w": "ha",
+     "t": 15.073,
+     "g": false
+    },
+    {
+     "w": "questa",
+     "t": 15.393,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 15.953,
+   "e": 16.433,
+   "words": [
+    {
+     "w": "vettura.",
+     "t": 15.953,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 16.533,
+   "e": 17.3,
+   "words": [
+    {
+     "w": "Spettacolo.",
+     "t": 16.533,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 17.48,
+   "e": 18.167,
+   "words": [
+    {
+     "w": "Marmitte?",
+     "t": 17.48,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 18.187,
+   "e": 18.747,
+   "words": [
+    {
+     "w": "No…",
+     "t": 18.187,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 18.747,
+   "e": 19.333,
+   "words": [
+    {
+     "w": "scarichi.",
+     "t": 18.747,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 19.354,
+   "e": 20.154,
+   "words": [
+    {
+     "w": "Vuoi",
+     "t": 19.354,
+     "g": false
+    },
+    {
+     "w": "sentire?",
+     "t": 19.754,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 20.154,
+   "e": 21.033,
+   "words": [
+    {
+     "w": "Brum",
+     "t": 20.154,
+     "g": true
+    },
+    {
+     "w": "brum.",
+     "t": 20.954,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 24.253,
+   "e": 25.133,
+   "words": [
+    {
+     "w": "Adesso",
+     "t": 24.253,
+     "g": false
+    },
+    {
+     "w": "vi",
+     "t": 24.654,
+     "g": false
+    },
+    {
+     "w": "farò",
+     "t": 24.813,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 25.133,
+   "e": 25.534,
+   "words": [
+    {
+     "w": "vedere",
+     "t": 25.133,
+     "g": false
+    },
+    {
+     "w": "gli",
+     "t": 25.373,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 25.534,
+   "e": 26.014,
+   "words": [
+    {
+     "w": "interni",
+     "t": 25.534,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 26.014,
+   "e": 27.553,
+   "words": [
+    {
+     "w": "mi",
+     "t": 26.014,
+     "g": false
+    },
+    {
+     "w": "butto",
+     "t": 26.174,
+     "g": false
+    },
+    {
+     "w": "dentro.",
+     "t": 26.733,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 29.72,
+   "e": 30.68,
+   "words": [
+    {
+     "w": "Vabbè",
+     "t": 29.72,
+     "g": false
+    },
+    {
+     "w": "c'è",
+     "t": 30.2,
+     "g": false
+    },
+    {
+     "w": "poco",
+     "t": 30.44,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 30.68,
+   "e": 31.24,
+   "words": [
+    {
+     "w": "da",
+     "t": 30.68,
+     "g": false
+    },
+    {
+     "w": "dire",
+     "t": 30.84,
+     "g": false
+    },
+    {
+     "w": "su",
+     "t": 31.08,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 31.24,
+   "e": 31.8,
+   "words": [
+    {
+     "w": "questo",
+     "t": 31.24,
+     "g": false
+    },
+    {
+     "w": "tipo",
+     "t": 31.48,
+     "g": false
+    },
+    {
+     "w": "di",
+     "t": 31.72,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 31.8,
+   "e": 32.84,
+   "words": [
+    {
+     "w": "vetture",
+     "t": 31.8,
+     "g": false
+    },
+    {
+     "w": "nel",
+     "t": 32.6,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 32.84,
+   "e": 33.88,
+   "words": [
+    {
+     "w": "senso",
+     "t": 32.84,
+     "g": false
+    },
+    {
+     "w": "che",
+     "t": 33.24,
+     "g": false
+    },
+    {
+     "w": "non",
+     "t": 33.64,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 33.88,
+   "e": 34.52,
+   "words": [
+    {
+     "w": "sono",
+     "t": 33.88,
+     "g": false
+    },
+    {
+     "w": "gli",
+     "t": 34.2,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 34.52,
+   "e": 35.56,
+   "words": [
+    {
+     "w": "optional",
+     "t": 34.52,
+     "g": false
+    },
+    {
+     "w": "anche",
+     "t": 35.32,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 35.56,
+   "e": 36.12,
+   "words": [
+    {
+     "w": "se",
+     "t": 35.56,
+     "g": false
+    },
+    {
+     "w": "ce",
+     "t": 35.8,
+     "g": false
+    },
+    {
+     "w": "li",
+     "t": 35.96,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 36.12,
+   "e": 36.36,
+   "words": [
+    {
+     "w": "ha",
+     "t": 36.12,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 36.36,
+   "e": 37.18,
+   "words": [
+    {
+     "w": "retrocamera",
+     "t": 36.36,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 38.2,
+   "e": 40.28,
+   "words": [
+    {
+     "w": "navigatore",
+     "t": 38.2,
+     "g": false
+    },
+    {
+     "w": "tutto",
+     "t": 39.96,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 40.28,
+   "e": 40.68,
+   "words": [
+    {
+     "w": "quello",
+     "t": 40.28,
+     "g": false
+    },
+    {
+     "w": "che",
+     "t": 40.52,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 40.68,
+   "e": 40.9,
+   "words": [
+    {
+     "w": "volete.",
+     "t": 40.68,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 41.08,
+   "e": 42.6,
+   "words": [
+    {
+     "w": "Però",
+     "t": 41.08,
+     "g": false
+    },
+    {
+     "w": "è",
+     "t": 41.72,
+     "g": false
+    },
+    {
+     "w": "la",
+     "t": 41.96,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 42.6,
+   "e": 43.42,
+   "words": [
+    {
+     "w": "bellezza",
+     "t": 42.6,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 43.654,
+   "e": 44.694,
+   "words": [
+    {
+     "w": "e",
+     "t": 43.654,
+     "g": false
+    },
+    {
+     "w": "la",
+     "t": 43.974,
+     "g": false
+    },
+    {
+     "w": "potenza",
+     "t": 44.133,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 44.694,
+   "e": 45.493,
+   "words": [
+    {
+     "w": "che",
+     "t": 44.694,
+     "g": false
+    },
+    {
+     "w": "danno",
+     "t": 44.853,
+     "g": false
+    },
+    {
+     "w": "queste",
+     "t": 45.253,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 45.493,
+   "e": 46.067,
+   "words": [
+    {
+     "w": "vetture",
+     "t": 45.493,
+     "g": false
+    },
+    {
+     "w": "qua.",
+     "t": 45.974,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 46.087,
+   "e": 46.887,
+   "words": [
+    {
+     "w": "Cioè",
+     "t": 46.087,
+     "g": false
+    },
+    {
+     "w": "guidare",
+     "t": 46.407,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 46.887,
+   "e": 47.527,
+   "words": [
+    {
+     "w": "questa",
+     "t": 46.887,
+     "g": false
+    },
+    {
+     "w": "vettura",
+     "t": 47.127,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 47.527,
+   "e": 48.087,
+   "words": [
+    {
+     "w": "qua",
+     "t": 47.527,
+     "g": false
+    },
+    {
+     "w": "io",
+     "t": 47.767,
+     "g": false
+    },
+    {
+     "w": "che",
+     "t": 47.927,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 48.087,
+   "e": 48.733,
+   "words": [
+    {
+     "w": "ce",
+     "t": 48.087,
+     "g": false
+    },
+    {
+     "w": "l'ho",
+     "t": 48.167,
+     "g": false
+    },
+    {
+     "w": "avuta…",
+     "t": 48.407,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 48.834,
+   "e": 49.633,
+   "words": [
+    {
+     "w": "nel",
+     "t": 48.834,
+     "g": false
+    },
+    {
+     "w": "rispetto",
+     "t": 49.154,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 49.633,
+   "e": 50.353,
+   "words": [
+    {
+     "w": "delle",
+     "t": 49.633,
+     "g": false
+    },
+    {
+     "w": "regole",
+     "t": 49.873,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 50.353,
+   "e": 51.394,
+   "words": [
+    {
+     "w": "stradali",
+     "t": 50.353,
+     "g": false
+    },
+    {
+     "w": "mi",
+     "t": 51.233,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 51.394,
+   "e": 51.953,
+   "words": [
+    {
+     "w": "raccomando",
+     "t": 51.394,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 51.953,
+   "e": 52.333,
+   "words": [
+    {
+     "w": "signori.",
+     "t": 51.953,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 52.674,
+   "e": 53.2,
+   "words": [
+    {
+     "w": "Fantastico.",
+     "t": 52.674,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 53.22,
+   "e": 54.02,
+   "words": [
+    {
+     "w": "Palette",
+     "t": 53.22,
+     "g": true
+    },
+    {
+     "w": "al",
+     "t": 53.86,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 54.02,
+   "e": 54.533,
+   "words": [
+    {
+     "w": "volante",
+     "t": 54.02,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 54.633,
+   "e": 55.113,
+   "words": [
+    {
+     "w": "cambio",
+     "t": 54.633,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 55.113,
+   "e": 55.733,
+   "words": [
+    {
+     "w": "automatico.",
+     "t": 55.113,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 55.913,
+   "e": 57.567,
+   "words": [
+    {
+     "w": "I",
+     "t": 55.913,
+     "g": false
+    },
+    {
+     "w": "sedili",
+     "t": 56.873,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 57.587,
+   "e": 58.267,
+   "words": [
+    {
+     "w": "guarda",
+     "t": 57.587,
+     "g": false
+    },
+    {
+     "w": "qua",
+     "t": 58.227,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 58.447,
+   "e": 59.887,
+   "words": [
+    {
+     "w": "in",
+     "t": 58.447,
+     "g": false
+    },
+    {
+     "w": "pelle",
+     "t": 59.327,
+     "g": false
+    },
+    {
+     "w": "di",
+     "t": 59.727,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 59.887,
+   "e": 60.333,
+   "words": [
+    {
+     "w": "giaguaro…",
+     "t": 59.887,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 60.514,
+   "e": 61.633,
+   "words": [
+    {
+     "w": "Sedili",
+     "t": 60.514,
+     "g": true
+    },
+    {
+     "w": "in…",
+     "t": 61.233,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 61.813,
+   "e": 62.867,
+   "words": [
+    {
+     "w": "che",
+     "t": 61.813,
+     "g": false
+    },
+    {
+     "w": "***",
+     "t": 62.053,
+     "g": true
+    },
+    {
+     "w": "sono?",
+     "t": 62.613,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 63.207,
+   "e": 64.2,
+   "words": [
+    {
+     "w": "In",
+     "t": 63.207,
+     "g": false
+    },
+    {
+     "w": "Alcantara…",
+     "t": 63.447,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 64.22,
+   "e": 64.94,
+   "words": [
+    {
+     "w": "No",
+     "t": 64.22,
+     "g": false
+    },
+    {
+     "w": "non",
+     "t": 64.46,
+     "g": false
+    },
+    {
+     "w": "la",
+     "t": 64.78,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 64.94,
+   "e": 65.58,
+   "words": [
+    {
+     "w": "pelle",
+     "t": 64.94,
+     "g": false
+    },
+    {
+     "w": "perché",
+     "t": 65.02,
+     "g": false
+    },
+    {
+     "w": "poi",
+     "t": 65.1,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 65.58,
+   "e": 65.82,
+   "words": [
+    {
+     "w": "gli",
+     "t": 65.58,
+     "g": false
+    },
+    {
+     "w": "animalisti",
+     "t": 65.74,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 65.82,
+   "e": 66.3,
+   "words": [
+    {
+     "w": "dicono",
+     "t": 65.82,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 66.3,
+   "e": 67.1,
+   "words": [
+    {
+     "w": "no",
+     "t": 66.3,
+     "g": false
+    },
+    {
+     "w": "la",
+     "t": 66.78,
+     "g": false
+    },
+    {
+     "w": "pelle!",
+     "t": 66.94,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 67.52,
+   "e": 68.41,
+   "words": [
+    {
+     "w": "Pelle",
+     "t": 67.52,
+     "g": false
+    },
+    {
+     "w": "finta…",
+     "t": 67.59,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 68.62,
+   "e": 69.58,
+   "words": [
+    {
+     "w": "Ecopelle!",
+     "t": 68.62,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 69.58,
+   "e": 70.38,
+   "words": [
+    {
+     "w": "Ecopelle.",
+     "t": 69.58,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 70.38,
+   "e": 71.433,
+   "words": [
+    {
+     "w": "In",
+     "t": 70.38,
+     "g": false
+    },
+    {
+     "w": "ecopelle.",
+     "t": 70.94,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 71.613,
+   "e": 73.0,
+   "words": [
+    {
+     "w": "Comunque",
+     "t": 71.613,
+     "g": false
+    },
+    {
+     "w": "ha",
+     "t": 72.333,
+     "g": false
+    },
+    {
+     "w": "tutto",
+     "t": 72.653,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 73.58,
+   "e": 74.46,
+   "words": [
+    {
+     "w": "il",
+     "t": 73.58,
+     "g": false
+    },
+    {
+     "w": "richiamo",
+     "t": 74.22,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 74.46,
+   "e": 74.62,
+   "words": [
+    {
+     "w": "dentro",
+     "t": 74.46,
+     "g": true
+    },
+    {
+     "w": "del",
+     "t": 74.53,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 74.62,
+   "e": 75.1,
+   "words": [
+    {
+     "w": "Challenge",
+     "t": 74.62,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 75.1,
+   "e": 75.7,
+   "words": [
+    {
+     "w": "Edition.",
+     "t": 75.1,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 75.88,
+   "e": 78.04,
+   "words": [
+    {
+     "w": "231",
+     "t": 75.88,
+     "g": true
+    },
+    {
+     "w": "cavalli",
+     "t": 77.32,
+     "g": true
+    },
+    {
+     "w": "di",
+     "t": 77.88,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 78.04,
+   "e": 79.0,
+   "words": [
+    {
+     "w": "pura",
+     "t": 78.04,
+     "g": false
+    },
+    {
+     "w": "potenza.",
+     "t": 78.44,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 79.1,
+   "e": 80.14,
+   "words": [
+    {
+     "w": "Sapete",
+     "t": 79.1,
+     "g": false
+    },
+    {
+     "w": "vero?",
+     "t": 79.74,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 80.14,
+   "e": 81.18,
+   "words": [
+    {
+     "w": "O",
+     "t": 80.14,
+     "g": false
+    },
+    {
+     "w": "lo",
+     "t": 80.3,
+     "g": false
+    },
+    {
+     "w": "sapevate",
+     "t": 80.46,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 81.18,
+   "e": 81.933,
+   "words": [
+    {
+     "w": "lo",
+     "t": 81.18,
+     "g": false
+    },
+    {
+     "w": "sapevamo…",
+     "t": 81.26,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 82.113,
+   "e": 83.473,
+   "words": [
+    {
+     "w": "che",
+     "t": 82.113,
+     "g": false
+    },
+    {
+     "w": "tutte",
+     "t": 82.673,
+     "g": false
+    },
+    {
+     "w": "quante",
+     "t": 83.153,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 83.473,
+   "e": 84.593,
+   "words": [
+    {
+     "w": "le",
+     "t": 83.473,
+     "g": false
+    },
+    {
+     "w": "Mini",
+     "t": 83.793,
+     "g": true
+    },
+    {
+     "w": "ma",
+     "t": 84.353,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 84.593,
+   "e": 85.313,
+   "words": [
+    {
+     "w": "soprattutto",
+     "t": 84.593,
+     "g": false
+    },
+    {
+     "w": "le",
+     "t": 84.993,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 85.313,
+   "e": 86.353,
+   "words": [
+    {
+     "w": "John",
+     "t": 85.313,
+     "g": false
+    },
+    {
+     "w": "Cooper",
+     "t": 85.713,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 86.353,
+   "e": 87.313,
+   "words": [
+    {
+     "w": "Works",
+     "t": 86.353,
+     "g": true
+    },
+    {
+     "w": "sono",
+     "t": 86.993,
+     "g": false
+    },
+    {
+     "w": "fatte",
+     "t": 87.153,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 87.313,
+   "e": 88.353,
+   "words": [
+    {
+     "w": "come",
+     "t": 87.313,
+     "g": false
+    },
+    {
+     "w": "un",
+     "t": 87.553,
+     "g": false
+    },
+    {
+     "w": "go-kart",
+     "t": 87.953,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 88.353,
+   "e": 89.153,
+   "words": [
+    {
+     "w": "sotto",
+     "t": 88.353,
+     "g": false
+    },
+    {
+     "w": "hanno",
+     "t": 88.673,
+     "g": false
+    },
+    {
+     "w": "la",
+     "t": 88.833,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 89.153,
+   "e": 89.713,
+   "words": [
+    {
+     "w": "struttura",
+     "t": 89.153,
+     "g": false
+    },
+    {
+     "w": "come",
+     "t": 89.313,
+     "g": false
+    },
+    {
+     "w": "un",
+     "t": 89.473,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 89.713,
+   "e": 90.1,
+   "words": [
+    {
+     "w": "go-kart.",
+     "t": 89.713,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 90.12,
+   "e": 90.68,
+   "words": [
+    {
+     "w": "Quindi",
+     "t": 90.12,
+     "g": false
+    },
+    {
+     "w": "hanno",
+     "t": 90.28,
+     "g": false
+    },
+    {
+     "w": "una",
+     "t": 90.36,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 90.68,
+   "e": 91.64,
+   "words": [
+    {
+     "w": "tenuta",
+     "t": 90.68,
+     "g": false
+    },
+    {
+     "w": "di",
+     "t": 91.08,
+     "g": false
+    },
+    {
+     "w": "strada",
+     "t": 91.24,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 91.64,
+   "e": 92.44,
+   "words": [
+    {
+     "w": "pazzesca.",
+     "t": 91.64,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 92.44,
+   "e": 93.08,
+   "words": [
+    {
+     "w": "Questo",
+     "t": 92.44,
+     "g": false
+    },
+    {
+     "w": "non",
+     "t": 92.76,
+     "g": false
+    },
+    {
+     "w": "vuol",
+     "t": 92.92,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 93.08,
+   "e": 93.64,
+   "words": [
+    {
+     "w": "dire",
+     "t": 93.08,
+     "g": false
+    },
+    {
+     "w": "che",
+     "t": 93.24,
+     "g": false
+    },
+    {
+     "w": "bisogna",
+     "t": 93.32,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 93.64,
+   "e": 93.967,
+   "words": [
+    {
+     "w": "correre.",
+     "t": 93.64,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 93.987,
+   "e": 94.547,
+   "words": [
+    {
+     "w": "Se",
+     "t": 93.987,
+     "g": false
+    },
+    {
+     "w": "ti",
+     "t": 94.307,
+     "g": false
+    },
+    {
+     "w": "è",
+     "t": 94.387,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 94.547,
+   "e": 95.347,
+   "words": [
+    {
+     "w": "piaciuta",
+     "t": 94.547,
+     "g": false
+    },
+    {
+     "w": "o",
+     "t": 95.027,
+     "g": false
+    },
+    {
+     "w": "ti",
+     "t": 95.267,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 95.347,
+   "e": 96.467,
+   "words": [
+    {
+     "w": "è",
+     "t": 95.347,
+     "g": false
+    },
+    {
+     "w": "piaciuto",
+     "t": 95.507,
+     "g": false
+    },
+    {
+     "w": "Manu",
+     "t": 95.987,
+     "g": true
+    }
+   ]
+  },
+  {
+   "t": 96.467,
+   "e": 96.867,
+   "words": [
+    {
+     "w": "anche",
+     "t": 96.467,
+     "g": false
+    },
+    {
+     "w": "se",
+     "t": 96.627,
+     "g": false
+    },
+    {
+     "w": "non",
+     "t": 96.787,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 96.867,
+   "e": 97.3,
+   "words": [
+    {
+     "w": "si",
+     "t": 96.867,
+     "g": false
+    },
+    {
+     "w": "vede",
+     "t": 97.027,
+     "g": false
+    }
+   ]
+  },
+  {
+   "t": 97.48,
+   "e": 98.933,
+   "words": [
+    {
+     "w": "vieni",
+     "t": 97.48,
+     "g": false
+    },
+    {
+     "w": "e",
+     "t": 97.55,
+     "g": false
+    },
+    {
+     "w": "comprala!",
+     "t": 98.44,
+     "g": true
+    }
+   ]
+  }
+ ],
+ "fx": [
+  {
+   "k": "title",
+   "s": 2.0,
+   "e": 3.9,
+   "a": "MINI JCW",
+   "b": "CHALLENGE EDITION",
+   "tags": [
+    [
+     "231 CV",
+     2.9833999999999996
+    ]
+   ]
+  },
+  {
+   "k": "tags",
+   "s": 7.5,
+   "e": 8.7667,
+   "items": [
+    [
+     "CERCHI JOHN COOPER",
+     7.51
+    ]
+   ]
+  },
+  {
+   "k": "tags",
+   "s": 10.8333,
+   "e": 12.7333,
+   "items": [
+    [
+     "FARETTI ABBAGLIANTI",
+     10.817
+    ],
+    [
+     "UNA CHICCA",
+     12.15
+    ]
+   ]
+  },
+  {
+   "k": "tags",
+   "s": 21.2,
+   "e": 24.2333,
+   "items": [
+    [
+     "ASCOLTA.",
+     21.183
+    ]
+   ]
+  },
+  {
+   "k": "stack",
+   "s": 36.3,
+   "e": 40.9,
+   "items": [
+    [
+     "RETROCAMERA",
+     36.31
+    ],
+    [
+     "NAVIGATORE",
+     38.15
+    ]
+   ]
+  },
+  {
+   "k": "stack",
+   "s": 53.1667,
+   "e": 55.7333,
+   "items": [
+    [
+     "PALETTE AL VOLANTE",
+     53.17
+    ],
+    [
+     "CAMBIO AUTOMATICO",
+     54.583
+    ]
+   ]
+  },
+  {
+   "k": "tags",
+   "s": 74.5667,
+   "e": 75.7,
+   "items": [
+    [
+     "CHALLENGE EDITION",
+     74.57
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "s": 75.8667,
+   "e": 79.0,
+   "n": 231,
+   "unit": "CV",
+   "label": "PURA POTENZA",
+   "frm": 120
+  },
+  {
+   "k": "tags",
+   "s": 87.9,
+   "e": 90.1,
+   "items": [
+    [
+     "COME UN GO-KART",
+     87.903
+    ]
+   ]
+  },
+  {
+   "k": "tags",
+   "s": 90.6333,
+   "e": 93.9667,
+   "items": [
+    [
+     "TENUTA DI STRADA PAZZESCA",
+     90.63
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "t": 1.9667,
+   "n": "hit",
+   "db": -9
+  },
+  {
+   "t": 2.9334,
+   "n": "hit",
+   "db": -10
+  },
+  {
+   "t": 7.367,
+   "n": "whoosh",
+   "db": -14
+  },
+  {
+   "t": 9.467,
+   "n": "whoosh",
+   "db": -14
+  },
+  {
+   "t": 14.067,
+   "n": "whoosh",
+   "db": -14
+  },
+  {
+   "t": 36.1,
+   "n": "whoosh",
+   "db": -14
+  },
+  {
+   "t": 53.633,
+   "n": "whoosh",
+   "db": -14
+  },
+  {
+   "t": 72.9,
+   "n": "whoosh",
+   "db": -14
+  },
+  {
+   "t": 77.133,
+   "n": "whoosh",
+   "db": -14
+  },
+  {
+   "t": 87.767,
+   "n": "whoosh",
+   "db": -14
+  },
+  {
+   "t": 90.467,
+   "n": "whoosh",
+   "db": -14
+  },
+  {
+   "t": 75.8667,
+   "n": "hit",
+   "db": -11
+  },
+  {
+   "t": 7.51,
+   "n": "tick",
+   "db": -13
+  },
+  {
+   "t": 10.817,
+   "n": "tick",
+   "db": -13
+  },
+  {
+   "t": 12.15,
+   "n": "tick",
+   "db": -13
+  },
+  {
+   "t": 36.31,
+   "n": "tick",
+   "db": -13
+  },
+  {
+   "t": 38.15,
+   "n": "tick",
+   "db": -13
+  },
+  {
+   "t": 53.17,
+   "n": "tick",
+   "db": -13
+  },
+  {
+   "t": 54.583,
+   "n": "tick",
+   "db": -13
+  },
+  {
+   "t": 74.57,
+   "n": "tick",
+   "db": -13
+  },
+  {
+   "t": 87.903,
+   "n": "tick",
+   "db": -13
+  },
+  {
+   "t": 90.63,
+   "n": "tick",
+   "db": -13
+  },
+  {
+   "t": 17.3001,
+   "n": "stop",
+   "db": -12
+  },
+  {
+   "t": 48.7335,
+   "n": "stop",
+   "db": -12
+  },
+  {
+   "t": 58.2668,
+   "n": "stop",
+   "db": -12
+  },
+  {
+   "t": 93.9668,
+   "n": "stop",
+   "db": -12
+  },
+  {
+   "t": 19.3333,
+   "n": "hit",
+   "db": -10
+  },
+  {
+   "t": 52.3333,
+   "n": "hit",
+   "db": -10
+  },
+  {
+   "t": 71.4333,
+   "n": "hit",
+   "db": -10
+  },
+  {
+   "t": 97.3,
+   "n": "hit",
+   "db": -10
+  },
+  {
+   "t": 24.2333,
+   "n": "hit",
+   "db": -10
+  },
+  {
+   "t": 27.5,
+   "n": "riser",
+   "db": -9
+  },
+  {
+   "t": 27.98,
+   "n": "thud",
+   "db": -3
+  },
+  {
+   "t": 98.9334,
+   "n": "hit",
+   "db": -7
+  }
+ ],
+ "end": {
+  "kind": "v",
+  "src": "0024",
+  "frm": 9.6,
+  "rate": 1
+ }
+}
