@@ -132,11 +132,13 @@ put(thump(70, 0.35, 0.38), d2f(A["stamp"] + 0.05))
 # check
 for k in ("dolore", "vita"):
     put(tick(0.2), d2f(A[k] - 0.02)); put(beep(1318.5, 0.05, 0.06), d2f(A[k]))
-# contatore 500 (tick sempre piu radi, come l'easing del numero)
-for j in range(16):
-    u = 1 - (1 - j / 15) ** (1 / 3)  # inverso di easeOutCubic
-    put(tick(0.13), d2f(A["n500"] - 0.1 + 1.4 * (1 - (1 - u) ** 1)))
-put(chime(0.1), d2f(A["n500"] + 1.3))
+# contatore 500: tick che rallentano come l'easing (easeOutCubic) da cnt_a+0.35 a n500+0.2
+c0, c1 = A["cnt_a"] + 0.35, A["n500"] + 0.2
+for j in range(18):
+    v = j / 17  # valore normalizzato del numero
+    u = 1 - (1 - v) ** (1 / 3)  # tempo normalizzato (inverso easeOutCubic)
+    put(tick(0.12), d2f(c0 + (c1 - c0) * u))
+put(chime(0.1), d2f(A["n500"] + 0.2))
 put(chime(0.08), d2f(A["risultati"] - 0.1))
 
 # --- outro ---

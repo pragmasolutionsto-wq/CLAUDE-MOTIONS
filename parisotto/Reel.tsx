@@ -346,7 +346,7 @@ const BigStatement: React.FC<{d: number; a: number; b: number; l1: string; l2: s
 const Overlays: React.FC = () => {
   const d = useSec();
   // contatore 500
-  const n = Math.round(lin(d, A.n500 - 0.1, A.n500 + 1.3, 0, 500, Easing.out(Easing.cubic)));
+  const n = Math.round(lin(d, A.cnt_a + 0.35, A.n500 + 0.2, 0, 500, Easing.out(Easing.cubic)));
   const strike = lin(d, A.strike, A.strike + 0.45);
   const stamp = lin(d, A.stamp, A.stamp + 0.28, 0, 1, Easing.out(Easing.back(2)));
   const thirty = Math.round(lin(d, A.thirty - 0.05, A.thirty + 0.55, 0, 30, Easing.out(Easing.cubic)));
