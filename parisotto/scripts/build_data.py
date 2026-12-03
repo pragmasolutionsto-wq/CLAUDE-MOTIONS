@@ -1,5 +1,5 @@
 """Genera parisotto/data.json: parole (sottotitoli), domanda AI, inviluppo audio domanda, giunte, durata.
-Uso: build_data.py cut_tr.json edl.json question.mp3 out.json"""
+Uso: build_data.py cut_tr.json edl.json question.mp3(ignorato) out.json"""
 import json, sys, subprocess, re
 import numpy as np
 
@@ -86,20 +86,10 @@ A = {k: round(v, 3) for k, v in A.items()}
 edl = json.load(open(edl_p))
 cuts = sorted({round(p["t"], 3) for p in edl["pieces"]})
 
-# Domanda AI: tempi parola (da trascrizione della voce Elena)
-Q = [("Dottore,", 0.00), ("devo", 1.10), ("operarmi", 1.38), ("alla", 1.94), ("schiena.", 2.16),
-     ("Ma", 3.74), ("tutti", 3.86), ("mi", 4.16), ("dicono:", 4.42), ("«Non", 5.02), ("farti", 5.46),
-     ("toccare", 5.84), ("la", 6.20), ("colonna.»", 6.46), ("È", 7.72), ("davvero", 7.90),
-     ("così", 8.30), ("pericoloso?", 8.66)]
+# domanda AI (q, qEnv: scripts/question.py) e volto (chin, ftop: scripts/faces.py) restano quelli gia scritti
+import os
+prev = json.load(open(out_path)) if os.path.exists(out_path) else {}
+keep = {k: prev[k] for k in ("q", "qEnv", "chin", "ftop") if k in prev}
 
-# inviluppo voce domanda per l'onda animata (1 valore per frame)
-a = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", q_audio, "-f", "s16le", "-ac", "1", "-ar", "48000", "-"],
-                                 capture_output=True).stdout, np.int16).astype(np.float32) / 32768
-hop = 48000 // FPS
-env = [float(np.sqrt((a[i:i + hop] ** 2).mean())) for i in range(0, len(a) - hop, hop)]
-m = max(env) or 1
-env = [round(min(1, (v / m) ** 0.7), 3) for v in env]
-
-json.dump({"anchors": A, "words": words, "cuts": cuts, "duration": edl["duration"], "q": [{"w": w, "s": s} for w, s in Q],
-           "qEnv": env}, open(out_path, "w"), ensure_ascii=False)
+json.dump({"anchors": A, "words": words, "cuts": cuts, "duration": edl["duration"], **keep}, open(out_path, "w"), ensure_ascii=False)
 print(len(words), "parole;", len(cuts), "giunte;", " ".join(w["w"] for w in words))

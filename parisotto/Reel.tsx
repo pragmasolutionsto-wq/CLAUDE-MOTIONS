@@ -170,7 +170,10 @@ const Wave: React.FC<{t: number}> = ({t}) => {
 const Hook: React.FC = () => {
   const t = useSec();
   const ph = (a: number, b: number) => win(t, a, b, 0.01, 0.22);
-  const shake = t > 8.96 && t < 9.4 ? Math.sin(t * 90) * (9.4 - t) * 14 : 0;
+  const P2 = QWORDS[5].s + Q_OFFSET - 0.2; // "Ma tutti mi dicono"
+  const P3 = QWORDS[14].s + Q_OFFSET - 0.2; // "È davvero così"
+  const hit = QWORDS[17].s + Q_OFFSET; // "PERICOLOSO?"
+  const shake = t > hit && t < hit + 0.44 ? Math.sin(t * 90) * (hit + 0.44 - t) * 14 : 0;
   const pericolo = lin(t, QWORDS[17].s + Q_OFFSET - 0.05, QWORDS[17].s + Q_OFFSET + 0.35);
   return (
     <AbsoluteFill style={{background: C.night}}>
@@ -187,8 +190,8 @@ const Hook: React.FC = () => {
         </div>
       </div>
       <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', padding: '0 80px', textAlign: 'center', transform: `translateX(${shake}px)`}}>
-        {ph(0, 3.62) > 0 && (
-          <div style={{opacity: ph(0, 3.62), position: 'absolute'}}>
+        {ph(0, P2) > 0 && (
+          <div style={{opacity: ph(0, P2), position: 'absolute'}}>
             <div style={{fontFamily: F.body, fontStyle: 'italic', fontWeight: 400, fontSize: 64, color: C.ice}}><QWord t={t} i={0} /></div>
             <div style={{fontFamily: F.head, fontWeight: 900, fontSize: 104, lineHeight: 1.05, color: C.white, marginTop: 18}}>
               <QWord t={t} i={1} />
@@ -199,8 +202,8 @@ const Hook: React.FC = () => {
             </div>
           </div>
         )}
-        {ph(3.62, 7.62) > 0 && (
-          <div style={{opacity: ph(3.62, 7.62), position: 'absolute'}}>
+        {ph(P2, P3) > 0 && (
+          <div style={{opacity: ph(P2, P3), position: 'absolute'}}>
             <div style={{fontFamily: F.body, fontWeight: 400, fontSize: 60, color: C.ice}}>
               <QWord t={t} i={5} />
               <QWord t={t} i={6} />
@@ -218,8 +221,8 @@ const Hook: React.FC = () => {
             </div>
           </div>
         )}
-        {ph(7.62, HOOK + 0.2) > 0 && (
-          <div style={{opacity: ph(7.62, HOOK + 0.2), position: 'absolute'}}>
+        {ph(P3, HOOK + 0.2) > 0 && (
+          <div style={{opacity: ph(P3, HOOK + 0.2), position: 'absolute'}}>
             <div style={{fontFamily: F.head, fontWeight: 700, fontSize: 84, color: C.white}}>
               <QWord t={t} i={14} />
               <QWord t={t} i={15} />

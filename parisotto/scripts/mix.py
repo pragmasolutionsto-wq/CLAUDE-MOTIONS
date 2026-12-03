@@ -1,14 +1,17 @@
 """Mix finale: domanda AI + voce dottore (pulita) + musica in ducking + sound design sintetizzato.
 Uso: mix.py data.json question.mp3 cut.wav music.mp3 out.wav
 I tempi degli effetti arrivano dalle stesse ancore usate dalle grafiche (data.json)."""
-import json, sys, subprocess
+import json, os, sys, subprocess
 import numpy as np
 
 data_p, q_p, cut_p, music_p, out_p = sys.argv[1:6]
 D = json.load(open(data_p))
 A = D["anchors"]
 SR = 48000
-HOOK, Q_OFF, OUTRO = 10.2, 0.3, 4.8
+import re, os.path as _p
+_T = open(_p.join(_p.dirname(_p.abspath(__file__)), "..", "theme.ts")).read()
+_num = lambda k: float(re.search(rf"export const {k} = ([\d.]+)", _T).group(1))
+HOOK, Q_OFF, OUTRO = _num("HOOK"), _num("Q_OFFSET"), _num("OUTRO")
 DOC = D["duration"]
 OUT0 = HOOK + DOC
 TOTAL = OUT0 + OUTRO
@@ -111,7 +114,7 @@ while hb < HOOK - 0.6:
     put(thump(48, 0.4, 0.42), hb)
     put(thump(44, 0.4, 0.28), hb + 0.26)
     hb += 1.45
-put(impact(), Q_OFF + 8.66 - 0.02)
+put(impact(), Q_OFF + D["q"][17]["s"] - 0.02)
 put(riser(1.0), HOOK - 1.0)
 put(whoosh(0.7, False, 0.3), HOOK - 0.08)
 put(thump(40, 0.8, 0.45), HOOK)
@@ -152,22 +155,32 @@ tmp = out_p + ".sfx.wav"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", tmp],
                input=sfx_st.astype(np.float32).tobytes(), check=True)
 
-VOICE = ("highpass=f=75,afftdn=nf=-28,equalizer=f=220:t=q:w=1.2:g=-2.5,equalizer=f=3400:t=q:w=1.4:g=2.5,"
-         "equalizer=f=9000:t=q:w=1.5:g=1.5,acompressor=threshold=-22dB:ratio=3:attack=8:release=140:makeup=3,"
-         "loudnorm=I=-16:TP=-2:LRA=7")
+VOICE = ("highpass=f=80,afftdn=nf=-28,equalizer=f=200:t=q:w=1.2:g=-3,equalizer=f=2800:t=q:w=1.2:g=3.5,"
+         "equalizer=f=5500:t=q:w=1.5:g=1.5,equalizer=f=10000:t=q:w=1.5:g=1.5,"
+         "acompressor=threshold=-26dB:ratio=4:attack=5:release=120:makeup=4,"
+         "acompressor=threshold=-12dB:ratio=6:attack=2:release=60,"
+         "loudnorm=I=-13:TP=-2:LRA=4")
 QV = ("highpass=f=70,equalizer=f=3000:t=q:w=1.4:g=1.5,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=150,"
-      "loudnorm=I=-16.5:TP=-2:LRA=6")
+      "loudnorm=I=-13.5:TP=-2:LRA=5")
+L, UP = 0.75, 1.6
+H, O = HOOK, OUT0
+MUSIC_ENV = (f"if(lt(t,{H}),1,if(lt(t,{H+0.8}),1-(t-{H})/0.8*{1-L},if(lt(t,{O-0.4}),{L},"
+             f"if(lt(t,{O+0.2}),{L}+(t-{O-0.4})/0.6*{UP-L},{UP}))))")
+WEIGHTS = os.environ.get("STEM_WEIGHTS", "1 1 1")  # debug: "1 0 0" solo voce, "0 1 0" solo musica
+FINAL = "" if "STEM_WEIGHTS" in os.environ else "loudnorm=I=-11:TP=-1.2:LRA=7,alimiter=limit=0.89:attack=3:release=50:level=disabled,"
 fc = (
     f"[0:a]aresample={SR},{QV},adelay={int(Q_OFF*1000)}|{int(Q_OFF*1000)},apad[q];"
     f"[1:a]aresample={SR},{VOICE},adelay={int(HOOK*1000)}|{int(HOOK*1000)},apad[v];"
     f"[q][v]amix=inputs=2:normalize=0:duration=longest,atrim=0:{TOTAL:.3f}[vo];"
     f"[vo]asplit=2[vo1][key];"
-    f"[2:a]aresample={SR},volume=-3dB,volume=enable=gte(t\\,{OUT0-MUSIC_AT-0.3:.2f}):volume=1.6,adelay={int(MUSIC_AT*1000)}|{int(MUSIC_AT*1000)},apad,atrim=0:{TOTAL:.3f},"
+    f"[2:a]aresample={SR},volume=-3dB,adelay={int(MUSIC_AT*1000)}|{int(MUSIC_AT*1000)},apad,atrim=0:{TOTAL:.3f},"
+    # letto musicale: pieno su hook/outro, ~-10.5 dB sotto il parlato del dottore
+    f"volume=eval=frame:volume='{MUSIC_ENV}',"
     f"afade=t=out:st={TOTAL-0.9:.3f}:d=0.9[mu];"
-    f"[mu][key]sidechaincompress=threshold=0.025:ratio=7:attack=25:release=450:makeup=1[mud];"
+    f"[mu][key]sidechaincompress=threshold=0.05:ratio=3:attack=30:release=600:makeup=1[mud];"
     f"[3:a]atrim=0:{TOTAL:.3f}[fx];"
-    f"[vo1][mud][fx]amix=inputs=3:normalize=0:duration=first,"
-    f"loudnorm=I=-14:TP=-1.2:LRA=9,aresample={SR}[out]"
+    f"[vo1][mud][fx]amix=inputs=3:normalize=0:duration=first:weights={WEIGHTS},"
+    f"{FINAL}aresample={SR}[out]"
 )
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", q_p, "-i", cut_p, "-i", music_p, "-i", tmp,
                 "-filter_complex", fc, "-map", "[out]", "-ac", "2", out_p], check=True)

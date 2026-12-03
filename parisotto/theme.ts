@@ -20,6 +20,6 @@ export const F = {
 };
 
 // Timeline (secondi)
-export const HOOK = 10.2; // domanda AI
+export const HOOK = 8.8; // domanda AI (voce maschile, 7.8s)
 export const Q_OFFSET = 0.3; // la voce parte dopo 0.3s
 export const OUTRO = 4.8;
