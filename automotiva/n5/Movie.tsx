@@ -244,10 +244,29 @@ const Logo: React.FC<{f: Any}> = ({f}) => {
   );
 };
 
+const Punch: React.FC<{f: Any}> = ({f}) => {
+  const {lt, d} = useLT();
+  const out = eI3(prog(lt, d - 0.14, d));
+  const L = (txt: string, at: number, gold: boolean, size: number) => {
+    const p = eBack(prog(lt, at, at + 0.22), 1.8);
+    return (
+      <div style={{opacity: p > 0 ? 1 : 0, transform: `scale(${lerp(2.2, 1, p)})`, fontFamily: DISPLAY, fontStretch: '112%', fontWeight: 900, fontSize: size, lineHeight: 0.98, letterSpacing: -3, whiteSpace: 'nowrap', color: gold ? ORO_ACCESO : BIANCO, textShadow: gold ? extrude(12) : OUT}}>{txt}</div>
+    );
+  };
+  return (
+    <div style={{position: 'absolute', left: 0, right: 0, top: 330, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, opacity: 1 - out, transform: `rotate(-4deg) skewX(-5deg)`}}>
+      {L(f.a, 0, false, 120)}
+      {L(f.b, 0.22, true, 168)}
+      {L(f.c, 0.44, true, 190)}
+    </div>
+  );
+};
+
 const Fx: React.FC<{f: Any}> = ({f}) => {
   const rel = (it: Any[]) => it[1] - f.s;
   if (f.k === 'logo') return <Logo f={f} />;
   if (f.k === 'num') return <Num f={f} />;
+  if (f.k === 'punch') return <Punch f={f} />;
   if (f.k === 'date') return <DateFx f={f} />;
   if (f.k === 'title')
     return (

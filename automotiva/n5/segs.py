@@ -28,8 +28,6 @@ SEGS = [
     (I, 12.2667, 15.5333, "Ah, è soft touch il navigatore, per attaccare il navigatore.", B),
     (I, 16.0, 17.2, "C'è sempre da imparare.", B),
     (I, 18.2, 24.1667, "Abbiamo anche le luci: queste qua, c'è sicuramente una graziosa signorina.", {}),
-    (I, 26.95, 31.05, "Un sacco di roba, perché le Peugeot veramente sono", {}),
-    (I, 31.3, 36.2333, "tanta roba, come dicono i giovani di oggi, dato che io sono vecchio: 40 anni.", B),
     (I, 37.6333, 41.7333, "Soprattutto quello che contraddistingue quest'auto è il tetto panoramico:", {}),
     (I, 42.1, 43.0333, "uno spettacolo.", {}),
     (I, 44.8, 49.4, "Cosa possiamo dire in più? Oltre che è un cambio automatico,", {}),
@@ -43,6 +41,6 @@ SEGS = [
     (I, 74.4667, 77.0, "Poi che *** c'è? Non hai parlato della motorizzazione.", dict(bw=True, bleep=[74.86, 75.08])),
     ('9997', 0.1, 6.7, "1.200 di cilindrata, 131 cavalli, 42.000 chilometri.", {}),
     ('9997', 9.4333, 10.0, "Bellissimo.", {}),
-    ('9994', 0.0, 5.75, "Che figata: se mi allontano, la macchina cosa fa? … Un ***.", dict(bw=True, bleep=[5.1, 5.46])),
+    ('9994', 0.0, 7.3, "Che figata: se mi allontano, la macchina cosa fa? … Un ***.", dict(bw=True, bleep=[5.1, 5.46])),
     ('0002', 5.0667, 6.1, "Vieni a prenderla.", {}),
 ]

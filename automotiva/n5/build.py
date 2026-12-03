@@ -5,7 +5,7 @@ R = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, R)
 from segs import SEGS
 FPS = 30; END = 3.4
 SW = json.load(open(os.path.join(R, '../work/n5/segwords.json')))
-GOLD = re.compile(r'^(così|due|volte|Peugeot|208|chicca|GT|Line|perla|17|pollici|LED|technology|posteriori|interni|100|chili|confortevole|volante|visibilità|Virtual|3D|roba|Keyless|navigatore|soft|touch|imparare|luci|signorina|vecchio|40|panoramico|spettacolo|automatico|sette|rapporti|richiesta|retrocamera|360|motorizzazione|1\.200|131|cavalli|42\.000|Bellissimo|figata|prenderla|\*\*\*)$', re.I)
+GOLD = re.compile(r'^(così|due|volte|Peugeot|208|chicca|GT|Line|perla|17|pollici|LED|technology|posteriori|interni|100|chili|confortevole|volante|visibilità|Virtual|3D|roba|Keyless|navigatore|soft|touch|imparare|luci|signorina|panoramico|spettacolo|automatico|sette|rapporti|richiesta|retrocamera|360|motorizzazione|1\.200|131|cavalli|42\.000|Bellissimo|figata|prenderla|\*\*\*)$', re.I)
 q = lambda x: round(round(x * FPS) / FPS, 4)
 t, segs, words = 0.0, [], []
 for k, ((c, a, b, txt, o), ws) in enumerate(zip(SEGS, SW)):
@@ -40,7 +40,7 @@ for k, c in enumerate(subs):
     e = min(e, E_(c[-1]['seg']))
     chunks.append(dict(t=c[0]['t'], e=round(e, 3), words=[dict(w=x['w'].rstrip(',:'), t=x['t'], g=bool(GOLD.match(x['w'].strip(',:.?!…')))) for x in c]))
 
-gt, ce, fl, fp, sp, vo, lg, vi, nv, tt, ca, tc, mo, fin = (F(p) for p in ['Peugeot 208 GT', 'bianco perla', 'Fari full LED technology', 'Full LED posteriori', 'lo spazio', 'Abbiamo il volante', 'sempre logato', 'il Virtual', 'navigatore…', 'Soprattutto', 'Cosa possiamo', 'La telecamera:', '1.200', 'Vieni a'])
+gt, ce, fl, fp, ad, sp, vo, lg, vi, nv, tt, ca, tc, mo, fin = (F(p) for p in ['Peugeot 208 GT', 'bianco perla', 'Fari full LED technology', 'Full LED posteriori', 'Adesso passiamo', 'lo spazio', 'Abbiamo il volante', 'sempre logato', 'il Virtual', 'navigatore…', 'Soprattutto', 'Cosa possiamo', 'La telecamera:', '1.200', 'Vieni a'])
 TR = ['whip', 'zoom', 'whipL', 'slide']
 P = lambda src, x0, x1, z0=1.0, z1=1.06: dict(kind='p', src=src, x0=x0, x1=x1, z0=z0, z1=z1)
 V = lambda src, frm, rate=1: dict(kind='v', src=src, frm=frm, rate=rate)
@@ -49,6 +49,7 @@ B = [
     dict(s=W(ce, 'cerchi') - 0.1, e=E_(ce), **V('9971', 0.4)),
     dict(s=W(fl, 'full') - 0.1, e=E_(fl), **V('9972', 0.5)),
     dict(s=W(fp, 'posteriori') - 0.35, e=E_(fp), **V('9975', 0.6)),
+    dict(s=S(ad), e=E_(ad), **P('p_08', 0.3, 0.5, 1.0, 1.08)),
     dict(s=W(sp, 'confortevole') - 0.1, e=E_(sp), **V('9992', 1.2)),
     dict(s=W(vo, 'ridimensionato') - 0.1, e=W(vo, 'per') - 0.05, **V('9993', 0.5)),
     dict(s=S(vi), e=E_(vi), **V('9973', 1.2)),
@@ -79,6 +80,7 @@ fx = [
     dict(k='num', s=W(tc + 1, '360') - 0.05, e=E_(tc + 1), n=360, unit='°', label='TELECAMERA', frm=180),
     dict(k='num', s=W(mo, '131') - 0.02, e=W(mo, '42.000') - 0.1, n=131, unit='CV', label='1.2 PURETECH', frm=60),
     dict(k='num', s=W(mo, '42.000') - 0.02, e=E_(mo), n=42892, unit='KM', label='CHILOMETRI', frm=30000, big=1),
+    dict(k='punch', s=segs[-2]['bleep'][1] + 0.1, e=E_(len(segs) - 2), a='IN REALTÀ', b='SI CHIUDE', c='DA SOLA'),
 ]
 for f in fx:
     f['s'], f['e'] = q(f['s']), q(f['e'])
@@ -96,7 +98,7 @@ silence = sorted(bw)
 bleeps = [s['bleep'] for s in segs if 'bleep' in s]
 sfx = [dict(t=S(1), n='hit', db=-9), dict(t=S(2), n='hit', db=-10)]
 sfx += [dict(t=round(b['s'] - 0.1, 3), n='whoosh', db=-14) for b in B]
-sfx += [dict(t=f['s'], n='hit', db=-11) for f in fx if f['k'] == 'num']
+sfx += [dict(t=f['s'], n='hit', db=-11) for f in fx if f['k'] in ('num', 'punch')]
 sfx += [dict(t=it[1], n='tick', db=-13) for f in fx for it in f.get('items', [])]
 sfx += [dict(t=a, n='stop', db=-12) for a, b in bw] + [dict(t=b, n='hit', db=-10) for a, b in bw + nat]
 sfx += [dict(t=total, n='hit', db=-7)]
