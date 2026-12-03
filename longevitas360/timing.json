@@ -1,0 +1,18 @@
+{
+  "duration": 8,
+  "lvIn": 0.3,
+  "hbIn": 0.75,
+  "lvSheen": 1.15,
+  "hbSheen": 1.55,
+  "link": 1.75,
+  "orbit": 2.3,
+  "collapse": 4.35,
+  "draw": 4.42,
+  "flash": 4.98,
+  "settle": 5.04,
+  "word": 5.3,
+  "num": 5.5,
+  "sheen": 6.3,
+  "claim": 6.15,
+  "end": 8
+}
