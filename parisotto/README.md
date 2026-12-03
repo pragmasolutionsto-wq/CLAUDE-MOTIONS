@@ -20,6 +20,16 @@ Neurochirurgo e chirurgo vertebrale, Torino. IG: @neurochirurgo_parisotto · sit
 - Inserti: grafica anatomia / RX quando cita una vertebra (C4–C5, L5–S1…).
 - Chiusura 2s: logo + "Prenota una visita · link in bio".
 
+## Regola d'oro: MAI grafiche sul volto
+- `scripts/faces.py` (YuNet) scrive in `data.json` la posizione del mento frame per frame.
+- In `Reel.tsx` ogni card/statement/chip usa `safeTop(a, b)`: parte sempre sotto il mento a schermo (zoom incluso).
+- Zoom/punch-in ancorati in basso (`transformOrigin 50% 100%`): il volto sale, lo spazio grafico resta sotto.
+
+## Pipeline tecnica (reel 01)
+1. `tr.py` (faster-whisper medium) → `edl.py` (tagli a minimi di energia, pause >0.4s compresse, durate a frame)
+2. `cutaudio.py` / `cutvideo.py` → `doc.mp4` + `cut.wav` → ri-trascrizione → `build_data.py` → `faces.py`
+3. `mix.py` (voce pulita, musica in ducking, SFX sintetizzati, −14 LUFS) → render Remotion `--scale=2` (4K) → mux.
+
 ## Workflow
 1. Meme carica il girato grezzo in chat (o link Drive).
 2. Claude: trascrizione → proposta hook + struttura → taglio → sottotitoli → grafiche → render.

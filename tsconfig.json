@@ -10,5 +10,5 @@
     "resolveJsonModule": true,
     "noEmit": true
   },
-  "include": ["src", "film", "farmacia", "remotion.config.ts"]
+  "include": ["src", "film", "farmacia", "parisotto", "remotion.config.ts"]
 }
