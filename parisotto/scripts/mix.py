@@ -167,22 +167,66 @@ H, O = HOOK, OUT0
 MUSIC_ENV = (f"if(lt(t,{H}),1,if(lt(t,{H+0.8}),1-(t-{H})/0.8*{1-L},if(lt(t,{O-0.4}),{L},"
              f"if(lt(t,{O+0.2}),{L}+(t-{O-0.4})/0.6*{UP-L},{UP}))))")
 WEIGHTS = os.environ.get("STEM_WEIGHTS", "1 1 1")  # debug: "1 0 0" solo voce, "0 1 0" solo musica
-FINAL = "" if "STEM_WEIGHTS" in os.environ else "loudnorm=I=-11:TP=-1.2:LRA=7,alimiter=limit=0.89:attack=3:release=50:level=disabled,"
-fc = (
-    f"[0:a]aresample={SR},{QV},adelay={int(Q_OFF*1000)}|{int(Q_OFF*1000)},apad[q];"
-    f"[1:a]aresample={SR},{VOICE},adelay={int(HOOK*1000)}|{int(HOOK*1000)},apad[v];"
-    f"[q][v]amix=inputs=2:normalize=0:duration=longest,atrim=0:{TOTAL:.3f}[vo];"
-    f"[vo]asplit=2[vo1][key];"
-    f"[2:a]aresample={SR},volume=-3dB,adelay={int(MUSIC_AT*1000)}|{int(MUSIC_AT*1000)},apad,atrim=0:{TOTAL:.3f},"
-    # letto musicale: pieno su hook/outro, ~-10.5 dB sotto il parlato del dottore
-    f"volume=eval=frame:volume='{MUSIC_ENV}',"
-    f"afade=t=out:st={TOTAL-0.9:.3f}:d=0.9[mu];"
-    f"[mu][key]sidechaincompress=threshold=0.05:ratio=3:attack=30:release=600:makeup=1[mud];"
-    f"[3:a]atrim=0:{TOTAL:.3f}[fx];"
-    f"[vo1][mud][fx]amix=inputs=3:normalize=0:duration=first:weights={WEIGHTS},"
-    f"{FINAL}aresample={SR}[out]"
-)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", q_p, "-i", cut_p, "-i", music_p, "-i", tmp,
-                "-filter_complex", fc, "-map", "[out]", "-ac", "2", out_p], check=True)
-subprocess.run(["rm", "-f", tmp])
+FINAL = ""
+
+
+def ff_proc(src, filt, out):
+    """Processa un ramo in un file separato (mono 48k) e ne riallinea l'inizio al sorgente.
+    Alcuni filtri (loudnorm, afftdn) spostano il segnale: misuro il ritardo con cross-correlazione
+    dell'inviluppo e lo compenso, cosi la voce resta a tempo con le labbra."""
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af", f"aresample={SR},{filt},aresample={SR}" if filt else f"aresample={SR}",
+                    "-ac", "1", "-ar", str(SR), "-f", "f32le", out], check=True)
+    y = np.fromfile(out, np.float32)
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", src, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+                                     capture_output=True).stdout, np.float32)
+    hop = SR // 200  # 5 ms
+    envl = lambda s: np.log(np.sqrt((s[: len(s) // hop * hop].reshape(-1, hop) ** 2).mean(1)) + 1e-4)
+    ex, ey = envl(x), envl(y)
+    n = min(len(ex), len(ey)) - 130
+    def corr(k):  # k>0: y in ritardo di k campioni d'inviluppo
+        return np.corrcoef(ey[60 + k:60 + k + n - 130], ex[60:60 + n - 130])[0, 1]
+    best = max(range(-60, 61), key=corr)
+    sh = best * hop  # >0: y in ritardo
+    y = y[sh:] if sh > 0 else np.concatenate([np.zeros(-sh, np.float32), y])
+    y = y[: len(x)] if len(y) >= len(x) else np.concatenate([y, np.zeros(len(x) - len(y), np.float32)])
+    print(f"  {os.path.basename(src)}: ritardo filtri {best*5:+d} ms compensato")
+    return y
+
+
+def place(sig, at, n):
+    o = np.zeros(n, np.float32); i = int(round(at * SR)); j = min(n, i + len(sig)); o[i:j] = sig[: j - i]; return o
+
+
+NT = int(round(TOTAL * SR))
+tmpd = out_p + ".d"; os.makedirs(tmpd, exist_ok=True)
+q = place(ff_proc(q_p, QV, f"{tmpd}/q.f32"), Q_OFF, NT)
+v = place(ff_proc(cut_p, VOICE, f"{tmpd}/v.f32"), HOOK, NT)
+vo = q + v
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", music_p, "-ac", "1", "-ar", str(SR), "-f", "f32le", f"{tmpd}/m.f32"], check=True)
+mu = place(np.fromfile(f"{tmpd}/m.f32", np.float32) * 10 ** (-3 / 20), MUSIC_AT, NT)
+tt = np.arange(NT) / SR
+env = np.where(tt < H, 1, np.where(tt < H + 0.8, 1 - (tt - H) / 0.8 * (1 - L),
+      np.where(tt < O - 0.4, L, np.where(tt < O + 0.2, L + (tt - (O - 0.4)) / 0.6 * (UP - L), UP))))
+fade = np.clip((TOTAL - tt) / 0.9, 0, 1)
+mu = (mu * env * fade).astype(np.float32)
+fx = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", tmp, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+                                  capture_output=True).stdout, np.float32)
+fx = place(fx, 0, NT)
+for nm, arr in (("vo", vo), ("mu", mu), ("fx", fx)):
+    arr.astype(np.float32).tofile(f"{tmpd}/{nm}.f32")
+wv, wm, wx = (float(w) for w in WEIGHTS.split())
+RAW = ["-f", "f32le", "-ar", str(SR), "-ac", "1", "-i"]
+fc = (f"[0:a]asplit=2[vo1][key];"
+      f"[1:a][key]sidechaincompress=threshold=0.05:ratio=3:attack=30:release=600:makeup=1[mud];"
+      f"[vo1][mud][2:a]amix=inputs=3:normalize=0:duration=first:weights={wv} {wm} {wx},{FINAL}aresample={SR}[out]")
+subprocess.run(["ffmpeg", "-v", "error", "-y"] + RAW + [f"{tmpd}/vo.f32"] + RAW + [f"{tmpd}/mu.f32"] + RAW + [f"{tmpd}/fx.f32"] +
+               ["-filter_complex", fc, "-map", "[out]", "-ac", "2", out_p], check=True)
+if "STEM_WEIGHTS" not in os.environ:  # master: guadagno misurato fino a -11 LUFS + limiter (niente loudnorm: sposta il tempo)
+    st = subprocess.run(["ffmpeg", "-hide_banner", "-i", out_p, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", st)[-1])
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out_p, "-af",
+                    f"volume={-11 - I:.2f}dB,alimiter=limit=0.87:attack=2:release=60:latency=1:level=disabled",
+                    f"{tmpd}/m.wav"], check=True)
+    subprocess.run(["mv", f"{tmpd}/m.wav", out_p], check=True)
+subprocess.run(["rm", "-rf", tmp, tmpd])
 print(f"mix ok: {TOTAL:.2f}s")
