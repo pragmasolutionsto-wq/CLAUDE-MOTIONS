@@ -20,7 +20,7 @@ export const WHITE = '#FFFFFF';
 export const SERIF = "'Playfair Display', serif";
 export const SANS = "'Montserrat', sans-serif";
 
-export type Shot = {t0: number; t1: number; kind: 'ph' | 'vid' | 'slam' | 'cover' | 'logo'; key?: string; mode?: 'fill' | 'fit'; kb?: [number, number]; clip?: number; src?: number; n?: string; cx?: number};
+export type Shot = {t0: number; t1: number; kind: 'ph' | 'duo' | 'vid' | 'slam' | 'cover' | 'logo'; key?: string; keys?: string[]; mode?: 'fill' | 'fit'; kb?: [number, number]; clip?: number; src?: number; n?: string; cx?: number};
 export type Quote = {t0: number; t1: number; clip: number; src: number; name: string};
 export type Txt = {t0: number; t1: number; kind: 'title' | 'kicker' | 'words' | 'quote' | 'big'; text?: string; words?: string[]};
 export const SHOTS = TL.shots as Shot[];

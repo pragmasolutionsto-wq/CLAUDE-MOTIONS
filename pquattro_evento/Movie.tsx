@@ -59,6 +59,36 @@ const Photo: React.FC<{s: Shot}> = ({s}) => {
   );
 };
 
+/** due momenti impilati: ogni pannello 1080x952, ritaglio leggero centrato sui volti */
+const Panel: React.FC<{k: string; y: number; h: number; u: number; z: number; delay: number; f: number}> = ({k, y, h, u, z, delay, f}) => {
+  const p = PHOTOS[k];
+  const sc = Math.max(1080 / p.w, h / p.h) * z;
+  const iw = p.w * sc, ih = p.h * sc;
+  const [fx, fy] = faceCenter(k);
+  let left = 540 - fx * sc + lerp(-12, 12, u);
+  left = Math.min(0, Math.max(1080 - iw, left));
+  let top = h * 0.45 - fy * sc;
+  top = Math.min(0, Math.max(h - ih, top));
+  const k2 = eO5(clamp((f / FPS - delay) / 0.35));
+  return (
+    <Abs x={0} y={y} w={1080} h={h} style={{overflow: 'hidden', clipPath: `inset(0 0 0 ${(1 - k2) * 100}%)`}}>
+      <Img src={staticFile(`ph/${k}.jpg`)} style={{position: 'absolute', left, top, width: iw, height: ih}} />
+    </Abs>
+  );
+};
+const Duo: React.FC<{s: Shot}> = ({s}) => {
+  const f = useCurrentFrame();
+  const u = clamp(f / ((s.t1 - s.t0) * FPS));
+  const [a, b] = s.keys!;
+  const H2 = (1920 - 16) / 2;
+  return (
+    <AbsoluteFill style={{background: PLUM}}>
+      <Panel k={a} y={0} h={H2} u={u} z={lerp(1.0, 1.06, u)} delay={0} f={f} />
+      <Panel k={b} y={H2 + 16} h={H2} u={1 - u} z={lerp(1.06, 1.0, u)} delay={0.12} f={f} />
+    </AbsoluteFill>
+  );
+};
+
 const Testimonial: React.FC<{s: Shot}> = ({s}) => {
   const f = useCurrentFrame();
   const z = 1.0 + 0.04 * (f / ((s.t1 - s.t0) * FPS));
@@ -179,6 +209,7 @@ const EndCard: React.FC<{s: Shot}> = ({s}) => {
 
 const ShotView: React.FC<{s: Shot}> = ({s}) => {
   if (s.kind === 'ph') return <Photo s={s} />;
+  if (s.kind === 'duo') return <Duo s={s} />;
   if (s.kind === 'vid') return <Testimonial s={s} />;
   if (s.kind === 'slam') return <Slam s={s} />;
   if (s.kind === 'cover') return <Cover s={s} />;

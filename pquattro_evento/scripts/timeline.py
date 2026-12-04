@@ -71,77 +71,89 @@ def txt(t0, t1, kind, **kw):
     texts.append(dict(t0=t0, t1=t1, kind=kind, **kw))
 
 
-# ── 1. INTRO (piano): la sala che aspetta
-ph(0.0, 4.0, 'w2_0384', kb=(1.18, 1.06), cx=0.55)
-ph(4.0, 7.0, 'w1_i5018', kb=(1.04, 1.14))
-ph(7.0, 10.0, 'w1_i5021', kb=(1.12, 1.02))
-ph(10.0, 13.0, 'w1_i5023', kb=(1.02, 1.16))
-ph(13.0, 16.0, 'w1_0190', mode='fit', kb=(1.0, 1.06))
-ph(16.0, 18.0, 'w1_0198', kb=(1.05, 1.15))
-txt(0.6, 6.6, 'title')
-txt(10.3, 12.8, 'kicker', text='2 WEEKEND · 44 ORE')
+def duo(t0, t1, a, b, **kw):
+    """due momenti impilati (ogni foto quasi intera, niente ritagli forzati)"""
+    shots.append(dict(t0=t0, t1=t1, kind='duo', keys=[a, b], **kw))
+
+
+# Selezione curata: solo scatti nitidi e con espressioni vere; ogni persona al massimo due volte e mai di fila;
+# Anna Maria (formatrice) in 4 scatti. Primo piano a tutto schermo solo per i ritratti; scene intere incorniciate.
+
+# ── 1. INTRO (piano): si comincia
+ph(0.0, 5.0, 'w1_0234', kb=(1.16, 1.04), cx=0.5)
+ph(5.0, 7.0, 'w1_i5023', kb=(1.02, 1.12))
+ph(7.0, 10.0, 'w1_0190', mode='fit', kb=(1.0, 1.06))
+duo(10.0, 13.0, 'w1_0204', 'w1_0206')
+duo(13.0, 16.0, 'w1_0207', 'w1_0208')
+ph(16.0, 18.0, 'w1_0212', kb=(1.04, 1.12))
+txt(0.6, 4.85, 'title')
+txt(7.3, 9.8, 'kicker', text='2 WEEKEND · 44 ORE')
 txt(13.4, 17.6, 'kicker', text='FARMACISTI TITOLARI, INSIEME')
 
 # ── 2. 1° WEEKEND (pieno)
 card(18.0, 19.0, 'slam', n='1°')
-# apertura del weekend: formatrice e partecipanti a tempo
-for t0, t1, k in [(19, 20, 'w1_0193'), (20, 20.5, 'w1_0221'), (20.5, 21, 'w1_0222')]:
-    ph(t0, t1, k, kb=(1.08, 1.12))
-ph(21.0, 22.0, 'w1_0208', kb=(1.1, 1.04), cx=0.27)
+for t0, t1, k in [(19, 20, 'w1_0193'), (20, 21, 'w1_0215'), (21, 22, 'w1_0216')]:
+    ph(t0, t1, k, kb=(1.06, 1.12))
 ph(22.0, 24.0, 'w1_0202', kb=(1.04, 1.12))
 txt(22.2, 23.9, 'words', words=['ESSERE', 'FARE', 'AVERE'])
-ph(26, 27, 'w1_0213', mode='fit', kb=(1.0, 1.05))
-for t0, t1, k in [(24, 25, 'w1_0207'), (25, 26, 'w1_0212'), (27, 28, 'w1_0215'), (28, 28.5, 'w1_0216'), (28.5, 29, 'w1_0217'), (29, 30, 'w1_0219')]:
+for t0, t1, k in [(24, 25, 'w1_0217'), (25, 26, 'w1_0211')]:
     ph(t0, t1, k, kb=(1.06, 1.12))
+duo(26.0, 27.0, 'w1_0218', 'w1_0219')
+ph(27.0, 28.0, 'w1_0257', kb=(1.06, 1.12))
+duo(28.0, 30.0, 'w1_0226', 'w1_0224')
 e = vid(30.0, 'scavare')
-ph(e, 38.5, 'w1_0230', kb=(1.04, 1.12))
-txt(e + 0.1, 38.95, 'kicker', text='LE EMOZIONI')
-ph(38.5, 39.0, 'w1_0231', kb=(1.1, 1.14))
-ph(39.0, 40.0, 'w1_0264', kb=(1.06, 1.12))
-for t0, t1, k in [(40, 41, 'w1_0239'), (41, 42, 'w1_0240'), (42, 42.5, 'w1_0244'), (42.5, 43, 'w1_0245'), (43, 44, 'w1_0250')]:
-    ph(t0, t1, k, kb=(1.06, 1.12))
+ph(e, 38.5, 'w1_0231', kb=(1.04, 1.12))
+txt(e + 0.1, 38.45, 'kicker', text='LE EMOZIONI')
+duo(38.5, 40.0, 'w1_0229', 'w1_0235')
+ph(40.0, 41.0, 'w1_0238', mode='fit', kb=(1.0, 1.05))
+ph(41.0, 42.0, 'w1_0244', kb=(1.06, 1.12))
+ph(42.0, 43.0, 'w1_0259', kb=(1.06, 1.12))
+ph(43.0, 44.0, 'w1_0262', kb=(1.06, 1.12))
 e = vid(44.0, 'casa')
-ph(e, 48.0, 'w1_0249', kb=(1.04, 1.14), cx=0.40)
-for t0, t1, k in [(48, 50, 'w1_0268'), (50, 51, 'w1_0269'), (51, 52.5, 'w1_0270'), (52.5, 54.5, 'w1_0271')]:
-    ph(t0, t1, k, kb=(1.04, 1.12))
+ph(e, 48.0, 'w1_0249', mode='fit', kb=(1.0, 1.08))
+ph(48.0, 50.0, 'w1_0268', mode='fit', kb=(1.0, 1.06))
+ph(50.0, 51.5, 'w1_0271', kb=(1.04, 1.12))
+ph(51.5, 53.0, 'w1_0264', mode='fit', kb=(1.0, 1.06))
+ph(53.0, 54.5, 'w1_0245', kb=(1.04, 1.1))
 txt(48.1, 49.9, 'kicker', text='LA RETE')
 vo(48.4, 'rete')
 e = vid(54.5, 'sola')
-for t0, t1, k in [(e, 59.5, 'w1_0272'), (59.5, 60, 'w1_0273'), (60, 61, 'w1_0278'), (61, 62, 'w1_0283'), (62, 62.5, 'w1_0284'), (62.5, 63, 'w1_0285')]:
-    ph(t0, t1, k, kb=(1.06, 1.12))
-ph(63.0, 65.0, 'w1_0287', kb=(1.04, 1.1))
-txt(63.1, 65.9, 'quote', text='Che cosa è davvero importante per te nella vita?')
-ph(65.0, 66.0, 'w1_0288', kb=(1.06, 1.1))
+duo(e, 61.0, 'w1_0272', 'w1_0279')
+ph(61.0, 62.0, 'w1_0284', kb=(1.06, 1.12))
+ph(62.0, 63.0, 'w1_0289', kb=(1.06, 1.12))
+ph(63.0, 65.0, 'w1_0287', mode='fit', kb=(1.0, 1.05))
+txt(63.1, 64.95, 'quote', text='Che cosa è davvero importante per te nella vita?')
+duo(65.0, 66.0, 'w1_0290', 'w1_0292')
 
 # ── 3. PAUSA EMOTIVA (piano): grazie, compagni di viaggio
 ph(66.0, 69.0, 'w2_0294', mode='fit', kb=(1.0, 1.06))
-ph(69.0, 72.0, 'w2_0298', kb=(1.04, 1.1))
+ph(69.0, 72.0, 'w2_0299', kb=(1.04, 1.1))
 ph(72.0, 74.5, 'w2_0305', kb=(1.08, 1.02))
 vo(66.4, 'coach')
-ph(74.5, 76.5, 'w1_0245', kb=(1.04, 1.1))
-ph(76.5, 78.5, 'w1_0262', kb=(1.1, 1.04))
-ph(78.5, 80.5, 'w2_0454', mode='fit', kb=(1.0, 1.06))
+ph(74.5, 76.5, 'w1_0250', kb=(1.04, 1.1))
+duo(76.5, 80.5, 'w2_0308', 'w2_0455')
 vo(74.7, 'viaggio')
 ph(80.5, 82.0, 'w2_0386', kb=(1.0, 1.25))
 
 # ── 4. 2° WEEKEND (pieno)
 card(82.0, 83.0, 'slam', n='2°')
-for t0, t1, k in [(83, 84, 'w2_0308'), (84, 85, 'w2_0362'), (85, 86, 'w2_0366'), (86, 86.5, 'w2_0388'), (86.5, 87, 'w2_0390'), (87, 87.5, 'w2_0391'),
-                  (87.5, 88, 'w2_0392'), (88, 89, 'w2_0404'), (89, 89.5, 'w2_0405'), (89.5, 90, 'w2_0406')]:
-    ph(t0, t1, k, kb=(1.06, 1.12))
+ph(83.0, 84.0, 'w2_0366', kb=(1.06, 1.12))
+ph(84.0, 85.0, 'w2_0380', kb=(1.06, 1.12))
+duo(85.0, 87.0, 'w2_0358', 'w2_0390')
+duo(87.0, 89.0, 'w2_0397', 'w2_0404')
+ph(89.0, 90.0, 'w2_0405', mode='fit', kb=(1.0, 1.05))
 e = vid(90.0, 'grazie')
-ph(e, 94, 'w2_0410', kb=(1.06, 1.12), cx=0.73)
-for t0, t1, k in [(94, 95, 'w2_0434'), (95, 95.5, 'w2_0436'), (95.5, 96, 'w2_0437'), (96, 97, 'w2_0440')]:
-    ph(t0, t1, k, kb=(1.06, 1.12))
-ph(97.0, 99.0, 'w2_0444', kb=(1.02, 1.1))
+ph(e, 94.0, 'w2_0409', mode='fit', kb=(1.0, 1.05))
+ph(94.0, 95.0, 'w2_0430', kb=(1.06, 1.12))
+ph(95.0, 96.0, 'w2_0420', kb=(1.06, 1.12))
+ph(96.0, 97.0, 'w2_0440', kb=(1.04, 1.1), cx=0.33)
+ph(97.0, 99.0, 'w2_0444', mode='fit', kb=(1.0, 1.06))
 txt(97.1, 98.95, 'quote', text='Con consapevolezza, il diverso diventa una risorsa.')
-ph(99, 99.5, 'w2_0451', mode='fit', kb=(1.0, 1.04))
-for t0, t1, k in [(99.5, 100, 'w2_0453')]:
-    ph(t0, t1, k, kb=(1.06, 1.12))
+ph(99.0, 100.0, 'w2_0461', kb=(1.06, 1.12))
 e = vid(100.0, 'passi')
 
 # ── 5. FINALE: il gruppo, la strada
-ph(e, 111.0, 'w2_0466', mode='fit', kb=(1.0, 1.08))
+ph(e, 111.0, 'w2_0467', mode='fit', kb=(1.0, 1.08))
 s = vo(e + 0.3, 'strada')
 txt(e + 0.2, 111.0, 'big', text='La strada c’è.')
 card(111.0, 114.0, 'cover')
@@ -168,4 +180,6 @@ sh = sorted(shots, key=lambda s: s['t0'])
 for a, b in zip(sh, sh[1:]):
     if abs(a['t1'] - b['t0']) > 0.01:
         print('BUCO/SOVRAPPOSIZIONE', a['t0'], a['t1'], '->', b['t0'], b.get('key'))
+used = [k for s_ in shots for k in (s_.get('keys') or [s_.get('key')]) if k]
+print('foto usate', len(used), 'doppie:', sorted({k for k in used if used.count(k) > 1}))
 print('inquadrature', len(shots))
