@@ -23,10 +23,11 @@ MUSIC_LUFS = -26
 # riprese buone (inizio, fine) nel girato unito (parte 1 + parte 2): i confini vengono agganciati ai minimi di energia,
 # poi le pause interne oltre 0,45 s sono asciugate
 RANGES = [
-    (16.08, 35.10, "Oltre al lavoro, la famiglia e mille altri impegni, segui anche i farmaci e le ricette di un tuo parente, di un genitore. O magari sei proprio tu che prendi 3, 4, 5 farmaci al giorno, e la terapia diventa un incubo da seguire."),
+    (16.08, 24.58, "Oltre al lavoro, la famiglia e mille altri impegni, segui anche i farmaci e le ricette di un tuo parente, di un genitore."),
+    (27.45, 35.10, "O magari sei proprio tu che prendi 3, 4, 5 farmaci al giorno, e la terapia diventa un incubo da seguire."),
     (36.20, 63.84, "Ma non temere, abbiamo pensato proprio a te. E stiamo organizzando un servizio che ti permetterà di organizzare al meglio e senza stress ricette, terapie, piani terapeutici, scorte e scadenze, il tutto in uno spazio riservato che stiamo creando proprio sopra la nostra farmacia: la nostra Health Room."),
     (74.74, 84.14, "Stiamo preparando uno spazio dedicato proprio a te, per aiutarti a seguire la terapia in un ambiente calmo e con tranquillità."),
-    (90.46, 104.20, "Non dovrai preoccuparti più di richiedere le ricette al medico, aspettare che lui te le faccia, andare in farmacia, stare dietro ai piani terapeutici e alle loro scadenze. Sia per te che per un tuo genitore."),
+    (90.70, 104.20, "Non dovrai preoccuparti più di richiedere le ricette al medico, aspettare che lui te le faccia, andare in farmacia, stare dietro ai piani terapeutici e alle loro scadenze. Sia per te che per un tuo genitore."),
     (117.40, 132.20, "Ovviamente organizzare non vuol dire modificare la tua cura: le decisioni rimarranno sempre al tuo medico di base o allo specialista che ti segue. Ti semplificheremo semplicemente la vita per le gestioni pratiche."),
     (133.02, 149.26, "Intanto ti faccio una semplice domanda: che ne penseresti di alleggerirti delle incombenze burocratiche e di verificare con noi se assumi correttamente i tuoi farmaci? Fammi sapere se ti va. Vieni a trovarci o scrivici, e potremo parlarne insieme."),
 ]
@@ -49,7 +50,7 @@ def snap(t, before):
 
 
 _thr = np.percentile(_db0, 90) - 24
-EXACT = set()
+EXACT = {27.45, 90.70}   # tolti: verso strascicato dopo "genitore." e sillaba spuria prima di "Non dovrai"
 SEGS = []
 for a, b, _ in RANGES:
     a = a if a in EXACT else snap(a, True)
