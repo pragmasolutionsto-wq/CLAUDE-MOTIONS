@@ -1,0 +1,5 @@
+src/*
+!src/manifest.tsv
+out_audio/
+public/v/
+public/ph/
