@@ -1,7 +1,7 @@
 #!/bin/bash
 # reel animato Goovi Splash Me Baby: clip Runway + grafiche Remotion + voce/musica/effetti Runway, -14 LUFS
 set -e
-B=${CHROME:-/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell}
+B=${CHROME:-/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell}
 mkdir -p out
 python3 farmacia/goovi/build_audio.py
 TOTAL=$(python3 -c "import json;print(json.load(open('farmacia/goovi/timeline.json'))['total'])")

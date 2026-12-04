@@ -1,7 +1,7 @@
 #!/bin/bash
 # reel 1080x1920: render 60fps -> motion blur (2 campioni) -> 30fps, grana leggera, mux colonna sonora
 set -e
-B=${CHROME:-/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell}
+B=${CHROME:-/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell}
 mkdir -p out
 npx remotion render farmacia/metformina/index.ts Metformina out/met_raw60.mp4 --public-dir=farmacia/public --crf=12 --browser-executable=$B --log=error --concurrency=4
 python3 farmacia/metformina/score.py out/met_score.wav

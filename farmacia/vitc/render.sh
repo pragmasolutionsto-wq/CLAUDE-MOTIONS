@@ -1,7 +1,7 @@
 #!/bin/bash
 # reel animato Vitamina C: clip Runway + grafiche Remotion + voce/musica/effetti Runway, -14 LUFS
 set -e
-B=${CHROME:-/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell}
+B=${CHROME:-/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell}
 mkdir -p out
 python3 farmacia/vitc/build_audio.py
 TOTAL=$(python3 -c "import json;print(json.load(open('farmacia/vitc/timeline.json'))['total'])")

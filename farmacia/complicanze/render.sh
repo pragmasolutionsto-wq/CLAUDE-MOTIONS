@@ -1,7 +1,7 @@
 #!/bin/bash
 # reel farmacista "Complicanze del diabete": girato pulito -> base tagliata a fotogramma, grafiche Remotion, clip+musica+effetti Runway, -14 LUFS
 set -e
-B=${CHROME:-/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell}
+B=${CHROME:-/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell}
 mkdir -p out
 if [ ! -f farmacia/public/complicanze/girato.mp4 ]; then
   ffmpeg -loglevel error -y -i farmacia/complicanze_src/raw/girato.mp4 -an -vf "hqdn3d=2:2:4:4,scale=1080:1920:flags=lanczos,unsharp=5:5:0.8:3:3:0.3,eq=contrast=1.04:saturation=1.06" \
