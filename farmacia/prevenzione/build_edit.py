@@ -24,8 +24,11 @@ MUSIC_LUFS = -26
 # poi le pause interne oltre 0,45 s sono asciugate
 RANGES = [
     (0.00, 17.12, "Il bello delle feste natalizie è stare insieme alle persone che ami, però c'è una parte meno bella: il picco dell'influenza e dei malanni invernali, come raffreddore, tosse e mal di gola, che si verifica in genere proprio a dicembre e nella prima quindicina di gennaio."),
-    (20.10, 60.45, "Ma stai tranquilla, ti do qualche consiglio. Regola numero uno: arieggia sempre i locali durante la permanenza. Il cambio dell'aria durante gli incontri di famiglia aiuterà a ridurre drasticamente il rischio di trasmissione delle malattie. Regola numero due: fai attenzione a temperatura e grado di umidità. Batteri e virus proliferano in ambienti troppo caldi o troppo umidi. Per questo mantieni la temperatura compresa tra i 18 e i 22 gradi centigradi e un grado di umidità tra il 40 e il 50 per cento."),
-    (63.96, 132.10, "Tre: lava spesso le mani e coinvolgi anche i tuoi bimbi; mantenere le mani pulite è la prima norma igienica di base. Regola numero quattro: se starnutisci o tossisci, utilizza sempre dei fazzoletti monouso, in maniera tale da gettarli subito e andare a lavarti subito le mani. Regola numero cinque: prenditi maggiormente cura del tuo intestino. Il 60% delle difese immunitarie si trova proprio nell'intestino, che con il mangiare delle feste potrebbe essere ulteriormente stressato. Regola numero sei: se cominci ad avvertire qualche sintomo, prendi subito propoli o integratori a base di vitamina C, che possono aiutarti a tirarti su e a evitare che la malattia esploda, rinforzando il tuo sistema immunitario. Se hai dubbi o qualche specifica necessità, vieni a parlare con noi e condividi queste attenzioni anche con i tuoi cari, perché è la maniera migliore di volersi bene e di festeggiare al meglio le festività."),
+    (20.10, 43.34, "Ma stai tranquilla, ti do qualche consiglio. Regola numero uno: arieggia sempre i locali durante la permanenza. Il cambio dell'aria durante gli incontri di famiglia aiuterà a ridurre drasticamente il rischio di trasmissione delle malattie. Regola numero due: fai attenzione a temperatura e grado di umidità."),
+    (47.04, 60.45, "I batteri e i virus proliferano in ambienti troppo caldi o troppo umidi. Per questo mantieni la temperatura compresa tra i 18 e i 22 gradi centigradi e un grado di umidità tra il 40 e il 50 per cento."),
+    (63.96, 78.18, "Tre: lava spesso le mani e coinvolgi anche i tuoi bimbi; mantenere le mani pulite è la prima norma igienica di base. Regola numero quattro: se starnutisci o tossisci,"),
+    (79.28, 119.22, "utilizza sempre dei fazzoletti monouso, in maniera tale da gettarli subito e andare a lavarti subito le mani. Regola numero cinque: prenditi maggiormente cura del tuo intestino. Il 60% delle difese immunitarie si trova proprio nell'intestino, che con il mangiare delle feste potrebbe essere ulteriormente stressato. Regola numero sei: se cominci ad avvertire qualche sintomo, prendi subito propoli o integratori a base di vitamina C, che possono aiutarti a tirarti su e a evitare che la malattia esploda, rinforzando il tuo sistema immunitario. Se hai dubbi o"),
+    (119.71, 132.10, "qualche specifica necessità, vieni a parlare con noi e condividi queste attenzioni anche con i tuoi cari, perché è la maniera migliore di volersi bene e di festeggiare al meglio le festività."),
 ]
 TEXT = ' '.join(r[2] for r in RANGES)
 
@@ -45,8 +48,8 @@ def snap(t, before):
     return round(k * 0.02 + 0.01, 3)
 
 
-_thr = np.percentile(_db0, 90) - 24
-EXACT = {63.96, 17.12, 20.1, 60.45}
+_thr = np.percentile(_db0, 90) - 18   # conta come pausa anche il respiro leggero: parlato più fluido
+EXACT = {63.96, 17.12, 20.1, 60.45, 43.34, 47.04, 119.22, 119.71, 78.18, 79.28}   # "Pronta?", "tre due uno", "i batteri e i virus" ripetuto, "o quali"
 SEGS = []
 for a, b, _ in RANGES:
     a = a if a in EXACT else snap(a, True)
@@ -58,9 +61,9 @@ for a, b, _ in RANGES:
             j = i
             while j < end and _db0[j] <= _thr:
                 j += 1
-            if (j - i) * 0.02 >= 0.45 and i * 0.02 > cur + 0.3:
-                SEGS.append((cur, round(i * 0.02 + 0.1, 3)))
-                cur = round(j * 0.02 - 0.14, 3)
+            if (j - i) * 0.02 >= 0.30 and i * 0.02 > cur + 0.3:
+                SEGS.append((cur, round(i * 0.02 + 0.08, 3)))
+                cur = round(j * 0.02 - 0.10, 3)
             i = j
         else:
             i += 1
