@@ -1,0 +1,80 @@
+{
+ "shots": [
+  {
+   "name": "f_hook",
+   "kind": "face",
+   "a": 0.0,
+   "b": 6.664,
+   "tr": "none"
+  },
+  {
+   "name": "f_q",
+   "kind": "face",
+   "a": 6.664,
+   "b": 13.095,
+   "tr": "none"
+  },
+  {
+   "name": "beauty",
+   "kind": "mg",
+   "a": 13.095,
+   "b": 21.228,
+   "tr": "cube"
+  },
+  {
+   "name": "devices",
+   "kind": "mg",
+   "a": 21.228,
+   "b": 30.168,
+   "tr": "cube"
+  },
+  {
+   "name": "flyer",
+   "kind": "mg",
+   "a": 30.168,
+   "b": 34.52,
+   "tr": "cube"
+  },
+  {
+   "name": "f_visit",
+   "kind": "face",
+   "a": 34.52,
+   "b": 40.76,
+   "tr": "cube"
+  },
+  {
+   "name": "end",
+   "kind": "mg",
+   "a": 40.76,
+   "b": 44.86,
+   "tr": "cube"
+  }
+ ],
+ "k": {
+  "regalo0": 2.451,
+  "piacere": 3.795,
+  "paura": 4.541,
+  "succede": 5.668,
+  "domanda": 8.066,
+  "coccolarsi": 10.266,
+  "utile1": 11.713,
+  "salute": 12.581,
+  "rituale": 15.393,
+  "pochette": 17.228,
+  "proposta": 19.26,
+  "makeup": 20.712,
+  "strumento": 22.781,
+  "misuratore": 24.07,
+  "aerosol": 26.363,
+  "scegliamo": 26.936,
+  "adatto": 29.229,
+  "volantino": 30.945,
+  "trovi": 32.459,
+  "budget": 34.08,
+  "vieni": 34.64,
+  "piazza": 36.427,
+  "giusto": 38.332,
+  "insieme": 39.306,
+  "calma": 40.216
+ }
+}
