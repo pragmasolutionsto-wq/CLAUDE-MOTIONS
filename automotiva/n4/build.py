@@ -84,21 +84,21 @@ for s in segs:
         if bw and abs(bw[-1][1] - a) < 0.05: bw[-1][1] = b
         else: bw.append([a, b])
 nat = [[s['at'], q(s['at'] + s['d'])] for s in segs if s['clip'] == '0019']
-jump = dict(t=land, pre=0.5, post=0.6)
+jump = dict(t=-10, pre=0.5, post=0.6)
 # musica in silenzio: gag in b/n, scarico, e il mezzo secondo del volo prima dell'atterraggio
-silence = sorted(bw + nat + [[q(land - 0.5), land]])
+silence = sorted(bw + nat)
 bleeps = [s['bleep'] for s in segs if 'bleep' in s]
 sfx = [dict(t=S(1), n='hit', db=-9), dict(t=S(2), n='hit', db=-10)]
 sfx += [dict(t=round(b['s'] - 0.1, 3), n='whoosh', db=-14) for b in B]
 sfx += [dict(t=f['s'], n='hit', db=-11) for f in fx if f['k'] == 'num']
 sfx += [dict(t=it[1], n='tick', db=-13) for f in fx for it in f.get('items', [])]
 sfx += [dict(t=a, n='stop', db=-12) for a, b in bw] + [dict(t=b, n='hit', db=-10) for a, b in bw + nat]
-sfx += [dict(t=round(land - 0.5, 3), n='riser', db=-9), dict(t=round(land - 0.02, 3), n='thud', db=-3), dict(t=total, n='hit', db=-7)]
+sfx += [dict(t=total, n='hit', db=-7)]
 inbw = lambda x: any(a - 0.02 <= x < b - 0.05 for a, b in bw + nat)
 sfx = [s for s in sfx if s['n'] in ('stop', 'hit', 'thud', 'riser') or not inbw(s['t'])]
 tl = dict(fps=FPS, total=total, dur=round(total + END, 4), segs=segs, hook=[], silence=silence, bw=bw, bleeps=bleeps, jump=jump, broll=B, rets=rets, subs=chunks, fx=fx, sfx=sfx,
           end=dict(kind='v', src='0024', frm=9.6, rate=1))
 json.dump(tl, open(os.path.join(R, 'timeline.json'), 'w'), ensure_ascii=False, indent=1)
-print(f'parlato fino a {total:.2f}s, totale {total + END:.2f}s, {len(chunks)} blocchi, {len(B)} inserti, {len(fx)} grafiche; atterraggio a {land}')
+print(f'parlato fino a {total:.2f}s, totale {total + END:.2f}s, {len(chunks)} blocchi, {len(B)} inserti, {len(fx)} grafiche')
 print('b/n', bw, 'bip', bleeps, 'silenzi', silence)
 for b in B: print('  inserto', b['s'], b['e'], b['src'], round(b['e'] - b['s'], 2), b['tr'])
