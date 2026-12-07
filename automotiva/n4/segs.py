@@ -43,6 +43,6 @@ SEGS = [
     ('0022', 3.6667, 6.6, "Sapete, vero? O lo sapevate, lo sapevamo…", {}),
     ('0022', 7.3667, 15.5333, "che tutte quante le Mini, ma soprattutto le John Cooper Works, sono fatte come un go-kart sotto, hanno la struttura come un go-kart.", {}),
     ('0022', 15.6667, 19.5333, "Quindi hanno una tenuta di strada pazzesca. Questo non vuol dire che bisogna correre.", {}),
-    ('0024', 1.2667, 4.6, "Se ti è piaciuta, o ti è piaciuto Manu, anche se non si vede,", B),
+    ('0024', 1.2667, 2.3, "Se ti è piaciuta,", {}),
     ('0024', 5.7, 7.3333, "vieni e comprala!", {}),
 ]
