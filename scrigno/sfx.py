@@ -57,18 +57,17 @@ def heartbeat():
     return out
 
 # apertura: campanellini
-put(shimmer(12, 10, 1760), 0.0, 0.4); put(boom(40, 1.0), 0.0, 0.3)
+put(shimmer(12, 6, 1760), 0.0, 0.25); put(boom(40, 1.0), 0.0, 0.3)
 a = SE[4]['t']; put(whoosh(0.4, True), a - 0.3, 0.45, 0.6); put(tick(), a, 0.45)
 for n in ('chest', 'rules', 'f_gift', 'end'):
-    a = SH[n]['a']; put(whoosh(0.65, True), a - 0.42, 0.5, 0.35); put(boom(55, 0.5), a + 0.05, 0.26); put(shimmer(len(n), 6, 2093), a + 0.1, 0.22)
+    a = SH[n]['a']; put(whoosh(0.65, True), a - 0.42, 0.5, 0.35); put(boom(55, 0.5), a + 0.05, 0.26)
 put(shimmer(5, 14, 1568), SH['chest']['a'] + 0.3, 0.5); put(bell(1047, 1.6), SH['chest']['a'] + 0.3, 0.3)  # lo scrigno si apre
-put(boom(46, 0.8), K['dal'] - 0.1, 0.4); put(shimmer(8, 7, 1568), K['dal'], 0.25)
+put(boom(46, 0.8), K['dal'] - 0.1, 0.4); 
 pops = [K['corri'] - 0.3, K['tutti'] - 0.4, K['fine'] - 0.3, K['nessuno'] - 0.5, K['pensiamo'] - 0.4, K['v24'] - 0.1, K['sorprese'] - 0.3,
         K['almeno'] - 0.4, K['apri'] - 0.35, K['scopri'] - 0.3, K['regalo3'] - 0.4, K['ricevi'] - 0.2, K['cominciare'] - 0.6, K['aiutiamo'] - 0.3,
         K['piccolo'] - 0.35, K['importante'] - 0.5, K['pensando'] - 0.2, K['vieni'] - 0.3, K['piazza'] - 0.4, K['entro'] - 0.3, K['scegliamo'] - 0.35, K['apri5'] - 0.4]
 for i, t in enumerate(pops): put(pop(1 + 0.07 * (i % 5)), t - 0.02, 0.3, 0.35 + 0.1 * (i % 4))
-for k in ('almeno', 'apri', 'scopri'): put(bell(1568, 0.9), K[k] - 0.3, 0.2)
-e = SH['end']['a']; put(shimmer(9, 14, 1760), e + 0.1, 0.45); put(boom(44, 1.2), e + 0.6, 0.4)
+e = SH['end']['a']; put(shimmer(9, 8, 1760), e + 0.1, 0.25); put(boom(44, 1.2), e + 0.6, 0.4)
 
 x = np.stack([L, R], 1); x = np.tanh(x * 0.9); x /= max(1e-9, np.abs(x).max()); x *= 0.85
 with wave.open(sys.argv[1], 'wb') as f:
