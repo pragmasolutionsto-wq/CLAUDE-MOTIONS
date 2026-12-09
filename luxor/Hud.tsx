@@ -82,14 +82,14 @@ export const Hud: React.FC<{st: State}> = ({st}) => {
     [T_PUMP, 90, 'Avvio gruppo di pompaggio', BLUE],
   ];
   // ---- 05 percorso ----
-  const a5 = win(t, T5 + 0.6, T6 - 0.4, 0.5, 0.4);
+  const a5 = win(t, WATER_A - 0.5, T6 - 0.4, 0.5, 0.4);
   const wd = clamp(st.water, 0, PATH_LEN), head = along(wd), hp = pr(head[0], head[1], head[2]);
   const aHead = win(t, WATER_A + 0.2, WATER_B + 0.3, 0.4, 0.4), wk = wd / PATH_LEN;
   // ---- 06 sessanta minuti ----
   const a6 = win(t, T6 + 1.4, T7 - 0.4, 0.5, 0.4);
   const vol = RES.tankAvail - RES.tankReq * clamp(st.sim / 3600), done60 = prog(t, T6 + 7.5, T6 + 8.2);
   // ---- 07 esito ----
-  const a7 = win(t, T7 + 1.2, T8 - 0.4, 0.6, 0.4);
+  const a7 = win(t, T7 + 1.5, T8 - 0.4, 0.6, 0.4);
   const ROWS = [
     {l: 'PORTATA', u: 'L/min', r: RES.qReq, d: RES.qAvail, dec: 0},
     {l: 'PRESSIONE', u: 'bar', r: RES.pReq, d: RES.pAvail, dec: 1},
@@ -255,7 +255,7 @@ export const Hud: React.FC<{st: State}> = ({st}) => {
         {[
           ['COMMITTENTE', `${INFO.building} · ${INFO.owner}`, 2.4],
           ['OGGETTO', 'Impianto sprinkler esistente — verifica di portate e pressioni', 3.6],
-          ['PROGETTISTA', INFO.studio, 1.45],
+          ['PROGETTISTA', INFO.studio, 1.6],
           ['TAVOLA', `0${sIdx + 1} · ${TAV[sIdx]}`, 1.65],
           ['NOTE', DEMO ? 'Simulazione illustrativa · dati dimostrativi' : `Rif. ${INFO.norm} · tempi illustrativi`, 2.5],
         ].map(([k, v, f], i) => (
