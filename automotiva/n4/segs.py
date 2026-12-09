@@ -40,7 +40,7 @@ SEGS = [
     (I, 69.2, 70.7667, "Comunque ha tutto", {}),
     (I, 70.9667, 73.6667, "il richiamo dentro del Challenge Edition.", {}),
     ('0022', 0.0, 3.3, "231 cavalli di pura potenza.", {}),
-    ('0022', 3.6667, 4.1333, "Sapete", {}),
+    ('0022', 3.6667, 4.2333, "Sapete", {}),
     ('0022', 7.3667, 15.5333, "che tutte quante le Mini, ma soprattutto le John Cooper Works, sono fatte come un go-kart sotto, hanno la struttura come un go-kart.", {}),
     ('0022', 15.6667, 19.5333, "Quindi hanno una tenuta di strada pazzesca. Questo non vuol dire che bisogna correre.", {}),
     ('0024', 1.2667, 2.3, "Se ti è piaciuta,", {}),
