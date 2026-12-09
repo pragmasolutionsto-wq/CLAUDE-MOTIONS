@@ -77,11 +77,14 @@ export const TANK = {x0: Math.min(t0[0], t1[0]), x1: Math.max(t0[0], t1[0]), y0:
 export const VALVES = (net.valves as number[][]).map(cv);
 export const SPR = NODES.filter((n) => n.kind === 'spr');
 export const sprOfFloor = (fi: number) => SPR.filter((n) => n.floor === fi);
-// ingombro in pianta di ogni livello (il modello non contiene l'edificio: si ricava dalla rete)
+// Volume dell'edificio: il modello contiene solo l'impianto, quindi l'ingombro si ricava dagli erogatori.
+// Per avere una massa leggibile i livelli sono raggruppati: interrati, basamento, piani tipo, ultimo piano.
+const GROUPS = [[0, 1], [2, 3], [4, 5, 6, 7, 8, 9], [10]];
 export const EXTENT = FLOORS.map((_, fi) => {
-  const ns = NODES.filter((n) => n.floor === fi && n.kind !== 'pump');
+  const grp = GROUPS.find((g) => g.includes(fi)) ?? [fi];
+  const ns = SPR.filter((n) => grp.includes(n.floor));
   const xs = ns.map((n) => n.x), zs = ns.map((n) => n.z);
-  return {x0: Math.min(...xs) - 1.5, x1: Math.max(...xs) + 1.5, z0: Math.min(...zs) - 1.5, z1: Math.max(...zs) + 1.5};
+  return {x0: Math.min(...xs) - 2.2, x1: Math.max(...xs) + 2.2, z0: Math.min(...zs) - 2.2, z1: Math.max(...zs) + 2.2};
 });
 
 // ---- idraulica dimostrativa ----
@@ -109,7 +112,7 @@ for (let i = NODES.length - 1; i > 0; i--) fed[NODES[i].parent] += fed[i];
 const dnCalc = NODES.map((n, i) => Math.max(n.dn, fed[i] <= 1 ? 25 : fed[i] <= 3 ? 32 : fed[i] <= 6 ? 40 : fed[i] <= 10 ? 50 : 65));
 
 const solve = (pSrc: number) => {
-  const q = NODES.map((n) => (n.open ? 60 : 0));
+  const q: number[] = NODES.map((n) => (n.open ? 60 : 0));
   const p = NODES.map(() => 0);
   let Q = q.slice();
   for (let it = 0; it < 1500; it++) {
