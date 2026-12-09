@@ -1,5 +1,5 @@
 """Effetti sonori sincronizzati su tagli, testi 3D e grafiche. Niente musica (la mette Meme).
-uso: python3 regali/sfx.py out/regali_sfx.wav"""
+uso: python3 scrigno/sfx.py out/scrigno_sfx.wav"""
 import json, os, sys, wave
 import numpy as np
 from scipy.signal import butter, lfilter
@@ -57,19 +57,17 @@ def heartbeat():
     return out
 
 # apertura: campanellini
-put(shimmer(12, 10, 1760), 0.0, 0.4); put(boom(40, 1.0), 0.0, 0.35)
-for k in (1, 6):
-    a = SE[k]['t']; put(whoosh(0.4, True), a - 0.3, 0.45, 0.6); put(tick(), a, 0.45)
-for n in ('beauty', 'devices', 'flyer', 'f_visit', 'end'):
+put(shimmer(12, 10, 1760), 0.0, 0.4); put(boom(40, 1.0), 0.0, 0.3)
+a = SE[4]['t']; put(whoosh(0.4, True), a - 0.3, 0.45, 0.6); put(tick(), a, 0.45)
+for n in ('chest', 'rules', 'f_gift', 'end'):
     a = SH[n]['a']; put(whoosh(0.65, True), a - 0.42, 0.5, 0.35); put(boom(55, 0.5), a + 0.05, 0.26); put(shimmer(len(n), 6, 2093), a + 0.1, 0.22)
-pops = [K['regalo0'] - 0.3, K['piacere'] - 0.35, K['paura'] - 0.35, K['succede'] - 0.3, K['domanda'] - 0.4, K['coccolarsi'] - 0.35, K['utile1'] - 0.25,
-        K['rituale'] - 0.3, K['makeup'] - 0.6, K['makeup'] - 0.45, K['makeup'] - 0.3, K['proposta'] - 0.35, K['proposta'] - 0.1,
-        K['misuratore'] - 0.4, K['misuratore'] - 0.15, K['aerosol'] - 0.7, K['aerosol'] - 0.45, K['scegliamo'] - 0.3, K['adatto'] - 0.5,
-        K['trovi'] - 0.3, K['vieni'] - 0.3, K['vieni'] + 0.4, K['piazza'] - 0.3, K['giusto'] - 0.6, K['insieme'] - 0.5]
+put(shimmer(5, 14, 1568), SH['chest']['a'] + 0.3, 0.5); put(bell(1047, 1.6), SH['chest']['a'] + 0.3, 0.3)  # lo scrigno si apre
+put(boom(46, 0.8), K['dal'] - 0.1, 0.4); put(shimmer(8, 7, 1568), K['dal'], 0.25)
+pops = [K['corri'] - 0.3, K['tutti'] - 0.4, K['fine'] - 0.3, K['nessuno'] - 0.5, K['pensiamo'] - 0.4, K['v24'] - 0.1, K['sorprese'] - 0.3,
+        K['almeno'] - 0.4, K['apri'] - 0.35, K['scopri'] - 0.3, K['regalo3'] - 0.4, K['ricevi'] - 0.2, K['cominciare'] - 0.6, K['aiutiamo'] - 0.3,
+        K['piccolo'] - 0.35, K['importante'] - 0.5, K['pensando'] - 0.2, K['vieni'] - 0.3, K['piazza'] - 0.4, K['entro'] - 0.3, K['scegliamo'] - 0.35, K['apri5'] - 0.4]
 for i, t in enumerate(pops): put(pop(1 + 0.07 * (i % 5)), t - 0.02, 0.3, 0.35 + 0.1 * (i % 4))
-for at in (K['pochette'] - 0.3, K['proposta'] + 0.05, K['makeup'] - 0.25, K['misuratore'] + 0.2, K['aerosol'] - 0.2):
-    put(bell(1568, 1.0), at, 0.22); put(bell(2093, 0.8), at + 0.06, 0.15)  # cartellino prezzo
-put(whoosh(0.8, True), K['volantino'] - 0.6, 0.45); put(boom(48, 0.8), K['volantino'] - 0.1, 0.35)
+for k in ('almeno', 'apri', 'scopri'): put(bell(1568, 0.9), K[k] - 0.3, 0.2)
 e = SH['end']['a']; put(shimmer(9, 14, 1760), e + 0.1, 0.45); put(boom(44, 1.2), e + 0.6, 0.4)
 
 x = np.stack([L, R], 1); x = np.tanh(x * 0.9); x /= max(1e-9, np.abs(x).max()); x *= 0.85

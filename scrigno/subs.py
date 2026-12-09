@@ -1,5 +1,5 @@
 """Sottotitoli parola per parola (ASS, impressi con ffmpeg/libass): blocchi brevi, parola detta in lime.
-uso: python3 regali/subs.py out/regali_subs.ass"""
+uso: python3 scrigno/subs.py out/scrigno_subs.ass"""
 import json, os, re, sys
 
 D = os.path.dirname(os.path.abspath(__file__))

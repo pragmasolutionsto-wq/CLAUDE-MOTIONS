@@ -402,116 +402,132 @@ const Prod: React.FC<{t: number; a: number; src: string; x: number; y: number; w
 /* ------------------------------------------------------------------ inquadrature */
 
 const FHook: React.FC<{t: number}> = ({t}) => {
-  const sw = K.paura - 0.35;
+  const sw = K.fine - 0.3;
   return (
     <Face t={t} name="f_hook">{(z) => (
       <>
         <Stack y={z.y}>
-          <Line t={t} a={K.regalo0 - 0.3} text="un regalo che faccia" size={56} box="navy" out={sw} />
-          <Line t={t} a={K.piacere - 0.35} text="davvero piacere" size={90} box="grad" out={sw} />
+          <Line t={t} a={K.corri - 0.3} text="corri di qua e di là" size={62} box="navy" out={sw} />
+          <Line t={t} a={K.tutti - 0.4} text="per pensare a tutti" size={70} box="white" out={sw} />
         </Stack>
         <Stack y={z.y}>
-          <Line t={t} a={sw} text="paura di sbagliare?" size={62} box="white" />
+          <Line t={t} a={sw} text="e a te" size={64} box="navy" />
+          <Line t={t} a={K.nessuno - 0.5} text="chi ci pensa?" size={96} box="grad" />
         </Stack>
-        <Stack y={z.y + 130}><Chip t={t} a={K.succede - 0.3} text="succede a tutti" icon="check" size={40} hi /></Stack>
       </>
     )}</Face>
   );
 };
 
-const FQ: React.FC<{t: number}> = ({t}) => (
-  <Face t={t} name="f_q">{(z) => (
+const FUs: React.FC<{t: number}> = ({t}) => {
+  const sw = K.dal - 0.25;
+  return (
+    <Face t={t} name="f_us">{(z) => (
+      <>
+        <Stack y={z.y}><Line t={t} a={K.pensiamo - 0.4} text="ci pensiamo noi" size={84} box="grad" out={sw} /></Stack>
+        <Stack y={z.y - 10}><Line t={t} a={sw} text="dal" size={50} box="navy" /></Stack>
+        <T3 t={t} a={sw + 0.1} text="21-24" y={z.y + 50} h={240} size={1.9} plate={520} />
+        <Stack y={z.y + 290}><Line t={t} a={K.v24 - 0.1} text="dicembre" size={60} box="white" /></Stack>
+      </>
+    )}</Face>
+  );
+};
+
+// lo scrigno del volantino si apre a tutto schermo
+const ShChest: React.FC<{t: number}> = ({t}) => {
+  const a = sh('chest').a;
+  const p = spring(prog(t, a - 0.1, a + 0.7) * 1.8);
+  const glow = 0.5 + 0.5 * Math.sin(t * 4);
+  return (
     <>
-      <Stack y={z.y}><Line t={t} a={K.domanda - 0.4} text="partiamo da una domanda" size={52} box="navy" /></Stack>
-      <div style={{position: 'absolute', left: 40, right: 40, top: z.y + 110, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 18}}>
-        <Chip t={t} a={K.coccolarsi - 0.35} text="coccole" icon="heart" size={44} hi />
-        <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 40, color: WHITE, textShadow: '0 4px 14px rgba(0,0,0,0.5)', opacity: prog(t, K.coccolarsi + 0.2, K.coccolarsi + 0.5)}}>o</div>
-        <Chip t={t} a={K.utile1 - 0.25} text="salute" icon="shield" size={44} from="right" />
+      <Xmas t={t} />
+      <div style={{position: 'absolute', left: 60, right: 60, top: 420, height: 780, perspective: 1400}}>
+        <div style={{width: '100%', height: '100%', borderRadius: 40, overflow: 'hidden', border: `8px solid ${GOLD}`, boxShadow: `0 40px 90px rgba(0,30,60,0.5), 0 0 ${60 + 40 * glow}px ${GOLD}aa`,
+          transform: `rotateX(${(1 - p) * 50}deg) scale(${lerp(0.4, 1, p) * (1 + 0.03 * (t - a))})`, opacity: clamp(p * 2)}}>
+          <Img src={staticFile('scrigno.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+        </div>
       </div>
+      <Stack y={170}>
+        <Line t={t} a={a + 0.1} text="lo scrigno" size={96} box="white" />
+        <Line t={t} a={K.sorprese - 0.3} text="delle sorprese" size={80} box="grad" />
+      </Stack>
+      <Corner />
+    </>
+  );
+};
+
+// come funziona: 3 passaggi con il pannello del volantino
+const ShRules: React.FC<{t: number}> = ({t}) => {
+  const a = sh('rules').a;
+  const S3 = [
+    {a: K.almeno - 0.4, n: 1, text: 'almeno 29€ in cosmesi viso e make-up', icon: 'drop'},
+    {a: K.apri - 0.35, n: 2, text: 'apri lo scrigno', icon: 'sparkle'},
+    {a: K.scopri - 0.3, n: 3, text: 'scopri il tuo regalo', icon: 'heart'},
+  ];
+  const pp = spring(prog(t, a, a + 0.7) * 1.8);
+  return (
+    <>
+      <Xmas t={t} />
+      <Stack y={140}><Line t={t} a={a + 0.05} text="funziona così" size={72} box="white" /></Stack>
+      <div style={{position: 'absolute', left: 50, right: 50, top: 270, height: 390, borderRadius: 30, overflow: 'hidden', border: `6px solid ${WHITE}`, boxShadow: '0 30px 60px rgba(0,30,60,0.4)',
+        transform: `scale(${lerp(0.6, 1, pp)}) rotate(${(1 - pp) * -6}deg)`, opacity: clamp(pp * 2)}}>
+        <Img src={staticFile('scrigno_panel.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      </div>
+      {S3.map((s, i) => {
+        const end = S3[i + 1]?.a ?? sh('rules').b + 1;
+        if (t >= end) return null;
+        return <Step key={i} t={t} a={s.a} n={s.n} text={s.text} icon={s.icon} y={710} />;
+      })}
+      <Corner />
+      <Pip t={t} a={a} b={sh('rules').b} x={40} y={990} D={460} />
+    </>
+  );
+};
+
+const FGift: React.FC<{t: number}> = ({t}) => (
+  <Face t={t} name="f_gift">{(z) => (
+    <>
+      <Stack y={z.y} gap={12}>
+        <Chip t={t} a={K.regalo3 - 0.4} text="un regalo per chi ami" icon="heart" size={42} />
+        <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 54, color: WHITE, textShadow: '0 4px 14px rgba(0,0,0,0.5)', opacity: prog(t, K.ricevi - 0.4, K.ricevi - 0.1)}}>+</div>
+        <Chip t={t} a={K.ricevi - 0.2} text="uno anche per te" icon="sparkle" size={46} hi from="right" />
+      </Stack>
     </>
   )}</Face>
 );
 
-// vetrina bellezza: pochette → viso → make-up
-const ShBeauty: React.FC<{t: number}> = ({t}) => {
-  const a = sh('beauty').a;
-  const s1 = K.proposta - 0.35, s2 = K.makeup - 0.6;
+const FHelp: React.FC<{t: number}> = ({t}) => {
+  const sw = K.piccolo - 0.35;
   return (
-    <>
-      <Xmas t={t} />
-      <Stack y={150}>
-        <Line t={t} a={a + 0.05} text="se ama prendersi cura di sé" size={44} box="navy" />
-        <Line t={t} a={K.rituale - 0.3} text="rituale di bellezza" size={72} box="white" />
-      </Stack>
-      <Prod t={t} a={K.pochette - 0.3} src="pochette" x={190} y={430} w={700} h={620} label="Pochette Hydra Trio · Farmacisti Preparatori" badge="€16,90" out={s1} />
-      <Prod t={t} a={s1} src="hyalu" x={60} y={430} w={470} h={520} label="La Roche-Posay Hyalu B5" badge="fino al -28%" out={s2} tilt={-4} />
-      <Prod t={t} a={s1 + 0.25} src="fp_crema" x={550} y={470} w={470} h={520} label="Crema rassodante antiox" badge="fino al -25%" out={s2} tilt={4} />
-      <Prod t={t} a={s2} src="mascara" x={50} y={440} w={320} h={420} out={sh('beauty').b + 1} />
-      <Prod t={t} a={s2 + 0.15} src="rossetto" x={380} y={500} w={320} h={420} label="Dolomia make-up" badge="-20% su 2" out={sh('beauty').b + 1} />
-      <Prod t={t} a={s2 + 0.3} src="gloss" x={710} y={440} w={320} h={420} out={sh('beauty').b + 1} />
-      <Corner />
-      <Pip t={t} a={a} b={sh('beauty').b} x={40} y={1080} D={460} />
-    </>
-  );
-};
-
-// vetrina strumenti: pressione → aerosol
-const ShDevices: React.FC<{t: number}> = ({t}) => {
-  const a = sh('devices').a;
-  const s1 = K.aerosol - 0.7;
-  return (
-    <>
-      <Xmas t={t} />
-      <Stack y={150}>
-        <Line t={t} a={a + 0.05} text="o uno strumento" size={56} box="navy" />
-        <Line t={t} a={a + 0.4} text="utile" size={96} box="grad" />
-      </Stack>
-      <Prod t={t} a={K.misuratore - 0.4} src="pressione" x={60} y={460} w={470} h={540} label="misuratore di pressione" out={s1} tilt={-4} />
-      <Prod t={t} a={K.misuratore - 0.15} src="evo" x={550} y={500} w={470} h={540} label="Master-Aid Evo Plus" badge="fino al -50%" out={s1} tilt={4} />
-      <Prod t={t} a={s1} src="aerosol" x={60} y={460} w={470} h={540} label="aerosol a compressione" tilt={-4} />
-      <Prod t={t} a={s1 + 0.25} src="m103" x={550} y={500} w={470} h={540} label="aerosol portatile" badge="fino al -50%" tilt={4} />
-      <Stack y={1200} align="flex-end" x={530} right={40}><Chip t={t} a={K.scegliamo - 0.3} text="lo scegliamo insieme" icon="hand" size={34} hi from="right" /></Stack>
-      <Stack y={1290} align="flex-end" x={530} right={40}><Chip t={t} a={K.adatto - 0.5} text="in base all'uso" icon="check" size={34} from="right" /></Stack>
-      <Corner />
-      <Pip t={t} a={a} b={sh('devices').b} x={40} y={1080} D={460} />
-    </>
-  );
-};
-
-// volantino: vola in 3D e si apre
-const ShFlyer: React.FC<{t: number}> = ({t}) => {
-  const a = sh('flyer').a;
-  const p = spring(prog(t, K.volantino - 0.5, K.volantino + 0.4) * 1.8);
-  const fw = 760, fh = Math.round(760 * 1654 / 1166);
-  return (
-    <>
-      <Xmas t={t} />
-      <Stack y={130}><Line t={t} a={a + 0.05} text="il volantino di dicembre" size={56} box="white" /></Stack>
-      <div style={{position: 'absolute', left: (W - fw) / 2, top: 260, width: fw, height: fh, perspective: 1600}}>
-        <div style={{width: '100%', height: '100%', borderRadius: 24, overflow: 'hidden', boxShadow: '0 40px 80px rgba(0,30,60,0.45)', border: `6px solid ${WHITE}`,
-          transform: `rotateY(${(1 - p) * -80 + Math.sin(t * 0.8) * 4}deg) rotateX(${(1 - p) * 20}deg) scale(${lerp(0.5, 1, p) * (1 + 0.02 * (t - a))})`, opacity: clamp(p * 2), transformOrigin: '50% 50%'}}>
-          <Img src={staticFile('volantino.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-        </div>
-      </div>
-      <Stack y={1370}><Line t={t} a={K.trovi - 0.3} text="un regalo per ogni budget" size={50} box="grad" /></Stack>
-      <Corner />
-    </>
+    <Face t={t} name="f_help">{(z) => (
+      <>
+        <Stack y={z.y}>
+          <Line t={t} a={K.cominciare - 0.6} text="non sai da dove iniziare?" size={52} box="navy" out={sw} />
+          <Line t={t} a={K.aiutiamo - 0.3} text="ti aiutiamo noi" size={84} box="grad" out={sw} />
+        </Stack>
+        <Stack y={z.y} gap={12}>
+          <Chip t={t} a={sw} text="dal piccolo pensiero" icon="sparkle" size={40} />
+          <Chip t={t} a={K.importante - 0.5} text="al regalo più importante" icon="heart" size={40} hi from="right" />
+          <Chip t={t} a={K.pensando - 0.2} text="pensando a chi lo riceve" icon="check" size={36} />
+        </Stack>
+      </>
+    )}</Face>
   );
 };
 
 const FVisit: React.FC<{t: number}> = ({t}) => {
-  const sw = K.giusto - 0.6;
+  const sw = K.scegliamo - 0.35;
   return (
     <Face t={t} name="f_visit">{(z) => (
       <>
         <Stack y={z.y}>
           <Line t={t} a={K.vieni - 0.3} text="vieni a trovarci" size={66} box="white" out={sw} />
-          <Line t={t} a={K.vieni + 0.4} text="in farmacia" size={92} box="grad" out={sw} />
+          <Line t={t} a={K.piazza - 0.4} text="in piazza Plebiscito" size={60} box="navy" out={sw} />
         </Stack>
-        <Stack y={z.y + 240}><Chip t={t} a={K.piazza - 0.3} text="piazza Plebiscito" icon="pin" size={40} out={sw} /></Stack>
+        <Stack y={z.y + 210}><Chip t={t} a={K.entro - 0.3} text="entro il 24 dicembre" icon="clock" size={42} hi out={sw} /></Stack>
         <Stack y={z.y}>
-          <Line t={t} a={sw} text="il regalo giusto" size={72} box="white" />
-          <Line t={t} a={K.insieme - 0.5} text="lo troviamo insieme" size={70} box="grad" />
+          <Line t={t} a={sw} text="il regalo giusto" size={70} box="white" />
+          <Line t={t} a={K.apri5 - 0.4} text="e apri il tuo scrigno" size={68} box="grad" />
         </Stack>
       </>
     )}</Face>
@@ -534,8 +550,8 @@ const ShEnd: React.FC<{t: number}> = ({t}) => {
           Le persone di sempre. <span style={{color: BLUE}}>I servizi di oggi.</span>
         </div>
       </div>
-      <Stack y={1010}><Line t={t} a={a + 0.9} text="buone feste!" size={64} box="grad" /></Stack>
-      <div style={{position: 'absolute', left: 60, right: 60, top: 1160, display: 'flex', flexDirection: 'column', gap: 18, opacity: inf, transform: `translateY(${(1 - inf) * 40}px)`}}>
+      <Stack y={1010}><Line t={t} a={a + 0.9} text="scrigno delle sorprese · 21-24 dic" size={38} box="grad" /></Stack>
+      <div style={{position: 'absolute', left: 60, right: 60, top: 1140, display: 'flex', flexDirection: 'column', gap: 18, opacity: inf, transform: `translateY(${(1 - inf) * 40}px)`}}>
         {[['pin', 'Piazza Plebiscito 1 · Picerno (PZ)'], ['phone', 'Tel. e WhatsApp 0971 991434']].map(([ic, tx]) => (
           <div key={tx} style={{display: 'flex', alignItems: 'center', gap: 18, padding: '14px 28px 14px 14px', borderRadius: 999, background: 'rgba(4,18,31,0.82)', fontFamily: MONT, fontWeight: 800, fontSize: 42, color: WHITE}}>
             <div style={{width: 66, height: 66, borderRadius: 99, background: GRAD, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Icon name={ic} c={NAVY} s={40} /></div>
@@ -548,13 +564,13 @@ const ShEnd: React.FC<{t: number}> = ({t}) => {
 };
 
 const RENDER: Record<string, React.FC<{t: number}>> = {
-  f_hook: FHook, f_q: FQ, beauty: ShBeauty, devices: ShDevices, flyer: ShFlyer, f_visit: FVisit, end: ShEnd,
+  f_hook: FHook, f_us: FUs, chest: ShChest, rules: ShRules, f_gift: FGift, f_help: FHelp, f_visit: FVisit, end: ShEnd,
 };
 
 /* ------------------------------------------------------------------ montaggio */
 
 // cambi di ripresa (clip diverse del farmacista)
-const TAKES = [1, 6].map((k) => SENTS[k].t);
+const TAKES = [4].map((k) => SENTS[k].t);
 
 export const Movie: React.FC = () => {
   const t = useCurrentFrame() / FPS;

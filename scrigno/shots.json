@@ -1,0 +1,89 @@
+{
+ "shots": [
+  {
+   "name": "f_hook",
+   "kind": "face",
+   "a": 0.0,
+   "b": 5.155,
+   "tr": "none"
+  },
+  {
+   "name": "f_us",
+   "kind": "face",
+   "a": 5.155,
+   "b": 10.16,
+   "tr": "none"
+  },
+  {
+   "name": "chest",
+   "kind": "mg",
+   "a": 10.16,
+   "b": 11.896,
+   "tr": "cube"
+  },
+  {
+   "name": "rules",
+   "kind": "mg",
+   "a": 11.896,
+   "b": 19.955,
+   "tr": "whip"
+  },
+  {
+   "name": "f_gift",
+   "kind": "face",
+   "a": 19.955,
+   "b": 25.226,
+   "tr": "cube"
+  },
+  {
+   "name": "f_help",
+   "kind": "face",
+   "a": 25.226,
+   "b": 33.249,
+   "tr": "none"
+  },
+  {
+   "name": "f_visit",
+   "kind": "face",
+   "a": 33.249,
+   "b": 41.893,
+   "tr": "none"
+  },
+  {
+   "name": "end",
+   "kind": "mg",
+   "a": 41.893,
+   "b": 45.993,
+   "tr": "cube"
+  }
+ ],
+ "k": {
+  "corri": 0.791,
+  "tutti": 2.499,
+  "fine": 3.49,
+  "nessuno": 4.628,
+  "pensiamo": 5.877,
+  "dal": 6.499,
+  "v24": 8.296,
+  "scrigno1": 10.727,
+  "sorprese": 11.349,
+  "almeno": 13.225,
+  "cosmesi": 15.837,
+  "apri": 17.762,
+  "scopri": 18.737,
+  "regalo3": 21.146,
+  "persona": 22.064,
+  "ricevi": 23.749,
+  "te3": 24.973,
+  "cominciare": 26.449,
+  "aiutiamo": 27.531,
+  "piccolo": 28.815,
+  "importante": 30.579,
+  "pensando": 31.221,
+  "vieni": 33.349,
+  "piazza": 35.282,
+  "entro": 36.335,
+  "scegliamo": 38.092,
+  "apri5": 40.619
+ }
+}

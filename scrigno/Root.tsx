@@ -25,5 +25,5 @@ const Wrapped: React.FC = () => (
 );
 
 export const Root: React.FC = () => (
-  <Composition id="Regali" component={Wrapped} durationInFrames={Math.round(DURATION * FPS)} fps={FPS} width={W} height={H} />
+  <Composition id="Scrigno" component={Wrapped} durationInFrames={Math.round(DURATION * FPS)} fps={FPS} width={W} height={H} />
 );
