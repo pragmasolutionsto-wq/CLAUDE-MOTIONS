@@ -16,10 +16,10 @@ const useLT = () => {
   return {lt: f / FPS, d: durationInFrames / FPS};
 };
 
-const Clip: React.FC<{src: string; from: number; rate?: number; z0: number; z1: number; children?: React.ReactNode}> = ({src, from, rate = 1, z0, z1, children}) => {
+const Clip: React.FC<{src: string; from: number; rate?: number; z0: number; z1: number; o?: string; children?: React.ReactNode}> = ({src, from, rate = 1, z0, z1, o = '50% 50%', children}) => {
   const {lt, d} = useLT();
   return (
-    <AbsoluteFill style={{transform: `scale(${lerp(z0, z1, lt / d)})`}}>
+    <AbsoluteFill style={{transform: `scale(${lerp(z0, z1, lt / d)})`, transformOrigin: o}}>
       <OffthreadVideo src={staticFile(`n6/${src}.mp4`)} startFrom={fr(from)} playbackRate={rate} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       {children}
     </AbsoluteFill>
@@ -95,7 +95,7 @@ const Tall: React.FC<{b: Any}> = ({b}) => {
     </AbsoluteFill>
   );
 };
-const Shot: React.FC<{b: Any}> = ({b}) => (b.kind === 'tall' ? <Tall b={b} /> : b.kind === 'card' ? <Card b={b} /> : b.kind === 'strips' ? <Strips b={b} /> : b.kind === 'p' ? <Photo src={b.src} x0={b.x0} x1={b.x1} z0={b.z0} z1={b.z1} /> : <Clip src={b.src} from={b.frm} rate={b.rate} z0={b.z0 ?? 1.0} z1={b.z1 ?? 1.07} />);
+const Shot: React.FC<{b: Any}> = ({b}) => (b.kind === 'tall' ? <Tall b={b} /> : b.kind === 'card' ? <Card b={b} /> : b.kind === 'strips' ? <Strips b={b} /> : b.kind === 'p' ? <Photo src={b.src} x0={b.x0} x1={b.x1} z0={b.z0} z1={b.z1} /> : <Clip src={b.src} from={b.frm} rate={b.rate} z0={b.z0 ?? 1.0} z1={b.z1 ?? 1.07} o={b.o} />);
 
 // entrata dell'inserto: frustata orizzontale, colpo di zoom o scorrimento verticale
 const In: React.FC<{tr: string; children: React.ReactNode}> = ({tr, children}) => {

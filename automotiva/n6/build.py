@@ -7,14 +7,14 @@ FPS = 30; BT = 60 / 128; PH = 0.02; END = 4.8; VO = 1.0
 q = lambda x: round(round(x * FPS) / FPS, 4)
 b = lambda n: q(PH + n * BT)
 P = lambda src, x0, x1, z0=1.0, z1=1.08: dict(kind='p', src=src, x0=x0, x1=x1, z0=z0, z1=z1)
-V = lambda src, frm, z0=1.0, z1=1.05: dict(kind='v', src=src, frm=frm, rate=1, z0=z0, z1=z1)
+V = lambda src, frm, z0=1.0, z1=1.05, o='50% 50%': dict(kind='v', src=src, frm=frm, rate=1, z0=z0, z1=z1, o=o)
 TL = lambda src, y0, y1, z0=1.0, z1=1.1: dict(kind='tall', src=src, y0=y0, y1=y1, z0=z0, z1=z1)
 SH = [
     (0, 1, P('p_05', 0.4, 0.4, 1.0, 1.15), 'zoom'),
     (1, 2, P('p_02', 0.5, 0.5, 1.2, 1.05), 'zoom'),
     (2, 8, V('road', 0.0, 1.0, 1.06), 'zoom'),
-    (8, 15, V('hero', 0.0), 'whip'),
-    (15, 22, V('orbit', 0.0), 'whipL'),
+    (8, 15, V('hero', 0.0, 1.4, 1.55, '46% 54%'), 'whip'),
+    (15, 22, V('orbit', 0.0, 1.3, 1.42, '52% 56%'), 'whipL'),
     (22, 27, V('road', 2.6, 1.06, 1.14), 'zoom'),
     (27, 29.5, TL('i6', 0.5, 0.5, 1.0, 1.1), 'whip'),
     (29.5, 34, TL('i7', 0.5, 0.56, 1.0, 1.12), 'whipL'),
@@ -23,8 +23,8 @@ SH = [
     (37, 40, P('p_11', 0.5, 0.5, 1.0, 1.06), 'whip'),
     (40, 42, P('p_11', 0.5, 0.5, 1.25, 1.4), 'zoom'),
     (42, 44.5, P('p_08', 0.5, 0.56, 1.0, 1.12), 'whipL'),
-    (44.5, 48, V('orbit', 3.3), 'zoom'),
-    (48, 51.5, V('hero', 3.3), 'whip'),
+    (44.5, 48, V('orbit', 3.3, 1.42, 1.5, '52% 56%'), 'zoom'),
+    (48, 51.5, V('hero', 3.3, 1.55, 1.65, '46% 54%'), 'whip'),
 ]
 B = [dict(s=b(a), e=b(z), tr=tr, **sh) for a, z, sh, tr in SH]
 total = b(51.5)
@@ -64,7 +64,7 @@ sfx += [dict(t=f['s'], n='hit', db=-10) for f in fx if f['k'] == 'num']
 sfx += [dict(t=it[1], n='tick', db=-14) for f in fx for it in f.get('items', []) + f.get('tags', [])]
 sfx += [dict(t=total, n='hit', db=-7)]
 tl = dict(fps=FPS, total=total, dur=round(total + END, 4), vo=VO, voice=VOICE, segs=[], hook=[], silence=[[-2, -1]], bw=[], bleeps=[], jump=dict(t=-10, pre=0.5, post=0.6), broll=B,
-          rets=[x['s'] for x in B], subs=subs, fx=fx, sfx=sfx, end=dict(kind='v', src='hero', frm=0.0, rate=1))
+          rets=[x['s'] for x in B], subs=subs, fx=fx, sfx=sfx, end=dict(kind='v', src='hero', frm=0.0, rate=1, z0=1.3, z1=1.4, o='46% 54%'))
 json.dump(tl, open(os.path.join(R, 'timeline.json'), 'w'), ensure_ascii=False, indent=1)
 print(f'totale {total + END:.2f}s, voce fino a {vend:.2f}s, {len(B)} inquadrature, {len(subs)} sottotitoli')
 for s in subs: print(s['t'], s['e'], ' '.join(x['w'] for x in s['words']))
