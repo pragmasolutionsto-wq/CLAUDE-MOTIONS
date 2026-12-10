@@ -8,8 +8,8 @@ v = lambda t: q(VO + t)
 V = lambda src, frm, z0=1.0, z1=1.04, o='50% 50%': dict(kind='v', src=src, frm=frm, rate=1, z0=z0, z1=z1, o=o)
 talk = lambda k, seg0, a: V('r' + k, round(a - (seg0 - PRE), 3), 1.0, 1.0)   # clip parlata: tempo file = tempo voce - inizio battuta + PRE
 SC = [
-    (-0.2, 5.02, talk('A', 0.0, -0.2)),
-    (5.02, 6.5, V('orbit', 0.3, 1.1, 1.16, '52% 56%')),
+    (-0.2, 2.95, talk('A', 0.0, -0.2)),
+    (2.95, 6.5, V('orbit', 0.3, 1.1, 1.18, '52% 56%')),
     (6.5, 8.95, V('road', 0.4, 1.0, 1.06)),
     (8.95, 13.1, talk('B', 9.15, 8.95)),
     (13.1, 15.3, V('orbit', 1.6, 1.16, 1.24, '52% 54%')),
@@ -38,7 +38,10 @@ for a, z in zip(CH, CH[1:]):
         w = x['w'].strip('.,:')
         if wd and (wd[-1]['w'], w) in JOIN: wd[-1]['w'] = JOIN[(wd[-1]['w'], w)]
         else: wd.append(dict(t=x['t'], w=w))
-    subs.append(dict(t=g[0]['t'], e=round(min(nxt, g[-1]['t'] + 1.2), 3), words=wd, top=1360))
+    e = min(nxt, g[-1]['t'] + 1.2)
+    cut = [x['e'] for x in B if x['s'] <= g[0]['t'] < x['e']]
+    if cut: e = min(e, cut[0])
+    subs.append(dict(t=g[0]['t'], e=round(e, 3), words=wd, top=1360))
 wt = lambda word, k=0: [x['t'] for x in W_ if x['w'].strip('.,:?') == word][k]
 T = lambda t, txt: [txt, round(t, 3)]
 fx = [
