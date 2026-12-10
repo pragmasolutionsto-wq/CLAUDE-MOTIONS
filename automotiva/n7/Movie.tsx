@@ -152,21 +152,14 @@ const Subs: React.FC = () => {
   if (k < 0 || t >= T.total) return null;
   const c = (T.subs as Any[])[k];
   const active = c.words.reduce((q: number, w: Any, i: number) => (t >= w.t - 0.03 ? i : q), 0);
-  const pin = eBack(prog(t, c.t - 0.03, c.t + 0.15), 2.6);
-  const len = c.words.reduce((n: number, w: Any) => n + w.w.length + 1, 0);
-  const size = len > 17 ? 78 : len > 14 ? 86 : len > 11 ? 96 : 112;
+  const pin = eO5(prog(t, c.t - 0.03, c.t + 0.14));
   return (
-    <div style={{position: 'absolute', left: 40, right: 40, top: c.top ?? 1215, height: 250, display: 'flex', flexWrap: 'wrap', alignContent: 'center', justifyContent: 'center', fontFamily: DISPLAY, fontStretch: '108%', fontWeight: 900, fontSize: size, lineHeight: 1.06, letterSpacing: -1, textTransform: 'uppercase', transform: `rotate(${k % 2 ? 1.6 : -1.6}deg) skewX(-5deg) scale(${lerp(0.72, 1, pin)})`}}>
-      {c.words.map((w: Any, i: number) => {
-        const hot = i === active;
-        const p = eBack(prog(t, w.t - 0.03, w.t + 0.13), 2.8);
-        const seen = t >= w.t - 0.03;
-        return (
-          <span key={i} style={{display: 'inline-block', whiteSpace: 'nowrap', margin: '0 24px', color: hot ? ORO_ACCESO : seen ? BIANCO : 'rgba(246,244,238,.55)', textShadow: OUT, transform: `scale(${hot ? lerp(1.0, 1.12, p) : 1}) translateY(${hot ? -4 : 0}px)`}}>
-            {w.w}
-          </span>
-        );
-      })}
+    <div style={{position: 'absolute', left: 70, right: 70, top: c.top ?? 1360, height: 170, display: 'flex', flexWrap: 'wrap', alignContent: 'center', justifyContent: 'center', fontFamily: DISPLAY, fontStretch: '104%', fontWeight: 800, fontSize: 62, lineHeight: 1.12, letterSpacing: 0, opacity: pin, transform: `translateY(${(1 - pin) * 14}px)`}}>
+      {c.words.map((w: Any, i: number) => (
+        <span key={i} style={{display: 'inline-block', whiteSpace: 'nowrap', margin: '0 11px', color: i === active ? ORO_ACCESO : BIANCO, textShadow: '0 3px 0 rgba(0,0,0,.85), 0 0 18px rgba(0,0,0,.9), 0 6px 22px rgba(0,0,0,.8)'}}>
+          {w.w}
+        </span>
+      ))}
     </div>
   );
 };
