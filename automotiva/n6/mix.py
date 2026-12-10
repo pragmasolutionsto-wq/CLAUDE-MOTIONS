@@ -3,10 +3,10 @@ import json, os, subprocess, sys
 R = os.path.dirname(os.path.abspath(__file__)); W = os.path.join(R, '../work/n6')
 tl = json.load(open(os.path.join(R, 'timeline.json'))); dur = tl['dur']
 MUSIC_IN = 0.0   # traccia nuova (funk 118 BPM): parte subito
-ins = ['-i', f'{W}/voice.wav', '-stream_loop', '1', '-ss', str(MUSIC_IN), '-i', f'{W}/music.mp3']   # la traccia dura 75 s: la ripeto una volta
-fl = ['[0:a]volume=3dB,apad,asplit=2[vo][key]',
-      f"[1:a]atrim=0:{dur},volume=-5dB,afade=t=out:st={dur - 1.2}:d=1.2[mu0]",
-      '[mu0][key]sidechaincompress=threshold=0.02:ratio=7:attack=25:release=380:makeup=1[mu1]',
+ins = ['-i', f'{W}/voice.wav', '-ss', str(MUSIC_IN), '-i', f'{W}/music2.mp3']
+fl = ['[0:a]volume=4dB,apad,asplit=2[vo][key]',
+      f"[1:a]atrim=0:{dur},volume=-8dB,afade=t=out:st={dur - 1.2}:d=1.2[mu0]",
+      '[mu0][key]sidechaincompress=threshold=0.015:ratio=9:attack=25:release=380:makeup=1[mu1]',
       # silenzio comico: la musica si ferma di colpo sulla scenetta e riparte sulla battuta successiva
       "[mu1]volume='if(" + '+'.join(f'between(t,{a},{b})' for a, b in tl['silence']) + ",0,1)':eval=frame[mu]"]
 names = []

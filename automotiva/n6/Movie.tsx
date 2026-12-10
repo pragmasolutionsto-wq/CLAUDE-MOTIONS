@@ -85,7 +85,17 @@ const Strips: React.FC<{b: Any}> = ({b}) => {
   );
 };
 
-const Shot: React.FC<{b: Any}> = ({b}) => (b.kind === 'card' ? <Card b={b} /> : b.kind === 'strips' ? <Strips b={b} /> : b.kind === 'p' ? <Photo src={b.src} x0={b.x0} x1={b.x1} z0={b.z0} z1={b.z1} /> : <Clip src={b.src} from={b.frm} rate={b.rate} z0={1.0} z1={1.07} />);
+// foto verticale 9:16 a tutto schermo con spinta lenta
+const Tall: React.FC<{b: Any}> = ({b}) => {
+  const {lt, d} = useLT();
+  const p = lt / d;
+  return (
+    <AbsoluteFill style={{background: NERO, overflow: 'hidden'}}>
+      <Img src={staticFile(`n6/${b.src}.jpg`)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${lerp(b.z0, b.z1, p)})`, transformOrigin: `50% ${lerp(b.y0, b.y1, p) * 100}%`}} />
+    </AbsoluteFill>
+  );
+};
+const Shot: React.FC<{b: Any}> = ({b}) => (b.kind === 'tall' ? <Tall b={b} /> : b.kind === 'card' ? <Card b={b} /> : b.kind === 'strips' ? <Strips b={b} /> : b.kind === 'p' ? <Photo src={b.src} x0={b.x0} x1={b.x1} z0={b.z0} z1={b.z1} /> : <Clip src={b.src} from={b.frm} rate={b.rate} z0={b.z0 ?? 1.0} z1={b.z1 ?? 1.07} />);
 
 // entrata dell'inserto: frustata orizzontale, colpo di zoom o scorrimento verticale
 const In: React.FC<{tr: string; children: React.ReactNode}> = ({tr, children}) => {

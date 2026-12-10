@@ -1,50 +1,70 @@
-# Ford Fiesta ST-Line 2017 — reel di sole foto dell'annuncio, montato sui battiti (118 BPM, primo battito a 0.02 s)
-import json, os
-R = os.path.dirname(os.path.abspath(__file__))
-FPS = 30; BT = 60 / 118; PH = 0.02; END = 3.6
+# Ford Fiesta ST-Line 2017 — reel con clip generate dalle foto dell'annuncio + voce narrante.
+# Montato sui battiti della musica (128 BPM, primo battito a 0.02 s); la voce parte a VO.
+import json, os, sys
+R = os.path.dirname(os.path.abspath(__file__)); W = os.path.join(R, '../work/n6')
+VOICE = sys.argv[1] if len(sys.argv) > 1 else 'A'
+FPS = 30; BT = 60 / 128; PH = 0.02; END = 4.8; VO = 1.0
 q = lambda x: round(round(x * FPS) / FPS, 4)
-b = lambda n: q(PH + n * BT)          # tempo del battito n
+b = lambda n: q(PH + n * BT)
 P = lambda src, x0, x1, z0=1.0, z1=1.08: dict(kind='p', src=src, x0=x0, x1=x1, z0=z0, z1=z1)
-C = lambda src, ry0=-14, ry1=10, y=520, bx=0.5: dict(kind='card', src=src, ry0=ry0, ry1=ry1, y=y, bx=bx)
-# (battito inizio, battito fine, inquadratura, transizione)
+V = lambda src, frm, z0=1.0, z1=1.05: dict(kind='v', src=src, frm=frm, rate=1, z0=z0, z1=z1)
+TL = lambda src, y0, y1, z0=1.0, z1=1.1: dict(kind='tall', src=src, y0=y0, y1=y1, z0=z0, z1=z1)
 SH = [
-    (0, 2, P('p_02', 0.5, 0.5, 1.25, 1.0), 'zoom'),
-    (2, 4, P('p_05', 0.4, 0.4, 1.0, 1.2), 'whip'),
-    (4, 8, C('p_01', -16, 8, 640), 'zoom'),
-    (8, 12, C('p_03', 14, -8, 700), 'whipL'),
-    (12, 14, P('p_05', 0.36, 0.44, 1.0, 1.14), 'zoom'),
-    (14, 16, P('p_04', 0.38, 0.62, 1.05, 1.05), 'slide'),
-    (16, 20, P('p_06', 0.42, 0.66, 1.0, 1.06), 'whip'),
-    (20, 24, P('p_07', 0.72, 0.52, 1.0, 1.08), 'whipL'),
-    (24, 28, dict(kind='strips', items=[dict(src='p_09', label='NAVIGATORE', at=0.0), dict(src='p_10', label='CARPLAY + ANDROID AUTO', at=q(BT), dy=20), dict(src='p_11', label='CLIMA BIZONA', at=q(2 * BT), dy=-10)]), 'cut'),
-    (28, 30, P('p_08', 0.5, 0.56, 1.0, 1.12), 'zoom'),
-    (30, 34, C('p_01', 10, -12, 700), 'zoom'),
-    (34, 34.5, P('p_02', 0.5, 0.5, 1.1, 1.2), 'cut'),
-    (34.5, 35, P('p_05', 0.4, 0.4, 1.1, 1.2), 'cut'),
-    (35, 35.5, P('p_04', 0.5, 0.5, 1.1, 1.2), 'cut'),
-    (35.5, 36, P('p_03', 0.62, 0.62, 1.1, 1.2), 'cut'),
+    (0, 1, P('p_05', 0.4, 0.4, 1.0, 1.15), 'zoom'),
+    (1, 2, P('p_02', 0.5, 0.5, 1.2, 1.05), 'zoom'),
+    (2, 8, V('road', 0.0, 1.0, 1.06), 'zoom'),
+    (8, 15, V('hero', 0.0), 'whip'),
+    (15, 22, V('orbit', 0.0), 'whipL'),
+    (22, 27, V('road', 2.6, 1.06, 1.14), 'zoom'),
+    (27, 29.5, TL('i6', 0.5, 0.5, 1.0, 1.1), 'whip'),
+    (29.5, 34, TL('i7', 0.5, 0.56, 1.0, 1.12), 'whipL'),
+    (34, 35.5, P('p_09', 0.5, 0.5, 1.0, 1.08), 'zoom'),
+    (35.5, 37, P('p_10', 0.5, 0.5, 1.0, 1.08), 'slide'),
+    (37, 40, P('p_11', 0.5, 0.5, 1.0, 1.06), 'whip'),
+    (40, 42, P('p_11', 0.5, 0.5, 1.25, 1.4), 'zoom'),
+    (42, 44.5, P('p_08', 0.5, 0.56, 1.0, 1.12), 'whipL'),
+    (44.5, 48, V('orbit', 3.3), 'zoom'),
+    (48, 51.5, V('hero', 3.3), 'whip'),
 ]
 B = [dict(s=b(a), e=b(z), tr=tr, **sh) for a, z, sh, tr in SH]
-total = b(36)
-hook = []
-T = lambda n, txt: [txt, round(b(n) + 0.02, 3)]
+total = b(51.5)
+# ---- sottotitoli dalla voce: tempi parola dal riconoscimento, testo dal copione ----
+ws = json.load(open(f'{W}/asr_{VOICE}.json'))
+TXT = "Allora, questa non la trovi due volte. È una Fiesta ST Line, tre porte, rossa. Sotto ha il mille Eco Boost, 125 cavalli e ti dico, va che è un piacere. Dentro è messa bene: sedili sportivi con le cuciture rosse, navigatore, CarPlay. E d'inverno ringrazi, perché ha sedili e volante riscaldati. 90.000 km, del 2017. Se ti piace, scrivici.".split()
+TXT[TXT.index("E")] = "E_"; i = TXT.index("E_"); TXT[i:i + 2] = ["E", "d'inverno"]
+assert len(ws) == len(TXT), (len(ws), len(TXT))
+W_ = [dict(t=round(VO + t, 3), w=w) for (t, _), w in zip(ws, TXT)]
+vend = VO + float(os.popen(f'ffprobe -v error -show_entries format=duration -of csv=p=0 {W}/vo_{VOICE}.mp3').read())
+# gruppi di parole (indice di inizio di ogni gruppo); la frase d'apertura la mostra la grafica
+CH = [7, 12, 15, 21, 23, 26, 31, 35, 37, 41, 42, 43, 46, 49, 52, 54, 56, 59, 60]
+subs = []
+for a, z in zip(CH, CH[1:]):
+    g = W_[a:z]; nxt = W_[z]['t'] if z < len(W_) else vend
+    wd = []
+    for x in g:
+        w = x['w'].strip('.,:')
+        if wd and (wd[-1]['w'], w) in (('ST', 'Line'), ('Eco', 'Boost')): wd[-1]['w'] += ('-' if w == 'Line' else '') + w
+        else: wd.append(dict(t=x['t'], w=w))
+    subs.append(dict(t=g[0]['t'], e=round(min(nxt, g[-1]['t'] + 1.2), 3), words=wd))
+subs = [s for s in subs if s['t'] < total - 0.1]
+wt = lambda word, k=0: [x['t'] for x in W_ if x['w'].strip('.,:') == word][k]
+T = lambda t, txt: [txt, round(t, 3)]
 fx = [
-    dict(k='punch', s=b(0) + 0.02, e=b(4), a='QUESTA', b='NON LA TROVI', c='DUE VOLTE', at=[0, q(BT), q(2 * BT)]),
-    dict(k='title', s=b(4), e=b(8), a='FORD FIESTA', b='ST-LINE', tags=[T(5, '2017'), T(6, '3 PORTE'), T(7, 'ROSSO')]),
-    dict(k='num', s=b(8), e=b(12), n=125, unit='CV', label='1.0 ECOBOOST', frm=40),
-    dict(k='tags', s=b(12), e=b(16), items=[T(12, 'CERCHI IN LEGA'), T(14, 'VETRI OSCURATI')]),
-    dict(k='stack', s=b(16), e=b(24), items=[T(16, 'INTERNI ST-LINE'), T(18, 'CUCITURE ROSSE'), T(20, 'SEDILI RISCALDATI'), T(22, 'VOLANTE RISCALDATO')]),
-    dict(k='tags', s=b(28), e=b(30), items=[T(28, 'VOLANTE MULTIFUNZIONE')]),
-    dict(k='num', s=b(30), e=b(34), n=90231, unit='KM', label='CHILOMETRI', frm=60000, big=1),
+    dict(k='punch', s=wt('questa') - 0.05, e=b(8), a='QUESTA', b='NON LA TROVI', c='DUE VOLTE', at=[0.05, round(wt('non') - wt('questa') + 0.05, 3), round(wt('due') - wt('questa') + 0.05, 3)]),
+    dict(k='title', s=wt('Fiesta') - 0.05, e=b(15), a='FORD FIESTA', b='ST-LINE', tags=[T(wt('tre'), '3 PORTE'), T(wt('rossa'), 'ROSSO')]),
+    dict(k='num', s=wt('125') - 0.05, e=b(22), n=125, unit='CV', label='1.0 ECOBOOST', frm=40),
+    dict(k='stack', s=wt('sedili', 1) - 0.05, e=b(44.5), items=[T(wt('sedili', 1), 'SEDILI RISCALDATI'), T(wt('volante'), 'VOLANTE RISCALDATO')]),
+    dict(k='num', s=wt('90.000') - 0.05, e=b(48), n=90231, unit='KM', label='CHILOMETRI', frm=60000, big=1),
+    dict(k='tags', s=wt('2017') - 0.05, e=total, items=[T(wt('2017'), 'ANNO 2017')]),
 ]
 for f in fx:
     f['s'], f['e'] = q(f['s']), q(f['e'])
-sfx = [dict(t=x['s'], n='hit', db=-10) for x in B[:4]] + [dict(t=round(x['s'] - 0.1, 3), n='whoosh', db=-14) for x in B[4:11]]
+sfx = [dict(t=x['s'], n='hit', db=-9) for x in B[:3]] + [dict(t=round(x['s'] - 0.1, 3), n='whoosh', db=-15) for x in B[3:]]
 sfx += [dict(t=f['s'], n='hit', db=-10) for f in fx if f['k'] == 'num']
-sfx += [dict(t=it[1], n='tick', db=-13) for f in fx for it in f.get('items', []) + f.get('tags', [])]
-sfx += [dict(t=b(25), n='whoosh', db=-14), dict(t=b(26), n='whoosh', db=-14)]
-sfx += [dict(t=x['s'], n='tick', db=-9) for x in B[11:]] + [dict(t=b(32), n='riser', db=-12), dict(t=total, n='hit', db=-6)]
-tl = dict(fps=FPS, total=total, dur=round(total + END, 4), segs=[], hook=hook, silence=[[-2, -1]], bw=[], bleeps=[], jump=dict(t=-10, pre=0.5, post=0.6), broll=B,
-          rets=[x['s'] for x in B], subs=[], fx=fx, sfx=sfx, end=dict(kind='p', src='p_01', x0=0.36, x1=0.44, z0=1.04, z1=1.14))
+sfx += [dict(t=it[1], n='tick', db=-14) for f in fx for it in f.get('items', []) + f.get('tags', [])]
+sfx += [dict(t=total, n='hit', db=-7)]
+tl = dict(fps=FPS, total=total, dur=round(total + END, 4), vo=VO, voice=VOICE, segs=[], hook=[], silence=[[-2, -1]], bw=[], bleeps=[], jump=dict(t=-10, pre=0.5, post=0.6), broll=B,
+          rets=[x['s'] for x in B], subs=subs, fx=fx, sfx=sfx, end=dict(kind='v', src='hero', frm=0.0, rate=1))
 json.dump(tl, open(os.path.join(R, 'timeline.json'), 'w'), ensure_ascii=False, indent=1)
-print(f'totale {total + END:.2f}s, {len(B)} inquadrature, {len(fx)} grafiche')
+print(f'totale {total + END:.2f}s, voce fino a {vend:.2f}s, {len(B)} inquadrature, {len(subs)} sottotitoli')
+for s in subs: print(s['t'], s['e'], ' '.join(x['w'] for x in s['words']))
