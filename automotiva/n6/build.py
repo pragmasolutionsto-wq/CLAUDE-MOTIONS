@@ -13,8 +13,8 @@ SH = [
     (0, 1, P('p_05', 0.4, 0.4, 1.0, 1.15), 'zoom'),
     (1, 2, P('p_02', 0.5, 0.5, 1.2, 1.05), 'zoom'),
     (2, 8, V('road', 0.0, 1.0, 1.06), 'zoom'),
-    (8, 15, V('hero', 0.0, 1.4, 1.55, '46% 54%'), 'whip'),
-    (15, 22, V('orbit', 0.0, 1.3, 1.42, '52% 56%'), 'whipL'),
+    (8, 15, V('hero', 0.0, 1.16, 1.26, '46% 56%'), 'whip'),
+    (15, 22, V('orbit', 0.0, 1.12, 1.3, '52% 56%'), 'whipL'),
     (22, 27, V('road', 2.6, 1.06, 1.14), 'zoom'),
     (27, 29.5, TL('i6', 0.5, 0.5, 1.0, 1.1), 'whip'),
     (29.5, 34, TL('i7', 0.5, 0.56, 1.0, 1.12), 'whipL'),
@@ -23,8 +23,8 @@ SH = [
     (37, 40, P('p_11', 0.5, 0.5, 1.0, 1.06), 'whip'),
     (40, 42, P('p_11', 0.5, 0.5, 1.25, 1.4), 'zoom'),
     (42, 44.5, P('p_08', 0.5, 0.56, 1.0, 1.12), 'whipL'),
-    (44.5, 48, V('orbit', 3.3, 1.42, 1.5, '52% 56%'), 'zoom'),
-    (48, 51.5, V('hero', 3.3, 1.55, 1.65, '46% 54%'), 'whip'),
+    (44.5, 48, V('orbit', 3.3, 1.3, 1.4, '54% 56%'), 'zoom'),
+    (48, 51.5, V('hero', 3.3, 1.26, 1.32, '46% 56%'), 'whip'),
 ]
 B = [dict(s=b(a), e=b(z), tr=tr, **sh) for a, z, sh, tr in SH]
 total = b(51.5)
@@ -50,7 +50,7 @@ subs = [s for s in subs if s['t'] < total - 0.1]
 wt = lambda word, k=0: [x['t'] for x in W_ if x['w'].strip('.,:') == word][k]
 T = lambda t, txt: [txt, round(t, 3)]
 fx = [
-    dict(k='punch', s=wt('questa') - 0.05, e=b(8), a='QUESTA', b='NON LA TROVI', c='DUE VOLTE', at=[0.05, round(wt('non') - wt('questa') + 0.05, 3), round(wt('due') - wt('questa') + 0.05, 3)]),
+    dict(k='punch', top=200, s=wt('questa') - 0.05, e=b(8), a='QUESTA', b='NON LA TROVI', c='DUE VOLTE', at=[0.05, round(wt('non') - wt('questa') + 0.05, 3), round(wt('due') - wt('questa') + 0.05, 3)]),
     dict(k='title', s=wt('Fiesta') - 0.05, e=b(15), a='FORD FIESTA', b='ST-LINE', tags=[T(wt('tre'), '3 PORTE'), T(wt('rossa'), 'ROSSO')]),
     dict(k='num', s=wt('125') - 0.05, e=b(22), n=125, unit='CV', label='1.0 ECOBOOST', frm=40),
     dict(k='stack', s=wt('sedili', 1) - 0.05, e=b(44.5), items=[T(wt('sedili', 1), 'SEDILI RISCALDATI'), T(wt('volante'), 'VOLANTE RISCALDATO')]),
@@ -64,7 +64,7 @@ sfx += [dict(t=f['s'], n='hit', db=-10) for f in fx if f['k'] == 'num']
 sfx += [dict(t=it[1], n='tick', db=-14) for f in fx for it in f.get('items', []) + f.get('tags', [])]
 sfx += [dict(t=total, n='hit', db=-7)]
 tl = dict(fps=FPS, total=total, dur=round(total + END, 4), vo=VO, voice=VOICE, segs=[], hook=[], silence=[[-2, -1]], bw=[], bleeps=[], jump=dict(t=-10, pre=0.5, post=0.6), broll=B,
-          rets=[x['s'] for x in B], subs=subs, fx=fx, sfx=sfx, end=dict(kind='v', src='hero', frm=0.0, rate=1, z0=1.3, z1=1.4, o='46% 54%'))
+          rets=[x['s'] for x in B], subs=subs, fx=fx, sfx=sfx, end=dict(kind='v', src='hero', frm=0.0, rate=1, z0=1.16, z1=1.24, o='46% 56%'))
 json.dump(tl, open(os.path.join(R, 'timeline.json'), 'w'), ensure_ascii=False, indent=1)
 print(f'totale {total + END:.2f}s, voce fino a {vend:.2f}s, {len(B)} inquadrature, {len(subs)} sottotitoli')
 for s in subs: print(s['t'], s['e'], ' '.join(x['w'] for x in s['words']))
