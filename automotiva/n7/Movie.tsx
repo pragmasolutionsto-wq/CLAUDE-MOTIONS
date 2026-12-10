@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Freeze, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import T from './timeline.json';
 import {BIANCO, DISPLAY, MONO, NERO, ORO, ORO_ACCESO, ORO_CHIARO, eBack, eI3, eO3, eO5, extrude, lerp, prog, rnd} from '../a1/lib';
 
@@ -156,7 +156,7 @@ const Subs: React.FC = () => {
   const len = c.words.reduce((n: number, w: Any) => n + w.w.length + 1, 0);
   const size = len > 17 ? 78 : len > 14 ? 86 : len > 11 ? 96 : 112;
   return (
-    <div style={{position: 'absolute', left: 40, right: 40, top: c.top ?? 1215, height: c.top ? 120 : 250, display: 'flex', flexWrap: 'wrap', alignContent: 'center', justifyContent: 'center', fontFamily: DISPLAY, fontStretch: '108%', fontWeight: 900, fontSize: size, lineHeight: 1.06, letterSpacing: -1, textTransform: 'uppercase', transform: `rotate(${k % 2 ? 1.6 : -1.6}deg) skewX(-5deg) scale(${lerp(0.72, 1, pin)})`}}>
+    <div style={{position: 'absolute', left: 40, right: 40, top: c.top ?? 1215, height: 250, display: 'flex', flexWrap: 'wrap', alignContent: 'center', justifyContent: 'center', fontFamily: DISPLAY, fontStretch: '108%', fontWeight: 900, fontSize: size, lineHeight: 1.06, letterSpacing: -1, textTransform: 'uppercase', transform: `rotate(${k % 2 ? 1.6 : -1.6}deg) skewX(-5deg) scale(${lerp(0.72, 1, pin)})`}}>
       {c.words.map((w: Any, i: number) => {
         const hot = i === active;
         const p = eBack(prog(t, w.t - 0.03, w.t + 0.13), 2.8);
@@ -379,23 +379,58 @@ const End: React.FC = () => {
   );
 };
 
-// colpo di zoom a ogni taglio del parlato e al rientro dagli inserti; scossa quando sbatte un numero
-const CUTS: number[] = [...(T.segs as Any[]).map((s) => s.at), ...(T.rets as number[])];
-const SLAMS: number[] = (T.fx as Any[]).filter((f) => f.k === 'num' || f.k === 'date').map((f) => f.s);
-const punchAt = (t: number) => {
-  let k = 0;
-  for (const c of CUTS) {
-    const q = prog(t, c, c + 0.22);
-    if (q > 0 && q < 1) k = Math.max(k, 1 - eO5(q));
-  }
-  return k;
+// ---------- il presentatore: video parlato (orizzontale) ritagliato sul volto ----------
+const SEAM = 1000;
+const TALKX: Record<string, number> = {wall: 650, side: 445};
+const TalkVid: React.FC<{talk: string; s: number; style: React.CSSProperties}> = ({talk, s, style}) => {
+  const f = useCurrentFrame();
+  const off = Math.max(0, fr(T.vo) - fr(s));
+  const v = <OffthreadVideo src={staticFile(`n7/talk_${talk}.mp4`)} startFrom={Math.max(0, fr(s) - fr(T.vo))} muted style={style} />;
+  return f < off ? <Freeze frame={0}>{v}</Freeze> : <Sequence from={off} layout="none">{v}</Sequence>;
 };
+
+// lui sopra che parla in camera, l'auto sotto; riga oro sulla giunta
+const Split: React.FC<{b: Any}> = ({b}) => {
+  const {lt, d} = useLT();
+  const k = 1 - eO5(prog(lt, 0, 0.24));
+  const s = (SEAM / 704) * lerp(1.0, 1.05, lt / d) * (1 + k * 0.1);
+  return (
+    <AbsoluteFill style={{background: NERO}}>
+      <div style={{position: 'absolute', left: 0, top: SEAM, width: 1080, height: 1920 - SEAM, overflow: 'hidden'}}>
+        <div style={{position: 'absolute', left: 0, top: -(1920 - (1920 - SEAM)) / 2 - 40, width: 1080, height: 1920, transform: `scale(${1 + k * 0.14})`, filter: k > 0.04 ? `blur(${k * 10}px)` : 'none'}}>
+          <Shot b={b} />
+        </div>
+        <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 60%, rgba(0,0,0,.5) 100%)'}} />
+      </div>
+      <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: SEAM, overflow: 'hidden', background: NERO}}>
+        <TalkVid talk={b.talk} s={b.s} style={{position: 'absolute', width: 1088 * s, height: 704 * s, left: 540 - TALKX[b.talk] * s, top: (SEAM - 704 * s) * 0.45, maxWidth: 'none', filter: k > 0.04 ? `blur(${k * 8}px)` : 'none'}} />
+        <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 240, background: 'linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.6))'}} />
+      </div>
+      <div style={{position: 'absolute', left: 0, top: SEAM - 4, width: 1080, height: 8, background: `linear-gradient(90deg, ${ORO}, ${ORO_ACCESO}, ${ORO})`, boxShadow: '0 0 26px rgba(215,182,72,.55)'}} />
+      <AbsoluteFill style={{background: '#FFF6DE', opacity: (1 - prog(lt, 0, 0.1)) * 0.35}} />
+    </AbsoluteFill>
+  );
+};
+
+// lui nel cerchio oro mentre l'auto è a tutto schermo
+const Pip: React.FC<{p: Any}> = ({p}) => {
+  const {lt, d} = useLT();
+  const a = eBack(prog(lt, 0, 0.3), 1.9), out = eI3(prog(lt, d - 0.14, d));
+  const D = 330, s = 0.66;
+  return (
+    <div style={{position: 'absolute', left: 48, top: 1290, width: D, height: D, borderRadius: '50%', overflow: 'hidden', border: `7px solid ${ORO_ACCESO}`, boxShadow: '0 0 0 3px #000, 0 18px 40px rgba(0,0,0,.7)', background: NERO, opacity: a > 0 ? 1 - out : 0, transform: `scale(${Math.max(0, a) * (1 - out * 0.4)})`}}>
+      <TalkVid talk={p.talk} s={p.s} style={{position: 'absolute', width: 1088 * s, height: 704 * s, left: (D - 14) / 2 - TALKX[p.talk] * s, top: (D - 14) / 2 - 330 * s, maxWidth: 'none'}} />
+    </div>
+  );
+};
+
+const SLAMS: number[] = (T.fx as Any[]).filter((f) => f.k === 'num').map((f) => f.s);
 const shakeAt = (t: number) => {
   for (const s of SLAMS) {
     const q = prog(t, s + 0.12, s + 0.42);
     if (q > 0 && q < 1) {
       const r = rnd(Math.round(t * FPS) * 7919);
-      return {x: (r() - 0.5) * 34 * (1 - q), y: (r() - 0.5) * 34 * (1 - q)};
+      return {x: (r() - 0.5) * 30 * (1 - q), y: (r() - 0.5) * 30 * (1 - q)};
     }
   }
   return {x: 0, y: 0};
@@ -403,52 +438,26 @@ const shakeAt = (t: number) => {
 
 export const Movie: React.FC = () => {
   const t = useCurrentFrame() / FPS;
-  const k = punchAt(t);
   const sh = shakeAt(t);
-  // tuffo nel finestrino: la camera si lancia verso l'auto insieme a lui, entra nel buio dell'abitacolo
-  // e dal buio si apre l'interno mentre lui atterra sul sedile (un solo gesto, senza effetti grafici)
-  const J = T.jump as Any;
-  let jx = 0, jy = 0, js = 0, jb = 0, jdark = 0;
-  if (t >= J.t - J.pre && t < J.t) {
-    const p = eI3(prog(t, J.t - J.pre, J.t));
-    js = p * 9;                                     // zoom fin dentro la portiera (punto: lui + vano porta)
-    jx = (540 - 713) * js; jy = (960 - 1094) * js;
-    jb = p * 12;
-    jdark = prog(t, J.t - 0.13, J.t);
-  } else if (t >= J.t && t < J.t + J.post) {
-    const u = t - J.t;
-    const q = eO5(prog(u, 0, 0.32));
-    js = (1 - q) * 2.4;                             // dal buio si allarga l'interno, centrato su di lui
-    jx = (540 - 594) * js; jy = (960 - 883) * js + (u > 0.24 ? Math.sin((u - 0.24) * 24) * Math.exp(-(u - 0.24) * 10) * 26 : 0);
-    jb = (1 - q) * 8;
-    jdark = 1 - prog(u, 0, 0.12);
-  }
-  const bwr = (T.bw as number[][]).find((r) => t >= r[0] && t < r[1]);
-  const bwIn = bwr ? eO5(prog(t, bwr[0], bwr[0] + 0.18)) * (1 - eI3(prog(t, bwr[1] - 0.12, bwr[1]))) : 0;
   return (
     <AbsoluteFill style={{background: NERO}}>
-      <AbsoluteFill style={{filter: `${bwr ? 'grayscale(1) contrast(1.22) brightness(0.96)' : 'contrast(1.08) saturate(1.04) brightness(1.02)'}${k > 0.04 || jb > 0.5 ? ` blur(${k * 9 + jb}px)` : ''}`, transform: `translate(${sh.x + jx}px, ${sh.y + jy}px) scale(${1.02 + k * 0.12 + bwIn * 0.06 + js})`}}>
-        {(T.segs as Any[]).map((s, i) => (
-          <Sequence key={`s${i}`} from={fr(s.at)} durationInFrames={fr(s.at + s.d) - fr(s.at)}>
-            <Clip src={s.clip} from={s.i} rate={s.rate} z0={s.z} z1={s.z + (s.mute ? 0.1 : 0.04)} />
-          </Sequence>
-        ))}
+      <AbsoluteFill style={{filter: 'contrast(1.06) saturate(1.04)', transform: `translate(${sh.x}px, ${sh.y}px) scale(1.02)`}}>
         {(T.broll as Any[]).map((b, i) => (
           <Sequence key={`b${i}`} from={fr(b.s)} durationInFrames={Math.max(1, fr(b.e) - fr(b.s))}>
-            <In tr={b.tr}>
-              <Shot b={b} />
-            </In>
+            {b.mode === 'split' ? (
+              <Split b={b} />
+            ) : (
+              <In tr={b.tr}>
+                <Shot b={b} />
+                <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.4) 0%, rgba(0,0,0,0) 28%, rgba(0,0,0,0) 50%, rgba(0,0,0,.5) 100%)'}} />
+              </In>
+            )}
           </Sequence>
         ))}
       </AbsoluteFill>
-      {jdark > 0 ? <AbsoluteFill style={{background: '#000', opacity: jdark}} /> : null}
-      {/* bande cinema nei momenti comici */}
-      <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 170 * bwIn, background: '#000'}} />
-      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 170 * bwIn, background: '#000'}} />
-      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.34) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 52%, rgba(0,0,0,.42) 100%)'}} />
-      {(T.hook as Any[]).map((h, i) => (
-        <Sequence key={`h${i}`} from={fr(h.s)} durationInFrames={fr(h.e) - fr(h.s)}>
-          <HookShot h={h} i={i} />
+      {(T.pips as Any[]).map((p, i) => (
+        <Sequence key={`p${i}`} from={fr(p.s)} durationInFrames={fr(p.e) - fr(p.s)}>
+          <Pip p={p} />
         </Sequence>
       ))}
       {(T.fx as Any[]).map((f, i) => (
@@ -462,7 +471,6 @@ export const Movie: React.FC = () => {
           <End />
         </In>
       </Sequence>
-      {/* barra di avanzamento oro */}
       <div style={{position: 'absolute', left: 0, top: 0, height: 8, width: `${(t / T.dur) * 100}%`, background: ORO_ACCESO}} />
     </AbsoluteFill>
   );
