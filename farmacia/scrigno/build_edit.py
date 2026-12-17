@@ -24,7 +24,10 @@ MUSIC_LUFS = -26
 # poi le pause interne oltre 0,45 s sono asciugate
 RANGES = [
     (0.00, 9.78, '18, 19 e 20 dicembre: memorizza queste date, perché abbiamo preparato per te una fantastica sorpresa, e adesso ti dico subito di cosa si tratta.'),
-    (10.40, 44.30, "In questi tre giorni troverai nella nostra farmacia lo scrigno delle sorprese, pieno di tanti pacchetti regalo, e uno di questi potrebbe essere tuo. Come? Basta una spesa di 49 euro in cofanetti regalo, cosmetici per il viso, make-up e prodotti per l'igiene. Se stai già pensando ai regali di Natale, questa può essere l'occasione giusta per te: un pensiero per qualcuno e una piccola sorpresa per te. Il 18, 19 e 20 dicembre lo scrigno delle sorprese è qui per te. Ti aspettiamo in Corso Garibaldi 49: vieni a scoprire il tuo regalo."),
+    (10.40, 25.48, "In questi tre giorni troverai nella nostra farmacia lo scrigno delle sorprese, pieno di tanti pacchetti regalo, e uno di questi potrebbe essere tuo. Come? Basta una spesa di 49 euro in cofanetti regalo, cosmetici per il viso, make-up e prodotti per l'igiene."),
+    (26.80, 32.66, "Se stai già pensando ai regali di Natale, questa può essere l'occasione giusta per te: un pensiero per qualcuno e una"),
+    (32.89, 33.92, "sorpresa per te."),
+    (35.50, 44.30, "Il 18, 19 e 20 dicembre lo scrigno delle sorprese è qui per te. Ti aspettiamo in Corso Garibaldi 49: vieni a scoprire il tuo regalo."),
 ]
 TEXT = ' '.join(r[2] for r in RANGES)
 
@@ -44,8 +47,10 @@ def snap(t, before):
     return round(k * 0.02 + 0.01, 3)
 
 
-_thr = np.percentile(_db0, 90) - 24
-EXACT = set()
+_thr = np.percentile(_db0, 90) - 15   # rumore di fondo alto in questo girato: soglia pausa tarata sopra il fruscio
+# energia livellata (mediana su 7 fotogrammi da 20 ms): il fruscio che oscilla non spezza più le pause
+_dbs = np.array([np.median(_db0[max(0, k - 3):k + 4]) for k in range(len(_db0))])
+EXACT = {32.66, 32.89, 25.48, 26.80, 33.92, 35.50}   # tolto "pensiera" in "una pensiera sorpresa"
 SEGS = []
 for a, b, _ in RANGES:
     a = a if a in EXACT else snap(a, True)
@@ -53,13 +58,13 @@ for a, b, _ in RANGES:
     i, cur = int(a / 0.02), a
     end = int(b / 0.02)
     while i < end:
-        if _db0[i] <= _thr:
+        if _dbs[i] <= _thr:
             j = i
-            while j < end and _db0[j] <= _thr:
+            while j < end and _dbs[j] <= _thr:
                 j += 1
-            if (j - i) * 0.02 >= 0.45 and i * 0.02 > cur + 0.3:
-                SEGS.append((cur, round(i * 0.02 + 0.1, 3)))
-                cur = round(j * 0.02 - 0.14, 3)
+            if (j - i) * 0.02 >= 0.32 and i * 0.02 > cur + 0.3:
+                SEGS.append((cur, round(i * 0.02 + 0.10, 3)))
+                cur = round(j * 0.02 - 0.12, 3)
             i = j
         else:
             i += 1
