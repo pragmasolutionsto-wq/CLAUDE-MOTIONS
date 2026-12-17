@@ -281,8 +281,9 @@ export const Movie: React.FC = () => {
       <Title T={T} at={A.sorpresa - 0.1} until={A.giorni - 0.3} lines={[t112('UNA FANTASTICA', 100), T112('SORPRESA', 120)]} />
       <Chip T={T} at={A.scrigno - 0.2} until={A.tuo - 0.3} text="LO SCRIGNO DELLE SORPRESE" y={260} />
       <Chip T={T} at={A.tuo - 0.1} until={A.come - 0.3} text="UNO DI QUESTI PUÒ ESSERE TUO" y={260} />
-      <Chip T={T} at={A.come} until={A.euro - 0.5} text="COME?" y={1250} />
-      <Chip T={T} at={A.natale - 0.8} until={A.sorpresa2 - 0.2} text="UN PENSIERO PER QUALCUNO" y={1250} />
+      <Chip T={T} at={A.come} until={A.euro - 0.75} text="COME?" y={1250} />
+      <Chip T={T} at={A.natale - 0.6} until={A.pensiero - 0.3} text="REGALI DI NATALE?" y={1250} />
+      <Chip T={T} at={A.pensiero} until={A.sorpresa2 - 0.2} text="UN PENSIERO PER QUALCUNO" y={1250} />
       <Chip T={T} at={A.sorpresa2} until={A.date2 - 0.3} text="E UNA SORPRESA PER TE" y={1250} />
       <Title T={T} at={A.date2} until={A.aspettiamo - 0.3} lines={[t112('18 · 19 · 20 DICEMBRE', 92), T112('LO SCRIGNO È QUI', 104)]} />
       <Chip T={T} at={A.aspettiamo} until={A.aprire - 0.3} text="CORSO GARIBALDI 49 · BRINDISI" y={1250} />
