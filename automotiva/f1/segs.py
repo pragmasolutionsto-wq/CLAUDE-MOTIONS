@@ -10,7 +10,7 @@ SEGS = [
     ('cctv', 4.9667, 9.8333, "", C),
     ('0232', 0.9, 3.25, "E poi dite che le nostre auto non vanno a ruba.", {}),
     ('0233', 0.5, 2.85, "Sono cose che capitano, speriamo non accadano più.", B),
-    ('0234', 0.7, 3.55, "E noi ci riconcentriamo su questa Alfa MiTo.", {}),
+    ('0234', 0.7, 3.68, "E noi ci riconcentriamo su questa Alfa MiTo.", {}),
     ('0234', 3.85, 5.6, "Se le volete grigio tappezzeria,", B),
     ('0234', 5.7, 6.55, "non è questa.", B),
     ('0235', 0.7, 2.9, "Alfa Romeo MiTo, allestimento", {}),

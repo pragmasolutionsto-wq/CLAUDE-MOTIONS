@@ -3,10 +3,13 @@ import cv2, json, os, subprocess, sys, glob, shutil, numpy as np
 R = os.path.dirname(os.path.abspath(__file__)); W = f'{R}/../work/f1'; P = f'{R}/../public/f1'
 os.makedirs(f'{W}/clean', exist_ok=True)
 EXTRA = json.load(open(f'{R}/plates_extra.json')) if os.path.exists(f'{R}/plates_extra.json') else {}
+SKIP = {'0242', '0251', '0243', '0245', '0250', '0214', '0215', '0219'}   # interni e dettagli: solo falsi positivi (schermo, cuciture), controllati a vista
 for j in sorted(glob.glob(f'{W}/pl_*.json')):
     c = os.path.basename(j)[3:7]
     if len(sys.argv) > 1 and c not in sys.argv[1:]: continue
-    d = json.load(open(j)); fr = d['frames']; sx = 1080 / d['w']; sy = 1920 / d['h']
+    d = json.load(open(j)); fr = d['frames']
+    ok_ = lambda b: c not in SKIP and b[4] >= 0.3 and not (b[3] - b[1] > 2.2 * (b[2] - b[0]) and b[0] > 20) and not (c == '0208' and (b[1] + b[3]) / 2 < d['h'] * 0.42)
+    fr = [[b for b in f if ok_(b)] if f else f for f in fr]; sx = 1080 / d['w']; sy = 1920 / d['h']
     clean = f'{W}/clean/{c}.mp4'
     if not os.path.exists(clean): shutil.copy(f'{P}/{c}.mp4', clean)
     cap = cv2.VideoCapture(clean)

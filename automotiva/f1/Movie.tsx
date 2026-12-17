@@ -185,7 +185,7 @@ const Head: React.FC<{a: string; b?: string; label?: string}> = ({a, b, label}) 
   return (
     <div style={{opacity: 1 - out, marginBottom: 8}}>
       {label ? <div style={{display: 'inline-block', background: ORO, color: NERO, fontFamily: MONO, fontWeight: 600, fontSize: 30, letterSpacing: 5, padding: '6px 16px 6px 18px', opacity: p}}>{label}</div> : null}
-      {a ? <div style={{fontFamily: DISPLAY, fontStretch: '120%', fontWeight: 900, fontSize: a.length > 9 ? 112 : 150, lineHeight: 0.95, letterSpacing: -3, color: BIANCO, textShadow: OUT, opacity: p > 0 ? 1 : 0, transform: `perspective(900px) translateX(${(1 - p) * -500}px) rotateY(${(1 - p) * 70 + Math.sin(lt * 2.6) * 7}deg)`, transformOrigin: '0 50%', whiteSpace: 'nowrap'}}>{a}</div> : null}
+      {a ? <div style={{fontFamily: DISPLAY, fontStretch: '120%', fontWeight: 900, fontSize: a.length > 8 ? 112 : 150, lineHeight: 0.95, letterSpacing: -3, color: BIANCO, textShadow: OUT, opacity: p > 0 ? 1 : 0, transform: `perspective(900px) translateX(${(1 - p) * -500}px) rotateY(${(1 - p) * 70 + Math.sin(lt * 2.6) * 7}deg)`, transformOrigin: '0 50%', whiteSpace: 'nowrap'}}>{a}</div> : null}
       {b ? <div style={{fontFamily: DISPLAY, fontStretch: '120%', fontWeight: 900, fontSize: (b || '').length > 14 ? 60 : (b || '').length > 10 ? 82 : 104, lineHeight: 1, letterSpacing: -2, color: ORO_ACCESO, textShadow: OUT, opacity: p2 > 0 ? 1 : 0, transform: `translateX(${(1 - p2) * 500}px)`, whiteSpace: 'nowrap'}}>{b}</div> : null}
     </div>
   );
@@ -282,7 +282,7 @@ const Cam: React.FC<{f: Any}> = ({f}) => {
         </div>
       </div>
       {k >= 0 ? (
-        <div style={{position: 'absolute', left: 0, right: 0, top: 1190, textAlign: 'center', transform: `rotate(-3deg) skewX(-6deg) scale(${lerp(2.2, 1, p)})`, fontFamily: DISPLAY, fontStretch: '114%', fontWeight: 900, fontSize: f.items[k][0].length > 8 ? 150 : 190, lineHeight: 1, letterSpacing: -4, color: k === f.items.length - 1 ? ORO_ACCESO : BIANCO, textShadow: k === f.items.length - 1 ? extrude(12) : OUT, whiteSpace: 'nowrap', filter: p < 0.9 ? `blur(${(1 - p) * 12}px)` : 'none'}}>{f.items[k][0]}</div>
+        <div style={{position: 'absolute', left: 0, right: 0, top: 1190, textAlign: 'center', transform: `rotate(-3deg) skewX(-6deg) scale(${lerp(2.2, 1, p)})`, fontFamily: DISPLAY, fontStretch: '114%', fontWeight: 900, fontSize: f.items[k][0].length > 8 ? 124 : 180, lineHeight: 1, letterSpacing: -4, color: k === f.items.length - 1 ? ORO_ACCESO : BIANCO, textShadow: k === f.items.length - 1 ? extrude(12) : OUT, whiteSpace: 'nowrap', filter: p < 0.9 ? `blur(${(1 - p) * 12}px)` : 'none'}}>{f.items[k][0]}</div>
       ) : null}
     </AbsoluteFill>
   );
@@ -337,7 +337,7 @@ const End: React.FC = () => {
         <Img src={staticFile('logo_neg_4x.png')} style={{width: 740}} />
       </div>
       <div style={{position: 'absolute', left: 30, right: 30, top: 850, textAlign: 'center', opacity: b > 0 ? 1 : 0, transform: `rotate(-2deg) skewX(-5deg) scale(${lerp(1.5, 1, b)})`, fontFamily: DISPLAY, fontStretch: '112%', fontWeight: 900, fontSize: 66, color: BIANCO, lineHeight: 1.08, letterSpacing: -1, textTransform: 'uppercase', textShadow: OUT, whiteSpace: 'nowrap'}}>
-        Un'altra così non la trovi
+        Così non la trovi
         <br />
         <span style={{color: ORO_ACCESO, fontSize: 124}}>due volte.</span>
       </div>

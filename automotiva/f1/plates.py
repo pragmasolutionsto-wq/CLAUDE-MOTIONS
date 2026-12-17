@@ -16,12 +16,13 @@ def boxes(im):
             run(min(x, W - T), min(y, H - T), min(x, W - T) + T, min(y, H - T) + T)
     return out
 if __name__ == '__main__':
+    RG = json.load(open(f'{R}/../work/f1/ranges.json'))
     for c in sys.argv[1:]:
-        cap = cv2.VideoCapture(f'{R}/../raw/f1/IMG_{c}.MOV'); res = []; n = 0
+        cap = cv2.VideoCapture(f'{R}/../raw/f1/IMG_{c}.MOV'); res = []; n = 0; fps = cap.get(5)
         while True:
-            ok, im = cap.read()
+            ok = cap.grab()
             if not ok: break
-            res.append(boxes(im) if n % 2 == 0 else None); n += 1
-        H, W = im.shape[:2] if ok else (int(cap.get(4)), int(cap.get(3)))
-        json.dump(dict(w=int(cap.get(3)), h=int(cap.get(4)), fps=cap.get(5), frames=res), open(f'{R}/../work/f1/pl_{c}.json', 'w'))
-        print(c, n, 'frame', sum(len(r) for r in res if r), 'scatole', int(cap.get(3)), int(cap.get(4)), flush=True)
+            use = n % 3 == 0 and any(a <= n / fps <= b for a, b in RG.get(c, [[0, 999]]))
+            res.append(boxes(cap.retrieve()[1]) if use else None); n += 1
+        json.dump(dict(w=int(cap.get(3)), h=int(cap.get(4)), fps=fps, frames=res), open(f'{R}/../work/f1/pl_{c}.json', 'w'))
+        print(c, n, 'frame', sum(len(r) for r in res if r), 'scatole', flush=True)
