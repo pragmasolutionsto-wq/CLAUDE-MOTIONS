@@ -268,7 +268,7 @@ sh('ffmpeg', '-loglevel', 'error', '-y', '-i', os.path.join(HERE, 'music.mp3'), 
 
 # transizioni: whoosh solo sui tagli clip (entrata e uscita), picco sul fotogramma del taglio; pop morbido su schede e chip
 WPEAK = 0.10   # picco del whoosh2 nel file
-CUTS = [A['solo'], A['con'], A['endIn']]
+CUTS = [A['inverno'], A['ministero'] - 0.1, A['solo'], A['con'], A['endIn']]
 EV = [(c - WPEAK, 'whoosh2', -9) for c in CUTS]
 EV += [(t, 'pop2', -8) for t in [0.15, 0.6, A['freddo'], A['ministero'], A['accorgimento'], A['evitare'], A['temperatura'], A['bevande'], A['solo'] + 0.1, A['scorte'], A['sentirvi'], A['approf'], A['servizio'], A['vieni'], A['chiamaci'], A['spieghiamo']]]
 EV += [(A['endIn'] + 0.2, 'logo', -6)]

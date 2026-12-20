@@ -282,6 +282,9 @@ export const Movie: React.FC = () => {
     <AbsoluteFill style={{background: '#000'}}>
       <Footage T={T} />
 
+      {/* clip Runway: inverno al caldo in casa */}
+      <Clip src="anziani/c_inverno.mp4" a={A.inverno} b={A.ministero - 0.1} len={5.04} />
+
       <Card T={T} at={A.accorgimento - 0.3} until={A.solo} h={350} top={380}>
         {(t) => <Rows t={t} title="IN INVERNO" items={['USCITE NELLE ORE MENO FREDDE', 'CASA ALLA GIUSTA TEMPERATURA', 'BEVANDE CALDE']}
           at={rel(A.accorgimento - 0.3, [A.evitare, A.temperatura, A.bevande])} icons={['orologio', 'casa', 'tazza']} size={40} />}

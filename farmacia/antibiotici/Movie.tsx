@@ -312,6 +312,9 @@ export const Movie: React.FC = () => {
     <AbsoluteFill style={{background: '#000'}}>
       <Footage T={T} />
 
+      {/* clip Runway: raffreddore sul divano (gancio iniziale) */}
+      <Clip src="antibiotici/c_raffreddore.mp4" a={0} b={A.meglio - 0.05} len={5.04} skip={0.8} />
+
       <Panel T={T} at={A.raffreddore2} until={A.se1}>{(t) => <VirusBatteri t={t} tb={A.virus + 1.1 - A.raffreddore2} />}</Panel>
 
       <Card T={T} at={A.circolo - 0.3} until={A.medico} h={430}>
@@ -325,7 +328,7 @@ export const Movie: React.FC = () => {
 
       <Title T={T} at={0.1} until={A.meglio - 0.1} lines={[t112('ANTIBIOTICO PER', 100), T112('IL RAFFREDDORE?', 104)]} />
       <Chip T={T} at={A.meglio} until={A.raffreddore2 - 0.1} text="MEGLIO DI NO" y={1250} />
-      <Chip T={T} at={0.6} until={A.raffreddore2 - 0.1} text="DOTT.SSA FRANCESCA · FARMACISTA" y={260} />
+      <Chip T={T} at={A.meglio} until={A.raffreddore2 - 0.1} text="DOTT.SSA FRANCESCA · FARMACISTA" y={260} />
       <Chip T={T} at={A.circolo} until={A.medico - 0.2} text="FONTE: AIFA · ISS" y={260} />
       <Title T={T} at={A.medico} until={A.qual - 0.25} lines={[t112('SOLO IL MEDICO', 104), T112('DECIDE', 120)]} />
       <Chip T={T} at={A.qual} until={A.quindi - 0.2} text="SE SERVE · QUALE · PER QUANTO" y={1250} />
