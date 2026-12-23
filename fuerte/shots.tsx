@@ -10,7 +10,9 @@ export type ShotDef = {
   audio?: AudioCue[]; sfx?: Sfx[]; mus?: number; // mus = moltiplicatore volume musica durante la scena
 };
 
-const clipAudio = (n: string, start: number, len: number, vol = 1, from = 0): AudioCue => ({src: `v/${n}.mp4`, from, start, len, vol});
+// clip parlati: voce normalizzata a parte (gli originali in spiaggia sono registrati bassissimi)
+const VO = new Set(['403', '419', '421', '426', '435', '444']);
+const clipAudio = (n: string, start: number, len: number, vol = 1, from = 0): AudioCue => ({src: VO.has(n) ? `a/vo_${n}.m4a` : `v/${n}.mp4`, from, start, len, vol});
 
 /* ═════════ 1 · COLD OPEN ═════════ */
 const Cold: React.FC<{dur: number}> = () => {
@@ -491,7 +493,7 @@ const Later: React.FC<{dur: number}> = () => {
 export const IV_SEGS: [number, number][] = [[0, 6.0], [8.1, 13.2], [13.25, 15.6], [23.7, 26.6], [30.7, 33.6]];
 const ivStarts = IV_SEGS.reduce<number[]>((a, [s0, s1], i) => [...a, i ? a[i - 1] + Math.round((IV_SEGS[i - 1][1] - IV_SEGS[i - 1][0]) * FPS) : 0], []);
 export const IV_DUR = ivStarts[ivStarts.length - 1] + Math.round((IV_SEGS[4][1] - IV_SEGS[4][0]) * FPS);
-export const ivAudio = (): AudioCue[] => IV_SEGS.map(([a, b], i) => ({src: 'v/435.mp4', from: ivStarts[i], start: a, len: Math.round((b - a) * FPS), vol: 2.6}));
+export const ivAudio = (): AudioCue[] => IV_SEGS.map(([a, b], i) => ({src: 'a/vo_435.m4a', from: ivStarts[i], start: a, len: Math.round((b - a) * FPS), vol: 1.15}));
 const Interview: React.FC<{dur: number}> = () => {
   const f = useCurrentFrame();
   let seg = 0;
@@ -736,7 +738,7 @@ export const SHOTS: ShotDef[] = [
   {id: 'wing2', dur: s(3.5), tin: 'cut', C: Wing2, audio: [clipAudio('398', 1, 105, 0.35)], sfx: [[10, 'boom', 0.9]]},
   {id: 'landing', dur: s(4), tin: 'whipR', C: Landing, audio: [clipAudio('399', 1.6, 120, 0.6)], sfx: [[0, 'whoosh', 0.6], [30, 'tick'], [35, 'tick'], [40, 'tick'], [45, 'tick'], [66, 'pop', 0.8]]},
   {id: 'apron', dur: s(2.4), tin: 'flash', C: Apron, sfx: [[0, 'shutter', 1]]},
-  {id: 'bags', dur: s(9), tin: 'whipL', C: Bags, mus: 0.3, audio: [clipAudio('403', 0, 255, 1.3)], sfx: [[0, 'whoosh', 0.6], [100, 'ding', 0.9]]},
+  {id: 'bags', dur: s(9), tin: 'whipL', C: Bags, mus: 0.3, audio: [clipAudio('403', 0, 255, 1)], sfx: [[0, 'whoosh', 0.6], [100, 'ding', 0.9]]},
   {id: 'road', dur: s(5.5), tin: 'zoom', C: Road, audio: [clipAudio('404', 1.2, 165, 0.25)], sfx: [[0, 'impact', 0.7], [62, 'pop', 0.7], [74, 'pop', 0.7]]},
   {id: 'island', dur: s(7.5), tin: 'iris', C: IslandRoute, sfx: [[0, 'whoosh2', 0.6], [10, 'pop', 0.8], [176, 'pop', 0.9]]},
   {id: 'hotel', dur: s(2.8), tin: 'whipU', C: Hotel, sfx: [[0, 'whoosh', 0.6]]},
@@ -744,16 +746,16 @@ export const SHOTS: ShotDef[] = [
   {id: 'dove2', dur: s(4.6), tin: 'cut', C: Dove2, mus: 0.35, sfx: [[0, 'boom', 0.8], [34, 'boom', 0.9], [68, 'boom', 1], [96, 'pop', 0.7]]},
   {id: 'nightcard', dur: s(2.2), tin: 'dip', C: NightCard},
   {id: 'cat1', dur: s(5.6), tin: 'fade', C: Cat1, audio: [clipAudio('418', 0.3, 168, 0.5)]},
-  {id: 'cat2', dur: s(3.6), tin: 'whipL', C: Cat2, mus: 0.45, audio: [clipAudio('419', 2.5, 108, 1.3)], sfx: [[0, 'whoosh', 0.5]]},
+  {id: 'cat2', dur: s(3.6), tin: 'whipL', C: Cat2, mus: 0.45, audio: [clipAudio('419', 2.5, 108, 1)], sfx: [[0, 'whoosh', 0.5]]},
   {id: 'cat3', dur: s(4), tin: 'whipR', C: Cat3, audio: [clipAudio('420', 0.3, 120, 0.5)], sfx: [[0, 'whoosh', 0.5], [40, 'pop', 0.8]]},
-  {id: 'cat4', dur: s(7.4), tin: 'cut', C: Cat4, mus: 0.5, audio: [clipAudio('421', 0.1, 118, 1.3)], sfx: [[118, 'shutter', 0.9], [144, 'boom', 1]]},
+  {id: 'cat4', dur: s(7.4), tin: 'cut', C: Cat4, mus: 0.5, audio: [clipAudio('421', 0.1, 118, 1)], sfx: [[118, 'shutter', 0.9], [144, 'boom', 1]]},
   {id: 'day2', dur: s(3.2), tin: 'push', C: Day2, sfx: [[4, 'impact', 0.8], [30, 'pop', 0.7]]},
   {id: 'islandD', dur: s(3.6), tin: 'iris', C: IslandDunes, sfx: [[0, 'whoosh2', 0.6], [12, 'pop', 0.9]]},
   {id: 'dunes1', dur: s(5), tin: 'whipL', C: Dunes1, audio: [clipAudio('423', 0.2, 150, 0.5)], sfx: [[0, 'whoosh', 0.6], [60, 'pop', 0.7]]},
   {id: 'dunes2', dur: s(3), tin: 'whipL', C: Dunes2, audio: [clipAudio('424', 0.8, 90, 0.4)], sfx: [[0, 'whoosh', 0.6], [8, 'boom', 0.9]]},
   {id: 'dunes3', dur: s(3), tin: 'cut', C: Dunes3, audio: [clipAudio('425', 0.4, 90, 0.4)], sfx: [[6, 'boom', 1]]},
   {id: 'dphotos', dur: 96, tin: 'spin', C: DunePhotos, sfx: [[0, 'shutter', 1], [48, 'shutter', 1]]},
-  {id: 'walk', dur: 345, tin: 'fade', C: Walk, audio: [clipAudio('426', 14.5, 105, 1.2, 240)], sfx: [[240, 'scratch', 1], [288, 'boom', 0.8]]},
+  {id: 'walk', dur: 345, tin: 'fade', C: Walk, audio: [clipAudio('426', 14.5, 105, 1, 240)], sfx: [[240, 'scratch', 1], [288, 'boom', 0.8]]},
   {id: 'feet', dur: s(3.2), tin: 'whipU', C: Feet, mus: 0, audio: [clipAudio('434', 0, 96, 1)], sfx: [[0, 'whoosh', 0.5], [20, 'pop', 0.6]]},
   {id: 'sea', dur: s(3), tin: 'cut', C: Sea, mus: 0, audio: [clipAudio('433', 0.8, 90, 1)], sfx: [[8, 'pop', 0.6]]},
   {id: 'wave', dur: s(2.7), tin: 'cut', C: Wave, mus: 0, audio: [clipAudio('434', 2.3, 81, 1.3)], sfx: [[0, 'riser', 0.5], [20, 'splash', 1], [24, 'boom', 1]]},
@@ -763,7 +765,7 @@ export const SHOTS: ShotDef[] = [
   {id: 'hero', dur: s(18.5), tin: 'dip', C: Hero, sfx: [[64, 'whoosh2', 0.5], [200, 'whoosh2', 0.5]]},
   {id: 'islandT', dur: s(3.4), tin: 'iris', C: IslandTown, sfx: [[0, 'whoosh2', 0.6], [12, 'pop', 0.9]]},
   {id: 'town', dur: s(6), tin: 'whipL', C: Town, audio: [clipAudio('443', 0.4, 180, 0.4)], sfx: [[0, 'whoosh', 0.6], [108, 'pop', 0.7]]},
-  {id: 'guide', dur: 414, tin: 'whipR', C: Guide, mus: 0.2, audio: [clipAudio('444', 0, 414, 1.3)], sfx: [[0, 'whoosh', 0.6], [176, 'ding', 0.6]]},
+  {id: 'guide', dur: 414, tin: 'whipR', C: Guide, mus: 0.2, audio: [clipAudio('444', 0, 414, 1)], sfx: [[0, 'whoosh', 0.6], [176, 'ding', 0.6]]},
   {id: 'alassio', dur: s(5.6), tin: 'flash', C: Alassio, mus: 0.45, sfx: [[0, 'shutter', 1], [78, 'sad', 1]]},
   {id: 'faces', dur: s(5), tin: 'whipL', C: Faces, sfx: [[0, 'whoosh', 0.7], [36, 'boom', 1], [84, 'pop', 0.7]]},
   {id: 'moon', dur: s(11), tin: 'fade', C: Moon, audio: [clipAudio('455', 0.3, 330, 0.5)]},

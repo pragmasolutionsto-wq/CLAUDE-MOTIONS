@@ -23,5 +23,6 @@ for p in glob.glob(sys.argv[1] + '/*.HEIC'):
     im.save(os.path.join(sys.argv[2], os.path.basename(p)[5:-5] + '.jpg'), quality=90)
 PY
 cp "$(dirname "$0")/../../node_modules/three-globe/example/img/earth-blue-marble.jpg" $P/earth.jpg
+for n in 403 419 421 426 435 444; do ffmpeg -v error -y -i $P/v/$n.mp4 -vn -af "highpass=f=110,loudnorm=I=-15:TP=-1.5:LRA=6" -ar 48000 -ac 2 -c:a aac -b:a 192k $P/a/vo_$n.m4a; done
 python3 "$(dirname "$0")/sfx.py"
 echo "Mancano solo le musiche in $P/a: funk.mp3 latin.mp3 epic.mp3 chill.mp3 sneaky.mp3 sax.mp3"
