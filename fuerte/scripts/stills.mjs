@@ -1,0 +1,31 @@
+// uso: node fuerte/scripts/stills.mjs "cold:10,cold:100,globe:200"  -> out/f_<scena>_<frame>.jpg (frame locali alla scena)
+//      node fuerte/scripts/stills.mjs starts                        -> tabella inizi scena
+import {bundle} from '@remotion/bundler';
+import {renderStill, selectComposition} from '@remotion/renderer';
+import {execSync} from 'node:child_process';
+import path from 'node:path';
+import fs from 'node:fs';
+
+fs.mkdirSync('out', {recursive: true});
+execSync('npx esbuild fuerte/Movie.tsx --bundle --platform=node --format=esm --outfile=out/_movie.mjs --log-level=error --loader:.json=json --external:react --external:react-dom --external:remotion --external:three --external:@remotion/three --external:@react-three/fiber');
+const {STARTS, TOTAL} = await import(path.resolve('out/_movie.mjs'));
+const {SHOTS} = await (async () => { execSync('npx esbuild fuerte/shots.tsx --bundle --platform=node --format=esm --outfile=out/_shots.mjs --log-level=error --loader:.json=json --external:react --external:react-dom --external:remotion --external:three --external:@remotion/three --external:@react-three/fiber'); return import(path.resolve('out/_shots.mjs')); })();
+const arg = process.argv[2] || 'starts';
+if (arg === 'starts') {
+  SHOTS.forEach((s, i) => console.log(String(STARTS[i]).padStart(5), (STARTS[i] / 30).toFixed(1).padStart(6) + 's', s.id, s.dur));
+  console.log('TOTAL', TOTAL, (TOTAL / 30).toFixed(1) + 's');
+  process.exit(0);
+}
+const B = process.env.CHROME || '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
+const serveUrl = await bundle({entryPoint: path.resolve('fuerte/index.ts'), publicDir: path.resolve('fuerte/public')});
+const opts = {browserExecutable: B, chromeMode: 'headless-shell', logLevel: 'error', chromiumOptions: {gl: 'swangle'}};
+const composition = await selectComposition({serveUrl, id: 'Fuerte', ...opts});
+for (const spec of arg.split(',')) {
+  const [id, off] = spec.split(':');
+  const i = SHOTS.findIndex((s) => s.id === id);
+  const frame = STARTS[i] + Number(off || 0);
+  const t0 = Date.now();
+  await renderStill({composition, serveUrl, frame, output: `out/f_${id}_${off || 0}.jpg`, imageFormat: 'jpeg', jpegQuality: 80, scale: 0.4, ...opts});
+  console.log('ok', spec, frame, Date.now() - t0, 'ms');
+}
+process.exit(0);
