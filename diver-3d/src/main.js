@@ -1,6 +1,10 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
-import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
+import { toCreasedNormals } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 // Scritta sul quadrante (nessun marchio reale)
 const BRAND = 'MEME';
@@ -14,43 +18,108 @@ renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 
-const scene = new THREE.Scene();
-const pmrem = new THREE.PMREMGenerator(renderer);
-scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.03).texture;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
-const camera = new THREE.PerspectiveCamera(35, 1, 1, 2000);
-camera.position.set(55, -45, 215);
+const scene = new THREE.Scene();
+
+// Studio fotografico procedurale: softbox HDR riflessi nell'acciaio
+function studioEnv() {
+  const s = new THREE.Scene();
+  s.add(new THREE.Mesh(new THREE.BoxGeometry(900, 900, 900),
+    new THREE.MeshBasicMaterial({ color: new THREE.Color(0.1, 0.105, 0.1), side: THREE.BackSide })));
+  const panel = (w, h, x, y, z, k, tint = [1, 1, 1]) => {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h),
+      new THREE.MeshBasicMaterial({ color: new THREE.Color(tint[0] * k, tint[1] * k, tint[2] * k), side: THREE.DoubleSide }));
+    m.position.set(x, y, z); m.lookAt(0, 0, 0); s.add(m);
+  };
+  panel(300, 150, 0, 260, 150, 3.2);
+  panel(90, 500, 400, 100, 0, 0.02); panel(90, 500, -420, 0, -40, 0.02); // bandiere nere              // softbox alto
+  panel(70, 380, -300, 30, 200, 4.5);            // strip sinistra
+  panel(45, 380, 320, -20, 160, 3, [1, 0.97, 0.92]); // strip destra calda
+  panel(200, 120, 80, -160, 330, 0.7);           // fill frontale
+  panel(300, 120, 0, 240, -260, 2.2);             // controluce
+  panel(60, 380, -280, -40, -220, 3, [0.92, 0.97, 1]);
+  panel(60, 380, 300, 40, -240, 2.5);
+  panel(500, 500, 0, -380, 0, 0.45);             // rimbalzo dal basso
+  const pm = new THREE.PMREMGenerator(renderer);
+  const t = pm.fromScene(s, 0.015, 1, 3000).texture;
+  pm.dispose();
+  return t;
+}
+scene.environment = studioEnv();
+
+const bgCanvas = document.createElement('canvas');
+bgCanvas.width = bgCanvas.height = 512;
+{
+  const g = bgCanvas.getContext('2d');
+  const gr = g.createRadialGradient(256, 200, 20, 256, 256, 400);
+  gr.addColorStop(0, '#2c4a3a'); gr.addColorStop(0.55, '#0f1d15'); gr.addColorStop(1, '#030604');
+  g.fillStyle = gr; g.fillRect(0, 0, 512, 512);
+}
+const bgTex = new THREE.CanvasTexture(bgCanvas);
+bgTex.colorSpace = THREE.SRGBColorSpace;
+scene.background = bgTex;
+
+const camera = new THREE.PerspectiveCamera(28, 1, 5, 3000);
+const CAM_DIR = new THREE.Vector3(0.24, -0.2, 1).normalize();
+const camDist = () => (window.innerWidth < window.innerHeight ? 265 : 330);
+camera.position.copy(CAM_DIR).multiplyScalar(camDist());
 const controls = new OrbitControls(camera, canvas);
 controls.enableDamping = true;
 controls.dampingFactor = 0.08;
-controls.minDistance = 45;
-controls.maxDistance = 520;
+controls.minDistance = 50;
+controls.maxDistance = 700;
 controls.enablePan = false;
 
-const key = new THREE.DirectionalLight(0xffffff, 1.6);
-key.position.set(60, 80, 160);
+const key = new THREE.DirectionalLight(0xffffff, 0.6);
+key.position.set(-45, 75, 140);
+key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048);
+Object.assign(key.shadow.camera, { left: -30, right: 30, top: 30, bottom: -30, near: 40, far: 340 });
+key.shadow.bias = -0.0004; key.shadow.normalBias = 0.04; key.shadow.radius = 5;
 scene.add(key);
-const rim = new THREE.DirectionalLight(0xffffff, 2.2);
-rim.position.set(-60, 50, -160);
-scene.add(rim);
-scene.add(new THREE.HemisphereLight(0xffffff, 0x9fb5a8, 1.1));
+
+const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4 }));
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(4, 4), 0.07, 0.4, 2.2);
+composer.addPass(bloom);
+composer.addPass(new OutputPass());
 
 const watch = new THREE.Group();
 scene.add(watch);
 
 /* ───────────── Materiali ───────────── */
+function streakTex(vertical) {
+  const c = document.createElement('canvas'); c.width = c.height = 512;
+  const g = c.getContext('2d');
+  g.fillStyle = '#7c7c7c'; g.fillRect(0, 0, 512, 512);
+  for (let i = 0; i < 5200; i++) {
+    const v = Math.floor(70 + Math.random() * 130), p = Math.random() * 512, w = 0.5 + Math.random() * 1.6;
+    g.fillStyle = `rgba(${v},${v},${v},${0.06 + Math.random() * 0.16})`;
+    if (vertical) g.fillRect(p, 0, w, 512); else g.fillRect(0, p, 512, w);
+  }
+  const t = new THREE.CanvasTexture(c);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(0.11, 0.11); t.anisotropy = 8;
+  return t;
+}
+const streakV = streakTex(true), streakH = streakTex(false);
 const std = (o) => new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, ...o });
+const phys = (o) => new THREE.MeshPhysicalMaterial({ side: THREE.DoubleSide, ...o });
 const M = {
-  steelP: std({ color: 0xe8ebee, metalness: 0.88, roughness: 0.16 }),
-  steelB: std({ color: 0xd3d7db, metalness: 0.82, roughness: 0.36 }),
-  whiteGold: std({ color: 0xf3f3ee, metalness: 1, roughness: 0.1 }),
-  gold: std({ color: 0xd9ae4f, metalness: 1, roughness: 0.25 }),
-  brass: std({ color: 0xc9a25a, metalness: 1, roughness: 0.35 }),
-  red: std({ color: 0xb3262b, metalness: 0.9, roughness: 0.3 }),
-  ruby: std({ color: 0xc2185b, metalness: 0.2, roughness: 0.08 }),
-  rubber: std({ color: 0x111111, metalness: 0, roughness: 0.8 }),
-  blue: std({ color: 0x2b55e0, metalness: 0.8, roughness: 0.3 }),
-  lume: std({ color: 0xf2fbef, metalness: 0, roughness: 0.55 }),
+  steelP: std({ color: 0xe4e7ea, metalness: 1, roughness: 0.055 }),
+  // satinato: grana lungo Y (cassa) / lungo la maglia (bracciale)
+  steelB: phys({ color: 0xd2d6da, metalness: 1, roughness: 0.7, roughnessMap: streakV, bumpMap: streakV, bumpScale: 0.1, anisotropy: 0.55 }),
+  steelBH: phys({ color: 0xd2d6da, metalness: 1, roughness: 0.7, roughnessMap: streakH, bumpMap: streakH, bumpScale: 0.1, anisotropy: 0.55, anisotropyRotation: Math.PI / 2 }),
+  steelC: std({ color: 0xcdd1d5, metalness: 1, roughness: 0.3 }),
+  whiteGold: std({ color: 0xf4f3ee, metalness: 1, roughness: 0.06 }),
+  gold: std({ color: 0xdcb055, metalness: 1, roughness: 0.2 }),
+  brass: std({ color: 0xc9a25a, metalness: 1, roughness: 0.32 }),
+  red: std({ color: 0xb3262b, metalness: 1, roughness: 0.28 }),
+  ruby: phys({ color: 0xd01a55, metalness: 0, roughness: 0.03, clearcoat: 1, sheen: 0 }),
+  rubber: std({ color: 0x0c0c0c, metalness: 0, roughness: 0.85 }),
+  blue: std({ color: 0x2247d8, metalness: 1, roughness: 0.22 }),
+  lume: std({ color: 0xf3f8ec, metalness: 0, roughness: 0.6 }),
   white: std({ color: 0xffffff, metalness: 0, roughness: 0.5 }),
 };
 M.lume.userData.lume = true;
@@ -67,16 +136,17 @@ function lathe(pts, seg = 128) {
   return g;
 }
 function ext(shape, depth, bevel = 0, curveSegments = 24) {
-  return new THREE.ExtrudeGeometry(shape, {
+  const g = new THREE.ExtrudeGeometry(shape, {
     depth, curveSegments,
-    bevelEnabled: bevel > 0, bevelSize: bevel, bevelThickness: bevel, bevelSegments: 2,
+    bevelEnabled: bevel > 0, bevelSize: bevel, bevelThickness: bevel, bevelOffset: -bevel, bevelSegments: 3,
   });
+  return toCreasedNormals(g, 0.75);
 }
 const SIDE = new THREE.Matrix4().makeBasis(
   new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0, 1), new THREE.Vector3(1, 0, 0));
 // profilo disegnato in (y,z), estruso lungo X e centrato
 function sideExt(shape, width, bevel = 0) {
-  const g = ext(shape, width, bevel, 8);
+  const g = ext(shape, width, bevel, 10);
   g.translate(0, 0, -width / 2);
   g.applyMatrix4(SIDE);
   return g;
@@ -125,12 +195,12 @@ function cyl(r, h, mat, x = 0, y = 0, z = 0, seg = 32) {
   g.rotateX(Math.PI / 2);
   return mesh(g, mat, x, y, z);
 }
-function canvasTex(size, draw) {
+function canvasTex(size, draw, linear = false) {
   const c = document.createElement('canvas');
   c.width = c.height = size;
   draw(c.getContext('2d'), size);
   const t = new THREE.CanvasTexture(c);
-  t.colorSpace = THREE.SRGBColorSpace;
+  if (!linear) t.colorSpace = THREE.SRGBColorSpace;
   t.anisotropy = 8;
   return t;
 }
@@ -138,10 +208,10 @@ function canvasTex(size, draw) {
 /* ───────────── Texture ───────────── */
 const DIAL_R = 15.2, BEZ_R = 19.8, DATE_R = 13.5;
 
-const dialTex = canvasTex(1024, (g, N) => {
+const dialTex = canvasTex(2048, (g, N) => {
   const c = N / 2, S = c / DIAL_R;
   const gr = g.createRadialGradient(c, c * 0.8, 0, c, c, c);
-  gr.addColorStop(0, '#141516'); gr.addColorStop(1, '#020202');
+  gr.addColorStop(0, '#0a0a0b'); gr.addColorStop(1, '#010101');
   g.fillStyle = gr; g.fillRect(0, 0, N, N);
   g.strokeStyle = '#f4f4f0'; g.lineCap = 'butt';
   for (let i = 0; i < 60; i++) {
@@ -174,12 +244,10 @@ const dialTex = canvasTex(1024, (g, N) => {
 dialTex.repeat.set(1 / (2 * DIAL_R), 1 / (2 * DIAL_R));
 dialTex.offset.set(0.5, 0.5);
 
-const bezelTex = canvasTex(1024, (g, N) => {
+function drawBezel(g, N, bg, fg) {
   const c = N / 2, S = c / BEZ_R;
-  const gr = g.createRadialGradient(c, c, 14 * S, c, c, 20 * S);
-  gr.addColorStop(0, '#0f7a3a'); gr.addColorStop(1, '#0a5a2a');
-  g.fillStyle = gr; g.fillRect(0, 0, N, N);
-  g.fillStyle = '#eef1ee';
+  g.fillStyle = bg; g.fillRect(0, 0, N, N);
+  g.fillStyle = fg;
   for (let m = 1; m < 60; m++) {
     g.save(); g.translate(c, c); g.rotate((m / 60) * TAU);
     if (m % 10 === 0) {
@@ -197,6 +265,20 @@ const bezelTex = canvasTex(1024, (g, N) => {
   g.beginPath();
   g.moveTo(c - 1.9 * S, c - 19.1 * S); g.lineTo(c + 1.9 * S, c - 19.1 * S); g.lineTo(c, c - 16.0 * S);
   g.closePath(); g.fill();
+}
+const bezelTex = canvasTex(2048, (g, N) => drawBezel(g, N, '#0a7434', '#f1f2ee'));
+const bezelBump = canvasTex(2048, (g, N) => { g.filter = 'blur(1.5px)'; drawBezel(g, N, '#ffffff', '#555555'); }, true);
+// G = rugosità, B = metallo (numeri platinati opachi su ceramica lucida)
+const bezelORM = canvasTex(2048, (g, N) => drawBezel(g, N, 'rgb(0,34,0)', 'rgb(0,150,0)'), true);
+
+const perlageTex = canvasTex(1024, (g, N) => {
+  g.fillStyle = '#b9bdc2'; g.fillRect(0, 0, N, N);
+  const r = 26;
+  for (let y = -r; y < N + r; y += r * 1.1) for (let x = -r; x < N + r; x += r * 1.1) {
+    const gr = g.createRadialGradient(x - 6, y - 6, 1, x, y, r);
+    gr.addColorStop(0, '#f2f4f6'); gr.addColorStop(0.6, '#b4b8bd'); gr.addColorStop(1, '#8d9197');
+    g.fillStyle = gr; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill();
+  }
 });
 
 const dateTex = canvasTex(1024, (g, N) => {
@@ -222,16 +304,17 @@ stripeTex.wrapS = stripeTex.wrapT = THREE.RepeatWrapping;
 stripeTex.repeat.set(0.09, 0.09);
 stripeTex.rotation = 0.5;
 
-M.dial = std({ map: dialTex, metalness: 0.3, roughness: 0.22 });
-M.ceramic = new THREE.MeshPhysicalMaterial({
-  map: bezelTex, metalness: 0.1, roughness: 0.18, clearcoat: 1, clearcoatRoughness: 0.05, side: THREE.DoubleSide,
+M.dial = phys({ map: dialTex, metalness: 0, roughness: 0.12, clearcoat: 1, clearcoatRoughness: 0.02 });
+M.ceramic = phys({
+  map: bezelTex, bumpMap: bezelBump, bumpScale: 0.5, roughnessMap: bezelORM,
+  metalness: 0, roughness: 1, clearcoat: 0.8, clearcoatRoughness: 0.03,
 });
 M.date = std({ map: dateTex, metalness: 0, roughness: 0.6 });
-M.bridge = std({ map: stripeTex, color: 0xffffff, metalness: 0.7, roughness: 0.3 });
-M.plate = std({ color: 0xbfc3c8, metalness: 0.75, roughness: 0.42 });
+M.bridge = std({ map: stripeTex, color: 0xffffff, metalness: 1, roughness: 0.2 });
+M.plate = std({ map: perlageTex, color: 0xffffff, metalness: 1, roughness: 0.3 });
 M.glass = new THREE.MeshPhysicalMaterial({
   color: 0xffffff, metalness: 0, roughness: 0, transmission: 1, thickness: 0.4, ior: 1.6,
-  transparent: true, opacity: 1, side: THREE.FrontSide, envMapIntensity: 1.2,
+  transparent: true, opacity: 1, side: THREE.FrontSide, envMapIntensity: 0.35, specularIntensity: 0.5,
 });
 
 /* ───────────── Costruzione pezzi ───────────── */
@@ -274,30 +357,67 @@ function gear(r, teeth, mat, holes = 5) {
 
 const anim = {}; // riferimenti per animazioni
 
+function caseOutline() {
+  const R = 20.5;
+  const q = (guard) => {
+    const p = [];
+    if (guard) p.push([20.4, 0], [20.4, 3.55], [22.8, 3.75], [23.0, 4.2], [23.0, 4.9]);
+    const a0 = guard ? 0.4 : 0;
+    for (let i = 0; i <= 6; i++) { const a = a0 + ((0.45 - a0) * i) / 6; p.push([R * Math.cos(a), R * Math.sin(a)]); }
+    const s0 = [R * Math.cos(0.45), R * Math.sin(0.45)], c = [18.5, 17], e = [15.7, 24.0];
+    for (let i = 1; i <= 14; i++) {
+      const t = i / 14, u = 1 - t;
+      p.push([u * u * s0[0] + 2 * u * t * c[0] + t * t * e[0], u * u * s0[1] + 2 * u * t * c[1] + t * t * e[1]]);
+    }
+    p.push([15.5, 24.45], [15.1, 24.65], [11.0, 24.65], [10.6, 24.45], [10.4, 24.0]);
+    for (let y = 23; y > 17.8; y -= 1.3) p.push([10.4, y]);
+    const a1 = Math.atan2(17.67, 10.4);
+    for (let i = 0; i <= 8; i++) { const a = a1 + ((Math.PI / 2 - a1) * i) / 8; p.push([R * Math.cos(a), R * Math.sin(a)]); }
+    return p;
+  };
+  const all = [
+    ...q(true),
+    ...q(false).map(([x, y]) => [-x, y]).reverse(),
+    ...q(false).map(([x, y]) => [-x, -y]),
+    ...q(true).map(([x, y]) => [x, -y]).reverse(),
+  ];
+  const out = [];
+  for (const p of all) {
+    const l = out[out.length - 1];
+    if (!l || Math.hypot(p[0] - l[0], p[1] - l[1]) > 0.02) out.push(p);
+  }
+  const f = out[0], l = out[out.length - 1];
+  if (Math.hypot(f[0] - l[0], f[1] - l[1]) < 0.02) out.pop();
+  return out;
+}
+
 function buildCase() {
   const g = new THREE.Group();
-  g.add(mesh(lathe([[15.4, -4], [19.6, -4], [20.5, -3], [20.5, 2.6], [19.8, 3.5], [15.0, 3.5], [14.4, 1.9], [15.4, 1.9], [15.4, -4]]), M.steelB));
-  const lug = new THREE.Shape();
-  lug.moveTo(13, 3.3); lug.lineTo(18.5, 3.2);
-  lug.quadraticCurveTo(24.6, 1.2, 25, -2.6);
-  lug.quadraticCurveTo(24.8, -4.1, 22.5, -4.2);
-  lug.lineTo(13, -4); lug.closePath();
-  const lg = sideExt(lug, 4.4, 0.2);
-  for (const sx of [1, -1]) for (const rot of [0, Math.PI]) {
-    const m = mesh(lg, M.steelB, sx * 12.9, 0, 0);
-    const h = new THREE.Group(); h.rotation.z = rot; h.add(m); g.add(h);
+  const sh = poly(caseOutline());
+  hole(sh, 0, 0, 15.4);
+  const bv = 0.45;
+  let geo = new THREE.ExtrudeGeometry(sh, {
+    depth: 7.5 - 2 * bv, curveSegments: 96, bevelEnabled: true, bevelSize: bv, bevelThickness: bv, bevelOffset: -bv, bevelSegments: 4,
+  });
+  geo.translate(0, 0, -4 + bv);
+  // anse che scendono verso il polso
+  const pos = geo.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
+    const ay = Math.abs(pos.getY(i));
+    if (ay > 12.5) {
+      const t = (ay - 12.5) / (24.65 - 12.5), w = (pos.getZ(i) + 4) / 7.5;
+      pos.setZ(i, pos.getZ(i) - t * t * (0.7 + 2.7 * w));
+    }
   }
-  // spallette proteggi-corona
-  for (const s of [1, -1]) {
-    const sh = poly([[19.4, s * 6.8], [22.6, s * 3.7], [22.6, s * 2.5], [19.4, s * 2.5]]);
-    g.add(mesh(ext(sh, 4.2, 0.2, 4), M.steelB, 0, 0, -2.4));
-  }
+  geo = toCreasedNormals(geo, 0.7);
+  g.add(mesh(geo, [M.steelB, M.steelP]));
+  g.add(mesh(lathe([[15.45, 1.9], [14.4, 1.9], [15.0, 3.5], [15.45, 3.5]]), M.steelP)); // réhaut
   return g;
 }
 
 function buildCaseback() {
   const g = new THREE.Group();
-  g.add(mesh(lathe([[0, -5.9], [13.2, -5.9], [16.6, -5.2], [19.0, -5.2], [19.4, -4.7], [19.4, -4.0], [0, -4.0]]), M.steelB));
+  g.add(mesh(lathe([[0, -5.9], [13.2, -5.9], [16.6, -5.2], [19.0, -5.2], [19.4, -4.7], [19.4, -4.0], [0, -4.0]]), M.steelC));
   const fl = toothShape(15.6, 0.35, 36);
   hole(fl, 0, 0, 13.6);
   g.add(mesh(ext(fl, 0.5, 0, 4), M.steelP, 0, 0, -5.75));
@@ -323,7 +443,7 @@ function buildRotor() {
   sp.add(mesh(ext(s, 0.4, 0, 48), M.bridge, 0, 0, -3.3));
   const rimS = new THREE.Shape();
   rimS.absarc(0, 0, 13.7, Math.PI, TAU, false); rimS.absarc(0, 0, 11.3, TAU, Math.PI, true); rimS.closePath();
-  sp.add(mesh(ext(rimS, 0.95, 0.08, 48), M.steelB, 0, 0, -3.7));
+  sp.add(mesh(ext(rimS, 0.95, 0.08, 48), M.steelC, 0, 0, -3.7));
   sp.add(cyl(1.5, 0.5, M.gold, 0, 0, -3.4, 24));
   sp.add(screw(0, 0, -3.65, 0.8));
   g.add(sp); anim.rotor = sp;
@@ -378,7 +498,7 @@ function buildBalBridge() {
   b.add(mesh(ext(rrect(12.6, 2.3, 1.1), 0.55, 0.05, 8), M.bridge, 0, 0, -2.5));
   b.add(jewel(0, 0, -2.55, 0.55));
   for (const s of [1, -1]) {
-    b.add(cyl(0.9, 1.0, M.steelB, s * 5.2, 0, -1.5, 16));
+    b.add(cyl(0.9, 1.0, M.steelC, s * 5.2, 0, -1.5, 16));
     b.add(screw(s * 5.2, 0, -2.6, 0.7));
   }
   b.position.set(BAL.x, BAL.y, 0); b.rotation.z = 0.95;
@@ -405,10 +525,10 @@ function buildBalance() {
 
 function buildPlate() {
   const g = new THREE.Group();
-  g.add(mesh(lathe([[0, -1], [15.2, -1], [15.2, 1], [0, 1]]), M.plate));
+  g.add(mesh(planarUV(lathe([[0, -1], [15.2, -1], [15.2, 1], [0, 1]]), 15.2), M.plate));
   g.add(cyl(0.45, 2.4, M.steelP, 0, 0, 2.1, 16)); // perno lancette
   for (const [x, y, r] of [[-9, -6, 2.2], [9, 6, 2.6], [-2, 10, 1.8], [10, -4, 1.4]])
-    g.add(cyl(r, 0.1, M.steelB, x, y, 1.02, 32));
+    g.add(cyl(r, 0.1, M.steelC, x, y, 1.02, 32));
   g.add(jewel(BAL.x, BAL.y, -1.02, 0.5));
   for (const d of GEARS) g.add(jewel(d.x, d.y, -1.02, 0.42));
   return g;
@@ -441,8 +561,8 @@ function buildDial() {
       g.add(mesh(new THREE.BoxGeometry(wd, ht, 0.3), M.whiteGold, x, y, z + 0.15));
       g.add(mesh(new THREE.BoxGeometry(wd - 0.45, ht - 0.45, 0.36), M.lume, x, y, z + 0.18));
     } else {
-      g.add(cyl(1.15, 0.3, M.whiteGold, x, y, z + 0.15));
-      g.add(cyl(0.9, 0.36, M.lume, x, y, z + 0.18));
+      g.add(mesh(lathe([[0.86, 0], [1.2, 0], [1.2, 0.2], [1.04, 0.36], [0.86, 0.36]], 40), M.whiteGold, x, y, z));
+      g.add(cyl(0.88, 0.3, M.lume, x, y, z + 0.15));
     }
   }
   return g;
@@ -500,7 +620,7 @@ function buildCrystal() {
 function buildBezel() {
   const g = new THREE.Group(), r = new THREE.Group();
   const s = toothShape(20.45, 0.33, 40); hole(s, 0, 0, 15.15);
-  r.add(mesh(ext(s, 1.5, 0.2, 8), M.steelP, 0, 0, 3.72));
+  r.add(mesh(ext(s, 1.9, 0.22, 8), M.steelP, 0, 0, 3.5));
   g.add(r); anim.bezelRing = r;
   return g;
 }
@@ -528,11 +648,11 @@ function buildCrown() {
 function buildBar(sign) {
   const g = new THREE.Group();
   const b = new THREE.Mesh(new THREE.CylinderGeometry(0.65, 0.65, 21.4, 16), M.steelP);
-  b.rotation.z = Math.PI / 2; b.position.set(0, sign * 22, -2.3);
+  b.rotation.z = Math.PI / 2; b.position.set(0, sign * 22, -2.9);
   g.add(b);
   for (const s of [1, -1]) {
     const tip = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.35, 1.6, 12), M.steelP);
-    tip.rotation.z = Math.PI / 2; tip.position.set(s * 11.2, sign * 22, -2.3); g.add(tip);
+    tip.rotation.z = Math.PI / 2; tip.position.set(s * 11.2, sign * 22, -2.9); g.add(tip);
   }
   return g;
 }
@@ -541,27 +661,27 @@ function buildBracelet(sign, clasp) {
   const g = new THREE.Group(), h = new THREE.Group();
   if (sign < 0) h.rotation.z = Math.PI;
   g.add(h);
-  const P = 6.6;
-  const outer = sideExt(rrect(6.3, 3.2, 1.3), 4.7, 0.12);
-  const center = sideExt(rrect(6.3, 3.3, 1.3), 9.55, 0.12);
+  const P = 6.6, LM = [M.steelP, M.steelBH]; // fianchi lucidi, sopra satinato
+  const outer = sideExt(rrect(6.35, 3.2, 1.45), 4.72, 0.22);
+  const center = sideExt(rrect(6.35, 3.35, 1.45), 9.6, 0.22);
   const add = (geo, mat, x, y, z, a) => { const m = mesh(geo, mat, x, y, z); m.rotation.x = -a; h.add(m); };
-  add(sideExt(rrect(7, 3.5, 1.3), 20.1, 0.15), M.steelB, 0, 21.6, -2.25, 0.03);
-  let y = 25.3, z = -2.5, a = 0.04;
+  add(sideExt(rrect(7, 3.5, 1.4), 20.2, 0.25), LM, 0, 21.6, -2.6, 0.12);
+  let y = 25.3, z = -3.1, a = 0.1;
   const n = clasp ? 6 : 9;
   for (let i = 0; i < n; i++) {
-    add(center, M.steelB, 0, y, z, a + 0.035);
+    add(center, LM, 0, y, z, a + 0.035);
     a += 0.07;
     const cy = y + (Math.cos(a) * P) / 2, cz = z - (Math.sin(a) * P) / 2;
-    add(outer, M.steelB, 7.45, cy, cz, a); add(outer, M.steelB, -7.45, cy, cz, a);
+    add(outer, LM, 7.47, cy, cz, a); add(outer, LM, -7.47, cy, cz, a);
     y += Math.cos(a) * P; z -= Math.sin(a) * P;
   }
   if (clasp) {
     const L = 21, cy = y + (Math.cos(a) * (L - 5)) / 2, cz = z - (Math.sin(a) * (L - 5)) / 2;
-    add(sideExt(rrect(L, 3.9, 1.3), 19.8, 0.15), M.steelB, 0, cy, cz, a);
-    const fy = cy + Math.cos(a) * 6, fz = cz - Math.sin(a) * 6 + 1.9;
-    add(sideExt(rrect(7, 1.2, 0.5), 8, 0.1), M.steelP, 0, fy, fz, a);
+    add(sideExt(rrect(L, 3.9, 1.5), 19.9, 0.3), LM, 0, cy, cz, a);
+    const fy = cy + Math.cos(a) * 6, fz = cz - Math.sin(a) * 6 + 1.95;
+    add(sideExt(rrect(7, 1.2, 0.5), 8, 0.15), M.steelP, 0, fy, fz, a);
   } else {
-    add(center, M.steelB, 0, y, z, a + 0.035);
+    add(center, LM, 0, y, z, a + 0.035);
   }
   return g;
 }
@@ -573,8 +693,10 @@ function part(id, name, tool, deps, ex, build, desc, extra = {}) {
   const mats = new Map();
   group.traverse((o) => {
     if (!o.isMesh) return;
-    if (!mats.has(o.material)) mats.set(o.material, o.material.clone());
-    o.material = mats.get(o.material);
+    const cl = (m) => { if (!mats.has(m)) mats.set(m, m.clone()); return mats.get(m); };
+    const glass = o.material === M.glass;
+    o.material = Array.isArray(o.material) ? o.material.map(cl) : cl(o.material);
+    o.castShadow = !glass; o.receiveShadow = !glass;
     o.userData.part = id;
   });
   watch.add(group);
@@ -791,7 +913,9 @@ function hint() {
 function setLume(on) {
   G.lume = on;
   document.body.classList.toggle('night', on);
-  renderer.toneMappingExposure = on ? 0.07 : 1;
+  renderer.toneMappingExposure = on ? 0.06 : 1;
+  scene.backgroundIntensity = on ? 0.15 : 1;
+  key.intensity = on ? 0.2 : 0.6;
   $('#btn-lume').classList.toggle('active', on);
 }
 
@@ -885,17 +1009,19 @@ $('#btn-lume').onclick = () => { setLume(!G.lume); sfx.click(); };
 $('#btn-rot').onclick = (e) => { G.autoRotate = !G.autoRotate; e.currentTarget.classList.toggle('active', G.autoRotate); };
 $('#btn-bezel').onclick = () => { G.bezelSteps++; beep(2400, 0.02, 'square', 0.08); };
 $('#btn-view').onclick = () => {
-  viewBack = !viewBack; camGoal = new THREE.Vector3(viewBack ? -55 : 55, -45, viewBack ? -215 : 215);
+  viewBack = !viewBack; camGoal = CAM_DIR.clone().multiplyScalar(camDist()); if (viewBack) { camGoal.x *= -1; camGoal.z *= -1; }
 };
 $('#explode').oninput = (e) => { G.explode = +e.target.value / 100; };
 let viewBack = false, camGoal = null;
 controls.addEventListener('start', () => { camGoal = null; });
 
+let pr = Math.min(window.devicePixelRatio || 1, 2);
 function resize() {
   const w = window.innerWidth, h = window.innerHeight;
-  renderer.setSize(w, h, false);
+  renderer.setPixelRatio(pr); renderer.setSize(w, h, false);
+  composer.setPixelRatio(pr); composer.setSize(w, h);
   camera.aspect = w / h;
-  camera.fov = w < h ? 46 : 35;
+  camera.fov = w < h ? 38 : 28;
   camera.updateProjectionMatrix();
 }
 window.addEventListener('resize', resize);
@@ -903,12 +1029,15 @@ resize();
 
 /* ───────────── Loop ───────────── */
 const smooth = (x) => x * x * (3 - 2 * x);
-let last = performance.now(), watchTime = Date.now(), tickAcc = 0;
+let last = performance.now(), watchTime = Date.now(), tickAcc = 0, slow = 0, frames = 0;
 const tmpCol = new THREE.Color();
 
 function frame(now) {
-  const dt = Math.min(0.05, (now - last) / 1000);
+  const raw = now - last;
+  const dt = Math.min(0.05, raw / 1000);
   last = now;
+  // qualità adattiva: se il telefono arranca, abbasso la risoluzione
+  if (++frames > 40) { slow = raw > 42 ? slow + 1 : Math.max(0, slow - 1); if (slow > 45 && pr > 1) { pr = Math.max(1, pr - 0.5); slow = 0; resize(); } }
 
   if (G.mode === 'game' && G.running) G.time = (now - G.t0) / 1000;
   $('#stat-time').textContent = G.mode === 'game' ? fmt(G.time) : '';
@@ -929,10 +1058,10 @@ function frame(now) {
     if (G.selected === id) { col = 0x38e07b; inten = 0.3; }
     if (G.hint === id && now < G.hintUntil) { col = 0xffc533; inten = 0.45 + 0.4 * Math.sin(now * 0.012); }
     if (p.flash > 0) { p.flash -= dt; col = p.flashCol; inten = 0.9 * Math.min(1, p.flash / 0.25); }
-    const boost = G.lume ? 9 : 1;
+    const boost = G.lume ? 10 : 1;
     for (const m of p.mats) {
-      if (inten > 0) { m.emissive.setHex(col); m.emissiveIntensity = inten * boost; }
-      else if (m.userData.lume) { m.emissive.setHex(0x59ffa6); m.emissiveIntensity = G.lume ? 16 : 0; }
+      if (inten > 0) { m.emissive.setHex(col); m.emissiveIntensity = inten * boost * (m.transmission ? 0.06 : 1); }
+      else if (m.userData.lume) { m.emissive.setHex(0x59ffa6); m.emissiveIntensity = G.lume ? 22 : 0; }
       else { m.emissive.setHex(0); m.emissiveIntensity = 1; }
     }
   }
@@ -971,7 +1100,7 @@ function frame(now) {
   controls.autoRotate = G.autoRotate || G.mode === 'menu';
   controls.autoRotateSpeed = G.mode === 'menu' ? 1.2 : 2;
   controls.update();
-  renderer.render(scene, camera);
+  composer.render();
   requestAnimationFrame(frame);
 }
 
