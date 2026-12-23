@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Diver 300 — Officina 3D</title>
+<style>
+:root{--g:#38e07b;--g2:#0f7a3a;--bg1:#1d3a2a;--bg2:#07100b;--ink:#eef4ef;--mut:#9db3a5;--card:rgba(10,20,14,.78);--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:radial-gradient(120% 90% at 50% 30%,var(--bg1),var(--bg2));color:var(--ink);font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;transition:background .6s}
+body.night{--bg1:#020503;--bg2:#000}
+#c{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.hidden{display:none!important}
+#hud{position:fixed;top:0;left:0;right:0;padding:calc(10px + env(safe-area-inset-top)) 12px 0;display:flex;align-items:center;gap:8px;pointer-events:none}
+#hud>*{pointer-events:auto}
+#stats{flex:1;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:5px 11px;font-weight:600;font-size:12px;letter-spacing:.04em;backdrop-filter:blur(10px)}
+.chip:empty{display:none}
+#stat-phase{background:var(--g);color:#04130a;border-color:transparent}
+.ib{width:38px;height:38px;border-radius:50%;background:var(--card);border:1px solid var(--line);font-size:16px;backdrop-filter:blur(10px)}
+#bar{position:fixed;top:0;left:0;right:0;height:3px;background:transparent}
+#bar>i{display:block;height:100%;width:0;background:var(--g);transition:width .4s}
+#toast{position:fixed;left:50%;top:calc(64px + env(safe-area-inset-top));transform:translate(-50%,-12px);max-width:88vw;background:var(--card);border:1px solid var(--line);padding:9px 16px;border-radius:14px;font-weight:600;font-size:13px;opacity:0;transition:.25s;pointer-events:none;text-align:center;backdrop-filter:blur(10px)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toast.ok{border-color:var(--g);color:#c9ffdf}
+#toast.bad{border-color:#ff4d4d;color:#ffd0d0}
+#panel{position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(12px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;pointer-events:none;max-width:560px;margin:0 auto}
+#panel>*{pointer-events:auto}
+#card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;backdrop-filter:blur(12px)}
+#card.empty{padding:8px 14px;text-align:center}
+#card h3{margin:0 0 3px;font-size:15px}
+#card p{margin:0;color:#cfe0d5;font-size:13px}
+.muted{color:var(--mut)!important}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.tags:empty{display:none}
+.tag{font-size:11px;padding:3px 8px;border-radius:99px;background:rgba(56,224,123,.14);border:1px solid rgba(56,224,123,.35)}
+.tag.dim{background:rgba(255,255,255,.06);border-color:var(--line);color:var(--mut)}
+.pill{margin-top:9px;padding:8px 14px;border-radius:99px;background:var(--g);color:#04130a;font-weight:700}
+.row{display:flex;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px;backdrop-filter:blur(12px);overflow-x:auto}
+.row button{flex:1;min-width:66px;overflow:hidden;text-overflow:ellipsis;padding:8px 6px;border-radius:11px;font-size:11px;font-weight:600;white-space:nowrap;color:#d6e6dc}
+.row button i{display:block;font-style:normal;font-size:18px;line-height:1.2}
+.row button.active{background:var(--g);color:#04130a}
+#explode{flex:2;min-width:90px;accent-color:var(--g)}
+body[data-mode=menu] #panel,body[data-mode=menu] #hud{display:none}
+body:not([data-mode=hard]) #tools{display:none}
+body:not([data-mode=explore]) #ex-row{display:none}
+body[data-mode=explore] #btn-hint{display:none}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(290px,82vw);background:rgba(6,14,9,.94);border-left:1px solid var(--line);transform:translateX(102%);transition:.28s;padding:calc(58px + env(safe-area-inset-top)) 10px 20px;overflow-y:auto;backdrop-filter:blur(14px);z-index:5}
+body.drawer #drawer{transform:none}
+#drawer h4{margin:0 6px 8px;font-size:11px;letter-spacing:.12em;color:var(--mut)}
+#list{list-style:none;margin:0;padding:0}
+#list li{display:flex;align-items:center;gap:9px;padding:8px;border-radius:10px;font-size:13px;cursor:pointer}
+#list li b{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--mut);flex:none}
+#list li.ready b{border-color:#ffc533;background:#ffc533}
+#list li.done{color:var(--mut);text-decoration:line-through}
+#list li.done b{background:var(--g);border-color:var(--g)}
+#list li.base b{border-radius:2px}
+#list li.sel{background:rgba(56,224,123,.14)}
+#hud .ib{position:relative;z-index:6}
+.ov{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;background:linear-gradient(180deg,rgba(3,8,5,.25),rgba(3,8,5,.82) 55%);z-index:10}
+.box{width:min(400px,100%);text-align:center;margin-top:30vh}
+.box h1{margin:0;font-size:34px;letter-spacing:.14em;font-weight:800}
+.box h1 span{color:var(--g)}
+.box h2{margin:4px 0 18px;font-size:12px;letter-spacing:.3em;color:var(--mut);font-weight:600}
+.mbtn{display:block;width:100%;margin:8px 0;padding:14px 16px;border-radius:15px;background:var(--card);border:1px solid var(--line);text-align:left;backdrop-filter:blur(10px)}
+.mbtn b{display:block;font-size:15px}
+.mbtn small{color:var(--mut)}
+.mbtn.main{background:var(--g);color:#04130a;border-color:transparent}
+.mbtn.main small{color:#0a3d20}
+#best{margin-top:12px;font-size:12px;color:var(--mut)}
+#end .box{margin-top:0;background:rgba(6,14,9,.92);border:1px solid var(--line);border-radius:22px;padding:24px 20px}
+#end-stars{font-size:40px;color:#ffc533;letter-spacing:.1em}
+#end-rank{font-size:22px;font-weight:800;margin:4px 0 14px}
+#end-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+#end-stats div{background:rgba(255,255,255,.05);border-radius:12px;padding:10px}
+#end-stats b{display:block;font-size:20px}
+#end-stats span{font-size:11px;color:var(--mut)}
+@media (max-width:520px){#toast{top:calc(104px + env(safe-area-inset-top))}}
+@media (min-width:900px){#panel{left:16px;right:auto;margin:0;width:400px}.box{margin-top:0}.ov{background:radial-gradient(60% 60% at 50% 50%,rgba(3,8,5,.55),rgba(3,8,5,.85))}}
+</style>
+</head>
+<body data-mode="menu">
+<canvas id="c"></canvas>
+<div id="bar"><i></i></div>
+
+<div id="hud">
+  <div id="stats">
+    <span class="chip" id="stat-phase"></span>
+    <span class="chip" id="stat-prog"></span>
+    <span class="chip" id="stat-time"></span>
+    <span class="chip" id="stat-score"></span>
+    <span class="chip" id="stat-err"></span>
+  </div>
+  <button class="ib" id="btn-hint" title="Suggerimento">💡</button>
+  <button class="ib" id="btn-sound" title="Audio">🔊</button>
+  <button class="ib" id="btn-list" title="Pezzi">☰</button>
+  <button class="ib" id="btn-menu" title="Menu">⌂</button>
+</div>
+
+<div id="toast"></div>
+
+<aside id="drawer"><h4>DISTINTA PEZZI</h4><ul id="list"></ul></aside>
+
+<div id="panel">
+  <div id="card" class="empty"></div>
+  <div class="row" id="tools"></div>
+  <div class="row" id="ex-row">
+    <input type="range" id="explode" min="0" max="100" value="0" aria-label="Vista esplosa">
+  </div>
+  <div class="row" id="fx-row">
+    <button id="btn-view"><i>🔄</i>Fronte/Retro</button>
+    <button id="btn-bezel"><i>⟲</i>Ghiera</button>
+    <button id="btn-lume"><i>🌙</i>Buio</button>
+    <button id="btn-rot"><i>🎠</i>Auto-giro</button>
+  </div>
+</div>
+
+<div class="ov" id="menu">
+  <div class="box">
+    <h1>DIVER <span>300</span></h1>
+    <h2>OFFICINA 3D · 23 PEZZI</h2>
+    <button class="mbtn main" id="btn-easy"><b>Sfida — Apprendista</b><small>Smonta e rimonta nell'ordine giusto. A tempo.</small></button>
+    <button class="mbtn" id="btn-hard"><b>Sfida — Orologiaio</b><small>Come sopra, ma devi scegliere l'attrezzo giusto per ogni pezzo.</small></button>
+    <button class="mbtn" id="btn-explore"><b>Esplora libero</b><small>Vista esplosa, schede pezzi, ghiera, modalità buio.</small></button>
+    <div id="best"></div>
+  </div>
+</div>
+
+<div class="ov hidden" id="end">
+  <div class="box">
+    <div id="end-stars"></div>
+    <div id="end-rank"></div>
+    <div id="end-stats"></div>
+    <div id="best-wrap" class="muted" style="margin-bottom:12px"><span id="end-best"></span></div>
+    <button class="mbtn main" id="btn-again"><b>Rigioca</b><small>Stessa difficoltà, batti il record.</small></button>
+    <button class="mbtn" id="btn-end-menu"><b>Menu</b></button>
+  </div>
+</div>
+
+<script>/*__BUNDLE__*/</script>
+</body>
+</html>
