@@ -14,3 +14,12 @@ I media (`public/v`, `public/p`, `public/a`) non sono nel repo: filmati personal
 fuerte/scripts/prep.sh /cartella/originali
 fuerte/render.sh            # -> out/fuerteventura_giorni_1-2.mp4
 ```
+
+## Spin-off: Santa Aurora e il piccione
+
+Seconda composizione (`Santa`, `fuerte/Santa.tsx`), ~78 s, solo girato della tortora (IMG_0406/0408/0409/0410).
+
+```
+COMP=Santa node fuerte/scripts/stills.mjs starts
+COMP=Santa node fuerte/scripts/render.mjs out/santa_aurora_e_il_piccione.mp4
+```

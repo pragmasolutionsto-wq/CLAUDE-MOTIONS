@@ -67,3 +67,16 @@ x = t(.03); save('tick', np.sin(2 * np.pi * 2200 * x) * np.exp(-x * 160), 0.4)
 # splash
 d = 1.3; n = int(SR * d); x = t(d); save('splash', bp_noise(d, 5000, 500, 1.2) * np.exp(-x * 3) * np.minimum(x * 60, 1), 0.8)
 print(sorted(f for f in os.listdir(OUT) if f.startswith('sfx_')))
+# --- spin-off "Santa Aurora" ---
+# boing (molla)
+d = .55; x = t(d); f = 180 + 260 * np.exp(-x * 5) * (1 + .5 * np.sin(2 * np.pi * 13 * x)); save('boing', np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * 5), 0.7)
+# campana
+d = 2.6; x = t(d); save('bell', sum(a * np.sin(2 * np.pi * 440 * r * x) * np.exp(-x * dk) for r, a, dk in [(1, 1, 1.6), (2.0, .6, 2.2), (2.76, .45, 3), (5.4, .25, 5), (8.9, .12, 8)]), 0.6)
+# coro "aaah" (miracolo)
+d = 1.8; x = t(d); ch = np.zeros(len(x))
+for f0 in [261.6, 329.6, 392.0, 523.3]:
+    for dt in [-.4, 0, .5]:
+        ph = 2 * np.pi * np.cumsum(f0 * (1 + dt / 100) * (1 + .006 * np.sin(2 * np.pi * 5.2 * x + f0))) / SR
+        ch += sum(np.sin(k * ph) / k ** 1.6 for k in range(1, 7))
+save('choir', ch * env(len(x), .12, .9), 0.6)
+print(sorted(f for f in os.listdir(OUT) if f.startswith('sfx_')))

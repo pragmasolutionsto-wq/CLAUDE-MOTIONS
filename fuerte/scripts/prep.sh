@@ -23,6 +23,8 @@ for p in glob.glob(sys.argv[1] + '/*.HEIC'):
     im.save(os.path.join(sys.argv[2], os.path.basename(p)[5:-5] + '.jpg'), quality=90)
 PY
 cp "$(dirname "$0")/../../node_modules/three-globe/example/img/earth-blue-marble.jpg" $P/earth.jpg
-for n in 403 419 421 426 435 444; do ffmpeg -v error -y -i $P/v/$n.mp4 -vn -af "highpass=f=110,loudnorm=I=-15:TP=-1.5:LRA=6" -ar 48000 -ac 2 -c:a aac -b:a 192k $P/a/vo_$n.m4a; done
+for n in 403 419 421 426 435 444 406 408 409 410; do [ -f $P/v/$n.mp4 ] || continue; ffmpeg -v error -y -i $P/v/$n.mp4 -vn -af "highpass=f=110,loudnorm=I=-15:TP=-1.5:LRA=6" -ar 48000 -ac 2 -c:a aac -b:a 192k $P/a/vo_$n.m4a; done
+# spin-off "Santa": coda del 410 a parte (vedi nota in Santa.tsx); i ritagli p/aurora_bust.png e p/dove_side.png si rifanno con rembg dalla foto 411
+[ -f $P/v/410.mp4 ] && ffmpeg -v error -y -ss 16 -i $P/v/410.mp4 -c:v libx264 -preset fast -crf 17 -g 15 -an $P/v/410b.mp4
 python3 "$(dirname "$0")/sfx.py"
-echo "Mancano solo le musiche in $P/a: funk.mp3 latin.mp3 epic.mp3 chill.mp3 sneaky.mp3 sax.mp3"
+echo "Mancano solo le musiche in $P/a: funk.mp3 latin.mp3 epic.mp3 chill.mp3 sneaky.mp3 sax.mp3 sacro.mp3"

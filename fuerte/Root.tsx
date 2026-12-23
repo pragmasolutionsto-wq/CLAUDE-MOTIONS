@@ -8,6 +8,15 @@ import '@fontsource/montserrat/400-italic.css';
 import '@fontsource/montserrat/800.css';
 import '@fontsource/montserrat/800-italic.css';
 import '@fontsource/permanent-marker/400.css';
+import '@fontsource/cinzel/700.css';
+import '@fontsource/cinzel/900.css';
+import '@fontsource/unifrakturcook/700.css';
 import {Movie, TOTAL} from './Movie';
+import {Santa} from './Santa';
 
-export const Root: React.FC = () => <Composition id="Fuerte" component={Movie} durationInFrames={TOTAL} fps={30} width={1080} height={1920} />;
+export const Root: React.FC = () => (
+  <>
+    <Composition id="Fuerte" component={Movie} durationInFrames={TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="Santa" component={Santa.Movie} durationInFrames={Santa.TOTAL} fps={30} width={1080} height={1920} />
+  </>
+);
