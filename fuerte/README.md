@@ -33,3 +33,12 @@ I clip convertiti stanno in `fuerte/public/l/` (fuori da git), le voci normalizz
 COMP=Lanza node fuerte/scripts/stills.mjs starts
 COMP=Lanza node fuerte/scripts/render.mjs out/spedizione_lanzarote.mp4
 ```
+
+## Aurora spiega cose
+
+Finto programma TV (`Spiega`, `fuerte/Spiega.tsx` + sigla 3D in `fuerte/spiega3d.tsx`), ~1:36.
+Clip tagliati per scena in `fuerte/public/s/` (fuori da git), voce in `a/sv_522.m4a`, sigla in `a/sigla.mp3`.
+
+```
+COMP=Spiega node fuerte/scripts/render.mjs out/aurora_spiega_cose.mp4
+```
