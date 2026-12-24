@@ -16,6 +16,11 @@ if (COMP === 'Santa') {
   const m = await import(path.resolve('out/_santa.mjs'));
   SHOTS = m.SANTA_SHOTS; STARTS = m.Santa.STARTS; TOTAL = m.Santa.TOTAL;
 }
+if (COMP === 'Lanza') {
+  execSync('npx esbuild fuerte/Lanza.tsx --bundle --platform=node --format=esm --outfile=out/_lanza.mjs --log-level=error --loader:.json=json --external:react --external:react-dom --external:remotion --external:three --external:@remotion/three --external:@react-three/fiber');
+  const m = await import(path.resolve('out/_lanza.mjs'));
+  SHOTS = m.LANZA_SHOTS; STARTS = m.Lanza.STARTS; TOTAL = m.Lanza.TOTAL;
+}
 const arg = process.argv[2] || 'starts';
 if (arg === 'starts') {
   SHOTS.forEach((s, i) => console.log(String(STARTS[i]).padStart(5), (STARTS[i] / 30).toFixed(1).padStart(6) + 's', s.id, s.dur));
@@ -31,7 +36,7 @@ for (const spec of arg.split(',')) {
   const i = SHOTS.findIndex((s) => s.id === id);
   const frame = STARTS[i] + Number(off || 0);
   const t0 = Date.now();
-  await renderStill({composition, serveUrl, frame, output: `out/${COMP === 'Fuerte' ? 'f' : 's'}_${id}_${off || 0}.jpg`, imageFormat: 'jpeg', jpegQuality: 80, scale: 0.4, ...opts});
+  await renderStill({composition, serveUrl, frame, output: `out/${COMP === 'Fuerte' ? 'f' : COMP === 'Lanza' ? 'z' : 's'}_${id}_${off || 0}.jpg`, imageFormat: 'jpeg', jpegQuality: 80, scale: 0.4, ...opts});
   console.log('ok', spec, frame, Date.now() - t0, 'ms');
 }
 process.exit(0);

@@ -110,12 +110,12 @@ const A = ll(MXP.lat, MXP.lon), B = ll(FUE.lat, FUE.lon);
 const ALT = 0.075;
 const pathAt = (t: number) => slerp(A, B, t).multiplyScalar(1 + 0.004 + ALT * Math.sin(Math.PI * Math.min(1, Math.max(0, t))));
 
-const project = (v: THREE.Vector3, cam: THREE.PerspectiveCamera) => {
+export const project = (v: THREE.Vector3, cam: THREE.PerspectiveCamera) => {
   const p = v.clone().project(cam);
   return {x: (p.x * 0.5 + 0.5) * W, y: (-p.y * 0.5 + 0.5) * H, behind: p.z > 1};
 };
 
-const Label: React.FC<{x: number; y: number; text: string; sub?: string; a: number; col?: string; dy?: number}> = ({x, y, text, sub, a, col = C.sun, dy = -150}) => (
+export const Label: React.FC<{x: number; y: number; text: string; sub?: string; a: number; col?: string; dy?: number}> = ({x, y, text, sub, a, col = C.sun, dy = -150}) => (
   <div style={{position: 'absolute', left: x, top: y, opacity: a, transform: `translate(-50%, ${dy}px) scale(${0.7 + 0.3 * a})`, textAlign: 'center', whiteSpace: 'nowrap'}}>
     <div style={{fontFamily: F.meme, fontSize: 64, color: '#000', background: col, padding: '4px 22px 0', display: 'inline-block', letterSpacing: 1}}>{text}</div>
     {sub ? <div style={{fontFamily: F.body, fontWeight: 800, fontSize: 30, color: '#fff', background: '#000', padding: '4px 14px', display: 'table', margin: '0 auto'}}>{sub}</div> : null}

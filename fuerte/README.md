@@ -23,3 +23,13 @@ Seconda composizione (`Santa`, `fuerte/Santa.tsx`), ~78 s, solo girato della tor
 COMP=Santa node fuerte/scripts/stills.mjs starts
 COMP=Santa node fuerte/scripts/render.mjs out/santa_aurora_e_il_piccione.mp4
 ```
+
+## Spedizione Lanzarote (24 dicembre)
+
+Terza composizione (`Lanza`, `fuerte/Lanza.tsx` + scene 3D in `fuerte/lanza3d.tsx`), ~4 min: traghetto, Timanfaya, calima.
+I clip convertiti stanno in `fuerte/public/l/` (fuori da git), le voci normalizzate in `a/lv_<n>.m4a`.
+
+```
+COMP=Lanza node fuerte/scripts/stills.mjs starts
+COMP=Lanza node fuerte/scripts/render.mjs out/spedizione_lanzarote.mp4
+```

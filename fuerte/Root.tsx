@@ -13,10 +13,12 @@ import '@fontsource/cinzel/900.css';
 import '@fontsource/unifrakturcook/700.css';
 import {Movie, TOTAL} from './Movie';
 import {Santa} from './Santa';
+import {Lanza} from './Lanza';
 
 export const Root: React.FC = () => (
   <>
     <Composition id="Fuerte" component={Movie} durationInFrames={TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="Santa" component={Santa.Movie} durationInFrames={Santa.TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="Lanza" component={Lanza.Movie} durationInFrames={Lanza.TOTAL} fps={30} width={1080} height={1920} />
   </>
 );
