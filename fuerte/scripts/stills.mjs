@@ -26,6 +26,11 @@ if (COMP === 'Spiega') {
   const m = await import(path.resolve('out/_spiega.mjs'));
   SHOTS = m.SPIEGA_SHOTS; STARTS = m.Spiega.STARTS; TOTAL = m.Spiega.TOTAL;
 }
+if (COMP === 'Natale') {
+  execSync('npx esbuild fuerte/Natale.tsx --bundle --platform=node --format=esm --outfile=out/_natale.mjs --log-level=error --loader:.json=json --external:react --external:react-dom --external:remotion --external:three --external:@remotion/three --external:@react-three/fiber');
+  const m = await import(path.resolve('out/_natale.mjs'));
+  SHOTS = m.NATALE_SHOTS; STARTS = m.Natale.STARTS; TOTAL = m.Natale.TOTAL;
+}
 const arg = process.argv[2] || 'starts';
 if (arg === 'starts') {
   SHOTS.forEach((s, i) => console.log(String(STARTS[i]).padStart(5), (STARTS[i] / 30).toFixed(1).padStart(6) + 's', s.id, s.dur));
@@ -41,7 +46,7 @@ for (const spec of arg.split(',')) {
   const i = SHOTS.findIndex((s) => s.id === id);
   const frame = STARTS[i] + Number(off || 0);
   const t0 = Date.now();
-  await renderStill({composition, serveUrl, frame, output: `out/${COMP === 'Fuerte' ? 'f' : COMP === 'Lanza' ? 'z' : COMP === 'Spiega' ? 'z' : 's'}_${id}_${off || 0}.jpg`, imageFormat: 'jpeg', jpegQuality: 80, scale: 0.4, ...opts});
+  await renderStill({composition, serveUrl, frame, output: `out/${COMP === 'Fuerte' ? 'f' : COMP === 'Lanza' ? 'z' : COMP === 'Spiega' ? 'z' : COMP === 'Natale' ? 'n' : 's'}_${id}_${off || 0}.jpg`, imageFormat: 'jpeg', jpegQuality: 80, scale: 0.4, ...opts});
   console.log('ok', spec, frame, Date.now() - t0, 'ms');
 }
 process.exit(0);

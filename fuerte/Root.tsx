@@ -15,12 +15,14 @@ import {Movie, TOTAL} from './Movie';
 import {Santa} from './Santa';
 import {Lanza} from './Lanza';
 import {Spiega} from './Spiega';
+import {Natale} from './Natale';
 
 export const Root: React.FC = () => (
   <>
     <Composition id="Fuerte" component={Movie} durationInFrames={TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="Santa" component={Santa.Movie} durationInFrames={Santa.TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="Lanza" component={Lanza.Movie} durationInFrames={Lanza.TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="Natale" component={Natale.Movie} durationInFrames={Natale.TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="Spiega" component={Spiega.Movie} durationInFrames={Spiega.TOTAL} fps={30} width={1080} height={1920} />
   </>
 );

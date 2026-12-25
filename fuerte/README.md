@@ -42,3 +42,9 @@ Clip tagliati per scena in `fuerte/public/s/` (fuori da git), voce in `a/sv_522.
 ```
 COMP=Spiega node fuerte/scripts/render.mjs out/aurora_spiega_cose.mp4
 ```
+
+## Natale (`COMP=Natale`)
+
+"Natale a Fuerteventura": vento a El Cotillo, saga dell'aquilone in due atti, i due documentari sulle dune, finale sul cinque contro il sole.
+Codice in `Natale.tsx` + `natale3d.tsx` (aquilone 3D). Girato in `public/x/`, foto in `public/xp/`, voci `public/a/xv_<n>.m4a` (fuori da git).
+Musiche: `funk`, `saga`, `latin`, `epic`, `chill`. Render: `COMP=Natale node fuerte/scripts/render.mjs out/natale_fuerteventura.mp4`.
