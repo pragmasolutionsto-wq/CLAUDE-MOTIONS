@@ -1,0 +1,5 @@
+@font-face{font-family:Sora;font-weight:300;src:url(node_modules/@fontsource/sora/files/sora-latin-300-normal.woff2)}
+@font-face{font-family:Sora;font-weight:600;src:url(node_modules/@fontsource/sora/files/sora-latin-600-normal.woff2)}
+@font-face{font-family:Sora;font-weight:700;src:url(node_modules/@fontsource/sora/files/sora-latin-700-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;background:transparent;font-family:Sora;color:#F2EFE0}
+.wrap{position:absolute;left:0;right:0;text-align:center}
