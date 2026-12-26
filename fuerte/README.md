@@ -48,3 +48,10 @@ COMP=Spiega node fuerte/scripts/render.mjs out/aurora_spiega_cose.mp4
 "Natale a Fuerteventura": vento a El Cotillo, saga dell'aquilone in due atti, i due documentari sulle dune, finale sul cinque contro il sole.
 Codice in `Natale.tsx` + `natale3d.tsx` (aquilone 3D). Girato in `public/x/`, foto in `public/xp/`, voci `public/a/xv_<n>.m4a` (fuori da git).
 Musiche: `funk`, `saga`, `latin`, `epic`, `chill`. Render: `COMP=Natale node fuerte/scripts/render.mjs out/natale_fuerteventura.mp4`.
+
+## Morro Jable (`COMP=Morro`)
+
+"La Grande Traversata": Corralejo → Morro Jable e ritorno, con le anteprime di "Aurora ordina cose" e una puntata lampo di "Aurora spiega cose".
+Codice in `Morro.tsx` + `morro3d.tsx` (mappa 3D con la macchina, oggetti low-poly in sovraimpressione). Tagli in `morro_cuts.json`, generati da `scripts/prep_morro.sh` in `public/m/c_<id>.mp4` (fuori da git, come foto `public/mp/` e voci `public/a/mv_<n>.m4a`).
+Musiche: `sneaky`, `traversata`, `spiaggia`, `rumba`, `epic`, `indagine`, `tramonto`, `sigla`. Regola: nessuna scritta sotto i 2,5 s, schede riassunto una riga alla volta.
+Render: `COMP=Morro node fuerte/scripts/render.mjs out/traversata_morro_jable.mp4`.
