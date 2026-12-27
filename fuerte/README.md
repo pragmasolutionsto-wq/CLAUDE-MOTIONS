@@ -62,3 +62,10 @@ Puntata speciale: parte come il solito programma (sigla, lezioni, timbri) e a me
 - `capp_cuts.json` + `scripts/prep_capp.sh <cartella MOV>` → `public/k/c_<id>.mp4` (fuori da git, come logo e musiche).
 - `Capp.tsx` (scaletta, grafica, spot), `capp3d.tsx` (forbici d'oro). Riusa sigla e cartelli di `Spiega.tsx`.
 - Render: `COMP=Capp node fuerte/scripts/render.mjs out/aurora_spiega_cose_2_cappucci.mp4`
+
+## Aurora spiega cose 3 — la storia di Corralejo (`Corr`)
+
+Sera in centro a Corralejo, in sette lezioni (il sogno, il fondatore, la geografia, l'economia, lo shopping, le lingue, l'inchiesta).
+- `CUTS=corr_cuts.json DIR=c scripts/prep_cuts.sh <cartella MOV>` → `public/c/c_<id>.mp4` (fuori da git).
+- `Corr.tsx`; riusa sigla e cartelli di `Spiega.tsx` e il timbro di `Capp.tsx`.
+- Render: `COMP=Corr node fuerte/scripts/render.mjs out/aurora_spiega_cose_3_corralejo.mp4`

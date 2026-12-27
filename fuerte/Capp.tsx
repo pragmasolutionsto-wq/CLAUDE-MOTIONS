@@ -48,7 +48,7 @@ const Scene: React.FC<{c: string; lines?: Line[]; zoom?: [number, number, number
   );
 };
 /** timbro storto, entra a schiaffo */
-const Timbro: React.FC<{from: number; to: number; y: number; children: string; col?: string; rot?: number; size?: number}> = ({from, to, y, children, col = C.red, rot = -7, size = 120}) => {
+export const Timbro: React.FC<{from: number; to: number; y: number; children: string; col?: string; rot?: number; size?: number}> = ({from, to, y, children, col = C.red, rot = -7, size = 120}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   if (f < from || f >= to) return null;
