@@ -166,7 +166,7 @@ const Poco: React.FC<{dur: number}> = ({dur}) => (
 
 /* ═════════ LEZIONE 3 — il reclutamento ═════════ */
 const B3 = mkBumper(3, 'LA MISSIONE', 'chilometri e proselitismo', TEAL);
-/** Torino → Borghetto Santo Spirito, parole sue */
+/** Torino → Milano: il salone è a Milano (Borghetto è solo il suo termine di paragone) */
 const Tratta: React.FC<{from: number; to: number}> = ({from, to}) => {
   const f = useCurrentFrame();
   if (f < from || f >= to) return null;
@@ -182,15 +182,15 @@ const Tratta: React.FC<{from: number; to: number}> = ({from, to}) => {
       </div>
       <div style={{display: 'flex', justifyContent: 'space-between', marginTop: 12, fontFamily: F.meme, fontSize: 52, color: '#fff'}}>
         <span>TORINO</span>
-        <span style={{color: YEL, textAlign: 'right'}}>BORGHETTO S. SPIRITO</span>
+        <span style={{color: YEL, textAlign: 'right'}}>MILANO · DA CAPPUCCI</span>
       </div>
     </div>
   );
 };
 const Torino: React.FC<{dur: number}> = ({dur}) => (
-  <Scene c="torino" lines={[[68.3, 70.6, 'Io vado a Borghetto Santo Spirito.'], [71.0, 73.4, 'Da Torino. A Borghetto Santo Spirito.'], [73.6, 75.3, 'Quindi figurati.']]} zoom={[1.12, 62, 32]}>
+  <Scene c="torino" lines={[[65.8, 68.0, '«Da Torino vai a Milano?»', ''], [68.2, 70.6, 'Ma io vado a Borghetto Santo Spirito!'], [71.0, 73.4, 'Da Torino a Borghetto Santo Spirito.'], [73.6, 75.3, 'Quindi figurati.']]} zoom={[1.12, 62, 32]}>
     <Chip n={3} title="LA MISSIONE" col={TEAL} />
-    <Tratta from={at('torino', 70.0)} to={dur} />
+    <Tratta from={at('torino', 66.0)} to={dur} />
   </Scene>
 );
 const Insieme: React.FC<{dur: number}> = ({dur}) => (
@@ -254,7 +254,7 @@ const Q: [string, number, number, string][] = [
   ['mant', 2.6, 80, 'Li fa apposta,\nche tu li possa\nmantenere.'],
   ['artista', 5.9, 46, 'Un parrucchiere\ndella Madonna.'],
   ['insieme', 8.4, 62, 'Vi mettete d’accordo\ne ci andate insieme.'],
-  ['torino', 3.0, 76, 'Da Torino.\nA Borghetto\nSanto Spirito.'],
+  ['artista', 27.1, 84, 'Veramente bravo.\nGiampio Cappucci.'],
 ];
 const S_IN = 112, S_CARD = 104, S_LOGO = S_IN + Q.length * S_CARD, S_DUR = S_LOGO + 250;
 const Filetto: React.FC<{y: number; from: number; w?: number}> = ({y, from, w = 360}) => {
@@ -273,7 +273,7 @@ const Carta: React.FC<{i: number}> = ({i}) => {
   const f = useCurrentFrame();
   const [c, a, , txt] = Q[i];
   const s0 = S_IN + i * S_CARD, l = f - s0;
-  const ox = [62, 58, 62, 62, 60, 60][i], oy = [30, 30, 30, 30, 32, 34][i];
+  const ox = [62, 58, 62, 62, 60, 62][i], oy = [30, 30, 30, 30, 32, 30][i];
   return (
     <AbsoluteFill style={{background: BROWN}}>
       <AbsoluteFill style={{transform: `scale(${1.22 + l * 0.0011})`, transformOrigin: `${ox}% ${oy}%`, filter: 'grayscale(1) sepia(.62) contrast(1.12) brightness(.82)'}}>
@@ -319,10 +319,11 @@ const Spot: React.FC<{dur: number}> = ({dur}) => {
         <Img src={staticFile('k/logo_t.png')} style={{width: LW, height: LH}} />
         <div style={{position: 'absolute', inset: 0, background: `linear-gradient(105deg, transparent ${shine - 12}%, rgba(255,255,255,.85) ${shine}%, transparent ${shine + 12}%)`, WebkitMaskImage: `url(${staticFile('k/logo_t.png')})`, maskImage: `url(${staticFile('k/logo_t.png')})`, WebkitMaskSize: '100% 100%', maskSize: '100% 100%', mixBlendMode: 'screen'}} />
       </div>
-      <Filetto y={1290} from={S_LOGO + 70} w={460} />
-      <Oro size={84} y={1330} from={S_LOGO + 78} italic>Parola di Aurora.</Oro>
-      <Oro size={25} y={1492} from={S_LOGO + 112} font={F.body} ls={5} col={CREAM} weight={400}>{'TESTIMONIAL NON RICHIESTA · NON RETRIBUITA'}</Oro>
-      <Oro size={46} y={1580} from={S_LOGO + 150} italic col={CREAM}>{'Appena trova il coraggio, prenota.'}</Oro>
+      <Oro size={34} y={1232} from={S_LOGO + 64} font={F.body} ls={22} weight={400}>MILANO</Oro>
+      <Filetto y={1310} from={S_LOGO + 70} w={460} />
+      <Oro size={84} y={1345} from={S_LOGO + 78} italic>Parola di Aurora.</Oro>
+      <Oro size={25} y={1505} from={S_LOGO + 112} font={F.body} ls={5} col={CREAM} weight={400}>{'TESTIMONIAL NON RICHIESTA · NON RETRIBUITA'}</Oro>
+      <Oro size={46} y={1590} from={S_LOGO + 150} italic col={CREAM}>{'Appena trova il coraggio, prenota.'}</Oro>
       <AbsoluteFill style={{background: '#000', opacity: lerp(l, 0, 8, 1, 0) + lerp(f, dur - 10, dur, 0, 1)}} />
     </AbsoluteFill>
   );
@@ -366,7 +367,7 @@ export const CAPP_SHOTS: ShotDef[] = [
   S('asciuga', 'asciuga', Asciuga, {tin: 'whipR', sfx: [[0, 'whoosh', 0.5]]}),
   S('poco', 'poco', Poco, {tin: 'whipL', sfx: [[0, 'whoosh', 0.5], [at('poco', 150.9), 'impact', 0.7]]}),
   BUMP('b3', B3),
-  S('torino', 'torino', Torino, {tin: 'zoom', sfx: [[at('torino', 70.0), 'pop', 0.6]]}),
+  S('torino', 'torino', Torino, {tin: 'zoom', sfx: [[at('torino', 66.0), 'pop', 0.6]]}),
   S('insieme', 'insieme', Insieme, {tin: 'whipR', sfx: [[0, 'whoosh', 0.5], [at('insieme', 14.3), 'impact', 0.7]]}),
   BUMP('b4', B4),
   S('artista', 'artista', Artista, {tin: 'zoom', sfx: DOTI.map(([t]) => [at('artista', t), 'ding', 0.45] as [number, string, number])}),
