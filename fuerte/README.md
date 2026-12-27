@@ -51,7 +51,7 @@ Musiche: `funk`, `saga`, `latin`, `epic`, `chill`. Render: `COMP=Natale node fue
 
 ## Morro Jable (`COMP=Morro`)
 
-"La Grande Traversata": Corralejo → Morro Jable e ritorno, con le anteprime di "Aurora ordina cose" e una puntata lampo di "Aurora spiega cose".
+"Benvenuti al Sud" (diario di viaggio): Corralejo → Morro Jable e ritorno, con le anteprime di "Aurora ordina cose" e una puntata lampo di "Aurora spiega cose".
 Codice in `Morro.tsx` + `morro3d.tsx` (mappa 3D con la macchina, oggetti low-poly in sovraimpressione). Tagli in `morro_cuts.json`, generati da `scripts/prep_morro.sh` in `public/m/c_<id>.mp4` (fuori da git, come foto `public/mp/` e voci `public/a/mv_<n>.m4a`).
 Musiche: `sneaky`, `traversata`, `spiaggia`, `rumba`, `epic`, `indagine`, `tramonto`, `sigla`. Regola: nessuna scritta sotto i 2,5 s, schede riassunto una riga alla volta.
-Render: `COMP=Morro node fuerte/scripts/render.mjs out/traversata_morro_jable.mp4`.
+Render: `COMP=Morro node fuerte/scripts/render.mjs out/benvenuti_al_sud.mp4`.

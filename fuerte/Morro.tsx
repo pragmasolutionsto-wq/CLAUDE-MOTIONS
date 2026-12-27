@@ -1,11 +1,11 @@
-// "La Grande Traversata" — 26 dicembre: da Corralejo a Morro Jable e ritorno.
+// "Benvenuti al Sud" — 26 dicembre: da Corralejo a Morro Jable e ritorno.
 // Seconda stesura: diario di viaggio. Niente schede inventate: solo girato, voci vere, orari e luoghi.
 // Tre elementi grafici in tutto: Place (ora + luogo), Diary (una riga scritta a mano), Chap (titolo di capitolo sul girato).
 import React from 'react';
-import {AbsoluteFill, Img, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {C, Clip, F, FPS, Sub, Vignette, Zoom, ease, lerp} from './kit';
+import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {C, Cap, Clip, F, FPS, H, Sub, Vignette, W, Zoom, ease, lerp} from './kit';
 import {makeMovie} from './Movie';
-import {Route3D, STOPS} from './morro3d';
+import {Prop3D, Route3D, STOPS} from './morro3d';
 import type {AudioCue, MusicCue, ShotDef} from './shots';
 import CUTS from './morro_cuts.json';
 
@@ -88,6 +88,60 @@ const Tag: React.FC<{text: string; from?: number; len?: number}> = ({text, from 
   return <div style={{position: 'absolute', left: 64, top: 220, opacity: fade(f, from, to), fontFamily: F.body, fontWeight: 800, fontSize: 32, letterSpacing: 5, color: '#fff', background: 'rgba(0,0,0,.55)', padding: '10px 20px', borderLeft: `8px solid ${PINK}`, textTransform: 'uppercase'}}>{text}</div>;
 };
 
+/* sigle da programma TV: "AURORA <verbo> COSE" */
+const Burst: React.FC<{a: string; b: string; speed?: number}> = ({a, b, speed = 1}) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{background: a, overflow: 'hidden'}}>
+      <div style={{position: 'absolute', left: W / 2 - 1600, top: H / 2 - 1600, width: 3200, height: 3200, background: `repeating-conic-gradient(${a} 0deg 10deg, ${b} 10deg 20deg)`, transform: `rotate(${f * 0.35 * speed}deg)`}} />
+      <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 45%, rgba(255,255,255,.2) 0%, rgba(255,255,255,0) 45%, rgba(0,0,0,.5) 100%)'}} />
+    </AbsoluteFill>
+  );
+};
+const mkShow = (verb: string, sub: string, col: string, col2: string, prop: any): React.FC<{dur: number}> => () => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s1 = spring({frame: f - 4, fps, config: {damping: 11, stiffness: 170}});
+  const s2 = spring({frame: f - 16, fps, config: {damping: 9, stiffness: 190}});
+  const s3 = spring({frame: f - 28, fps, config: {damping: 11, stiffness: 170}});
+  const T: React.CSSProperties = {position: 'absolute', left: 0, right: 0, textAlign: 'center', fontFamily: F.meme, lineHeight: 1, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill'};
+  return (
+    <AbsoluteFill>
+      <Burst a={col} b={col2} speed={2} />
+      <Prop3D kind={prop} y={2.3} size={1.12} />
+      <div style={{...T, top: 1000, fontSize: 170, color: '#fff', transform: `scale(${s1})`}}>AURORA</div>
+      <div style={{...T, top: 1160, fontSize: 210, color: GOLD, transform: `scale(${interpolate(s2, [0, 1], [2.6, 1])}) rotate(-3deg)`, opacity: Math.min(1, s2 * 2)}}>{verb}</div>
+      <div style={{...T, top: 1370, fontSize: 170, color: '#fff', transform: `scale(${s3})`}}>COSE</div>
+      <Cap from={44} y={1600} size={44} font={F.black} bg="#000">{sub}</Cap>
+    </AbsoluteFill>
+  );
+};
+const ShowOrd1 = mkShow('ORDINA', 'ANTEPRIMA · prossimamente l’episodio completo', '#00897b', '#26a69a', 'glass');
+const ShowSpiega = mkShow('SPIEGA', 'PUNTATA LAMPO · in esterna', '#d81b60', '#ff6aa6', 'ptero');
+const ShowOrd2 = mkShow('ORDINA', 'ANTEPRIMA · il caso dell’albicocca', '#00897b', '#26a69a', 'apricot');
+
+/* logo del titolo: omaggio alla locandina, sole a raggi e scritta tonda */
+const SudLogo: React.FC = () => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const sun = spring({frame: f - 6, fps, config: {damping: 13, stiffness: 90}});
+  const t1 = spring({frame: f - 22, fps, config: {damping: 12, stiffness: 140}});
+  const t2 = spring({frame: f - 36, fps, config: {damping: 9, stiffness: 170}});
+  const ST: React.CSSProperties = {WebkitTextStroke: '14px #fff', paintOrder: 'stroke fill', fontFamily: F.meme, lineHeight: 1, textAlign: 'center', filter: 'drop-shadow(0 8px 14px rgba(0,0,0,.45))'};
+  return (
+    <div style={{position: 'absolute', left: 0, right: 0, top: 480}}>
+      <div style={{position: 'relative', width: 560, height: 300, margin: '0 auto', overflow: 'hidden'}}>
+        <div style={{position: 'absolute', left: 0, top: 20 + (1 - sun) * 300, width: 560, height: 560, transform: `rotate(${f * 0.5}deg)`}}>
+          {Array.from({length: 14}, (_, i) => <div key={i} style={{position: 'absolute', left: 262, top: 0, width: 36, height: 280, transformOrigin: '50% 100%', transform: `rotate(${i * (360 / 14)}deg)`}}><div style={{width: 36, height: 84, borderRadius: 18, background: '#ffc21a', border: '6px solid #fff'}} /></div>)}
+          <div style={{position: 'absolute', left: 110, top: 110, width: 340, height: 340, borderRadius: 340, background: 'radial-gradient(circle at 40% 35%, #ffe45c, #ffb300)', border: '10px solid #fff'}} />
+        </div>
+      </div>
+      <div style={{...ST, fontSize: 190, color: '#f39200', transform: `scale(${t1}) rotate(-3deg)`, marginTop: -20, letterSpacing: 2}}>Benvenuti</div>
+      <div style={{...ST, fontSize: 300, color: '#e3211c', transform: `scale(${interpolate(t2, [0, 1], [2.4, 1])}) rotate(-3deg)`, opacity: Math.min(1, t2 * 2), marginTop: -30}}><span style={{fontSize: 170, color: '#f39200'}}>al </span>SUD</div>
+    </div>
+  );
+};
+
 /* ═════════ PROLOGO · la sveglia ═════════ */
 const P_SVEGLIA: Part[] = [
   {c: 'night', vol: 0.5},
@@ -107,17 +161,19 @@ const Sveglia: React.FC<{dur: number}> = () => (
 const P_TITOLO: Part[] = [{c: 'dune', vol: 0.3}, {c: 'para', vol: 0.3}];
 const Titolo: React.FC<{dur: number}> = ({dur}) => {
   const f = useCurrentFrame();
-  const a = fade(f, 16, dur - 10, 24);
+  const a = lerp(f, dur - 16, dur - 2, 1, 0);
   return (
     <Parts ps={P_TITOLO}>
-      <AbsoluteFill style={{background: 'rgba(0,0,0,.25)', opacity: a}} />
-      <div style={{position: 'absolute', left: 0, right: 0, top: 700, textAlign: 'center', color: '#fff', textShadow: SH, opacity: a}}>
-        <div style={{fontFamily: F.hand, fontSize: 78}}>la grande</div>
-        <div style={{fontFamily: F.bebas, fontSize: 220, lineHeight: 0.95, letterSpacing: lerp(f, 16, dur, 6, 18)}}>TRAVERSATA</div>
-        <div style={{width: lerp(f, 30, 70, 0, 260, ease), height: 4, background: '#fff', margin: '26px auto'}} />
-        <div style={{fontFamily: F.body, fontWeight: 700, fontSize: 36, letterSpacing: 8}}>FUERTEVENTURA · DA NORD A SUD</div>
-        <div style={{fontFamily: F.body, fontWeight: 600, fontSize: 32, letterSpacing: 6, marginTop: 12}}>26 DICEMBRE</div>
-      </div>
+      <AbsoluteFill style={{background: 'rgba(255,255,255,.18)', opacity: a}} />
+      <AbsoluteFill style={{opacity: a}}>
+        <SudLogo />
+        <div style={{position: 'absolute', left: 0, right: 0, top: 1330, textAlign: 'center', color: '#fff', textShadow: SH, opacity: lerp(f, 60, 80)}}>
+          <div style={{fontFamily: F.hand, fontSize: 64}}>un film di Aurora e Meme</div>
+          <div style={{width: 220, height: 4, background: '#fff', margin: '22px auto'}} />
+          <div style={{fontFamily: F.body, fontWeight: 700, fontSize: 30, letterSpacing: 3, whiteSpace: 'nowrap'}}>FUERTEVENTURA · DA CORRALEJO A MORRO JABLE</div>
+          <div style={{fontFamily: F.body, fontWeight: 600, fontSize: 32, letterSpacing: 6, marginTop: 10}}>26 DICEMBRE</div>
+        </div>
+      </AbsoluteFill>
     </Parts>
   );
 };
@@ -171,12 +227,18 @@ const Arrivo: React.FC<{dur: number}> = () => (
   </Parts>
 );
 const P_STATUE: Part[] = [{c: 'statue', vol: 0.3}, {c: 'statue2', vol: 0.3}, {c: 'bimbi1', vol: 0.3}];
-const Statue: React.FC<{dur: number}> = () => (
-  <Parts ps={P_STATUE}>
-    <Diary from={20} len={140}>{'I Bambini del Sole,\nalla rotonda d’ingresso.'}</Diary>
-    <Diary from={cutLen('statue') + cutLen('statue2') + 14} len={110}>A dicembre, col cappello di Natale.</Diary>
-  </Parts>
-);
+const Statue: React.FC<{dur: number}> = () => {
+  const a = cutLen('statue'), b = a + cutLen('statue2');
+  return (
+    <Parts ps={P_STATUE}>
+      <Tag text="I Bambini del Sole" from={10} len={150} />
+      <Diary from={24} len={a - 30}>{'Guardano tutti il cielo.\nAspettano le astronavi dalle Pleiadi.'}</Diary>
+      <Prop3D kind="ufo" x={-1.0} y={1.7} size={0.85} from={a + 6} to={b} />
+      <Diary from={a + 50} len={b - a - 54} y={1320}>Eccone una.</Diary>
+      <Diary from={b + 14} len={110}>A dicembre, col cappello di Natale.</Diary>
+    </Parts>
+  );
+};
 const Foto: React.FC<{dur: number}> = ({dur}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -198,7 +260,6 @@ const Foto: React.FC<{dur: number}> = ({dur}) => {
 const P_BAR: Part[] = [{c: 'ord1', lines: [[8.6, 10.5, 'Una Coca normale.', 'AURORA'], [10.8, 12.6, 'Una normale Coca.', 'AURORA'], [13.2, 14.9, 'Una Coca e un americano?'], [15.0, 16.4, 'Sì.', 'AURORA']]}, {c: 'gatto1', vol: 0.4}];
 const Bar: React.FC<{dur: number}> = () => (
   <Parts ps={P_BAR}>
-    <Tag text="Aurora ordina cose · anteprima" from={12} len={170} />
     <Diary from={cutLen('ord1') + 16} len={120}>Il primo gatto della giornata.</Diary>
   </Parts>
 );
@@ -228,7 +289,7 @@ const P_PTERO: Part[] = [
   ]},
 ];
 const PteroS: React.FC<{dur: number}> = () => (
-  <Parts ps={P_PTERO}><Tag text="Aurora spiega cose · in esterna" from={cutLen('ptero1') + 10} len={150} /></Parts>
+  <Parts ps={P_PTERO} />
 );
 const P_PAESE: Part[] = [
   {c: 'gatto2', vol: 0.4}, {c: 'gatto3', vol: 0.4},
@@ -252,7 +313,6 @@ const P_ALB: Part[] = [
 const Alb: React.FC<{dur: number}> = () => (
   <Parts ps={P_ALB}>
     <Place time="16:08" place="Ultimo bar prima di ripartire" from={10} len={120} />
-    <Tag text="Aurora ordina cose · anteprima" from={150} len={170} />
   </Parts>
 );
 const P_RES: Part[] = [
@@ -288,7 +348,7 @@ const Fine: React.FC<{dur: number}> = ({dur}) => {
       <AbsoluteFill style={{opacity: lerp(f, t0 + 150, t0 + 200, 1, 0.25)}}><Parts ps={P_FINE} /></AbsoluteFill>
       <Vignette amt={0.5} />
       <div style={{position: 'absolute', left: 0, right: 0, top: 760, textAlign: 'center', opacity: lerp(f, t0 + 30, t0 + 60), fontFamily: F.hand, fontSize: 92, color: '#fff', textShadow: '0 4px 30px rgba(0,0,0,.9)', lineHeight: 1.15, whiteSpace: 'pre-line'}}>Tredici anni dopo,{'\n'}ne valeva la pena.</div>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 1100, textAlign: 'center', opacity: lerp(f, t0 + 170, t0 + 200), fontFamily: F.bebas, fontSize: 60, color: '#fff', letterSpacing: 12}}>LA GRANDE TRAVERSATA</div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 1100, textAlign: 'center', opacity: lerp(f, t0 + 170, t0 + 200), fontFamily: F.bebas, fontSize: 60, color: '#fff', letterSpacing: 12}}>BENVENUTI AL SUD</div>
       <div style={{position: 'absolute', left: 0, right: 0, top: 1190, textAlign: 'center', opacity: lerp(f, t0 + 190, t0 + 220), fontFamily: F.body, fontWeight: 600, fontSize: 34, color: '#fff', lineHeight: 1.6, whiteSpace: 'pre-line', letterSpacing: 2}}>{'Aurora e Meme\nFuerteventura · 26.12.2026\n\nProssimamente: «Aurora ordina cose»'}</div>
       <AbsoluteFill style={{background: '#000', opacity: lerp(f, dur - 30, dur - 4)}} />
     </AbsoluteFill>
@@ -308,14 +368,17 @@ export const MORRO_SHOTS: ShotDef[] = [
   P('strada2', P_STRADA2, Strada2, {tin: 'fade', mus: 0.5}),
   {id: 'map3', dur: 240, tin: 'fade', C: Map3, sfx: []},
   P('arrivo', P_ARRIVO, Arrivo, {tin: 'fade', mus: 0.4}),
-  P('statue', P_STATUE, Statue, {tin: 'fade'}),
+  P('statue', P_STATUE, Statue, {tin: 'fade', sfx: [[cutLen('statue') + 6, 'riser', 0.6], [cutLen('statue') + 58, 'choir', 0.5]]}),
   {id: 'foto', dur: 210, tin: 'fade', C: Foto, sfx: [[8, 'shutter', 0.5], [60, 'shutter', 0.5]]},
-  P('bar', P_BAR, Bar, {tin: 'fade', mus: 0.35}),
+  {id: 'show1', dur: 135, tin: 'flash', C: ShowOrd1, sfx: [[0, 'impact', 0.7], [16, 'boom', 0.8]]},
+  P('bar', P_BAR, Bar, {tin: 'cut', mus: 0.35}),
   P('faro', P_FARO, Faro, {tin: 'fade', mus: 0.35}),
   P('mare', P_MARE, Mare, {tin: 'fade'}),
-  P('ptero', P_PTERO, PteroS, {tin: 'fade', mus: 0.3}),
+  {id: 'show2', dur: 135, tin: 'flash', C: ShowSpiega, sfx: [[0, 'impact', 0.7], [16, 'boom', 0.8]]},
+  P('ptero', P_PTERO, PteroS, {tin: 'cut', mus: 0.3}),
   P('paese', P_PAESE, Paese, {tin: 'fade', mus: 0.4}),
-  P('alb', P_ALB, Alb, {tin: 'fade', mus: 0.4}),
+  {id: 'show3', dur: 135, tin: 'flash', C: ShowOrd2, sfx: [[0, 'impact', 0.7], [16, 'boom', 0.8]]},
+  P('alb', P_ALB, Alb, {tin: 'cut', mus: 0.4}),
   P('res', P_RES, Res, {tin: 'fade', mus: 0.35}),
   P('ritorno', P_RIT, Ritorno, {tin: 'dip', mus: 0.75}),
   P('sera', P_SERA, Sera, {tin: 'fade', mus: 0.8}),
@@ -326,9 +389,12 @@ export const MORRO_MUSIC: MusicCue[] = [
   {src: 'a/chill.mp3', fromShot: 'sveglia', toShot: 'sveglia', start: 0, vol: 0.4, fin: 20, fout: 30},
   {src: 'a/traversata.mp3', fromShot: 'titolo', toShot: 'map3', start: 0, vol: 0.7, fin: 10, fout: 40},
   {src: 'a/spiaggia.mp3', fromShot: 'arrivo', toShot: 'foto', start: 24, vol: 0.65, fin: 20, fout: 30},
+  {src: 'a/sigla.mp3', fromShot: 'show1', toShot: 'show1', start: 0, vol: 0.8, fin: 1, fout: 12},
   {src: 'a/rumba.mp3', fromShot: 'bar', toShot: 'bar', start: 0, vol: 0.5, fin: 15, fout: 30},
   {src: 'a/spiaggia.mp3', fromShot: 'faro', toShot: 'mare', start: 60, vol: 0.7, fin: 20, fout: 40},
+  {src: 'a/sigla.mp3', fromShot: 'show2', toShot: 'show2', start: 0, vol: 0.8, fin: 1, fout: 12},
   {src: 'a/rumba.mp3', fromShot: 'ptero', toShot: 'paese', start: 40, vol: 0.5, fin: 20, fout: 30},
+  {src: 'a/sigla.mp3', fromShot: 'show3', toShot: 'show3', start: 0, vol: 0.8, fin: 1, fout: 12},
   {src: 'a/indagine.mp3', fromShot: 'alb', toShot: 'alb', start: 0, vol: 0.7, fin: 15, fout: 40},
   {src: 'a/chill.mp3', fromShot: 'res', toShot: 'res', start: 20, vol: 0.45, fin: 20, fout: 40},
   {src: 'a/tramonto.mp3', fromShot: 'ritorno', toShot: 'fine', start: 6, vol: 0.85, fin: 30, fout: 60},

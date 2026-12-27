@@ -194,7 +194,16 @@ const Cat: React.FC<{f: number}> = ({f}) => (
   </group>
 );
 
-export type PropKind = 'car' | 'plane' | 'lighthouse' | 'ptero' | 'apricot' | 'glass' | 'cat';
+const Ufo: React.FC<{f: number}> = ({f}) => (
+  <group>
+    <mesh scale={[1, 0.22, 1]}><sphereGeometry args={[1, 36, 20]} /><meshStandardMaterial color="#b9c4cf" metalness={0.75} roughness={0.25} /></mesh>
+    <mesh position={[0, 0.16, 0]} scale={[1, 0.8, 1]}><sphereGeometry args={[0.45, 28, 18, 0, Math.PI * 2, 0, Math.PI / 2]} /><meshStandardMaterial color="#7fe9ff" transparent opacity={0.75} roughness={0.05} /></mesh>
+    {Array.from({length: 10}, (_, i) => <mesh key={i} position={[Math.cos(i * 0.628) * 0.8, -0.06, Math.sin(i * 0.628) * 0.8]}><sphereGeometry args={[0.07, 10, 8]} /><meshBasicMaterial color={(Math.floor(f / 5) + i) % 3 === 0 ? '#fff27a' : '#ff5fa2'} /></mesh>)}
+    <mesh position={[0, -1.5, 0]}><coneGeometry args={[0.95, 2.8, 24, 1, true]} /><meshBasicMaterial color="#c8ffe9" transparent opacity={0.22 + Math.sin(f / 6) * 0.06} side={THREE.DoubleSide} depthWrite={false} /></mesh>
+  </group>
+);
+
+export type PropKind = 'ufo' | 'car' | 'plane' | 'lighthouse' | 'ptero' | 'apricot' | 'glass' | 'cat';
 /** Oggetto 3D su sfondo trasparente. x,y in unità scena (0,0 = centro; visibile circa ±2.4 × ±4.3). */
 export const Prop3D: React.FC<{kind: PropKind; x?: number; y?: number; size?: number; from?: number; to?: number; fly?: boolean}> = ({kind, x = 0, y = 0, size = 1, from = 0, to = 99999, fly}) => {
   const f = useCurrentFrame();
@@ -208,8 +217,9 @@ export const Prop3D: React.FC<{kind: PropKind; x?: number; y?: number; size?: nu
   if (kind === 'lighthouse') rot = [0.05, 0, 0];
   if (kind === 'apricot') rot = [0.2, l / 22, 0.15];
   if (kind === 'glass') rot = [0.18, l / 30, Math.sin(l / 16) * 0.08];
+  if (kind === 'ufo') { rot = [0.3, l / 9, Math.sin(l / 16) * 0.1]; py = y + lerp(l, 0, 55, 6.5, 0, Easing.out(Easing.cubic)) + Math.sin(l / 10) * 0.1; px = x + Math.sin(l / 22) * 0.18; }
   if (kind === 'cat') rot = [0.1, -0.5 + Math.sin(l / 30) * 0.3, 0];
-  const s = size * (fly ? 1 : Math.max(0.001, inn));
+  const s = size * (fly || kind === 'ufo' ? 1 : Math.max(0.001, inn));
   return (
     <AbsoluteFill>
       <ThreeCanvas width={W} height={H} camera={{position: [0, 0, 12], fov: 40}} gl={{antialias: true, alpha: true}} style={{background: 'transparent'}}>
@@ -224,6 +234,7 @@ export const Prop3D: React.FC<{kind: PropKind; x?: number; y?: number; size?: nu
           {kind === 'apricot' ? <Apricot /> : null}
           {kind === 'glass' ? <Glass f={l} /> : null}
           {kind === 'cat' ? <Cat f={l} /> : null}
+          {kind === 'ufo' ? <Ufo f={l} /> : null}
         </group>
       </ThreeCanvas>
     </AbsoluteFill>
