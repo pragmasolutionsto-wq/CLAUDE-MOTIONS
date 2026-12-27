@@ -1,0 +1,51 @@
+{
+ "fps": 30,
+ "duration": 50.18,
+ "sents": [
+  {
+   "t": 0.3,
+   "end": 4.81,
+   "txt": "Metti la crema al mattino, ma già a metà giornata senti di nuovo la pelle tirare?"
+  },
+  {
+   "t": 5.17,
+   "end": 11.59,
+   "txt": "In inverno, tra il vento freddo e l'aria secca delle stanze riscaldate, la pelle perde acqua più facilmente."
+  },
+  {
+   "t": 11.95,
+   "end": 13.0,
+   "txt": "Cosa devi sapere?"
+  },
+  {
+   "t": 13.36,
+   "end": 17.89,
+   "txt": "Hai bisogno di una crema con ingredienti che idratino la pelle e ne proteggano la barriera."
+  },
+  {
+   "t": 18.25,
+   "end": 23.03,
+   "txt": "Una crema efficace dovrebbe darti un comfort duraturo, non solo per poco tempo."
+  },
+  {
+   "t": 23.39,
+   "end": 30.22,
+   "txt": "Dopo la detersione, tampona la pelle del viso senza strofinare e applica la crema quando la pelle è ancora un po' umida."
+  },
+  {
+   "t": 30.58,
+   "end": 33.72,
+   "txt": "Sulle mani, applica la crema dopo ogni lavaggio."
+  },
+  {
+   "t": 34.08,
+   "end": 37.34,
+   "txt": "Prima di uscire proteggi sempre le labbra con un balsamo."
+  },
+  {
+   "t": 37.7,
+   "end": 44.58,
+   "txt": "Se la pelle continua a tirare, vieni a trovarci in farmacia. Raccontaci cosa usi e ti aiutiamo a ridare comfort alla tua pelle."
+  }
+ ]
+}

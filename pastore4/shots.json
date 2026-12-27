@@ -1,0 +1,136 @@
+{
+ "shots": [
+  {
+   "name": "morning",
+   "src": "morning",
+   "kind": "clip",
+   "a": 0.0,
+   "b": 1.92,
+   "tr": "none"
+  },
+  {
+   "name": "midday",
+   "src": "midday",
+   "kind": "clip",
+   "a": 1.92,
+   "b": 5.05,
+   "tr": "whip"
+  },
+  {
+   "name": "wind",
+   "src": "wind",
+   "kind": "clip",
+   "a": 5.05,
+   "b": 9.51,
+   "tr": "cube"
+  },
+  {
+   "name": "water",
+   "src": "water",
+   "kind": "clip",
+   "a": 9.51,
+   "b": 11.83,
+   "tr": "whip"
+  },
+  {
+   "name": "know",
+   "src": "know",
+   "kind": "gfx",
+   "a": 11.83,
+   "b": 13.24,
+   "tr": "whip"
+  },
+  {
+   "name": "cream",
+   "src": "cream",
+   "kind": "clip",
+   "a": 13.24,
+   "b": 18.13,
+   "tr": "cube"
+  },
+  {
+   "name": "comfort",
+   "src": "comfort",
+   "kind": "clip",
+   "a": 18.13,
+   "b": 23.27,
+   "tr": "whip"
+  },
+  {
+   "name": "towel",
+   "src": "towel",
+   "kind": "clip",
+   "a": 23.27,
+   "b": 30.46,
+   "tr": "cube"
+  },
+  {
+   "name": "hands",
+   "src": "hands",
+   "kind": "clip",
+   "a": 30.46,
+   "b": 33.96,
+   "tr": "whip"
+  },
+  {
+   "name": "lips",
+   "src": "lips",
+   "kind": "clip",
+   "a": 33.96,
+   "b": 37.58,
+   "tr": "whip"
+  },
+  {
+   "name": "talk",
+   "src": "talk",
+   "kind": "clip",
+   "a": 37.58,
+   "b": 41.02,
+   "tr": "cube"
+  },
+  {
+   "name": "end",
+   "src": "end",
+   "kind": "clip",
+   "a": 41.02,
+   "b": 50.18,
+   "tr": "cube"
+  }
+ ],
+ "k": {
+  "crema0": 0.771,
+  "mattino": 1.213,
+  "meta": 2.396,
+  "tirare0": 4.309,
+  "inverno": 5.363,
+  "vento": 6.45,
+  "secca": 7.575,
+  "riscaldate": 8.555,
+  "perde": 10.059,
+  "acqua": 10.386,
+  "cosa": 11.98,
+  "sapere": 12.529,
+  "crema3": 14.361,
+  "idratino": 15.471,
+  "proteggano": 16.72,
+  "barriera": 17.414,
+  "efficace": 18.91,
+  "comfort4": 20.485,
+  "duraturo": 20.8,
+  "non4": 21.63,
+  "tempo": 22.655,
+  "detersione": 23.835,
+  "tampona": 24.83,
+  "senza": 25.998,
+  "applica5": 27.012,
+  "umida": 29.725,
+  "mani": 30.926,
+  "lavaggio": 33.185,
+  "uscire": 34.592,
+  "labbra": 36.156,
+  "balsamo": 36.798,
+  "vieni": 39.294,
+  "farmacia8": 40.29,
+  "raccontaci": 41.12
+ }
+}
