@@ -12,7 +12,7 @@ const fr = (sec: number) => Math.round(sec * FPS);
 const vo = (srcSec: number, len: number, from = 0): AudioCue => ({src: 'a/sv_522.m4a', from, start: srcSec, len, vol: 1});
 
 /* ───────── grafica di rete ───────── */
-const Burst: React.FC<{a?: string; b?: string; speed?: number}> = ({a = PINK, b = '#ff6aa6', speed = 1}) => {
+export const Burst: React.FC<{a?: string; b?: string; speed?: number}> = ({a = PINK, b = '#ff6aa6', speed = 1}) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{background: a, overflow: 'hidden'}}>
@@ -21,14 +21,14 @@ const Burst: React.FC<{a?: string; b?: string; speed?: number}> = ({a = PINK, b 
     </AbsoluteFill>
   );
 };
-const Logo: React.FC<{size?: number}> = ({size = 120}) => (
+export const Logo: React.FC<{size?: number}> = ({size = 120}) => (
   <div style={{width: size, height: size, borderRadius: size, background: PINK, border: `${size * 0.07}px solid #fff`, boxShadow: '0 6px 18px rgba(0,0,0,.45)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexDirection: 'column', lineHeight: 0.85}}>
     <span style={{fontFamily: F.meme, fontSize: size * 0.55, color: '#fff'}}>A</span>
     <span style={{fontFamily: F.black, fontSize: size * 0.17, color: YEL, letterSpacing: size * 0.03}}>SPIEGA</span>
   </div>
 );
 /** marchio di rete + "in diretta" */
-const Bug: React.FC<{live?: string}> = ({live = 'IN DIRETTA DAL BUFFET'}) => {
+export const Bug: React.FC<{live?: string}> = ({live = 'IN DIRETTA DAL BUFFET'}) => {
   const f = useCurrentFrame();
   return (
     <>
@@ -40,7 +40,7 @@ const Bug: React.FC<{live?: string}> = ({live = 'IN DIRETTA DAL BUFFET'}) => {
     </>
   );
 };
-const Chip: React.FC<{n: number; title: string; col: string}> = ({n, title, col}) => {
+export const Chip: React.FC<{n: number; title: string; col: string}> = ({n, title, col}) => {
   const f = useCurrentFrame();
   const a = lerp(f, 4, 16, 0, 1, ease);
   return (
@@ -50,7 +50,7 @@ const Chip: React.FC<{n: number; title: string; col: string}> = ({n, title, col}
     </div>
   );
 };
-const Lower: React.FC<{from: number; to: number; name: string; role: string}> = ({from, to, name, role}) => {
+export const Lower: React.FC<{from: number; to: number; name: string; role: string}> = ({from, to, name, role}) => {
   const f = useCurrentFrame();
   if (f < from || f >= to) return null;
   const a = lerp(f, from, from + 12, 0, 1, ease) * lerp(f, to - 10, to, 1, 0);
@@ -113,7 +113,7 @@ const Bubble: React.FC<{img: string; x: number; y: number; from: number; size: n
     </div>
   );
 };
-const Sigla: React.FC<{dur: number}> = ({dur}) => {
+export const Sigla: React.FC<{dur: number}> = ({dur}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const T = 84; // il tema si apre: entra il titolo
@@ -156,7 +156,7 @@ const Puntata: React.FC<{dur: number}> = () => {
 };
 
 /* ═════════ CARTELLI DI LEZIONE ═════════ */
-const mkBumper = (n: number, title: string, sub: string, col: string): React.FC<{dur: number}> => () => {
+export const mkBumper = (n: number, title: string, sub: string, col: string): React.FC<{dur: number}> => () => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const sp = spring({frame: f - 3, fps, config: {damping: 11, stiffness: 200}});

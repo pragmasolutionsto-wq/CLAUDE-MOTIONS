@@ -55,3 +55,10 @@ Musiche: `funk`, `saga`, `latin`, `epic`, `chill`. Render: `COMP=Natale node fue
 Codice in `Morro.tsx` + `morro3d.tsx` (mappa 3D con la macchina, oggetti low-poly in sovraimpressione). Tagli in `morro_cuts.json`, generati da `scripts/prep_morro.sh` in `public/m/c_<id>.mp4` (fuori da git, come foto `public/mp/` e voci `public/a/mv_<n>.m4a`).
 Musiche: `sneaky`, `traversata`, `spiaggia`, `rumba`, `epic`, `indagine`, `tramonto`, `sigla`. Regola: nessuna scritta sotto i 2,5 s, schede riassunto una riga alla volta.
 Render: `COMP=Morro node fuerte/scripts/render.mjs out/benvenuti_al_sud.mp4`.
+
+## Aurora spiega cose 2 — il parrucchiere (`Capp`)
+
+Puntata speciale: parte come il solito programma (sigla, lezioni, timbri) e a metà diventa uno spot oro su marrone per il parrucchiere.
+- `capp_cuts.json` + `scripts/prep_capp.sh <cartella MOV>` → `public/k/c_<id>.mp4` (fuori da git, come logo e musiche).
+- `Capp.tsx` (scaletta, grafica, spot), `capp3d.tsx` (forbici d'oro). Riusa sigla e cartelli di `Spiega.tsx`.
+- Render: `COMP=Capp node fuerte/scripts/render.mjs out/aurora_spiega_cose_2_cappucci.mp4`
