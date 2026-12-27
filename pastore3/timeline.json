@@ -1,0 +1,36 @@
+{
+ "fps": 30,
+ "duration": 79.82,
+ "sents": [
+  {
+   "t": 0.25,
+   "end": 12.04,
+   "txt": "Pranzi lunghi, dolci a ogni ora, tavole sempre piene: le feste sono belle, ma il tuo intestino se ne accorge. E forse non sai che, prendendoti cura di lui, ti prendi cura anche delle tue difese."
+  },
+  {
+   "t": 12.32,
+   "end": 25.52,
+   "txt": "Nell'intestino vive il microbiota, un insieme di batteri buoni che lavorano per noi ogni giorno. E l'intestino non serve solo a digerire: ospita gran parte delle nostre difese e dialoga continuamente con il sistema immunitario."
+  },
+  {
+   "t": 25.8,
+   "end": 39.0,
+   "txt": "Quando il microbiota è in equilibrio, le difese lavorano meglio. Ma i pasti abbondanti delle feste possono metterlo in difficoltà proprio quando stiamo tanto insieme al chiuso, e influenza e malanni di stagione passano più facilmente da una persona all'altra."
+  },
+  {
+   "t": 39.28,
+   "end": 55.35,
+   "txt": "Come aiutarlo, senza rinunciare alla festa? Partendo dalla tavola: frutta, verdura e cereali integrali sono ricchi di fibre, il cibo preferito dei batteri buoni. L'Organizzazione Mondiale della Sanità ne consiglia almeno 25 grammi al giorno, con la giusta quantità di acqua."
+  },
+  {
+   "t": 55.63,
+   "end": 67.57,
+   "txt": "In alcuni momenti, per esempio dopo una terapia antibiotica o dopo giorni di alimentazione poco equilibrata, possono aiutare anche i probiotici, come lattobacilli e bifidobatteri. Ma non sono tutti uguali."
+  },
+  {
+   "t": 67.85,
+   "end": 74.22,
+   "txt": "Per questo vieni a parlarne con noi: ti aiutiamo a scegliere quello che fa davvero per te. Ti aspettiamo in farmacia!"
+  }
+ ]
+}

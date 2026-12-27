@@ -1,0 +1,192 @@
+{
+ "shots": [
+  {
+   "name": "feast",
+   "src": "feast",
+   "kind": "clip",
+   "a": 0.0,
+   "b": 4.929,
+   "tr": "none"
+  },
+  {
+   "name": "belly",
+   "src": "belly",
+   "kind": "clip",
+   "a": 4.929,
+   "b": 7.45,
+   "tr": "whip"
+  },
+  {
+   "name": "shield",
+   "src": "shield",
+   "kind": "clip",
+   "a": 7.45,
+   "b": 12.2,
+   "tr": "cube"
+  },
+  {
+   "name": "micro",
+   "src": "micro",
+   "kind": "clip",
+   "a": 12.2,
+   "b": 17.404,
+   "tr": "cube"
+  },
+  {
+   "name": "gut",
+   "src": "gut",
+   "kind": "clip",
+   "a": 17.404,
+   "b": 22.496,
+   "tr": "whip"
+  },
+  {
+   "name": "shield2",
+   "src": "shield",
+   "kind": "clip",
+   "a": 22.496,
+   "b": 25.68,
+   "tr": "whip"
+  },
+  {
+   "name": "balance",
+   "src": "balance",
+   "kind": "clip",
+   "a": 25.68,
+   "b": 29.28,
+   "tr": "cube"
+  },
+  {
+   "name": "struggle",
+   "src": "struggle",
+   "kind": "clip",
+   "a": 29.28,
+   "b": 32.615,
+   "tr": "whip"
+  },
+  {
+   "name": "indoor",
+   "src": "indoor",
+   "kind": "clip",
+   "a": 32.615,
+   "b": 39.16,
+   "tr": "whip"
+  },
+  {
+   "name": "table",
+   "src": "table",
+   "kind": "clip",
+   "a": 39.16,
+   "b": 43.62,
+   "tr": "cube"
+  },
+  {
+   "name": "fiber",
+   "src": "fiber",
+   "kind": "clip",
+   "a": 43.62,
+   "b": 48.809,
+   "tr": "whip"
+  },
+  {
+   "name": "scale",
+   "src": "scale",
+   "kind": "clip",
+   "a": 48.809,
+   "b": 55.51,
+   "tr": "whip"
+  },
+  {
+   "name": "antib",
+   "src": "antib",
+   "kind": "clip",
+   "a": 55.51,
+   "b": 61.88,
+   "tr": "cube"
+  },
+  {
+   "name": "probio",
+   "src": "probio",
+   "kind": "clip",
+   "a": 61.88,
+   "b": 65.754,
+   "tr": "whip"
+  },
+  {
+   "name": "shelf",
+   "src": "shelf",
+   "kind": "clip",
+   "a": 65.754,
+   "b": 67.73,
+   "tr": "whip"
+  },
+  {
+   "name": "talk",
+   "src": "talk",
+   "kind": "clip",
+   "a": 67.73,
+   "b": 72.312,
+   "tr": "cube"
+  },
+  {
+   "name": "end",
+   "src": "end",
+   "kind": "clip",
+   "a": 72.312,
+   "b": 79.82,
+   "tr": "cube"
+  }
+ ],
+ "k": {
+  "pranzi": 0.28,
+  "dolci": 1.29,
+  "tavole": 2.147,
+  "feste0": 3.65,
+  "intestino0": 5.754,
+  "accorge": 6.663,
+  "prendendoti": 8.81,
+  "difese0": 11.525,
+  "microbiota1": 13.502,
+  "batteri1": 15.11,
+  "lavorano1": 15.989,
+  "solo": 19.166,
+  "digerire": 19.606,
+  "ospita": 20.192,
+  "difese1": 22.107,
+  "dialoga": 22.823,
+  "sistema": 24.288,
+  "equilibrio2": 27.028,
+  "meglio": 28.766,
+  "pasti": 29.739,
+  "difficolta": 32.002,
+  "insieme2": 33.73,
+  "chiuso": 34.262,
+  "influenza": 35.092,
+  "malanni": 35.624,
+  "persona": 38.141,
+  "senza": 40.33,
+  "festa": 41.341,
+  "tavola": 42.921,
+  "frutta": 43.82,
+  "verdura": 44.15,
+  "cereali": 44.838,
+  "fibre": 46.501,
+  "cibo": 46.916,
+  "mondiale": 50.201,
+  "g25": 52.279,
+  "giorno3": 53.387,
+  "acqua": 55.013,
+  "terapia": 57.867,
+  "alimentazione": 59.759,
+  "probiotici": 63.172,
+  "lattobacilli": 64.182,
+  "bifido": 64.993,
+  "tutti": 66.834,
+  "uguali": 67.105,
+  "vieni": 68.319,
+  "noi5": 69.345,
+  "scegliere": 70.654,
+  "davvero": 71.679,
+  "aspettiamo": 72.558
+ }
+}
