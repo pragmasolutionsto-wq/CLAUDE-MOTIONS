@@ -25,12 +25,17 @@ const TESTO = new Set(['.html', '.js', '.css', '.json', '.txt', '.svg']);
 
 const walk = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
 if (SLUG && !statSync(join(dist, SLUG), { throwIfNoEntry: false })) { console.error(`Demo "${SLUG}" non trovata in dist/`); process.exit(1); }
+// Di _astro/ si caricano solo i file raggiungibili dalle pagine pubblicate (gli script degli altri layout pesano per niente)
+const nomiAstro = readdirSync(join(dist, '_astro')); const usati = new Set();
+const segui = (testo) => { for (const n of nomiAstro) if (!usati.has(n) && testo.includes(n)) { usati.add(n); if (/\.(js|css)$/.test(n)) segui(readFileSync(join(dist, '_astro', n), 'utf8')); } };
+for (const f of walk(dist)) { const r = relative(dist, f); if (r.endsWith('.html') && (!r.includes('/') || tieni.includes(r.split('/')[0]))) segui(readFileSync(f, 'utf8')); }
 const files = {};
 for (const f of walk(dist)) {
   const rel = '/' + relative(dist, f);
   if (rel === '/_headers') continue; // gli header li mette il worker
   if (rel.includes('/brand/')) continue; // originali estratti dal sito: restano in repo, non online
   const primo = rel.split('/')[1];
+  if (primo === '_astro' && !usati.has(rel.slice(8))) continue;
   if (rel.split('/').length > 2 && primo !== '_astro' && !tieni.includes(primo)) continue; // solo la demo richiesta + file comuni
   const ext = extname(f).toLowerCase();
   const buf = readFileSync(f);
