@@ -42,6 +42,7 @@ export const Eclissi: React.FC = () => {
       <Geo v={v} cx={W / 2} cy={500} sea="#1B3550" land="#B9A98A" line="#1B3550" lw={2} hi={{Italy: PAPER}} draw={(ctx, _p, path) => {
         ctx.beginPath(); E.forEach((e, i) => { const n = E[i + 1] ?? e; for (let q = 0; q < 1; q += 0.2) path(geoCircle().center([lerp(e.lon, n.lon, q), lerp(e.lat, n.lat, q)]).radius(e.r / 111)()); }); ctx.globalAlpha = 0.34; ctx.fillStyle = YEL; ctx.fill('nonzero'); ctx.globalAlpha = 1;
         const xy = p(pos); if (xy) { const rr = (E[Math.floor(i0)].r / 6371) * v.k; const g = ctx.createRadialGradient(xy[0], xy[1], rr * 0.8, xy[0], xy[1], rr * 13); g.addColorStop(0, 'rgba(6,7,14,.93)'); g.addColorStop(0.12, 'rgba(6,7,14,.72)'); g.addColorStop(0.5, 'rgba(6,7,14,.34)'); g.addColorStop(1, 'rgba(6,7,14,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.beginPath(); path(geoCircle().center(pos).radius(E[Math.floor(i0)].r / 111)()); ctx.fillStyle = '#05060C'; ctx.fill(); ctx.strokeStyle = YEL; ctx.lineWidth = 4; ctx.stroke(); } }} />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 420, background: 'linear-gradient(180deg, rgba(10,20,34,.94) 30%, rgba(10,20,34,.72) 62%, rgba(10,20,34,0))'}} />
       <Pin xy={p([12.6, 35.5]) as [number, number]} l="Lampedusa 99,8%" p={inn(t, c('ec1', 'copre') - 0.2)} bg={YEL} c={INK} s={44} dx={28} dy={-56} />
       <Pin xy={p([12.5, 41.9]) as [number, number]} l="Roma 74%" p={inn(t, c('ec1', 'copre') + 0.4)} bg={PAPER} c={INK} s={32} dx={26} dy={-24} />
       <Txt x={80} y={120} s={150} w={880} st={84} c={PAPER} lh={0.9}>{loc}</Txt><Txt x={86} y={272} s={36} w={560} c={PAPER}>ora italiana, posizione calcolata dell'ombra</Txt>
@@ -85,6 +86,7 @@ export const Caldo: React.FC = () => {
     </div>
     <Full bg={RED} style={{transform: `translateX(${(1 - s2) * W}px) translateY(${-s3 * H}px)`}}>
       {s2 > 0 && s3 < 1 && <Geo v={V2} cx={1180} cy={560} sea={RED} land="#FFB03A" line={INK} lw={6} fine />}
+      {s2 > 0 && s3 < 1 && <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 190, background: `linear-gradient(180deg, ${RED} 52%, rgba(238,58,31,0))`}} />}
       <Svg>{Array.from({length: 5}, (_, i) => { const q = ((t * 0.35 + i / 5) % 1); const P = proj(V2, 1180, 560)([15.0, 37.18]) as [number, number]; return <circle key={i} cx={P[0]} cy={P[1]} r={q * 420} fill="none" stroke={PAPER} strokeWidth={7} opacity={(1 - q) * 0.9} />; })}</Svg>
       <Txt x={76} y={120} s={400} w={900} st={84} c={PAPER} lh={0.9} ls={-0.03}>{Math.round(lerp(31, 49, eO(prog(t, c('ca2'), c('ca2', 'quarantanove') + 0.3))))}°</Txt>
       <Txt x={90} y={490} s={52} w={760} st={90} c={PAPER} o={inn(t, c('ca2', 'Sicilia'))}>Sicilia, agosto</Txt>
@@ -127,8 +129,8 @@ export const Ottobre: React.FC = () => {
     </div>
     <div style={{position: 'absolute', inset: 0, transform: `translateX(${(1 - sL) * W}px) translateY(${-s3 * H}px)`}}>
       <Title x={80} y={130} s={170} at={c('ot2', 'primo') - 0.5} lines={['MANCA', 'IL PRIMO', 'GRADINO']} st={78} />
-      <Svg><g stroke={INK} strokeWidth={26} fill="none"><path d="M1240 900 L1330 90 M1640 900 L1550 90" /></g>{Array.from({length: 6}, (_, i) => { const y = 780 - i * 122; const k = (900 - y) / 810 * 90; return <line key={i} x1={1240 + k} x2={1640 - k} y1={y} y2={y} stroke={i < 2 ? RED : INK} strokeWidth={i < 2 ? 7 : 24} strokeDasharray={i < 2 ? '20 14' : undefined} />; })}
-        <g transform={`translate(1130,${900 - Math.sin(jump * Math.PI) * 170})`} stroke={INK} strokeWidth={17} fill="none" strokeLinecap="square"><circle cx={0} cy={-190} r={27} fill={INK} stroke="none" /><path d={`M0 -150 V-70 L-26 0 M0 -70 L26 0 M0 -138 L${lerp(-40, 70, Math.sin(jump * Math.PI))} ${lerp(-84, -215, Math.sin(jump * Math.PI))} M0 -138 L${lerp(38, 90, Math.sin(jump * Math.PI))} ${lerp(-84, -190, Math.sin(jump * Math.PI))}`} /></g></Svg>
+      <Svg><g transform="translate(1440 900) scale(.9) translate(-1440 -900)"><g stroke={INK} strokeWidth={26} fill="none"><path d="M1240 900 L1330 90 M1640 900 L1550 90" /></g>{Array.from({length: 6}, (_, i) => { const y = 780 - i * 122; const k = (900 - y) / 810 * 90; return <line key={i} x1={1240 + k} x2={1640 - k} y1={y} y2={y} stroke={i < 2 ? RED : INK} strokeWidth={i < 2 ? 7 : 24} strokeDasharray={i < 2 ? '20 14' : undefined} />; })}
+        <g transform={`translate(1130,${900 - Math.sin(jump * Math.PI) * 170})`} stroke={INK} strokeWidth={17} fill="none" strokeLinecap="square"><circle cx={0} cy={-190} r={27} fill={INK} stroke="none" /><path d={`M0 -150 V-70 L-26 0 M0 -70 L26 0 M0 -138 L${lerp(-40, 70, Math.sin(jump * Math.PI))} ${lerp(-84, -215, Math.sin(jump * Math.PI))} M0 -138 L${lerp(38, 90, Math.sin(jump * Math.PI))} ${lerp(-84, -190, Math.sin(jump * Math.PI))}`} /></g></g></Svg>
       <Txt x={84} y={690} s={44} w={620} lh={1.2} o={inn(t, c('ot2', 'primo') + 0.3)}>Meno assunzioni di chi inizia,<br />più che licenziamenti di massa</Txt>
     </div>
     <Full bg={INK} style={{transform: `translateY(${(1 - s3) * H}px)`}}>
@@ -141,7 +143,7 @@ export const Ottobre: React.FC = () => {
         <rect x={860} y={810} width={980} height={8} fill={PAPER} /></Svg>
       <Txt x={84} y={600} s={48} w={620} lh={1.2} c={PAPER} o={inn(t, c('ot3', 'lavatrice') - 0.3)}>La lavatrice?<br />Ancora noi.</Txt>
     </Full>
-    <Fonti items={[[0.6, 'previsione', 'Fonte: Goldman Sachs, ritmo annualizzato a fine 2027'], [c('ot2') + 0.1, 'scenario', 'Andamento illustrativo, indice 100 a gennaio'], [c('ot3') + 0.1, 'previsione', 'Piani annunciati dai produttori per il 2027']]} />
+    <Fonti items={[[0.6, 'previsione', 'Fonte: Goldman Sachs, ritmo annualizzato a fine 2027'], [c('ot2') + 0.1, 'scenario', 'Andamento illustrativo, indice 100 a gennaio'], [c('ot2', 'primo') - 0.3, 'scenario', 'Ipotesi sul lavoro dei ventenni, non una statistica'], [c('ot3') + 0.1, 'previsione', 'Piani annunciati dai produttori per il 2027']]} />
   </Full>;
 };
 
