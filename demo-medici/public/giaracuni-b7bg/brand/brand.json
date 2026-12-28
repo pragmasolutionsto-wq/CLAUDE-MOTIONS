@@ -1,0 +1,29 @@
+{
+  "medico": "Dott. Marco Giaracuni",
+  "specialita": "Ortopedia e Traumatologia",
+  "sito": "https://www.marcogiaracuni.it/",
+  "logo": {
+    "originale": "brand/foto/logo7.jpg (G azzurra in un cerchio grigio con tacca)",
+    "web": "img/marchio.png"
+  },
+  "colori": {
+    "azzurro": "#00A7DB",
+    "blu": "#0085C8",
+    "grigio": "#E6E6E6",
+    "notte": "#04111F (dalle sue slide sulla ramp lesion)"
+  },
+  "font_sito": "font di sistema Webnode; demo: Geologica + Wix Madefor Text",
+  "motivo": "il cerchio con la tacca del logo è la visuale dell’artroscopio",
+  "foto": "brand/foto/ (escluse: foto con pazienti riconoscibili e famiglia)",
+  "modello3d": "Z-Anatomy / BodyParts3D, CC BY-SA 4.0, da npm @authorod/svitylo-3d-anatomy-data 1.2.0; ginocchio destro estratto, suddiviso, occlusione e cartilagine calcolate",
+  "contatti": {
+    "telefono": "328 594 4051",
+    "email": "m.giaracuni@gmail.com",
+    "whatsapp": "328 594 4051 (dichiarato abilitato a WhatsApp nei suoi protocolli LCA in PDF)",
+    "instagram": "dottmarcogiaracuni_ortopedico"
+  },
+  "premi": [
+    "MioDottore Awards 2026: attestato «1° più apprezzato in Italia in Ortopedia»",
+    "Roberto Pessina Award 2022"
+  ]
+}

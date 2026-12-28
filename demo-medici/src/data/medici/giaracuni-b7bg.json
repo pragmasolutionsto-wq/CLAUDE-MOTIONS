@@ -1,0 +1,1198 @@
+{
+  "slug": "giaracuni-b7bg",
+  "layout": "artroscopia",
+  "sitoOrigine": "https://www.marcogiaracuni.it/",
+  "titolo": "Dott.",
+  "nome": "Marco Giaracuni",
+  "specialita": "Ortopedico e traumatologo",
+  "firma": "Ortopedico e traumatologo",
+  "citta": "Aradeo (Lecce)",
+  "meta": {
+    "title": "Dott. Marco Giaracuni · Ortopedico ad Aradeo e Lecce: ginocchio, crociato, artroscopia",
+    "description": "Ortopedico e traumatologo ad Aradeo, in provincia di Lecce. Ginocchio, legamento crociato anteriore, menischi, artroscopia, traumi sportivi, ortopedia pediatrica, ecografia. Prenoti la visita su WhatsApp."
+  },
+  "brand": {
+    "header": "marchio",
+    "logoScuro": "/giaracuni-b7bg/img/marchio.png",
+    "logoChiaro": "/giaracuni-b7bg/img/marchio.png",
+    "marchio": "/giaracuni-b7bg/img/marchio.png",
+    "logoAlt": "Dott. Marco Giaracuni, ortopedico e traumatologo"
+  },
+  "foto": {
+    "ritratto": "/giaracuni-b7bg/img/ritratto.webp",
+    "ritrattoAlt": "Il Dott. Marco Giaracuni in camice",
+    "volto": "/giaracuni-b7bg/img/volto.webp",
+    "sala": "/giaracuni-b7bg/img/sala.webp",
+    "attesa": "/giaracuni-b7bg/img/attesa.webp",
+    "scrivania": "/giaracuni-b7bg/img/scrivania.webp",
+    "lettino": "/giaracuni-b7bg/img/lettino.webp",
+    "maglie": "/giaracuni-b7bg/img/maglie.webp",
+    "premio": "/giaracuni-b7bg/img/premio.webp",
+    "artro": "/giaracuni-b7bg/img/artro.webp",
+    "rm": "/giaracuni-b7bg/img/rm.webp",
+    "firma": "/giaracuni-b7bg/img/firma.png",
+    "modello": "/giaracuni-b7bg/img/ginocchio.bin",
+    "lente": "/giaracuni-b7bg/img/lente.webp"
+  },
+  "hero": {
+    "eyebrow": "Ortopedico e traumatologo · Aradeo, Lecce",
+    "titolo": "Cinque millimetri per guardare dentro il Suo ginocchio.",
+    "testo": "È la misura del taglio con cui entra l’ottica dell’artroscopia. Mi occupo di crociati, menischi e traumi dello sport, dalla prima visita al ritorno in campo.",
+    "ctaPrenota": "Prenoti su WhatsApp",
+    "ctaContatta": "Chiami"
+  },
+  "motivi": [
+    {
+      "id": "ginocchio",
+      "nome": "Dolore al ginocchio",
+      "frase": "un dolore al ginocchio"
+    },
+    {
+      "id": "crociato",
+      "nome": "Legamento crociato",
+      "frase": "un problema al legamento crociato"
+    },
+    {
+      "id": "menisco",
+      "nome": "Menisco",
+      "frase": "un problema al menisco"
+    },
+    {
+      "id": "sport",
+      "nome": "Trauma sportivo",
+      "frase": "un trauma sportivo"
+    },
+    {
+      "id": "spalla",
+      "nome": "Spalla",
+      "frase": "un dolore alla spalla"
+    },
+    {
+      "id": "caviglia",
+      "nome": "Caviglia e piede",
+      "frase": "un problema alla caviglia o al piede"
+    },
+    {
+      "id": "bambino",
+      "nome": "Visita ortopedica per un bambino",
+      "frase": "una visita ortopedica per mio figlio"
+    },
+    {
+      "id": "ecografia",
+      "nome": "Ecografia",
+      "frase": "un’ecografia muscolo-scheletrica"
+    },
+    {
+      "id": "controllo",
+      "nome": "Controllo dopo un intervento",
+      "frase": "un controllo dopo un intervento"
+    },
+    {
+      "id": "altro",
+      "nome": "Altro problema ortopedico",
+      "frase": "un altro problema ortopedico"
+    }
+  ],
+  "aree": {
+    "titolo": "",
+    "intro": "",
+    "voci": []
+  },
+  "fiducia": [],
+  "bio": {
+    "titolo": "Chi sono",
+    "paragrafi": [],
+    "tappe": [],
+    "societaLabel": "",
+    "societa": []
+  },
+  "recensioni": {
+    "titolo": "",
+    "nota": "",
+    "voci": []
+  },
+  "metodo": {
+    "titolo": "",
+    "intro": "",
+    "punti": []
+  },
+  "banda": {
+    "img": "",
+    "titolo": "",
+    "testo": ""
+  },
+  "articolo": {
+    "id": "crociato-anteriore",
+    "categoria": "Crociato",
+    "titolo": "Rottura del crociato anteriore: cosa succede e come si decide",
+    "img": "/giaracuni-b7bg/img/crociati.webp",
+    "tempoLettura": "8 min",
+    "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+    "intro": "Un cambio di direzione, il piede che resta fermo, uno schiocco. Chi si è rotto il crociato anteriore racconta quasi sempre la stessa scena. Le spiego che cosa succede dentro il ginocchio, quali esami servono davvero e come si decide se operare.",
+    "sezioni": [
+      {
+        "titolo": "A che cosa serve il crociato anteriore",
+        "paragrafi": [
+          "Il legamento crociato anteriore si trova al centro del ginocchio e unisce il femore alla tibia. Insieme al crociato posteriore forma una croce, da cui il nome. Il suo compito è impedire alla tibia di scivolare in avanti rispetto al femore e controllare le rotazioni.",
+          "Camminando in linea retta lo si usa poco. Diventa essenziale quando si cambia direzione, si frena, si atterra da un salto o si ruota su una gamba sola: i gesti del calcio, del basket, della pallavolo, dello sci."
+        ]
+      },
+      {
+        "titolo": "Come si rompe",
+        "paragrafi": [
+          "Nella maggior parte dei casi non c’è nessuno scontro. Il piede resta piantato a terra, il corpo ruota, e tutta la torsione si scarica sul ginocchio. Altre volte succede atterrando male da un salto o per un contrasto.",
+          "Al momento del trauma molti sentono uno schiocco, un «pop» netto. Il dolore è forte, il ginocchio si gonfia nel giro di poco tempo e spesso non si riesce a riprendere il gioco."
+        ],
+        "elenco": [
+          "uno schiocco al momento della torsione",
+          "gonfiore che compare subito, nelle prime ore",
+          "difficoltà a stendere o piegare completamente la gamba",
+          "nei giorni successivi, la sensazione che il ginocchio ceda"
+        ],
+        "chiusura": "Il gonfiore passa dopo qualche settimana e il dolore si riduce. È il momento in cui molti pensano di essere guariti. Il cedimento, però, torna appena si ricomincia a correre o a cambiare direzione."
+      },
+      {
+        "titolo": "Le prime ore",
+        "paragrafi": [
+          "Se ha appena avuto un trauma, si fermi. Riposo, ghiaccio con un panno a proteggere la pelle, gamba sollevata, carico ridotto con l’aiuto delle stampelle se appoggiare fa male. Poi faccia vedere il ginocchio.",
+          "Vada in pronto soccorso se non riesce ad appoggiare il piede, se la gamba è deformata, se il ginocchio è bloccato o se il piede è freddo, pallido o insensibile."
+        ]
+      },
+      {
+        "titolo": "La diagnosi: prima la storia, poi le mani, poi la risonanza",
+        "paragrafi": [
+          "L’ordine conta. La prima cosa che faccio è ascoltare: come è successo, che rumore ha sentito, quando si è gonfiato. Il racconto di un crociato rotto è spesso così preciso da orientare già la diagnosi.",
+          "Poi visito il ginocchio, confrontandolo con l’altro. Ci sono manovre specifiche che misurano quanto la tibia scivola in avanti e se il ginocchio è stabile in rotazione.",
+          "Solo a questo punto servono le immagini. La radiografia esclude una frattura. La risonanza magnetica conferma la lesione e mostra lo stato dei menischi, della cartilagine e degli altri legamenti. Una risonanza letta senza visita, invece, può portare fuori strada."
+        ]
+      },
+      {
+        "titolo": "Si opera sempre?",
+        "paragrafi": [
+          "No. La decisione dipende dalla persona più che dall’immagine. Contano l’età, il lavoro, lo sport che pratica e quello che vuole continuare a fare, quanto il ginocchio è instabile e se ci sono lesioni associate.",
+          "Chi fa una vita tranquilla, non pratica sport di rotazione e non avverte cedimenti può seguire un percorso di fisioterapia per rinforzare quadricipite, flessori e controllo del movimento.",
+          "L’intervento si prende in considerazione quando il ginocchio cede, quando si vogliono riprendere sport con cambi di direzione o quando ci sono lesioni dei menischi che conviene riparare insieme. Un ginocchio che continua a cedere rischia di danneggiare menischi e cartilagine nel tempo."
+        ]
+      },
+      {
+        "titolo": "In che cosa consiste l’intervento",
+        "paragrafi": [
+          "Il legamento rotto di solito non si ricuce: si sostituisce con un tendine, che farà da nuovo legamento. L’operazione si esegue in artroscopia. Un’ottica entra da un’incisione di circa 5 millimetri e mostra l’interno del ginocchio su uno schermo; altre piccole incisioni servono per gli strumenti.",
+          "Si preparano due tunnel, uno nella tibia e uno nel femore, e si fa passare il nuovo legamento. La posizione dei tunnel è uno dei passaggi più importanti: se sono fuori posto il legamento lavora male, e il ginocchio può restare instabile o rigido.",
+          "Durante la stessa artroscopia controllo tutto il resto, compresa la parte posteriore del menisco interno, dove può nascondersi una lesione che la risonanza non sempre mostra."
+        ]
+      },
+      {
+        "titolo": "E dopo?",
+        "paragrafi": [
+          "Il recupero è metà del lavoro. In genere già il giorno dopo ci si alza con il tutore e due stampelle. Verso il trentesimo giorno, se la visita di controllo va bene, si può tornare a guidare e a nuotare. La corsa arriva dopo il sessantesimo giorno, lo sport agonistico si valuta dopo il quarto o quinto mese.",
+          "La maggior parte delle persone torna all’attività completa tra il sesto e l’ottavo mese. Il nuovo legamento ha bisogno di circa sei mesi per maturare: sentirsi bene prima non significa essere pronti."
+        ]
+      },
+      {
+        "titolo": "I rischi",
+        "paragrafi": [
+          "Come ogni intervento, anche la ricostruzione del crociato ha possibili complicazioni: infezione, trombosi, rigidità, dolore nella zona del prelievo, una nuova rottura. Sono poco frequenti, ma ne parliamo sempre prima, insieme alle alternative, così che Lei possa decidere sapendo tutto."
+        ]
+      },
+      {
+        "titolo": "Cosa portare alla visita",
+        "paragrafi": [
+          "Porti tutto quello che ha: radiografie, risonanza con il CD o le immagini, referti del pronto soccorso, elenco dei farmaci che prende. Se ha un video del momento dell’infortunio, porti anche quello: a volte dice più di molte parole."
+        ]
+      }
+    ]
+  },
+  "blog": [
+    {
+      "id": "ramp-lesion",
+      "categoria": "Menisco",
+      "titolo": "Ramp lesion: la lesione del menisco che può sfuggire",
+      "img": "/giaracuni-b7bg/img/artro.webp",
+      "tempoLettura": "7 min",
+      "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+      "intro": "Il crociato si rompe, la risonanza lo conferma, si programma l’intervento. Ma dietro, in un angolo difficile da vedere, il menisco interno può essersi staccato dalla capsula. Si chiama ramp lesion. Le spiego perché vale la pena cercarla.",
+      "sezioni": [
+        {
+          "titolo": "Dove si trova",
+          "paragrafi": [
+            "Il menisco interno è una mezzaluna di fibrocartilagine appoggiata sulla tibia. La sua parte posteriore, il corno posteriore, è ancorata alla capsula, l’involucro che racchiude il ginocchio. La zona di passaggio tra menisco e capsula è chiamata «rampa».",
+            "La ramp lesion è il distacco in quel punto. Il corpo del menisco può sembrare intatto, ma non è più fissato come dovrebbe e si muove quando il ginocchio lavora."
+          ]
+        },
+        {
+          "titolo": "Perché si associa al crociato",
+          "paragrafi": [
+            "Il crociato anteriore e la parte posteriore del menisco interno fanno in parte lo stesso lavoro: frenano la tibia che tende a scivolare in avanti. Nella torsione che rompe il crociato, quella zona del menisco viene schiacciata e tirata, e può cedere.",
+            "Per questo la ramp lesion si trova soprattutto in chi ha una rottura del crociato anteriore. E può comparire o peggiorare se il ginocchio, dopo il trauma, continua a cedere per mesi."
+          ]
+        },
+        {
+          "titolo": "Perché può sfuggire",
+          "paragrafi": [
+            "Ci sono due motivi. Il primo è la risonanza: si esegue di solito a ginocchio disteso, una posizione in cui il distacco tende a chiudersi e a diventare poco visibile. L’esame può suggerire un’interruzione del profilo tra menisco e capsula, ma un referto negativo non la esclude.",
+            "Il secondo è l’artroscopia stessa. Guardando il ginocchio soltanto dal davanti, la parte posteriore interna resta in ombra. Bisogna andare a esplorarla di proposito, portando l’ottica nel compartimento posteriore e toccando il menisco con un piccolo uncino per sentire se è stabile."
+          ],
+          "chiusura": "Quando opero un crociato, controllare quella zona fa parte dell’intervento."
+        },
+        {
+          "titolo": "Quali sintomi dà",
+          "paragrafi": [
+            "Da sola non ha un segnale inconfondibile. Chi ce l’ha riferisce i disturbi della rottura del crociato, a cui può aggiungersi un dolore nella parte interna e posteriore del ginocchio."
+          ],
+          "elenco": [
+            "dolore sul lato interno, verso il dietro",
+            "fastidio piegando molto il ginocchio",
+            "senso di instabilità dopo un trauma in torsione",
+            "gonfiore che ritorna dopo lo sforzo"
+          ],
+          "chiusura": "Sono sintomi comuni a molte altre lesioni. Servono a farsi vedere, non a farsi la diagnosi da soli."
+        },
+        {
+          "titolo": "Perché non va ignorata",
+          "paragrafi": [
+            "Se si ricostruisce il crociato e si lascia il menisco staccato, il ginocchio può conservare una parte dell’instabilità. Il nuovo legamento lavora di più, in un periodo in cui sta ancora maturando.",
+            "C’è poi il ruolo del menisco: ammortizza e distribuisce il carico sulla cartilagine. Conservarlo, quando si può, significa proteggere il ginocchio negli anni."
+          ]
+        },
+        {
+          "titolo": "Come si ripara",
+          "paragrafi": [
+            "Non tutte le lesioni vanno trattate allo stesso modo. Quelle piccole e stabili possono anche solo essere sorvegliate o stimolate a guarire. Quelle instabili, che si aprono quando le si tocca, in genere conviene ripararle.",
+            "La riparazione si fa in artroscopia, con punti che riavvicinano il menisco alla capsula. Una delle tecniche si chiama «all-inside»: gli ancoraggi si posizionano dall’interno, senza aprire il ginocchio. La zona è ben irrorata dal sangue, e questo aiuta la guarigione.",
+            "La scelta dipende da forma e dimensione della lesione, stabilità del ginocchio, età e obiettivi. Di solito si esegue nello stesso intervento con cui si ricostruisce il crociato."
+          ]
+        },
+        {
+          "titolo": "Cambia il recupero?",
+          "paragrafi": [
+            "Un po’ sì. Un menisco riparato va protetto nelle prime settimane, quindi il carico e soprattutto la flessione profonda possono essere aumentati con più gradualità. Il fisioterapista riceve indicazioni precise e il programma viene adattato.",
+            "Sul lungo periodo i tempi restano dettati soprattutto dal crociato: il ritorno agli sport di rotazione si valuta dopo diversi mesi, con il ginocchio stabile e la forza recuperata."
+          ]
+        },
+        {
+          "titolo": "Un caso recente",
+          "paragrafi": [
+            "Le immagini che vede in questo sito, nella parte del viaggio dentro il ginocchio, vengono da un mio caso di novembre 2026: una rottura del crociato con ramp lesion instabile. La risonanza la faceva sospettare, l’artroscopia l’ha confermata. Il menisco è stato riparato e il crociato ricostruito nello stesso intervento."
+          ]
+        },
+        {
+          "titolo": "Prima dell’intervento",
+          "paragrafi": [
+            "Se ha una rottura del crociato e sta decidendo che cosa fare, le settimane di attesa non sono tempo perso. Un ginocchio sgonfio, che si stende bene e con un quadricipite attivo arriva all’intervento in condizioni migliori e riparte più in fretta.",
+            "In questo periodo eviti gli sport con torsioni e cambi di direzione. Ogni nuovo cedimento può allargare la lesione del menisco e danneggiare la cartilagine. Camminare, pedalare senza sforzo e nuotare, se il ginocchio lo permette, in genere vanno bene: lo stabiliamo insieme durante la visita."
+          ]
+        },
+        {
+          "titolo": "Domande frequenti",
+          "paragrafi": [
+            "Le domande che ricevo più spesso:"
+          ],
+          "elenco": [
+            "La risonanza non ne parla: posso stare tranquillo? Non del tutto. Se c’è una rottura del crociato, la zona va controllata comunque in artroscopia.",
+            "Può guarire da sola? Le lesioni piccole e stabili a volte sì. Quelle instabili difficilmente.",
+            "Si può togliere il pezzo di menisco? In questa zona, quando è possibile, si preferisce riparare: il menisco serve.",
+            "Riguarda solo gli sportivi? È più frequente dopo traumi sportivi, ma può capitare a chiunque rompa il crociato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "riabilitazione-crociato",
+      "categoria": "Riabilitazione",
+      "titolo": "Dopo il crociato: la riabilitazione, fase per fase",
+      "img": "/giaracuni-b7bg/img/rep-ginocchio.webp",
+      "tempoLettura": "8 min",
+      "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+      "intro": "L’intervento dura circa un’ora, il recupero mesi. È qui che si decide gran parte del risultato. Le descrivo le fasi del percorso che indico ai miei pazienti, con i tempi e gli errori da evitare.",
+      "sezioni": [
+        {
+          "titolo": "Perché i tempi contano",
+          "paragrafi": [
+            "Il tendine usato per sostituire il crociato deve trasformarsi in un legamento. L’organismo lo colonizza, lo rimodella, lo rinforza. Ci vogliono circa sei mesi, e in una fase intermedia il nuovo legamento è più debole di quanto fosse il giorno dell’intervento.",
+            "Il dolore però passa molto prima. È questa la trappola: il ginocchio sembra a posto quando ancora non lo è."
+          ]
+        },
+        {
+          "titolo": "I primi giorni in ospedale",
+          "paragrafi": [
+            "Il giorno dell’intervento si riposa, con antibiotico e farmaci per il dolore. Il giorno dopo si tolgono i drenaggi, si indossa il tutore e il ginocchio comincia a muoversi con il Kinetec, un apparecchio che piega e stende la gamba lentamente. Ci si alza e si cammina, con il carico che si riesce a tollerare. In genere il terzo giorno si torna a casa."
+          ]
+        },
+        {
+          "titolo": "Le prime due settimane a casa",
+          "paragrafi": [
+            "Gli obiettivi sono tre: sgonfiare, stendere del tutto il ginocchio, risvegliare il quadricipite."
+          ],
+          "elenco": [
+            "ghiaccio tre o quattro volte al giorno, 5-10 minuti ogni volta",
+            "ginocchio ben disteso quando riposa, senza cuscini sotto",
+            "contrazioni del quadricipite più volte al giorno",
+            "flessione da 0 a 90 gradi nella prima settimana, da 90 a 110 nella seconda",
+            "due stampelle nei primi giorni, con il piede appoggiato a terra"
+          ],
+          "chiusura": "L’estensione completa è la cosa più importante. Un ginocchio che non si stende bene nelle prime settimane fatica a recuperarla dopo."
+        },
+        {
+          "titolo": "Dal 15° al 30° giorno",
+          "paragrafi": [
+            "Verso il quindicesimo giorno si tolgono i punti e dal giorno dopo comincia la fisioterapia vera. In casa si cammina senza tutore, fuori lo si tiene ancora. Si lavora con cyclette senza resistenza a sellino alto, rinforzo progressivo di quadricipite, flessori, adduttori e abduttori, stretching, esercizi in acqua.",
+            "L’acqua è una grande alleata: toglie peso, permette di camminare con uno schema corretto e aiuta a ritrovare fluidità."
+          ]
+        },
+        {
+          "titolo": "Dal 30° al 60° giorno",
+          "paragrafi": [
+            "A un mese ci vediamo per il controllo. Se tutto procede bene si torna a guidare e a nuotare. In questa fase si cammina liberamente, si aggiungono mini squat, pressa e cyclette con resistenza crescente. Molti rientrano al lavoro e ricominciano con la bicicletta su strada.",
+            "Un’avvertenza che trova anche nelle mie schede: evitare la leg extension. Mette il nuovo legamento sotto una tensione inutile."
+          ]
+        },
+        {
+          "titolo": "Dal 60° al 90° giorno",
+          "paragrafi": [
+            "Si prepara la corsa, prima sul tapis roulant. Entrano gli esercizi su pedane instabili, prima con due piedi e poi con uno, che insegnano di nuovo al ginocchio a reagire. È la parte che in termini tecnici si chiama propriocezione, e conta quanto la forza."
+          ]
+        },
+        {
+          "titolo": "Dal terzo mese allo sport",
+          "paragrafi": [
+            "Dopo il novantesimo giorno aumentano i carichi in palestra. Poi arrivano salti, cambi di direzione e gesti specifici dello sport praticato, seguiti dal fisioterapista e, se serve, dal preparatore atletico.",
+            "Lo sport agonistico si valuta dopo il quarto o quinto mese; la maggior parte delle persone torna all’attività completa tra il sesto e l’ottavo. Non decide il calendario da solo: servono un ginocchio stabile, una forza simile all’altra gamba e la fiducia nel movimento."
+          ]
+        },
+        {
+          "titolo": "I segnali da non ignorare",
+          "paragrafi": [
+            "Un po’ di gonfiore dopo una seduta intensa può capitare. Mi chiami invece se compare uno di questi segnali:"
+          ],
+          "elenco": [
+            "febbre, arrossamento o secrezione dalle ferite",
+            "dolore e gonfiore al polpaccio",
+            "gonfiore che aumenta invece di ridursi",
+            "ginocchio che non si stende più",
+            "un nuovo cedimento o un nuovo schiocco"
+          ],
+          "chiusura": "Se ha difficoltà a respirare o dolore al petto, chiami subito il 112."
+        },
+        {
+          "titolo": "Chi La segue in questo percorso",
+          "paragrafi": [
+            "La riabilitazione è un lavoro di squadra. Il fisioterapista La vede più volte alla settimana e regola gli esercizi giorno per giorno. Io controllo che il ginocchio sia stabile, che il movimento torni completo e che i tempi del nuovo legamento vengano rispettati. Se pratica sport, nelle ultime fasi entra in gioco anche il preparatore atletico.",
+            "Per questo Le consegno le schede divise per periodo: dal quindicesimo al trentesimo giorno, dal trentesimo al sessantesimo e dal sessantesimo al novantesimo. Le porti alla prima seduta. Così parliamo tutti la stessa lingua, anche se la palestra è lontana dal mio studio.",
+            "La parte che nessuno può fare al posto Suo è la costanza. Pochi minuti di esercizi ogni giorno valgono più di una lunga seduta una volta alla settimana."
+          ]
+        },
+        {
+          "titolo": "Gli errori più comuni",
+          "paragrafi": [
+            "Ne vedo soprattutto tre. Avere fretta, perché non fa più male. Fermarsi appena si cammina bene, senza recuperare la forza. Cambiare programma da soli, copiando gli esercizi di un amico o trovati online.",
+            "Ogni ginocchio ha i suoi tempi: dipendono dall’età, dalle lesioni associate, dallo sport e da come risponde. Le schede che trova in questo sito sono una traccia per Lei e per il fisioterapista, non un programma da seguire da soli."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piede-piatto-bambino",
+      "categoria": "Bambini",
+      "titolo": "Piede piatto nel bambino: quando preoccuparsi",
+      "img": "/giaracuni-b7bg/img/rep-piatto.webp",
+      "tempoLettura": "7 min",
+      "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+      "intro": "«Dottore, cammina con i piedi piatti». È una delle domande che i genitori mi fanno più spesso. Quasi sempre la risposta è tranquillizzante. Le spiego che cosa è normale, che cosa no e quando conviene una visita.",
+      "sezioni": [
+        {
+          "titolo": "Nei primi anni è normale",
+          "paragrafi": [
+            "Tutti i bambini piccoli hanno i piedi piatti. L’arco interno non si vede perché è coperto da un cuscinetto di grasso e perché legamenti e muscoli sono ancora molto elastici.",
+            "Con la crescita l’arco si forma da solo, nella maggior parte dei casi tra i 3 e i 7 anni, a volte anche dopo. In quell’età un piede che appoggia tutto a terra è una tappa, non una malattia."
+          ]
+        },
+        {
+          "titolo": "Flessibile o rigido: è questa la differenza",
+          "paragrafi": [
+            "La prima cosa da capire è se il piede è flessibile. In piedi l’arco scompare, ma se il bambino si alza sulle punte, o sta seduto con i piedi sollevati, ricompare. È il caso di gran lunga più comune e spesso non richiede cure.",
+            "Il piede piatto rigido invece resta piatto in ogni posizione, si muove poco e può essere doloroso. È raro e va studiato, perché a volte dipende da ossa del piede unite tra loro."
+          ]
+        },
+        {
+          "titolo": "La prova da fare a casa",
+          "paragrafi": [
+            "Chieda a Suo figlio di alzarsi sulle punte, scalzo, girato di spalle. Guardi due cose: se compare l’arco e se i talloni si girano leggermente verso l’interno. Se succede, il piede è flessibile. È un’indicazione utile, che non sostituisce la visita."
+          ]
+        },
+        {
+          "titolo": "Quando conviene una visita",
+          "paragrafi": [
+            "Un controllo è una buona idea se nota uno di questi segnali:"
+          ],
+          "elenco": [
+            "il bambino ha dolore ai piedi, alle caviglie o ai polpacci",
+            "si stanca presto, chiede di essere preso in braccio, evita di correre",
+            "un piede è molto diverso dall’altro",
+            "consuma le scarpe in modo evidente da un lato",
+            "l’arco non compare neppure sulle punte",
+            "dopo i 7-8 anni il piede è ancora molto piatto"
+          ],
+          "chiusura": "Se non ha disturbi e corre come gli altri, il più delle volte basta osservarlo crescere."
+        },
+        {
+          "titolo": "Che cosa faccio durante la visita",
+          "paragrafi": [
+            "Lo guardo camminare, scalzo, avanti e indietro. Poi sulle punte e sui talloni. Controllo la mobilità della caviglia e la lunghezza del tendine d’Achille, che se è corto può spingere il piede in basso, e do uno sguardo anche a ginocchia, anche e schiena.",
+            "Le radiografie servono solo quando c’è dolore, quando il piede è rigido o quando si sta valutando un trattamento. Per un piede flessibile che non fa male, di solito non sono necessarie."
+          ]
+        },
+        {
+          "titolo": "Plantari: servono?",
+          "paragrafi": [
+            "I plantari non formano l’arco. Possono dare sollievo a un bambino che ha dolore o si affatica, distribuendo meglio l’appoggio, ma non cambiano la forma del piede. A un bambino senza disturbi in genere non li prescrivo.",
+            "Anche le scarpe «correttive» non hanno dimostrato di modificare la crescita. Meglio una scarpa comoda, flessibile, della misura giusta."
+          ]
+        },
+        {
+          "titolo": "Che cosa aiuta davvero",
+          "paragrafi": [
+            "Camminare scalzi quando si può, sulla sabbia, sull’erba, in casa. Giocare, correre, arrampicarsi. I muscoli del piede si allenano usandoli. In Salento, con il mare a due passi, è la cura più semplice che ci sia.",
+            "Se il tendine d’Achille è corto o i muscoli sono deboli, qualche esercizio mirato può essere utile: allungamento del polpaccio, camminata sulle punte, afferrare piccoli oggetti con le dita dei piedi."
+          ]
+        },
+        {
+          "titolo": "Come prepararlo alla visita",
+          "paragrafi": [
+            "Un bambino che sa che cosa lo aspetta collabora di più. Gli dica che il dottore lo farà camminare, saltare e stare in punta di piedi, e che non c’è niente che faccia male. Lo vesta con pantaloncini comodi: devo vedere anche le ginocchia.",
+            "Porti le scarpe che usa più spesso, perché la suola consumata racconta molto dell’appoggio, ed eventuali plantari o esami già fatti. Se un disturbo compare solo in certi momenti, per esempio dopo la partita, un breve video fatto con il telefono è molto utile."
+          ]
+        },
+        {
+          "titolo": "E l’intervento?",
+          "paragrafi": [
+            "Riguarda una minoranza di bambini: quelli con un piede piatto importante, doloroso, che limita le attività e non migliora con le altre cure. L’età in cui lo si considera è in genere tra gli 8 e i 13 anni, quando il piede ha ancora crescita davanti.",
+            "Le tecniche sono diverse. In alcuni casi si usa una piccola vite che guida la posizione del piede durante la crescita. Se si arriva a parlarne, lo si fa con calma, spiegando benefici, rischi e alternative ai genitori e, con parole sue, anche al bambino."
+          ]
+        },
+        {
+          "titolo": "Domande frequenti",
+          "paragrafi": [
+            "Le più comuni tra i genitori:"
+          ],
+          "elenco": [
+            "Può fare sport? Sì, e gli fa bene. Se durante l’attività ha dolore, parliamone.",
+            "Gli verrà mal di schiena da grande? Un piede piatto flessibile e senza sintomi, di per sé, non condanna a problemi futuri.",
+            "Se ce l’ho io, ce l’avrà anche lui? La familiarità conta, ma non è una regola.",
+            "Ogni quanto controllarlo? Se non ha disturbi basta tenerlo d’occhio mentre cresce e rivederlo se qualcosa cambia."
+          ]
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "handle": "dottmarcogiaracuni_ortopedico",
+    "nota": "esempi di post realizzati per questa anteprima.",
+    "post": [
+      {
+        "stile": "lente",
+        "immagine": "artro",
+        "titolo": "Questa non si vede dalla risonanza",
+        "didascalia": "O meglio: a volte la si sospetta soltanto. È la ramp lesion, il menisco interno che si stacca dietro. Quando opero un crociato la vado sempre a cercare.",
+        "hashtag": "#ramplesion #crociato #artroscopia"
+      },
+      {
+        "stile": "giorni",
+        "titolo": "Dopo il crociato, quando?",
+        "punti": [
+          [
+            "2",
+            "in piedi con le stampelle"
+          ],
+          [
+            "30",
+            "guida e nuoto, dopo il controllo"
+          ],
+          [
+            "60",
+            "corsa"
+          ],
+          [
+            "150",
+            "si valuta lo sport agonistico"
+          ]
+        ],
+        "didascalia": "Tempi indicativi in giorni, dal mio protocollo. Ogni ginocchio ha i suoi. Il nuovo legamento matura in circa sei mesi: non abbia fretta.",
+        "hashtag": "#riabilitazione #lca #sport"
+      },
+      {
+        "stile": "maglia",
+        "immagine": "maglie",
+        "titolo": "Ogni maglia è un rientro in campo",
+        "didascalia": "Nella stanza dove visito ho finito le pareti. Se me ne porta una anche Lei, trovo il posto.",
+        "hashtag": "#ortopedia #salento #sport"
+      }
+    ]
+  },
+  "sedi": {
+    "titolo": "Dove visito",
+    "altreLabel": "",
+    "email": "m.giaracuni@gmail.com",
+    "luoghi": [
+      {
+        "tipo": "Studio Dott. Giaracuni",
+        "nome": "Studio Dott. Giaracuni",
+        "breve": "Via Tevere 5",
+        "indirizzo": "Via Tevere 5",
+        "citta": "Aradeo",
+        "mappa": true,
+        "principale": true,
+        "frase": "lo studio di via Tevere 5 ad Aradeo"
+      },
+      {
+        "tipo": "Corporislab X-Ray",
+        "nome": "Corporislab X-Ray",
+        "breve": "Via Turati 9",
+        "indirizzo": "Via Turati 9",
+        "citta": "Aradeo",
+        "mappa": true,
+        "principale": true,
+        "frase": "Corporislab X-Ray, via Turati 9 ad Aradeo"
+      }
+    ],
+    "struttureLabel": "",
+    "strutture": []
+  },
+  "prenota": {
+    "titolo": "Mi porti il Suo ginocchio.",
+    "testo": "Scriva o chiami la segreteria. Alla visita porti radiografie, risonanze e referti, anche vecchi.",
+    "telefono": "+393285944051",
+    "telefonoLabel": "328 594 4051",
+    "chiamaLabel": "la segreteria",
+    "whatsapp": "393285944051",
+    "saluto": "Dottore",
+    "oggettoMail": "Richiesta di visita ortopedica",
+    "calendario": {
+      "titolo": "Scelga giorno e orario",
+      "intro": "Indichi quando preferisce venire: la segreteria La ricontatta per confermare.",
+      "giorni": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mattina": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00"
+      ],
+      "pomeriggio": [
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00"
+      ],
+      "settimane": 6,
+      "notaOrari": "Orari indicativi. La segreteria risponde dal lunedì al venerdì dalle 9 alle 19, il sabato dalle 9 alle 12.",
+      "tipi": [
+        "Prima visita",
+        "Visita di controllo",
+        "Ecografia"
+      ],
+      "motivi": [
+        "Dolore al ginocchio",
+        "Legamento crociato",
+        "Menisco",
+        "Trauma sportivo",
+        "Spalla",
+        "Caviglia e piede",
+        "Visita ortopedica per un bambino",
+        "Ecografia",
+        "Controllo dopo un intervento",
+        "Altro problema ortopedico"
+      ],
+      "motiviFrase": [
+        "un dolore al ginocchio",
+        "un problema al legamento crociato",
+        "un problema al menisco",
+        "un trauma sportivo",
+        "un dolore alla spalla",
+        "un problema alla caviglia o al piede",
+        "un controllo ortopedico per mio figlio",
+        "un’ecografia muscolo-scheletrica",
+        "un controllo dopo un intervento",
+        "un altro problema ortopedico"
+      ],
+      "luoghi": [
+        {
+          "nome": "Studio Dott. Giaracuni · Via Tevere 5, Aradeo",
+          "frase": "lo studio di via Tevere 5 ad Aradeo"
+        },
+        {
+          "nome": "Corporislab X-Ray · Via Turati 9, Aradeo",
+          "frase": "Corporislab X-Ray, via Turati 9 ad Aradeo"
+        }
+      ],
+      "privacy": null,
+      "privacyTesto": "I dati inseriti servono solo a preparare il messaggio di richiesta: non vengono salvati da questa pagina.",
+      "notePlaceholder": "Per esempio com’è successo, da quanto tempo, quali esami ha già fatto"
+    }
+  },
+  "tema": {
+    "palette": {
+      "bg": "#FFFFFF",
+      "surface": "#ECF0F3",
+      "ink": "#0B1B2B",
+      "muted": "#566778",
+      "line": "#D5DEE5",
+      "brand": "#0074B4",
+      "brand-ink": "#FFFFFF",
+      "brand2": "#35C3EE",
+      "deep": "#04111F",
+      "deep-ink": "#B9CEDD",
+      "urgenza": "#EF7F63"
+    },
+    "fontUrl": "https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&display=swap",
+    "fontTitoli": "Geologica",
+    "fontTesti": "Wix Madefor Text",
+    "fontUi": "Wix Madefor Text",
+    "favicon": "/giaracuni-b7bg/img/marchio.png"
+  },
+  "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. Modello 3D del ginocchio adattato da Z-Anatomy e BodyParts3D (© The Database Center for Life Science), licenza CC BY-SA 4.0.",
+  "fonti": {
+    "brand": "/giaracuni-b7bg/brand/brand.json",
+    "pagine": [
+      "https://www.marcogiaracuni.it/",
+      "https://www.marcogiaracuni.it/chi-sono/",
+      "https://www.marcogiaracuni.it/contatti/",
+      "https://www.marcogiaracuni.it/downloads/",
+      "https://www.marcogiaracuni.it/opuscoli-pre-operatori/",
+      "https://www.marcogiaracuni.it/news-/",
+      "https://www.miodottore.it/marco-giaracuni/ortopedico/lecce"
+    ]
+  },
+  "miodottore": "https://www.miodottore.it/marco-giaracuni/ortopedico/lecce",
+  "luoghi": [
+    {
+      "id": "studio",
+      "nome": "Studio Dott. Giaracuni",
+      "indirizzo": "Via Tevere 5",
+      "citta": "Aradeo",
+      "frase": "lo studio di via Tevere 5 ad Aradeo",
+      "nota": "Qui La visito e riguardo con Lei radiografie, risonanze e referti."
+    },
+    {
+      "id": "xray",
+      "nome": "Corporislab X-Ray",
+      "indirizzo": "Via Turati 9",
+      "citta": "Aradeo",
+      "frase": "Corporislab X-Ray, via Turati 9 ad Aradeo",
+      "nota": "Qui si prenota anche allo 0836 553600, dalle 8 alle 19.",
+      "tel": "0836553600",
+      "telLabel": "0836 553600"
+    }
+  ],
+  "capitoli": [
+    {
+      "id": "piega",
+      "titolo": "Piegandosi, ruota e scivola.",
+      "testo": "Il ginocchio non è una cerniera. A ogni passo il femore rotola sulla tibia, la rotula scorre nel suo solco e i legamenti cambiano tensione. Per questo un dolore va capito in movimento, non solo su una lastra."
+    },
+    {
+      "id": "crociati",
+      "titolo": "Due legamenti incrociati lo tengono fermo.",
+      "testo": "Sono al centro dell’articolazione. L’anteriore, qui in evidenza, impedisce alla tibia di scivolare in avanti e controlla le rotazioni."
+    },
+    {
+      "id": "rottura",
+      "titolo": "Poi il piede resta piantato e il corpo gira.",
+      "testo": "È il modo più comune in cui si rompe il crociato anteriore, quasi sempre facendo sport. Molti sentono uno schiocco. Il ginocchio si gonfia subito."
+    },
+    {
+      "id": "menischi",
+      "titolo": "Attorno, i menischi fanno da cuscino.",
+      "testo": "Visti dall’alto sono due mezzelune: ammortizzano e distribuiscono il carico sulla cartilagine. Quando la lesione lo permette, cerco di ripararli e conservarli."
+    },
+    {
+      "id": "rampa",
+      "titolo": "La lesione che si nasconde dietro.",
+      "testo": "Si chiama ramp lesion: il menisco interno si stacca dalla capsula, nella parte posteriore. Accompagna spesso la rottura del crociato e in risonanza può sfuggire. Va cercata.",
+      "foto": "rm",
+      "didascalia": "La risonanza di un mio caso, novembre 2026"
+    },
+    {
+      "id": "ottica",
+      "titolo": "Per vederla bisogna entrare.",
+      "testo": "L’ottica passa da un’incisione di circa 5 millimetri ed è collegata a uno schermo. Altre due o tre piccole incisioni servono per gli strumenti. A seconda dell’intervento si va dai 15 ai 60 minuti."
+    },
+    {
+      "id": "dentro",
+      "titolo": "Questo è quello che vedo io.",
+      "testo": "Un campo rotondo, l’acqua che tiene aperta l’articolazione, i due crociati in fondo. A Villa Stuart la chiamavamo la chirurgia dell’acqua.",
+      "foto": "artro",
+      "didascalia": "Una mia artroscopia: la lesione della rampa"
+    },
+    {
+      "id": "innesto",
+      "titolo": "Il nuovo crociato passa da due tunnel.",
+      "testo": "Uno nella tibia, uno nel femore. La loro posizione è il punto delicato dell’intervento: il nuovo legamento deve lavorare come quello originale. Poi serve tempo, circa sei mesi, perché maturi."
+    }
+  ],
+  "strutture": [
+    {
+      "id": "lca",
+      "nome": "Crociato anteriore",
+      "serve": "Impedisce alla tibia di scivolare in avanti e controlla le rotazioni.",
+      "rompe": "Una torsione con il piede fermo a terra, un cambio di direzione, un atterraggio da un salto.",
+      "sente": "Uno schiocco, gonfiore immediato e, dopo, la sensazione che il ginocchio ceda.",
+      "esami": "Visita, radiografia per escludere fratture, risonanza magnetica.",
+      "vista": {
+        "az": 0.55,
+        "el": 0.12,
+        "dist": 2.5,
+        "flex": 20,
+        "ghost": 1
+      },
+      "motivo": "crociato",
+      "art": "/giaracuni-b7bg/articolo"
+    },
+    {
+      "id": "lcp",
+      "nome": "Crociato posteriore",
+      "serve": "Impedisce alla tibia di scivolare indietro.",
+      "rompe": "Un colpo diretto sulla tibia a ginocchio piegato, come contro un cruscotto o in una caduta.",
+      "sente": "Dolore dietro il ginocchio, gonfiore, fastidio in discesa.",
+      "esami": "Visita con manovre specifiche e risonanza magnetica.",
+      "vista": {
+        "az": 2.75,
+        "el": 0.1,
+        "dist": 2.5,
+        "flex": 20,
+        "ghost": 1
+      },
+      "motivo": "crociato",
+      "art": null
+    },
+    {
+      "id": "mm",
+      "nome": "Menisco interno",
+      "serve": "Ammortizza il carico sul lato interno e aiuta la stabilità.",
+      "rompe": "Una torsione sotto carico nei giovani, l’usura negli anni.",
+      "sente": "Dolore sul lato interno, scatti, a volte il ginocchio che si blocca.",
+      "esami": "Visita e risonanza magnetica. La conferma, se serve, è in artroscopia.",
+      "vista": {
+        "az": 0.95,
+        "el": 0.5,
+        "dist": 2.4,
+        "flex": 15,
+        "ghost": 1
+      },
+      "motivo": "menisco",
+      "art": "/giaracuni-b7bg/blog/ramp-lesion"
+    },
+    {
+      "id": "ml",
+      "nome": "Menisco esterno",
+      "serve": "Ammortizza il lato esterno, quello più mobile.",
+      "rompe": "Torsioni e accosciate profonde, spesso insieme al crociato.",
+      "sente": "Dolore sul lato esterno, scatti, gonfiore dopo lo sforzo.",
+      "esami": "Visita e risonanza magnetica.",
+      "vista": {
+        "az": -0.85,
+        "el": 0.5,
+        "dist": 2.4,
+        "flex": 15,
+        "ghost": 1
+      },
+      "motivo": "menisco",
+      "art": null
+    },
+    {
+      "id": "cme",
+      "nome": "Collaterale interno",
+      "serve": "Tiene il ginocchio quando viene spinto verso l’interno.",
+      "rompe": "Un colpo da fuori o una scivolata con la gamba aperta.",
+      "sente": "Dolore preciso sul lato interno, subito dopo il trauma.",
+      "esami": "Visita, ecografia o risonanza.",
+      "vista": {
+        "az": 1.1,
+        "el": 0.06,
+        "dist": 3.1,
+        "flex": 10,
+        "ghost": 0
+      },
+      "motivo": "sport",
+      "art": null
+    },
+    {
+      "id": "cla",
+      "nome": "Collaterale esterno",
+      "serve": "Stabilizza il lato esterno, dal femore al perone.",
+      "rompe": "Traumi importanti, spesso insieme ad altri legamenti.",
+      "sente": "Dolore sul lato esterno e instabilità.",
+      "esami": "Visita e risonanza magnetica.",
+      "vista": {
+        "az": -1.35,
+        "el": 0.06,
+        "dist": 3.1,
+        "flex": 10,
+        "ghost": 0
+      },
+      "motivo": "sport",
+      "art": null
+    },
+    {
+      "id": "rotula",
+      "nome": "Rotula",
+      "serve": "Moltiplica la forza del quadricipite e scorre davanti al femore.",
+      "rompe": "Sovraccarico, salti, muscolo debole, a volte una lussazione.",
+      "sente": "Dolore davanti: scale, discese, dopo essere stati seduti a lungo.",
+      "esami": "Visita, radiografia, ecografia dei tendini.",
+      "vista": {
+        "az": 0.35,
+        "el": 0.06,
+        "dist": 3.2,
+        "flex": 45,
+        "ghost": 0
+      },
+      "motivo": "ginocchio",
+      "art": null
+    },
+    {
+      "id": "femore",
+      "nome": "Cartilagine",
+      "serve": "È lo strato liscio, qui in azzurro, che ricopre l’osso dove si muove.",
+      "rompe": "Traumi, sovraccarico, usura nel tempo.",
+      "sente": "Dolore sotto carico, rigidità al mattino, gonfiore che va e viene.",
+      "esami": "Radiografia in piedi e risonanza magnetica.",
+      "vista": {
+        "az": 0.3,
+        "el": -0.15,
+        "dist": 2.9,
+        "flex": 75,
+        "ghost": 0
+      },
+      "motivo": "ginocchio",
+      "art": null
+    }
+  ],
+  "sintomi": [
+    {
+      "nome": "Fa male davanti",
+      "s": [
+        "rotula"
+      ]
+    },
+    {
+      "nome": "Fa male dentro",
+      "s": [
+        "mm",
+        "cme"
+      ]
+    },
+    {
+      "nome": "Fa male fuori",
+      "s": [
+        "ml",
+        "cla"
+      ]
+    },
+    {
+      "nome": "Fa male dietro",
+      "s": [
+        "lcp"
+      ]
+    },
+    {
+      "nome": "Cede",
+      "s": [
+        "lca"
+      ]
+    },
+    {
+      "nome": "Si blocca",
+      "s": [
+        "mm",
+        "ml"
+      ]
+    }
+  ],
+  "attivita": [
+    "Camminare",
+    "Fisioterapia",
+    "Guidare",
+    "Nuotare",
+    "Lavoro",
+    "Bici su strada",
+    "Correre",
+    "Palestra",
+    "Sport agonistico"
+  ],
+  "recupero": [
+    {
+      "n": "1",
+      "u": "giorno",
+      "titolo": "L’intervento è fatto",
+      "testo": "Antibiotico e farmaci per il dolore. La gamba è a riposo, il ginocchio disteso.",
+      "flex": 0,
+      "attivo": [],
+      "pdf": null
+    },
+    {
+      "n": "2",
+      "u": "giorno",
+      "titolo": "In piedi",
+      "testo": "Si tolgono i drenaggi, si mette il tutore e il ginocchio comincia a muoversi con il Kinetec. Si cammina con due stampelle, il piede a terra, caricando quanto si riesce.",
+      "flex": 35,
+      "attivo": [
+        0
+      ],
+      "pdf": null
+    },
+    {
+      "n": "3",
+      "u": "giorno",
+      "titolo": "A casa",
+      "testo": "Dimissione. Ghiaccio tre o quattro volte al giorno per 5-10 minuti, contrazioni del quadricipite, ginocchio disteso quando riposa.",
+      "flex": 50,
+      "attivo": [
+        0
+      ],
+      "pdf": null
+    },
+    {
+      "n": "7",
+      "u": "giorni",
+      "titolo": "Fino a 90 gradi",
+      "testo": "Nella prima settimana il movimento va da 0 a 90 gradi. Nella seconda si passa da 90 a 110.",
+      "flex": 90,
+      "attivo": [
+        0
+      ],
+      "pdf": null
+    },
+    {
+      "n": "15",
+      "u": "giorni",
+      "titolo": "Via i punti",
+      "testo": "Dal giorno dopo comincia la fisioterapia: cyclette senza resistenza, esercizi in acqua, rinforzo progressivo.",
+      "flex": 110,
+      "attivo": [
+        0,
+        1
+      ],
+      "pdf": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000164-861bc861bf/Protocollo%20LCA%2015-30.pdf?ph=d100a401db"
+    },
+    {
+      "n": "30",
+      "u": "giorni",
+      "titolo": "La visita di controllo",
+      "testo": "Se il controllo va bene si può tornare a guidare e a nuotare. Si cammina senza aiuti.",
+      "flex": 115,
+      "attivo": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pdf": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000165-077a9077ab/Protocollo%20LCA%2030-60.pdf?ph=d100a401db"
+    },
+    {
+      "n": "45",
+      "u": "giorni",
+      "titolo": "Si torna al lavoro",
+      "testo": "Tra il primo e il secondo mese: lavoro e bicicletta su strada. In palestra si lavora con carichi progressivi.",
+      "flex": 120,
+      "attivo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pdf": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000165-077a9077ab/Protocollo%20LCA%2030-60.pdf?ph=d100a401db"
+    },
+    {
+      "n": "60",
+      "u": "giorni",
+      "titolo": "La corsa",
+      "testo": "Si riparte dal tapis roulant, poi equilibrio e appoggio su una gamba sola.",
+      "flex": 120,
+      "attivo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pdf": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000166-ddbfcddbff/Protocollo%20LCA%2060-90.pdf?ph=d100a401db"
+    },
+    {
+      "n": "90",
+      "u": "giorni",
+      "titolo": "La forza",
+      "testo": "Più palestra e un’attività fisica moderata. Il nuovo legamento sta ancora maturando.",
+      "flex": 120,
+      "attivo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pdf": null
+    },
+    {
+      "n": "6",
+      "u": "mesi",
+      "titolo": "Il campo",
+      "testo": "Lo sport agonistico si valuta dopo il quarto o quinto mese. La maggior parte delle persone torna all’attività piena tra il sesto e l’ottavo.",
+      "flex": 120,
+      "attivo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pdf": null
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "cervicale",
+      "nome": "Cervicale",
+      "sotto": "Postura ed esercizi per il collo",
+      "pagine": "2 pagine",
+      "url": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000120-1ce3c1ce3e/esercizi%20per%20rachide%20verterbale%20cervicale.pdf?ph=d100a401db",
+      "img": "/giaracuni-b7bg/img/pdf-cervicale.webp"
+    },
+    {
+      "id": "spalla",
+      "nome": "Spalla",
+      "sotto": "Mobilizzazione dopo un trauma",
+      "pagine": "3 pagine",
+      "url": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000071-224b423469/mobilizzazione%20attiva%20spalla.pdf?ph=d100a401db",
+      "img": "/giaracuni-b7bg/img/pdf-spalla.webp"
+    },
+    {
+      "id": "lombare",
+      "nome": "Schiena",
+      "sotto": "Addominali, glutei e lombari",
+      "pagine": "2 pagine",
+      "url": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000119-09c4f09c53/esercizi%20per%20rachide%20verterbale%20lombare.pdf?ph=d100a401db",
+      "img": "/giaracuni-b7bg/img/pdf-lombare.webp"
+    },
+    {
+      "id": "pubalgia",
+      "nome": "Pubalgia",
+      "sotto": "Bacino e adduttori",
+      "pagine": "11 pagine",
+      "url": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000115-365bf365c1/esercizi%20per%20pubalgia.pdf?ph=d100a401db",
+      "img": "/giaracuni-b7bg/img/pdf-pubalgia.webp"
+    },
+    {
+      "id": "quadricipite",
+      "nome": "Quadricipite",
+      "sotto": "Esercizi isometrici",
+      "pagine": "1 pagina",
+      "url": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000330-8449684498/isometrie%20quadricipite.pdf?ph=d100a401db",
+      "img": "/giaracuni-b7bg/img/pdf-quadricipite.webp"
+    },
+    {
+      "id": "gambe",
+      "nome": "Gambe",
+      "sotto": "Rinforzo degli arti inferiori",
+      "pagine": "2 pagine",
+      "url": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000116-8f6ab8f6ae/esercizi%20arto%20inferiore%20.pdf?ph=d100a401db",
+      "img": "/giaracuni-b7bg/img/pdf-gambe.webp"
+    },
+    {
+      "id": "stretching",
+      "nome": "Stretching",
+      "sotto": "Allungamento degli arti inferiori",
+      "pagine": "3 pagine",
+      "url": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000067-41eab42e3a/Stretching.pdf?ph=d100a401db",
+      "img": "/giaracuni-b7bg/img/pdf-stretching.webp"
+    },
+    {
+      "id": "caviglia",
+      "nome": "Caviglia",
+      "sotto": "Recupero dopo una distorsione",
+      "pagine": "3 pagine",
+      "url": "https://d100a401db.clvaw-cdnwnd.com/0133eb48ce969509586a0d7f79317c5f/200000070-4159042517/esercizi%20per%20collo%20piede.pdf?ph=d100a401db",
+      "img": "/giaracuni-b7bg/img/pdf-caviglia.webp"
+    }
+  ],
+  "video": [
+    {
+      "id": "lWNNtFKKNQk",
+      "titolo": "Un mese dopo la ricostruzione del crociato"
+    }
+  ],
+  "stanze": [
+    {
+      "foto": "attesa",
+      "nome": "Si accomodi",
+      "testo": "La sala d’attesa di via Tevere. Porti con sé radiografie, risonanze e referti, anche quelli vecchi."
+    },
+    {
+      "foto": "scrivania",
+      "nome": "Mi racconti",
+      "testo": "Prima di guardare le immagini voglio sapere com’è successo: il movimento, il rumore, quando si è gonfiato."
+    },
+    {
+      "foto": "lettino",
+      "nome": "Poi visito",
+      "testo": "Le mani arrivano dove la lastra non arriva. Le maglie alle pareti me le hanno lasciate gli sportivi che ho seguito."
+    }
+  ],
+  "bioTappe": [
+    {
+      "anno": "2000",
+      "titolo": "Da Aradeo a Roma",
+      "testo": "Medicina all’Università Cattolica, Policlinico Gemelli. Mi laureo nel 2006."
+    },
+    {
+      "anno": "2007",
+      "titolo": "Villa Stuart",
+      "testo": "Entro nell’équipe del prof. Pier Paolo Mariani e imparo l’artroscopia. Ci resto fino al 2015."
+    },
+    {
+      "anno": "2013",
+      "titolo": "La specializzazione",
+      "testo": "Ortopedia e Traumatologia alla Sapienza, Policlinico Umberto I."
+    },
+    {
+      "anno": "2015",
+      "titolo": "Il ritorno in Salento",
+      "testo": "Prima a Città di Lecce Hospital, poi, da giugno 2016, nell’Ortopedia della ASL di Lecce."
+    },
+    {
+      "anno": "2021",
+      "titolo": "SIAGASCOT",
+      "testo": "Delegato per la Puglia della società italiana di artroscopia, ginocchio, arto superiore e sport, dopo gli anni nella Commissione Ginocchio."
+    },
+    {
+      "anno": "2022",
+      "titolo": "Miglior caso clinico italiano",
+      "testo": "Premio Roberto Pessina al congresso SIAGASCOT di Roma, per una frattura della tibia ridotta con guida artroscopica."
+    }
+  ],
+  "prestazioni": [
+    "Visita ortopedica",
+    "Visita ortopedica pediatrica",
+    "Ecografia clinica",
+    "Artroscopia di ginocchio",
+    "Ricostruzione del crociato",
+    "Traumi dello sport",
+    "Valutazione medico-legale"
+  ]
+}

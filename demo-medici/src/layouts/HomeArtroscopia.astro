@@ -1,0 +1,280 @@
+---
+// Layout "artroscopia" (prima demo: Dott. Marco Giaracuni, ortopedico, Aradeo/Lecce). Il cerchio con la tacca del suo logo è la visuale
+// dell'artroscopio: lente sulla foto di apertura che si allarga allo scroll e porta dentro un ginocchio 3D reale (three.js, scripts/ginocchio3d.ts).
+// Geologica + Wix Madefor Text, azzurri del logo #0074B4 / #35C3EE su blu notte #04111F.
+// Interattivi: viaggio guidato dallo scroll in 8 tappe (flessione, crociati, rottura, menischi, ramp lesion, ottica, vista da dentro, innesto);
+// ginocchio da girare / piegare / toccare con sintomi e schede; recupero dopo il crociato giorno per giorno; schede PDF con anteprima;
+// giro nello studio con transizione a lente; prenotazione WhatsApp.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, nomeCompleto, type Medico } from '../lib/medici';
+
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any;
+const foto = x.foto; const P = x.prenota; const ig = x.instagram;
+const cap = x.capitoli as any[]; const str = x.strutture as any[]; const sin = x.sintomi as any[]; const rec = x.recupero as any[];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const wa = (t: string) => `https://wa.me/${P.whatsapp}?text=${encodeURIComponent(t)}`;
+const waBase = wa('Buongiorno Dottore, vorrei prenotare una visita ortopedica.');
+const nav = [['Il ginocchio', '#aree'], ['Il recupero', '#come-lavoro'], ['Esercizi', '#esercizi'], ['Chi sono', '#chi-sono'], ['Dove visito', '#sedi'], ['Articoli', '#articoli']];
+const h2 = 'font-head text-[2.1rem] font-semibold leading-[1.06] tracking-[-0.03em] sm:text-[3.2rem]';
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)">
+    <div class="mx-auto flex h-full max-w-[1500px] items-center justify-between gap-4 px-4 sm:px-8">
+      <a href={`/${m.slug}`} class="flex min-w-0 items-center gap-3">
+        <img src={m.brand.marchio} alt="" width="320" height="320" class="h-11 w-11 shrink-0" />
+        <span class="min-w-0 leading-tight"><span class="block truncate font-head text-[16px] font-semibold tracking-[-0.02em]">{nomeCompleto(m)}</span><span class="block truncate text-[12px] text-muted">{m.firma}</span></span>
+      </a>
+      <nav class="hidden items-center gap-6 text-[14.5px] font-medium text-ink/75 xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+      <div class="flex shrink-0 items-center gap-4">
+        <a href={telHref(P.telefono)} class="hidden text-[14.5px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a>
+        <a href="#prenota" class="btn btn-primary !min-h-[42px] !rounded-full !px-5 text-[15px]">Prenoti</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- APERTURA + VIAGGIO -->
+    <section class="ar-viaggio" data-viaggio data-modello={foto.modello} aria-label="Dentro il ginocchio">
+      <span class="ar-sentinella" data-hero-section aria-hidden="true"></span>
+      <div class="ar-palco" data-palco>
+        <div class="ar-apertura" data-apertura>
+          <div class="ar-foto"><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1440" height="960" fetchpriority="high" data-foto-hero /></div>
+          <div class="ar-testo" data-testo>
+            <p class="text-[14px] font-semibold text-brand sm:text-[15px]" data-entra>{m.hero.eyebrow}</p>
+            <h1 class="mt-2 font-head text-[2rem] sm:mt-3 font-semibold leading-[1.02] tracking-[-0.04em] text-ink sm:text-[3.4rem] lg:text-[clamp(2.4rem,min(4.5vw,7.8svh),4.6rem)]" data-titolo>{m.hero.titolo}</h1>
+            <p class="mt-3 max-w-[30rem] text-[15px] leading-normal sm:leading-relaxed text-ink/80 sm:mt-6 sm:text-[17.5px]" data-entra>{m.hero.testo}</p>
+            <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3 sm:mt-7" data-entra>
+              <a href={waBase} target="_blank" rel="noopener" class="btn btn-primary !rounded-full lg:!hidden"><Icona nome="commento" /> {m.hero.ctaPrenota}</a>
+              <a href="#cap-piega" class="ar-giu !hidden font-semibold lg:!inline-flex text-ink hover:text-brand">Entri nel ginocchio <span class="ar-giu__f" aria-hidden="true"><Icona nome="freccia" class="h-4 w-4 rotate-90" /></span></a>
+              <a href="#premio" class="ar-premio lg:hidden"><strong>1° più apprezzato in Italia</strong><span>Ortopedia, MioDottore Awards 2026</span></a>
+            </div>
+          </div>
+          <div class="ar-barra" data-entra>
+            <div class="ar-barra__box" data-booking data-wa={P.whatsapp} data-email={m.sedi.email} data-oggetto={P.oggettoMail} data-saluto="Dottore">
+              <label class="ar-sel"><span>Di cosa ha bisogno</span><select data-motivo-select>{(x.motivi as any[]).map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label>
+              <label class="ar-sel"><span>Dove</span><select data-sede-select>{(x.luoghi as any[]).map((l) => <option value={l.frase}>{l.nome}, {l.indirizzo}</option>)}</select></label>
+              <a data-prenota href={waBase} target="_blank" rel="noopener" class="btn btn-primary !rounded-full"><Icona nome="commento" /> {m.hero.ctaPrenota}</a>
+            </div>
+            <a href="#premio" class="ar-premio"><strong>1° più apprezzato in Italia</strong><span>Ortopedia, MioDottore Awards 2026</span></a>
+          </div>
+        </div>
+
+        <div class="ar-lente" data-lente>
+          <img src={foto.lente} alt="" class="ar-poster" width="620" height="620" data-poster />
+          <div class="ar-tela"><canvas data-tela-viaggio aria-hidden="true"></canvas></div>
+          <div class="ar-campo" data-campo aria-hidden="true"><span></span></div>
+        </div>
+        <div class="ar-anello" aria-hidden="true"><svg data-anello viewBox="-120 -120 240 240">
+          <path d="M44.7 -99.3 A109 109 0 1 1 -44.7 -99.3" fill="none" stroke="#E6E6E6" stroke-width="18" />
+          <path d="M-14 -106 L14 -106 L0 -78 Z" fill="#E6E6E6" />
+        </svg></div>
+        <div class="ar-guida" data-guida>
+          <svg viewBox="0 0 44 44" class="h-11 w-11 -rotate-90" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="5" /><circle cx="22" cy="22" r="18" fill="none" stroke="var(--c-brand2)" stroke-width="5" stroke-dasharray="113.1" stroke-dashoffset="113.1" data-giro /></svg>
+          <a href="#aree" class="text-[14px] font-semibold text-white hover:text-brand2">Salti alla fine</a>
+        </div>
+      </div>
+
+      <div class="ar-capitoli">
+        <div class="ar-vuoto" aria-hidden="true"></div>
+        {cap.map((c) => (
+          <article class:list={['ar-cap', c.id === 'dentro' && 'ar-cap--dentro']} id={`cap-${c.id}`} data-cap={c.id}>
+            <div class="ar-cap__t">
+              <h2 class="font-head text-[1.75rem] font-semibold leading-[1.08] tracking-[-0.03em] text-white sm:text-[2.9rem]">{c.titolo}</h2>
+              <p class="mt-3 text-[15.5px] leading-relaxed text-deep-ink sm:mt-5 sm:text-[17.5px]">{c.testo}</p>
+              {c.foto && <figure class="mt-5 flex items-center gap-4"><img src={foto[c.foto]} alt={c.didascalia} width="528" height="488" loading="lazy" class={c.foto === 'artro' ? 'h-24 w-24 shrink-0 rounded-full object-cover sm:h-36 sm:w-36' : 'h-24 w-20 shrink-0 rounded-lg object-cover sm:h-40 sm:w-32'} /><figcaption class="text-[13.5px] leading-snug text-deep-ink">{c.didascalia}</figcaption></figure>}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <!-- TOCCHI DOVE FA MALE -->
+    <section id="aree" class="overflow-hidden bg-surface" data-esplora data-dati={JSON.stringify(str)} data-sintomi={JSON.stringify(sin)}>
+      <div class="mx-auto max-w-[1500px] px-4 pb-14 pt-16 sm:px-8 sm:pb-20 sm:pt-24">
+        <div class="grid gap-6 lg:grid-cols-12 lg:items-end">
+          <h2 class={`${h2} lg:col-span-7`} data-reveal>Ora lo giri Lei. Che cosa sente?</h2>
+          <p class="max-w-md text-muted lg:col-span-5 lg:justify-self-end" data-reveal>Scelga il fastidio oppure tocchi una parte del ginocchio. È un’indicazione: la diagnosi si fa in visita.</p>
+        </div>
+        <div class="mt-7 flex flex-wrap gap-2" role="group" aria-label="Che cosa sente">{sin.map((s, i) => <button type="button" class="ar-pill" data-sintomo={i} aria-pressed="false">{s.nome}</button>)}</div>
+
+        <div class="mt-6 grid gap-6 lg:grid-cols-12">
+          <div class="relative lg:col-span-7 xl:col-span-8">
+            <div class="ar-tela-3d" data-tela-box tabindex="0" role="group" aria-label="Modello 3D del ginocchio destro. Con le frecce lo ruota."><canvas data-tela-esplora></canvas><span class="ar-etichetta" data-etichetta hidden></span></div>
+            <p class="pointer-events-none absolute left-0 top-0 rounded-full bg-white px-4 py-2 text-[13px] font-semibold text-ink" data-invito>Trascini per ruotarlo</p>
+            <div class="mt-2 flex flex-col gap-4 rounded-2xl bg-white p-4 sm:flex-row sm:items-center sm:gap-6 sm:px-6">
+              <label class="flex flex-1 items-center gap-4 text-[14.5px] font-semibold">Pieghi <input type="range" min="0" max="120" value="20" class="ar-cursore flex-1" data-piega aria-label="Gradi di flessione" /><output class="w-12 text-right font-head tabular-nums" data-piega-out>20°</output></label>
+              <button type="button" class="ar-pill !bg-surface" data-ossa aria-pressed="true">Ossa trasparenti</button>
+            </div>
+          </div>
+          <div class="flex flex-col rounded-3xl bg-white p-6 sm:p-8 lg:col-span-5 xl:col-span-4" aria-live="polite" data-scheda>
+            <h3 class="font-head text-[1.9rem] font-semibold leading-tight tracking-[-0.03em] text-brand" data-s-nome></h3>
+            <p class="mt-2 text-[16.5px] leading-relaxed" data-s-serve></p>
+            <dl class="mt-5 space-y-4 text-[15px] leading-relaxed">
+              <div><dt class="font-semibold">Come si fa male</dt><dd class="text-ink/75" data-s-rompe></dd></div>
+              <div><dt class="font-semibold">Che cosa si sente</dt><dd class="text-ink/75" data-s-sente></dd></div>
+              <div><dt class="font-semibold">Come lo studio</dt><dd class="text-ink/75" data-s-esami></dd></div>
+            </dl>
+            <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 pt-6"><a href={waBase} target="_blank" rel="noopener" class="btn btn-primary !min-h-[46px] !rounded-full text-[15px]" data-s-wa>Ne parliamo in visita</a><a href="#" class="font-semibold text-brand hover:underline" data-s-art hidden>Legga l’articolo</a></div>
+          </div>
+        </div>
+        <div class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Parti del ginocchio">{str.map((s) => <button type="button" class="ar-pill" data-struttura={s.id} aria-pressed="false">{s.nome}</button>)}</div>
+
+        <div class="mt-14 border-t border-line pt-8 lg:flex lg:gap-10">
+          <p class="shrink-0 font-head text-[1.3rem] font-semibold tracking-[-0.02em]">Non solo ginocchio</p>
+          <p class="mt-2 text-[17px] leading-relaxed text-ink/80 lg:mt-0">Faccio visite ortopediche per adulti e bambini, ecografie, valutazioni medico-legali. Seguo spalla, caviglia e piede, fratture e traumi dello sport.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECUPERO -->
+    <section id="come-lavoro" class="px-4 py-16 sm:px-8 sm:py-24" data-recupero data-rec={JSON.stringify(rec)}>
+      <div class="mx-auto max-w-[1500px]">
+        <h2 class={`${h2} max-w-3xl`} data-reveal>Crociato operato: quando potrà rifare tutto?</h2>
+        <div class="mt-8 grid items-center gap-6 lg:grid-cols-12">
+          <div class="relative order-2 lg:order-1 lg:col-span-5"><div class="ar-tela-rec"><canvas data-tela-rec aria-hidden="true"></canvas></div><p class="ar-gradi"><span data-r-gradi>0</span>°<span class="ar-gradi__e">di flessione</span></p></div>
+          <div class="order-1 lg:order-2 lg:col-span-7" aria-live="polite">
+            <p class="flex items-baseline gap-4 font-head font-semibold tracking-[-0.05em] text-brand"><span class="text-[6rem] leading-[.85] tabular-nums sm:text-[11rem]" data-r-n>1</span><span class="-order-1 text-[1.6rem] tracking-[-0.03em] sm:text-[2.6rem]" data-r-u>giorno</span></p>
+            <h3 class="mt-5 font-head text-[1.6rem] font-semibold tracking-[-0.03em] sm:text-[2rem]" data-r-titolo></h3>
+            <p class="mt-2 min-h-[6.2em] max-w-xl text-[16.5px] leading-relaxed text-ink/80 sm:min-h-[4.8em]" data-r-testo></p>
+            <ul class="mt-4 flex flex-wrap gap-2" aria-label="Attività">{(x.attivita as string[]).map((a, i) => <li class="ar-att" data-att={i}>{a}</li>)}</ul>
+            <p class="mt-5 h-6"><a href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 font-semibold text-brand hover:underline" data-r-pdf hidden><Icona nome="libro" class="h-5 w-5" /> La scheda di questa fase (PDF)</a></p>
+          </div>
+        </div>
+        <div class="mt-8">
+          <input type="range" min="0" max={rec.length - 1} step="1" value="0" class="ar-cursore ar-cursore--grande w-full" data-r-cursore aria-label="Tempo dopo l’intervento" />
+          <div class="mt-3 flex justify-between px-1" aria-hidden="true">{rec.map((r, i) => <button type="button" tabindex="-1" class="ar-tacca" data-tacca={i}>{r.n}{r.u === 'mesi' ? ' mesi' : ''}</button>)}</div>
+          <p class="mt-6 text-[13.5px] text-muted">Tempi del mio protocollo, in giorni. Cambiano con le lesioni associate, l’età e lo sport: decidiamo insieme a ogni controllo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESERCIZI -->
+    <section id="esercizi" class="overflow-x-clip bg-deep px-4 py-16 text-white sm:px-8 sm:py-24" data-esercizi>
+      <div class="mx-auto grid max-w-[1500px] gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-4">
+          <div class="lg:sticky lg:top-36">
+            <h2 class={h2} data-reveal>Gli esercizi da fare a casa.</h2>
+            <p class="mt-5 max-w-sm text-[16.5px] leading-relaxed text-deep-ink" data-reveal>Sono le schede che do ai miei pazienti. Le usi se gliele ho indicate, o ne parli prima con il fisioterapista.</p>
+            <button type="button" class="ar-video mt-8" data-video={x.video[0].id}><span class="ar-video__p" aria-hidden="true"></span><span class="text-left leading-snug"><span class="block font-semibold">{x.video[0].titolo}</span><span class="block text-[13.5px] text-deep-ink">Guardi il video</span></span></button>
+          </div>
+        </div>
+        <ul class="lg:col-span-8" data-elenco>
+          {(x.esercizi as any[]).map((e) => (
+            <li><a href={e.url} target="_blank" rel="noopener" class="ar-riga" data-pdf={e.img}><span class="ar-riga__n">{e.nome}</span><span class="ar-riga__s">{e.sotto}<br />PDF, {e.pagine}</span><img src={e.img} alt="" width="396" height="560" loading="lazy" class="ar-riga__i" /></a></li>
+          ))}
+        </ul>
+      </div>
+      <div class="ar-anteprima" data-anteprima aria-hidden="true"><img src={x.esercizi[0].img} alt="" /></div>
+    </section>
+
+    <!-- CHI SONO -->
+    <section id="chi-sono" class="px-4 py-16 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-[1500px]">
+        <div class="grid gap-10 lg:grid-cols-12 lg:items-center">
+          <figure class="ar-tondo lg:col-span-4" data-tondo><img src={foto.sala} alt="Il Dott. Giaracuni in divisa operatoria" width="480" height="800" loading="lazy" /></figure>
+          <div class="lg:col-span-8 lg:pl-8">
+            <h2 class={h2} data-reveal>Otto anni a Villa Stuart, poi a casa.</h2>
+            <p class="mt-5 max-w-2xl text-[17.5px] leading-relaxed text-ink/80" data-reveal>Vengo da Aradeo. A Roma ho imparato l’artroscopia accanto al prof. Pier Paolo Mariani, seguendo anche squadre di basket e di calcio. Nel 2015 sono tornato in Salento, dove lavoro come dirigente medico della ASL di Lecce e ricevo nei miei ambulatori.</p>
+            <blockquote class="mt-8 max-w-2xl" data-reveal>
+              <p class="font-head text-[1.45rem] font-medium leading-snug tracking-[-0.02em] text-brand sm:text-[1.9rem]">«Un buon chirurgo prima di operare prende l’impronta del corpo del paziente. Un bravo chirurgo prende anche l’impronta dell’anima.»</p>
+              <img src={foto.firma} alt="Firma di Marco Giaracuni" width="580" height="211" loading="lazy" class="ar-firma mt-4 h-20 w-auto" data-firma />
+            </blockquote>
+          </div>
+        </div>
+
+        <ol class="ar-tappe mt-16" data-tappe>
+          <span class="ar-tappe__l" aria-hidden="true"><span data-tappe-l></span></span>
+          {(x.bioTappe as any[]).map((t) => <li><span class="ar-tappe__p" aria-hidden="true"></span><p class="font-head text-[1.7rem] font-semibold tracking-[-0.03em] text-brand">{t.anno}</p><h3 class="mt-1 font-head text-[1.1rem] font-semibold tracking-[-0.01em]">{t.titolo}</h3><p class="mt-1.5 text-[14.5px] leading-relaxed text-ink/75">{t.testo}</p></li>)}
+        </ol>
+
+        <div id="premio" class="mt-16 grid overflow-hidden rounded-3xl bg-surface md:grid-cols-2">
+          <div class="overflow-hidden"><img src={foto.premio} alt="L’attestato MioDottore Awards 2026 intestato al Dott. Marco Giaracuni" width="900" height="586" loading="lazy" class="h-full w-full object-cover" data-zoom /></div>
+          <div class="flex flex-col justify-center p-7 sm:p-12">
+            <h3 class="font-head text-[1.8rem] font-semibold leading-tight tracking-[-0.03em] sm:text-[2.4rem]">1° più apprezzato in Italia in Ortopedia</h3>
+            <p class="mt-4 text-[16.5px] leading-relaxed text-ink/80">È scritto sull’attestato dei MioDottore Awards 2026. Contano le opinioni dei pazienti e i voti dei colleghi ortopedici.</p>
+            <p class="mt-6"><a href={x.miodottore} target="_blank" rel="noopener" class="inline-flex items-center gap-2 font-semibold text-brand hover:underline">Legga le 1001 recensioni su MioDottore <Icona nome="freccia" class="h-4 w-4" /></a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LO STUDIO -->
+    <section class="ar-studio" data-studio aria-label="Il giro dello studio">
+      {(x.stanze as any[]).map((s, i) => <img src={foto[s.foto]} alt={`Lo studio di Aradeo: ${s.nome.toLowerCase()}`} width="1500" height="1125" loading="lazy" class="ar-stanza" data-stanza={i} />)}
+      <div class="ar-studio__t">
+        <div class="ar-studio__c" aria-live="polite"><h2 class="font-head text-[1.8rem] font-semibold tracking-[-0.03em] sm:text-[2.5rem]" data-st-nome>{x.stanze[0].nome}</h2><p class="mt-2 text-[16px] leading-relaxed text-ink/80" data-st-testo>{x.stanze[0].testo}</p>
+          <div class="mt-5 flex items-center gap-3"><button type="button" class="btn btn-primary !min-h-[46px] !rounded-full text-[15px]" data-st-avanti>Avanti <Icona nome="freccia" class="h-4 w-4" /></button><button type="button" class="ar-pill !bg-surface" data-st-indietro disabled>Indietro</button></div>
+        </div>
+      </div>
+      <script type="application/json" data-st-dati set:html={JSON.stringify(x.stanze)} />
+    </section>
+
+    <!-- SEDI -->
+    <section id="sedi" class="px-4 py-16 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-[1500px]">
+        <h2 class={h2} data-reveal>Mi trova ad Aradeo.</h2>
+        <div class="mt-9 grid gap-5 lg:grid-cols-3">
+          {(x.luoghi as any[]).map((l) => (
+            <article class="flex flex-col rounded-3xl bg-surface p-7 sm:p-9">
+              <h3 class="font-head text-[1.5rem] font-semibold tracking-[-0.03em]">{l.nome}</h3>
+              <p class="mt-1 text-[17px] text-brand">{l.indirizzo}, {l.citta}</p>
+              <p class="mt-4 text-[15.5px] leading-relaxed text-ink/75">{l.nota}</p>
+              <p class="mt-auto flex flex-wrap gap-x-6 gap-y-2 pt-7 text-[15px] font-semibold"><a href={mapsHref(l.indirizzo, `${l.citta} LE`)} target="_blank" rel="noopener" class="text-brand hover:underline">Apra la mappa</a><a href="#prenota" class="hover:text-brand" data-vai-sede={l.frase}>Prenoti qui</a>{l.tel && <a href={telHref(l.tel)} class="hover:text-brand">{l.telLabel}</a>}</p>
+            </article>
+          ))}
+          <article class="flex flex-col rounded-3xl bg-deep p-7 text-white sm:p-9">
+            <h3 class="font-head text-[1.5rem] font-semibold tracking-[-0.03em]">La segreteria</h3>
+            <p class="mt-2 text-[15.5px] leading-relaxed text-deep-ink">Dal lunedì al venerdì dalle 9 alle 19, il sabato dalle 9 alle 12. Chieda pure anche per gli altri ambulatori in provincia.</p>
+            <p class="mt-auto space-y-2 pt-7 text-[17px] font-semibold"><a href={telHref(P.telefono)} class="block hover:text-brand2">{P.telefonoLabel}</a><a href={waBase} target="_blank" rel="noopener" class="block hover:text-brand2">WhatsApp</a><a href={`mailto:${m.sedi.email}`} class="block break-all hover:text-brand2">{m.sedi.email}</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="stile-artro bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <!-- ARTICOLI + INSTAGRAM -->
+    <section id="articoli" class="px-4 py-16 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-[1500px]">
+        <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Da leggere con calma</h2><a href={`/${m.slug}/blog`} class="font-semibold text-brand hover:underline">Tutti gli articoli</a></div>
+        <div class="mt-9 grid gap-6 lg:grid-cols-12">
+          <a href={blog[0].href} class="ar-art lg:col-span-6"><span class="ar-art__f"><img src={blog[0].img} alt="" width="1200" height="750" loading="lazy" class="aspect-[4/3] lg:aspect-auto lg:h-full" /></span><span class="mt-5 block font-head text-[1.7rem] font-semibold leading-tight tracking-[-0.03em]">{blog[0].titolo}</span><span class="mt-2 block text-[14px] text-muted">{blog[0].categoria}, {blog[0].tempoLettura} di lettura</span></a>
+          <div class="grid content-between gap-6 lg:col-span-6">
+            {blog.slice(1).map((b) => <a href={b.href} class="ar-art ar-art--riga"><span class="ar-art__f"><img src={b.img} alt="" width="600" height="450" loading="lazy" class="aspect-[4/3]" /></span><span class="self-center"><span class="block font-head text-[1.2rem] font-semibold leading-tight tracking-[-0.02em] sm:text-[1.45rem]">{b.titolo}</span><span class="mt-2 block text-[14px] text-muted">{b.categoria}, {b.tempoLettura} di lettura</span></span></a>)}
+          </div>
+        </div>
+
+        <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[1.9rem] font-semibold tracking-[-0.03em] sm:text-[2.4rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+        <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>
+          {ig.post.map((p: any) => (
+            <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-3xl bg-surface sm:w-[60%] lg:w-auto">
+              <header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14px] font-semibold">{ig.handle}</span></header>
+              {p.stile === 'lente' && <div class="relative aspect-square overflow-hidden bg-deep"><img src={foto[p.immagine]} alt="" width="528" height="488" loading="lazy" class="absolute -right-[5%] -top-[10%] aspect-square w-[84%] rounded-full object-cover" /><p class="absolute bottom-6 left-6 right-10 font-head text-[2rem] font-semibold leading-[1.02] tracking-[-0.03em] text-white">{p.titolo}</p></div>}
+              {p.stile === 'giorni' && <div class="flex aspect-square flex-col justify-between bg-brand p-7 text-white"><p class="font-head text-[2rem] font-semibold leading-[1.02] tracking-[-0.03em]">{p.titolo}</p><ul>{p.punti.map((k: string[]) => <li class="flex items-baseline gap-4 border-t border-white/30 py-2"><span class="w-16 shrink-0 font-head text-[1.8rem] font-semibold tracking-[-0.04em]">{k[0]}</span><span class="text-[14.5px] leading-snug">{k[1]}</span></li>)}</ul></div>}
+              {p.stile === 'maglia' && <div class="relative aspect-square overflow-hidden"><img src={foto[p.immagine]} alt="" width="900" height="753" loading="lazy" class="absolute inset-0 h-full w-full object-cover" /><p class="absolute inset-x-0 bottom-0 bg-white px-6 py-5 font-head text-[1.6rem] font-semibold leading-[1.05] tracking-[-0.03em]">{p.titolo}</p></div>}
+              <p class="px-4 py-4 text-[13.5px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-brand px-4 py-16 text-white sm:px-8 sm:py-20" data-cta-finale>
+      <div class="mx-auto flex max-w-[1500px] flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+        <div><h2 class="font-head text-[2.5rem] font-semibold leading-[1.02] tracking-[-0.04em] sm:text-[4.2rem]">{P.titolo}</h2><p class="mt-4 max-w-xl text-[17px] text-white/90">{P.testo}</p></div>
+        <div class="flex shrink-0 flex-col gap-3 sm:flex-row"><a href={waBase} target="_blank" rel="noopener" class="btn !rounded-full bg-white !text-brand hover:bg-white/90"><Icona nome="commento" /> Scriva su WhatsApp</a><a href={telHref(P.telefono)} class="btn !rounded-full border border-white/50 text-white hover:bg-white/10"><Icona nome="tel" /> {P.telefonoLabel}</a></div>
+      </div>
+    </section>
+  </main>
+
+  <Footer m={m} />
+  <CtaMobile m={m} />
+  <dialog class="ar-dialogo" data-dialogo aria-label="Video"><button type="button" class="btn !min-h-[42px] !rounded-full bg-white !text-ink" data-chiudi>Chiuda</button><div data-video-box></div></dialog>
+  <script>import '../scripts/motion.ts'; import '../scripts/artroscopia.ts';</script>
+</Base>
