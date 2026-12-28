@@ -33,8 +33,8 @@ const Ticker: React.FC<{t: number}> = ({t}) => (
     <div style={{position: 'absolute', left: 0, top: 0, height: 70, background: RED, color: PAPER, display: 'flex', alignItems: 'center', padding: '0 30px 0 80px', fontFamily: FF, fontWeight: 860, fontSize: 31, fontStretch: '92%'}}>SIMULAZIONE</div>
   </div>
 );
-const Testata: React.FC<{t: number; id: string; local: number; dur: number; prev: number}> = ({t, id, local, dur, prev}) => {
-  const fg = fgOf(scenes.find((x) => x.id === id)!, local);
+const Testata: React.FC<{t: number; id: string; local: number; dur: number; prev: number; fgc?: string}> = ({t, id, local, prev, fgc}) => {
+  const fg = fgc ?? fgOf(scenes.find((x) => x.id === id)!, local);
   const m = MESE[id]; const p = eIO(prog(local, 0, 0.7));
   let pos = m === undefined ? 0 : lerp(prev, m, p); if (id === 'chiusura') pos = lerp(11, 0, eIO(prog(local, 3.4, 6)));
   const s = Math.floor(t); const clock = `20:0${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; const x0 = 640, w = 74;
@@ -60,7 +60,13 @@ export const Movie: React.FC<{audio?: boolean}> = ({audio}) => {
       const clip = p >= 1 ? undefined : o === 'L' ? `inset(0 0 0 ${r}%)` : o === 'B' ? `inset(${r}% 0 0 0)` : o === 'R' ? `inset(0 ${r}% 0 0)` : `inset(0 0 ${r}% 0)`;
       return <Sequence key={s.id} from={a} durationInFrames={d} layout="none"><Ctx.Provider value={s}><AbsoluteFill style={{background: GROUND[s.id][0], clipPath: clip, overflow: 'hidden'}}><Comp /></AbsoluteFill></Ctx.Provider></Sequence>;
     })}
-    {!bare && <Testata t={t} id={sc.id} local={loc} dur={sc.dur} prev={prev} />}
+    {/* durante la tendina la testata è doppia: ogni metà col colore giusto per il fondo che ha sotto */}
+    {!bare && (() => {
+      const q = (1 - eIO(prog(loc, 0, TR))) * 100, o = order[i % 4], k = 100 - q, old = scenes[i - 1]; const h = {t, id: sc.id, local: loc, dur: sc.dur, prev};
+      const nw = o === 'L' ? `inset(0 0 0 ${q}%)` : o === 'B' ? `inset(${q}% 0 0 0)` : o === 'R' ? `inset(0 ${q}% 0 0)` : `inset(0 0 ${q}% 0)`;
+      const od = o === 'L' ? `inset(0 ${k}% 0 0)` : o === 'B' ? `inset(0 0 ${k}% 0)` : o === 'R' ? `inset(0 0 0 ${k}%)` : `inset(${k}% 0 0 0)`;
+      return <>{q > 0 && old.id !== 'sigla' && <AbsoluteFill style={{clipPath: od}}><Testata {...h} fgc={fgOf(old, old.dur + loc)} /></AbsoluteFill>}<AbsoluteFill style={{clipPath: q > 0 ? nw : undefined}}><Testata {...h} /></AbsoluteFill></>;
+    })()}
     {t > scenes[1].start + scenes[1].dur && <div style={{position: 'absolute', inset: 0, transform: `translateY(${(1 - eIO(prog(t, scenes[2].start, scenes[2].start + 0.6))) * 90}px)`, opacity: sc.id === 'chiusura' ? 1 - prog(loc, sc.dur - 0.8, sc.dur - 0.1) : 1}}><Ticker t={t - scenes[2].start} /></div>}
     {bare && <div style={{position: 'absolute', left: 80, top: 1016, background: RED, color: PAPER, fontFamily: FF, fontWeight: 860, fontSize: 28, fontStretch: '92%', padding: '8px 18px 9px'}}>SIMULAZIONE</div>}
     {audio && <Audio src={staticFile('mix.wav')} />}
