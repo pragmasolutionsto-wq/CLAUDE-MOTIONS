@@ -1,0 +1,704 @@
+{
+ "slug": "peire-nt3k",
+ "layout": "microscopio",
+ "sitoOrigine": "https://www.oculistadiegopeire.it/",
+ "titolo": "Dott.",
+ "nome": "Diego Peirè",
+ "specialita": "Chirurgo oculista",
+ "firma": "Chirurgo oculista",
+ "citta": "Alessandria e Genova",
+ "meta": {
+  "title": "Dott. Diego Peirè · Chirurgo oculista ad Alessandria e Genova",
+  "description": "Chirurgo oculista: cataratta, miopia e astigmatismo, retina, glaucoma, bambini. Riceve su appuntamento ad Alessandria e Genova."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott. Diego Peirè, oculista"
+ },
+ "foto": {
+  "ritratto": "/peire-nt3k/img/hero.webp",
+  "volto": "/peire-nt3k/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Diego Peirè al microscopio operatorio, in sala, con i ferri pronti sul telo azzurro"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Chirurgo oculista",
+  "testo": "Da oltre trent’anni curo e opero gli occhi: cataratta, miopia, glaucoma, cornea. Scorra, e guardi quello che vedo io dal microscopio.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "nome": "Visita oculistica",
+   "frase": "un controllo della vista"
+  },
+  {
+   "nome": "Cataratta",
+   "frase": "una cataratta"
+  },
+  {
+   "nome": "Correzione della miopia",
+   "frase": "la correzione della miopia"
+  },
+  {
+   "nome": "Astigmatismo o ipermetropia",
+   "frase": "la correzione dell’astigmatismo o dell’ipermetropia"
+  },
+  {
+   "nome": "Retina e macula",
+   "frase": "un problema alla retina o alla macula"
+  },
+  {
+   "nome": "Glaucoma e pressione",
+   "frase": "il glaucoma o la pressione dell’occhio"
+  },
+  {
+   "nome": "Cornea",
+   "frase": "un problema alla cornea"
+  },
+  {
+   "nome": "Visita per un bambino",
+   "frase": "mio figlio"
+  },
+  {
+   "nome": "Controllo dopo un intervento",
+   "frase": "un controllo dopo un intervento"
+  }
+ ],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "instagram": {
+  "handle": "dott.diegopeire",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Questa finestra è larga cinque millimetri.",
+    "immagine": "/peire-nt3k/img/t-finestra.webp",
+    "didascalia": "Si apre a mano, nella membrana che avvolge il cristallino. Dietro resta intera, e lì si appoggia la lente nuova.",
+    "hashtag": "#cataratta #oculista #alessandria"
+   },
+   {
+    "stile": "numero",
+    "numero": "540",
+    "titolo": "micron: lo spessore medio di una cornea. Mezzo millimetro.",
+    "didascalia": "È il numero da cui parte ogni discorso sul laser. Si misura in pochi secondi, con la pachimetria.",
+    "hashtag": "#miopia #lasik #prk"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Lo stipite della porta fa un’onda?",
+    "immagine": "/peire-nt3k/img/t-vista.webp",
+    "didascalia": "Copra un occhio alla volta e guardi una riga diritta. Se si piega, telefoni all’oculista senza aspettare.",
+    "hashtag": "#macula #retina #genova"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "diegoeye@tiscali.it",
+  "luoghi": [
+   {
+    "tipo": "Studio di Alessandria",
+    "nome": "Alessandria",
+    "breve": "Alessandria",
+    "indirizzo": "Via Buozzi 11, piano 3",
+    "citta": "15121 Alessandria",
+    "centro": "Studio al terzo piano",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di Alessandria, Via Buozzi 11",
+    "telefono": "+393494558254",
+    "telefonoLabel": "349 4558254"
+   },
+   {
+    "tipo": "Casa della Salute",
+    "nome": "Genova",
+    "breve": "Genova",
+    "indirizzo": "Largo XII Ottobre 62",
+    "citta": "16121 Genova",
+    "centro": "Casa della Salute, in centro",
+    "mappa": true,
+    "principale": true,
+    "frase": "la Casa della Salute di Genova, Largo XII Ottobre 62",
+    "telefono": "+390105957333",
+    "telefonoLabel": "010 5957333"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Mi dica che cosa vede, o che cosa non vede più.",
+  "testo": "Ricevo solo su appuntamento, ad Alessandria e a Genova. Può telefonare o scrivermi.",
+  "whatsapp": null,
+  "telefono": "+393494558254",
+  "telefonoLabel": "349 4558254",
+  "chiamaLabel": "lo studio di Alessandria",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita oculistica",
+  "calendario": {
+   "titolo": "Scelga giorno e città",
+   "intro": "Ricevo solo su appuntamento. Mi dica quando Le farebbe comodo e in quale delle due città: riceve una risposta con il primo posto libero.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari indicativi. L’appuntamento vale dopo la conferma.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita oculistica",
+    "Cataratta",
+    "Correzione della miopia",
+    "Astigmatismo o ipermetropia",
+    "Retina e macula",
+    "Glaucoma e pressione",
+    "Cornea",
+    "Visita per un bambino",
+    "Controllo dopo un intervento"
+   ],
+   "motiviFrase": {
+    "Visita oculistica": "un controllo della vista",
+    "Cataratta": "una cataratta",
+    "Correzione della miopia": "la correzione della miopia",
+    "Astigmatismo o ipermetropia": "la correzione dell’astigmatismo o dell’ipermetropia",
+    "Retina e macula": "un problema alla retina o alla macula",
+    "Glaucoma e pressione": "il glaucoma o la pressione dell’occhio",
+    "Cornea": "un problema alla cornea",
+    "Visita per un bambino": "mio figlio",
+    "Controllo dopo un intervento": "un controllo dopo un intervento"
+   },
+   "luoghi": [
+    {
+     "nome": "Alessandria, Via Buozzi 11, piano 3",
+     "frase": "lo studio di Alessandria, Via Buozzi 11"
+    },
+    {
+     "nome": "Genova, Largo XII Ottobre 62",
+     "frase": "la Casa della Salute di Genova, Largo XII Ottobre 62"
+    }
+   ],
+   "notePlaceholder": "Es. porto le lenti a contatto",
+   "privacy": null,
+   "privacyTesto": "I dati servono solo a rispondere alla Sua richiesta di appuntamento."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#DDEAF3",
+   "ink": "#14253A",
+   "muted": "#4C6178",
+   "line": "#C3D4E1",
+   "brand": "#1F3F66",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#16304F",
+   "deep": "#14263C",
+   "deep-ink": "#C2D3E2",
+   "urgenza": "#D9441E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Livvic:wght@400;500;600;700&family=Hind:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Livvic",
+  "fontTesti": "Hind",
+  "fontUi": "Hind",
+  "favicon": "/peire-nt3k/img/favicon.png"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. L’occhio al microscopio, la cornea e la sezione della retina sono illustrazioni generate al computer: non mostrano pazienti.",
+ "fonti": [
+  "https://www.oculistadiegopeire.it/"
+ ],
+ "passi": [
+  {
+   "id": "occhio",
+   "nome": "L’occhio",
+   "titolo": "Questo è un occhio con la cataratta",
+   "testo": "La pupilla è stata allargata con le gocce. Dovrebbe essere trasparente. Invece dentro c’è una lente ingiallita: è il cristallino.",
+   "ferro": "Ingrandito circa dieci volte"
+  },
+  {
+   "id": "taglio",
+   "nome": "Il taglio",
+   "titolo": "Si entra dal bordo",
+   "testo": "Un’apertura di poco più di due millimetri, fatta in modo da chiudersi da sola. Da qui passa tutto, anche la lente nuova.",
+   "ferro": "Bisturi monouso a punta di lancia"
+  },
+  {
+   "id": "finestra",
+   "nome": "La finestra",
+   "titolo": "Si apre una finestra rotonda",
+   "testo": "Il cristallino è avvolto da una membrana sottilissima. Si prende un lembo e lo si tira in cerchio, a mano. Dietro la membrana resta intera.",
+   "ferro": "Pinza da capsula"
+  },
+  {
+   "id": "solchi",
+   "nome": "I solchi",
+   "titolo": "Due solchi a croce",
+   "testo": "Una sonda vibra a frequenza di ultrasuoni e scava il nucleo. Dove è più sottile torna a passare la luce rossa del fondo.",
+   "ferro": "Sonda a ultrasuoni"
+  },
+  {
+   "id": "quarti",
+   "nome": "I quarti",
+   "titolo": "Un quarto alla volta",
+   "testo": "Con un secondo ferro il nucleo si divide. Ogni pezzo arriva al centro, si frammenta e viene aspirato.",
+   "ferro": "Sonda e uncino"
+  },
+  {
+   "id": "lente",
+   "nome": "La lente",
+   "titolo": "La lente entra arrotolata",
+   "testo": "È morbida. Passa dalla stessa apertura e si apre da sola nel sacchetto rimasto vuoto. Due anse la tengono al centro.",
+   "ferro": "Iniettore"
+  },
+  {
+   "id": "asse",
+   "nome": "L’asse",
+   "titolo": "E se c’è astigmatismo, si gira",
+   "testo": "I tre puntini sulla lente devono finire sui due segni viola che ho fatto prima, sul bianco dell’occhio.",
+   "ferro": "Uncino"
+  }
+ ],
+ "servizi": [
+  {
+   "nome": "Cataratta",
+   "mot": "Cataratta",
+   "voci": "In day hospital, con lente monofocale, multifocale o torica.",
+   "href": "articolo"
+  },
+  {
+   "nome": "Miopia, ipermetropia, astigmatismo, presbiopia",
+   "mot": "Correzione della miopia",
+   "voci": "Laser a eccimeri, PRK e LASIK, oppure lenti dentro l’occhio.",
+   "href": "blog/prk-lasik"
+  },
+  {
+   "nome": "Retina e macula",
+   "mot": "Retina e macula",
+   "voci": "Laser per le malattie della retina, iniezioni nell’occhio per la maculopatia.",
+   "href": "blog/macula-iniezioni"
+  },
+  {
+   "nome": "Glaucoma",
+   "mot": "Glaucoma e pressione",
+   "voci": "Pressione dell’occhio, campo visivo computerizzato, terapia e chirurgia.",
+   "href": null
+  },
+  {
+   "nome": "Cornea",
+   "mot": "Cornea",
+   "voci": "Mappa della cornea, spessore, trattamento delle malattie.",
+   "href": null
+  },
+  {
+   "nome": "Bambini",
+   "mot": "Visita per un bambino",
+   "voci": "Strabismo, occhio pigro, difetti della vista. Con l’ortottista.",
+   "href": "blog/bambini"
+  }
+ ],
+ "eta": [
+  {
+   "q": "Alla nascita",
+   "t": "Il pediatra guarda il riflesso rosso della pupilla. Se è bianco o diverso nei due occhi, si viene subito."
+  },
+  {
+   "q": "Entro i 3 anni",
+   "t": "La prima visita completa. L’occhio pigro spesso si scopre qui, in bambini che non avevano dato segnali."
+  },
+  {
+   "q": "Verso i 6 anni",
+   "t": "Prima della scuola, tra lavagna e quaderno. Un difetto può sembrare solo distrazione."
+  }
+ ],
+ "articolo": {
+  "id": "cataratta",
+  "categoria": "Cataratta",
+  "titolo": "L’intervento di cataratta, visto dal microscopio",
+  "img": "/peire-nt3k/img/t-solchi.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+  "intro": "Chi deve operarsi di cataratta mi chiede quasi sempre due cose: se farà male e che cosa succede là sotto. Alla prima rispondo in visita. La seconda la racconto qui, nell’ordine in cui le cose accadono.",
+  "sezioni": [
+   {
+    "titolo": "Che cosa diventa opaco",
+    "paragrafi": [
+     "Dentro l’occhio, dietro l’iride, c’è una lente naturale: il cristallino. Da giovani è trasparente e cambia forma per mettere a fuoco da vicino. Con gli anni si indurisce, ingiallisce e perde trasparenza. Questa è la cataratta.",
+     "Non è una pellicola che cresce sull’occhio, come molti pensano. È la lente stessa che cambia. Per questo non si può pulire: si sostituisce."
+    ]
+   },
+   {
+    "titolo": "Quando ha senso operare",
+    "paragrafi": [
+     "Non esiste una soglia uguale per tutti. Conta quanto la vista La limita nelle cose che fa ogni giorno.",
+     "Questi sono i segnali che meritano una visita."
+    ],
+    "elenco": [
+     "La luce dei fari di notte dà fastidio e si allarga",
+     "I colori sembrano spenti o giallastri",
+     "Gli occhiali nuovi non bastano più",
+     "Da vicino si torna a leggere senza occhiali, ma da lontano si vede peggio"
+    ],
+    "chiusura": "Una cataratta all’inizio, che non dà disturbi, di solito si può semplicemente controllare."
+   },
+   {
+    "titolo": "Prima: le misure",
+    "paragrafi": [
+     "La lente artificiale che si mette nell’occhio va scelta prima, e su misura. Servono la lunghezza dell’occhio e la curva della cornea. Da questi numeri si calcola il potere della lente.",
+     "È anche il momento per parlare di che cosa desidera: vedere bene da lontano, usare meno gli occhiali da vicino, correggere un astigmatismo. Porti gli occhiali che usa adesso e, se porta lenti a contatto, chieda per quanti giorni deve toglierle: cambiano la forma della cornea e falsano le misure."
+    ]
+   },
+   {
+    "titolo": "Il giorno dell’intervento",
+    "paragrafi": [
+     "È un intervento in day hospital. Si entra e si esce in giornata. All’arrivo si mettono delle gocce che allargano la pupilla, perché è da lì che si lavora. L’anestesia nella maggior parte dei casi è solo in gocce: l’occhio non sente dolore, si può avvertire una pressione.",
+     "Lei è sdraiato, vede una luce forte e delle forme che si muovono. Non vede gli strumenti. Un piccolo divaricatore tiene aperte le palpebre, quindi non deve preoccuparsi di ammiccare."
+    ]
+   },
+   {
+    "titolo": "Un’apertura di pochi millimetri",
+    "paragrafi": [
+     "Si entra dal bordo della cornea con un taglio di poco più di due millimetri. Accanto se ne fa un secondo, ancora più piccolo, per lo strumento che aiuta dall’altro lato.",
+     "Il taglio è fatto in modo da chiudersi da solo, per la pressione dell’occhio. Per questo di solito non servono punti."
+    ]
+   },
+   {
+    "titolo": "La finestra nella capsula",
+    "paragrafi": [
+     "Il cristallino è avvolto da una membrana trasparente molto sottile, la capsula. Va aperta davanti, con una finestra rotonda di circa cinque millimetri, e lasciata intera dietro. Si apre a mano, con una pinza, tirando un lembo in cerchio.",
+     "È un passaggio delicato. La capsula che resta è il sacchetto in cui verrà appoggiata la lente nuova: se è rotonda e centrata, la lente resta al suo posto."
+    ]
+   },
+   {
+    "titolo": "Dividere e aspirare",
+    "paragrafi": [
+     "Una sonda sottile vibra a frequenza di ultrasuoni, frammenta il nucleo e aspira i pezzi. Di solito prima si incidono dei solchi a croce, poi si separa il nucleo in quattro parti e si toglie un quarto alla volta. Alla fine si aspirano i residui più morbidi rimasti ai bordi.",
+     "Molti lo chiamano intervento con il laser. Nella maggior parte dei casi non è così: sono ultrasuoni. Il laser, semmai, si usa dopo, e per un’altra cosa."
+    ]
+   },
+   {
+    "titolo": "La lente nuova",
+    "paragrafi": [
+     "La lente artificiale è morbida. Entra arrotolata in un piccolo tubo, attraverso la stessa apertura, e si apre da sola dentro la capsula. Due anse elastiche la tengono centrata.",
+     "Può essere monofocale, e allora mette a fuoco a una distanza sola, di solito lontano. Può essere multifocale, per usare meno gli occhiali anche da vicino, con la possibilità di vedere qualche alone intorno alle luci di sera. Se c’è astigmatismo può essere torica, e va girata sull’asse giusto. Non esiste la migliore in assoluto: dipende dall’occhio e da che cosa fa durante la giornata."
+    ]
+   },
+   {
+    "titolo": "I giorni dopo",
+    "paragrafi": [
+     "Si torna a casa con una protezione sull’occhio e delle gocce da mettere per alcune settimane. La vista spesso migliora già dai primi giorni, ma può volerci un po’ di più. Si evitano per un periodo piscina, sforzi pesanti e lo strofinarsi l’occhio.",
+     "Come ogni intervento, anche questo ha dei rischi: infezione, infiammazione, aumento della pressione, distacco di retina. Sono rari, ma vanno riconosciuti presto. Se l’occhio diventa più rosso, fa male o la vista peggiora invece di migliorare, bisogna telefonare subito, senza aspettare il controllo."
+    ]
+   },
+   {
+    "titolo": "Può tornare?",
+    "paragrafi": [
+     "La cataratta no, perché il cristallino non c’è più. Può però opacizzarsi, dopo mesi o anni, la capsula che è rimasta dietro la lente. La vista si appanna di nuovo e molti pensano che sia tornata. In quel caso si apre un piccolo passaggio con un laser, in ambulatorio."
+    ]
+   }
+  ],
+  "tempoLettura": "4 minuti"
+ },
+ "blog": [
+  {
+   "id": "prk-lasik",
+   "categoria": "Chirurgia refrattiva",
+   "titolo": "PRK o LASIK: che cosa cambia per la Sua cornea",
+   "img": "/peire-nt3k/img/t-cornea.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Tutte e due usano lo stesso laser e correggono gli stessi difetti. La differenza è in come si arriva allo strato da modellare. E per scegliere, più delle preferenze conta un numero: lo spessore della cornea.",
+   "sezioni": [
+    {
+     "titolo": "Perché si vede sfocato",
+     "paragrafi": [
+      "Nell’occhio la luce viene piegata soprattutto dalla cornea, la parte trasparente davanti all’iride. Se l’occhio è un po’ troppo lungo, le immagini si formano prima della retina: è la miopia. Se è corto, si formerebbero dietro: è l’ipermetropia. Se la cornea è più curva in una direzione che nell’altra, c’è l’astigmatismo.",
+      "Il laser a eccimeri cambia la curva della cornea togliendo uno strato sottilissimo di tessuto. Nella miopia la si appiattisce al centro. Per dare un’idea: ogni diottria di miopia costa una dozzina di micron. Un capello è spesso circa settanta."
+     ]
+    },
+    {
+     "titolo": "PRK: si parte dalla superficie",
+     "paragrafi": [
+      "La cornea è coperta da una pelle trasparente, l’epitelio, che si rinnova di continuo. Nella PRK lo si toglie, si applica il laser e si mette una lente a contatto protettiva. L’epitelio ricresce da solo in qualche giorno.",
+      "Quei giorni sono fastidiosi: bruciore, lacrimazione, luce che dà noia. La vista si riprende con gradualità, nell’arco di settimane. In cambio la cornea resta più robusta, perché non si crea nessun lembo."
+     ]
+    },
+    {
+     "titolo": "LASIK: si solleva un lembo",
+     "paragrafi": [
+      "Nella LASIK si prepara un lembo sottile, come la copertina di un libro, lo si solleva, si applica il laser sotto e lo si riappoggia. La superficie resta quasi intatta. Il recupero è più rapido e il fastidio dura di solito poche ore.",
+      "Il prezzo è che il lembo occupa spessore, intorno a un decimo di millimetro, e non contribuisce più a reggere la cornea. Per questo servono cornee abbastanza spesse, e per questo non la si propone volentieri a chi fa sport di contatto."
+     ]
+    },
+    {
+     "titolo": "Il conto dei micron",
+     "paragrafi": [
+      "Una cornea media misura circa 540 micron al centro. Si misura con la pachimetria, un esame rapido e indolore.",
+      "Dallo spessore si toglie quello che serve per arrivare allo strato da trattare, poi quello che toglie il laser. Quello che resta sotto deve bastare a reggere la pressione dell’occhio per tutta la vita. Si preferisce non scendere sotto i 300 micron, e 250 è considerato il limite da non superare.",
+      "Il conto si può provare nella pagina principale di questo sito. È una stima, serve a capire il ragionamento."
+     ]
+    },
+    {
+     "titolo": "Lo spessore non basta",
+     "paragrafi": [
+      "Due cornee con lo stesso spessore possono avere destini diversi. La mappa corneale serve a vedere se la forma è regolare. Se mostra un inizio di cheratocono, cioè una cornea che cede e si deforma, il laser non si fa.",
+      "Ci sono altre situazioni in cui di solito si aspetta o si rinuncia."
+     ],
+     "elenco": [
+      "Età sotto i diciotto anni",
+      "Miopia che è cambiata nell’ultimo anno",
+      "Gravidanza e allattamento",
+      "Occhio molto secco, da curare prima",
+      "Alcune malattie della cornea o del sistema immunitario"
+     ]
+    },
+    {
+     "titolo": "Quando il difetto è troppo alto",
+     "paragrafi": [
+      "Se servirebbe togliere troppa cornea c’è un’altra strada: una lente sottile messa dentro l’occhio, davanti al cristallino naturale. La cornea non si consuma.",
+      "Dopo i cinquant’anni, invece, spesso ha più senso ragionare sul cristallino, soprattutto se comincia a essere opaco."
+     ]
+    },
+    {
+     "titolo": "E la presbiopia?",
+     "paragrafi": [
+      "Il laser corregge il difetto da lontano. La difficoltà a leggere da vicino dopo i quarantacinque anni ha un’altra causa: il cristallino che si irrigidisce. Un miope che toglie gli occhiali per leggere, dopo il trattamento potrebbe averne bisogno proprio per quello. È una delle cose di cui parlare prima."
+     ]
+    },
+    {
+     "titolo": "Il giorno del trattamento",
+     "paragrafi": [
+      "Si lavora un occhio alla volta, di solito tutti e due nella stessa seduta. L’anestesia è in gocce. Lei è sdraiato e fissa una luce: il laser segue i piccoli movimenti dell’occhio e si ferma se lo spostamento è troppo grande. Il tempo di laser vero si conta in secondi.",
+      "Poi si torna a casa accompagnati, con delle gocce e gli occhiali da sole. I controlli sono vicini tra loro all’inizio, poi si diradano. Per qualche settimana non si strofinano gli occhi e si aspetta a tornare in piscina."
+     ]
+    },
+    {
+     "titolo": "Come arrivare alla visita",
+     "paragrafi": [
+      "Porti gli occhiali che usa e le ricette degli ultimi anni: servono a capire se il difetto è stabile. Se usa lenti a contatto, vanno sospese per alcuni giorni prima delle misure. Quanti, dipende dal tipo: lo chieda quando prenota.",
+      "Dopo la visita la pupilla resta larga per qualche ora. Venga accompagnato e porti gli occhiali da sole."
+     ]
+    },
+    {
+     "titolo": "Che cosa aspettarsi",
+     "paragrafi": [
+      "La maggior parte delle persone trattate usa molto meno gli occhiali. Non è una promessa che valga per ognuno: può restare un piccolo difetto, e qualcuno nota aloni di sera o secchezza nei primi mesi. Meglio saperlo prima, e decidere con calma."
+     ]
+    }
+   ],
+   "tempoLettura": "4 minuti"
+  },
+  {
+   "id": "macula-iniezioni",
+   "categoria": "Retina",
+   "titolo": "Le righe diritte diventano storte: la macula e le iniezioni",
+   "img": "/peire-nt3k/img/t-oct.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Lo stipite della porta fa un’onda. In mezzo alla pagina c’è una parola che manca. Sono frasi che un oculista ascolta con attenzione, perché indicano un punto preciso: la macula.",
+   "sezioni": [
+    {
+     "titolo": "Un punto grande come una lenticchia",
+     "paragrafi": [
+      "La retina è la pellicola sensibile che riveste il fondo dell’occhio. La macula è la sua parte centrale, larga pochi millimetri. Con quella leggiamo, riconosciamo i volti, infiliamo un ago.",
+      "Il resto della retina serve a vedere intorno. Per questo chi ha un problema alla macula si muove bene in casa ma fatica a leggere."
+     ]
+    },
+    {
+     "titolo": "Forma secca e forma umida",
+     "paragrafi": [
+      "Con l’età la macula può invecchiare male. Nella forma secca, la più frequente, i cambiamenti sono lenti. Nella forma umida crescono sotto la retina dei vasi fragili, che lasciano uscire liquido e sangue. La retina si solleva e le immagini si deformano.",
+      "La forma umida può peggiorare in poche settimane. È quella in cui il tempo conta di più."
+     ]
+    },
+    {
+     "titolo": "Perché le righe si piegano",
+     "paragrafi": [
+      "I recettori della retina sono disposti come i pixel di uno schermo, ognuno al suo posto. Se sotto si accumula liquido, i pixel si spostano. Il cervello però non lo sa e continua a leggere l’immagine come se fossero fermi. Ne esce un mondo con le righe ondulate."
+     ]
+    },
+    {
+     "titolo": "La prova da fare a casa",
+     "paragrafi": [
+      "Si copra un occhio alla volta, con gli occhiali da lettura. Guardi il centro di un foglio a quadretti o le piastrelle del bagno. Se le righe si piegano, o se c’è una macchia, telefoni.",
+      "Provare un occhio per volta è importante: con tutti e due aperti, quello sano copre il difetto dell’altro."
+     ],
+     "elenco": [
+      "Righe diritte che diventano ondulate",
+      "Una macchia grigia al centro",
+      "Colori più spenti da un occhio solo",
+      "Bisogno di molta più luce per leggere"
+     ],
+     "chiusura": "Se succede all’improvviso, non aspetti il controllo già fissato."
+    },
+    {
+     "titolo": "L’esame che mostra il liquido",
+     "paragrafi": [
+      "L’OCT è una specie di ecografia fatta con la luce. Dà una sezione della retina, strato per strato, in pochi secondi, senza toccare l’occhio. Si vedono il liquido, le cisti e quanto è spessa la macula.",
+      "A volte si aggiunge un esame dei vasi, con o senza un colorante iniettato nel braccio. Serve a capire da dove esce il liquido."
+     ]
+    },
+    {
+     "titolo": "Come funzionano le iniezioni",
+     "paragrafi": [
+      "Il farmaco blocca una sostanza che fa crescere i vasi anomali e li rende permeabili. Per arrivare dove serve va messo dentro l’occhio, con un ago molto sottile, attraverso la parte bianca.",
+      "Detta così spaventa. In pratica l’occhio viene addormentato con le gocce, disinfettato, e l’iniezione dura pochi secondi. Si può sentire una pressione. Per un giorno o due è normale un po’ di bruciore, una macchia rossa sul bianco o qualche puntino scuro che si muove."
+     ]
+    },
+    {
+     "titolo": "Perché più di una",
+     "paragrafi": [
+      "L’effetto del farmaco dura alcune settimane, poi il liquido può tornare. Di solito si comincia con una serie ravvicinata, una al mese, e poi si allungano gli intervalli in base agli esami. Per molte persone è una cura lunga.",
+      "Saltare gli appuntamenti è il motivo più comune per cui si perde terreno. Se ha difficoltà a farsi accompagnare, lo dica: ci si organizza."
+     ]
+    },
+    {
+     "titolo": "Che cosa si può ottenere",
+     "paragrafi": [
+      "L’obiettivo è fermare il peggioramento e conservare la vista che c’è. In una parte dei casi si recupera qualcosa. Se la retina è rimasta danneggiata a lungo, non tutto torna come prima. Per questo è meglio arrivare presto."
+     ]
+    },
+    {
+     "titolo": "Che cosa può fare Lei",
+     "paragrafi": [
+      "Il fumo è il fattore di rischio più pesante che si può togliere. Contano anche la pressione ben controllata e un’alimentazione con verdure a foglia e pesce. In alcune forme secche si possono valutare degli integratori specifici: non fanno tornare la vista, e non servono a tutti, quindi è meglio parlarne prima di comprarli.",
+      "Per leggere aiutano una luce forte e vicina alla pagina, caratteri più grandi e, quando serve, un ingranditore scelto con calma. Sono cose semplici, ma cambiano la giornata."
+     ]
+    },
+    {
+     "titolo": "Diabete e altre cause",
+     "paragrafi": [
+      "Le stesse iniezioni si usano quando il liquido dipende dal diabete o dalla chiusura di una vena della retina. Chi ha il diabete dovrebbe fare un controllo del fondo dell’occhio ogni anno, anche se vede bene: all’inizio non ci sono sintomi.",
+      "In alcuni casi serve anche il laser sulla retina, che ha un compito diverso: chiudere o proteggere zone precise, lontano dal centro."
+     ]
+    },
+    {
+     "titolo": "Quando chiamare subito",
+     "paragrafi": [
+      "Dopo un’iniezione deve telefonare lo stesso giorno se l’occhio fa male, se si arrossa sempre di più o se la vista cala. Un’infezione è rara, ma va curata nel giro di ore.",
+      "Anche lampi di luce, una pioggia di puntini neri o una tenda scura che scende da un lato non vanno rimandati: possono indicare un problema della retina."
+     ]
+    }
+   ],
+   "tempoLettura": "4 minuti"
+  },
+  {
+   "id": "bambini",
+   "categoria": "Bambini",
+   "titolo": "Il primo controllo degli occhi: quando portare un bambino",
+   "img": "/peire-nt3k/img/bambina.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Un bambino che vede male da un occhio quasi mai lo dice. Non perché lo nasconda: per lui il mondo è sempre stato così. Per questo i controlli si fanno a età precise, anche quando sembra tutto a posto.",
+   "sezioni": [
+    {
+     "titolo": "La vista si impara",
+     "paragrafi": [
+      "Alla nascita gli occhi ci sono, ma vedere è un’altra cosa. Nei primi anni il cervello impara a usare le immagini che gli arrivano. Se da un occhio arrivano sfocate, o se i due occhi guardano in direzioni diverse, il cervello comincia a fidarsi solo dell’altro.",
+      "L’occhio scartato non si sviluppa. Si chiama ambliopia, o occhio pigro. Se la si scopre presto si può lavorare per recuperarla. Dopo gli otto, nove anni diventa molto più difficile."
+     ]
+    },
+    {
+     "titolo": "Alla nascita",
+     "paragrafi": [
+      "Il primo controllo lo fa il pediatra in ospedale, con una luce: si guarda se il riflesso della pupilla è rosso e uguale nei due occhi. Serve a escludere problemi rari ma urgenti, come una cataratta presente dalla nascita.",
+      "Se in una foto con il flash una pupilla appare bianca invece che rossa, chiami il pediatra o l’oculista subito."
+     ]
+    },
+    {
+     "titolo": "Entro i tre anni",
+     "paragrafi": [
+      "È l’età giusta per la prima visita completa. Il bambino collabora abbastanza, e c’è ancora tempo per intervenire. Non serve che conosca le lettere: si usano figure, luci e giochi. L’occhio pigro spesso si scopre proprio così, in un bambino che non aveva dato alcun segnale."
+     ]
+    },
+    {
+     "titolo": "Prima della scuola",
+     "paragrafi": [
+      "Verso i sei anni si ripete il controllo. A scuola si passa tutto il giorno tra la lavagna e il quaderno: un difetto che prima passava inosservato può diventare mal di testa, distrazione, lentezza nella lettura."
+     ]
+    },
+    {
+     "titolo": "I segnali da non aspettare",
+     "paragrafi": [
+      "Se nota una di queste cose, non aspetti l’età del controllo."
+     ],
+     "elenco": [
+      "Un occhio che va verso l’interno o l’esterno, anche solo ogni tanto",
+      "La testa tenuta sempre inclinata dallo stesso lato",
+      "Un occhio che si chiude al sole",
+      "La faccia attaccata al quaderno o allo schermo",
+      "Protesta solo quando gli si copre un occhio, e non l’altro"
+     ],
+     "chiusura": "E se in famiglia ci sono strabismo, occhio pigro o difetti alti, è meglio venire prima dei tre anni."
+    },
+    {
+     "titolo": "Che cosa fa l’ortottista",
+     "paragrafi": [
+      "In studio lavoro con un’ortottista. È la figura che valuta come i due occhi si muovono insieme, misura uno strabismo e segue gli esercizi e la benda. Con i bambini ha pazienza e sa quanto può durare la loro attenzione.",
+      "La visita di un bambino è divisa in pezzi brevi, proprio per questo."
+     ]
+    },
+    {
+     "titolo": "Le gocce",
+     "paragrafi": [
+      "Per misurare bene un difetto nei bambini servono le gocce che allargano la pupilla. I loro occhi mettono a fuoco con tanta forza che, senza gocce, si rischia una misura sbagliata.",
+      "Bruciano per qualche secondo. Poi per alcune ore, a volte fino al giorno dopo, la luce dà fastidio e da vicino si vede sfocato. Passa da solo. Porti un cappellino o degli occhiali da sole."
+     ]
+    },
+    {
+     "titolo": "Occhiali e benda",
+     "paragrafi": [
+      "Se serve l’occhiale, va portato davvero, tutto il giorno. Nei bambini l’occhiale non serve solo a vedere meglio in quel momento: permette alla vista di svilupparsi.",
+      "Se c’è un occhio pigro si può coprire quello buono per alcune ore al giorno, così l’altro è costretto a lavorare. All’inizio i bambini protestano. Funziona meglio se la benda si mette sempre alla stessa ora, durante qualcosa che piace."
+     ]
+    },
+    {
+     "titolo": "Schermi e aria aperta",
+     "paragrafi": [
+      "La miopia nei bambini sta aumentando. Leggere e usare uno schermo da vicino per ore pesa, stare all’aperto aiuta. Una regola semplice: ogni venti minuti alzare gli occhi e guardare lontano, e cercare di passare fuori almeno un paio d’ore al giorno."
+     ]
+    },
+    {
+     "titolo": "Lo strabismo nei primi mesi",
+     "paragrafi": [
+      "Nei primi mesi di vita capita che gli occhi vadano ogni tanto ognuno per conto suo. Di solito si sistema da solo entro il quarto, quinto mese. Se dopo quell’età un occhio continua a girare, o se gira sempre, bisogna farlo vedere.",
+      "A volte è solo un’impressione: il naso largo dei bambini piccoli copre un po’ di bianco e sembra che l’occhio vada in dentro. Lo si capisce con una luce, in pochi secondi."
+     ]
+    },
+    {
+     "titolo": "Occhiali e sport",
+     "paragrafi": [
+      "Un bambino con gli occhiali può correre, nuotare e giocare a pallone. Esistono montature morbide con l’elastico e maschere graduate. Dica all’ottico che sport fa: una lente che resiste agli urti protegge anche l’occhio."
+     ]
+    },
+    {
+     "titolo": "Come preparare la visita",
+     "paragrafi": [
+      "Gli racconti che guarderà delle figure e delle luci, e che nessuno gli farà una puntura. Porti gli occhiali che usa, se li ha, e scelga un orario in cui di solito è sveglio e ha già mangiato. Se ha delle foto in cui un occhio sembra girato, me le mostri: a volte in studio l’occhio non si gira."
+     ]
+    }
+   ],
+   "tempoLettura": "4 minuti"
+  }
+ ]
+}

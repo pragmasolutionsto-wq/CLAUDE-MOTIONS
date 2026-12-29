@@ -1,0 +1,119 @@
+---
+// Layout "microscopio" (prima demo: Dott. Diego Peirè, chirurgo oculista, Alessandria e Genova).
+// Nella sua unica foto vera è al microscopio operatorio, con i ferri sul telo azzurro: allo scroll si entra nell'oculare e si vede l'intervento di cataratta dal suo punto di vista (scripts/microscopio.ts).
+// Livvic + Hind, blu del logo, azzurro del telo, arancione del pomello. Prefisso CSS mi-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[]; const L = x.sedi.luoghi as any[];
+const mail = `mailto:${x.sedi.email}?subject=${encodeURIComponent(P.oggettoMail)}&body=${encodeURIComponent('Buongiorno Dottore, vorrei prenotare una visita.')}`;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Cataratta', '#come-lavoro'], ['Astigmatismo', '#asse'], ['Laser', '#cornea'], ['Macula', '#macula'], ['Bambini', '#bambini'], ['Dove ricevo', '#sedi']]; const h2 = 'mi-h2 font-head';
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="flex items-center gap-3" aria-label="Dott. Diego Peirè, inizio pagina"><svg class="h-10 w-10 shrink-0" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21.5" fill="none" stroke="var(--c-brand)" stroke-width="2.6" /><circle data-pupilla cx="35" cy="24" r="9.5" fill="var(--c-brand)" /></svg><span class="leading-[1.1]"><span class="block whitespace-nowrap font-head text-[20px] font-semibold text-brand sm:text-[22px]">Dott. Diego Peirè</span><span class="block whitespace-nowrap text-[14.5px] text-muted">Chirurgo oculista</span></span></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[17px] font-medium xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="mi">
+    <section class="mi-scena" data-scena id="come-lavoro"><div class="mi-palco" data-palco>
+      <div class="mi-foto" data-foto><img src={foto.ritratto} alt={foto.ritrattoAlt} width="996" height="1261" fetchpriority="high" /></div>
+      <div class="mi-hero" data-hero-section data-pannello>
+        <h1 class="mi-h1 font-head"><span class="mi-riga"><span data-riga>Chirurgo</span></span> <span class="mi-riga"><span data-riga>oculista</span></span></h1>
+        <p class="mi-hero__p" data-entra>{x.hero.testo}</p>
+        <div class="mi-az" data-entra><a class="btn btn-primary" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a></div>
+        <ul class="mi-hero__s" data-entra>{L.map((l) => <li><b class="font-head">{l.nome}</b><a href={telHref(l.telefono)}>{l.telefonoLabel}</a></li>)}</ul>
+      </div>
+      <div class="mi-campo" data-campo aria-hidden="true"><canvas data-c-scena></canvas></div>
+      <ol class="mi-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="900" height="900" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p><p class="mi-ferro">{t.ferro}</p></li>)}</ol>
+      <div class="mi-indice" data-indice>{passi.map((t, i) => <button type="button" data-vai={i}>{t.nome}</button>)}</div>
+    </div></section>
+
+    <!-- ASSE -->
+    <section class="mi-asse" id="asse" aria-labelledby="t-asse"><div class="mi-largo">
+      <div class="mi-testa"><h2 id="t-asse" class={h2}>Giri la lente fino a vedere bene</h2><p>La lente per l’astigmatismo funziona in una posizione sola. Trascini la lente nell’occhio, o usi il cursore, e guardi che cosa cambia per chi la porta.</p></div>
+      <div class="mi-asse__g">
+        <div class="mi-tondo"><canvas data-c-asse aria-hidden="true"></canvas><img data-ris hidden src={`${I}t-asse.webp`} alt="Lente torica nell’occhio" width="900" height="900" loading="lazy" /></div>
+        <div class="mi-vede"><canvas data-c-vede role="img" aria-label="Una strada di Genova come la vede il paziente"></canvas><p class="mi-vede__t font-head" aria-live="polite" data-as-t></p></div>
+      </div>
+      <div class="mi-asse__c"><fieldset class="mi-scelta"><legend>Astigmatismo</legend>{[1.5, 2.5, 3.5].map((v, i) => <button type="button" data-cil={v} aria-pressed={i === 1 ? 'true' : 'false'}>{String(v).replace('.', ',')} diottrie</button>)}</fieldset>
+        <label class="mi-rng"><span><b>Rotazione della lente</b><i data-as-g></i></span><input type="range" min="-90" max="90" step="1" value="38" data-ruota /></label>
+        <p class="mi-asse__d" data-as-d></p></div>
+      <div class="mi-az mt-7"><a href="#prenota" class="btn btn-primary" data-motivo="Cataratta">Chieda della lente torica</a><a class="mi-link" href={`/${m.slug}/articolo`}>Tutto l’intervento, passo per passo</a></div>
+    </div></section>
+
+    <!-- CORNEA -->
+    <section class="mi-cor" id="cornea" aria-labelledby="t-cor"><div class="mi-largo">
+      <div class="mi-testa"><h2 id="t-cor" class={h2}>Ho la cornea adatta al laser?</h2><p>Per togliere gli occhiali il laser consuma un po’ di cornea. Bisogna vedere quanta ne resta. Metta i Suoi numeri, o lasci questi.</p></div>
+      <div class="mi-cor__g">
+        <div class="mi-cor__v"><canvas data-c-cor role="img" aria-label="La cornea in sezione, con lo strato tolto dal laser e quello che resta"></canvas></div>
+        <div class="mi-cor__c">
+          <div class="mi-tab" role="group" aria-label="Tecnica"><button type="button" data-tec="lasik" aria-pressed="true">LASIK</button><button type="button" data-tec="prk" aria-pressed="false">PRK</button></div>
+          <label class="mi-rng"><span><b>Spessore della cornea</b><i data-co-s></i></span><input type="range" min="440" max="640" step="5" value="540" data-spes /></label>
+          <label class="mi-rng"><span><b>Miopia</b><i data-co-m></i></span><input type="range" min="1" max="12" step="0.5" value="4" data-mio /></label>
+          <button type="button" class="btn mi-bordo" data-laser>Riveda il laser</button>
+          <div class="mi-esito" aria-live="polite"><p class="mi-esito__n font-head" data-co-n></p><p class="mi-h3 font-head" data-co-t></p><p data-co-d></p></div>
+        </div></div>
+      <div class="mi-az mt-8"><a href="#prenota" class="btn btn-primary" data-motivo="Correzione della miopia">Misuri la cornea in visita</a><a class="mi-link" href={`/${m.slug}/blog/prk-lasik`}>PRK o LASIK, le differenze</a></div>
+      <p class="mi-nota">Conto semplificato: lembo LASIK di 110 micron, epitelio di 50, dodici micron per diottria su una zona di sei millimetri. Prima di decidere servono anche la mappa della cornea e una visita completa.</p>
+    </div></section>
+
+    <!-- MACULA -->
+    <section class="mi-mac" id="macula" aria-labelledby="t-mac"><div class="mi-largo">
+      <div class="mi-testa"><h2 id="t-mac" class={h2}>Quando le righe diritte si piegano</h2><p>A sinistra che cosa vede una persona. A destra, nello stesso momento, la sua retina in sezione. Se sotto la macula si raccoglie del liquido, l’immagine si deforma.</p></div>
+      <div class="mi-mac__g"><div class="mi-mac__a"><canvas data-c-vista role="img" aria-label="Palazzi di Genova visti con la macula gonfia"></canvas><img data-ris hidden src={`${I}t-vista.webp`} alt="Palazzi di Genova con le righe deformate" width="900" height="900" loading="lazy" /></div>
+        <div class="mi-mac__b"><canvas data-c-oct role="img" aria-label="Sezione della retina all’OCT"></canvas><img data-ris hidden src={`${I}t-oct.webp`} alt="Sezione della retina con liquido sotto la macula" width="1200" height="800" loading="lazy" /></div></div>
+      <div class="mi-mac__c"><label class="mi-rng"><span><b>Liquido sotto la macula</b><i data-ma-n></i></span><input type="range" min="0" max="100" step="1" value="0" data-liq /></label><label class="mi-rng"><span><b>Dove</b><i data-ma-x></i></span><input type="range" min="-60" max="60" step="1" value="0" data-dove /></label>
+        <div class="mi-mac__t" aria-live="polite"><p class="mi-h3 font-head" data-ma-t></p><p data-ma-d></p></div></div>
+      <div class="mi-mac__p"><p class="mi-h3 font-head">Le iniezioni servono a questo</p><p>Il farmaco frena i vasi che perdono e il liquido può riassorbirsi. L’occhio si addormenta con le gocce, l’iniezione dura pochi secondi. Di solito se ne fanno più di una. Prima si comincia, più vista si riesce a conservare.</p><div class="mi-az"><a href="#prenota" class="btn mi-bianco" data-motivo="Retina e macula">Vedo le righe storte</a><a class="mi-link mi-link--c" href={`/${m.slug}/blog/macula-iniezioni`}>Come funzionano</a></div></div>
+    </div></section>
+
+    <!-- BAMBINI -->
+    <section class="mi-bim" id="bambini" aria-labelledby="t-bim"><div class="mi-largo mi-bim__g">
+      <figure><img src={`${I}bambina.webp`} alt="Una bambina con gli occhiali" width="1400" height="1142" loading="lazy" /></figure>
+      <div><h2 id="t-bim" class={h2} data-reveal>Un bambino non sa di vedere male</h2><p class="mi-bim__p">Per lui il mondo è sempre stato così. Per questo si viene a età precise, anche se sembra tutto a posto. In studio c’è l’ortottista.</p>
+        <dl data-stagger>{(x.eta as any[]).map((e) => <div><dt class="font-head">{e.q}</dt><dd>{e.t}</dd></div>)}</dl>
+        <div class="mi-az mt-7"><a href="#prenota" class="btn btn-primary" data-motivo="Visita per un bambino">Prenoti per un bambino</a><a class="mi-link" href={`/${m.slug}/blog/bambini`}>I segnali da non aspettare</a></div></div>
+    </div></section>
+
+    <!-- CHI SONO -->
+    <section class="mi-chi" id="chi-sono" aria-labelledby="t-chi"><div class="mi-largo">
+      <div class="mi-chi__g"><div><h2 id="t-chi" class={h2} data-reveal>Trent’anni e più al microscopio</h2>
+        <div class="mi-chi__t"><p>Mi sono laureato in Medicina e Chirurgia e specializzato in oftalmologia alla Clinica Oculistica di Genova. Poi sono andato a vedere come si lavora altrove, in cliniche di Boston, Los Angeles e Mosca.</p><p>Oggi visito ad Alessandria e a Genova. Opero di cataratta, miopia, glaucoma e cornea, in privato e anche in convenzione con il Servizio Sanitario Nazionale. Prima di proporre un intervento spiego che cosa si può ottenere, e che cosa no.</p></div></div><figure class="mi-chi__f"><img src={`${I}chi.webp`} alt="Il Dott. Diego Peirè seduto al microscopio operatorio" width="630" height="715" loading="lazy" /></figure></div>
+      <ol class="mi-via" data-via>{[['Genova', 'La specializzazione'], ['Boston', 'Poi, in cliniche all’estero'], ['Los Angeles', ''], ['Mosca', '']].map(([a, b]) => <li><b class="font-head">{a}</b>{b && <span>{b}</span>}</li>)}</ol>
+    </div></section>
+
+    <section class="mi-aree" id="aree" aria-labelledby="t-aree"><div class="mi-largo mi-aree__g"><h2 id="t-aree" class={h2} data-reveal>Di che cosa mi occupo</h2>
+      <ul data-stagger>{(x.servizi as any[]).map((s) => <li><h3 class="font-head">{s.nome}</h3><p>{s.voci}</p><p class="mi-aree__l"><a href="#prenota" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={`/${m.slug}/${s.href}`}>Legga</a>}</p></li>)}</ul></div></section>
+
+    <section class="mi-sedi" id="sedi" aria-labelledby="t-sedi"><h2 id="t-sedi" class="sr-only">Dove ricevo</h2>
+      <figure><img src={`${I}genova.webp`} alt="Il Ponte Monumentale di Genova" width="1400" height="1050" loading="lazy" /></figure>
+      <ul>{L.map((l) => <li><p class="mi-sedi__n font-head">{l.nome}</p><p class="mi-sedi__i">{l.centro}<br />{l.indirizzo}</p><p class="mi-sedi__t font-head"><a href={telHref(l.telefono)}>{l.telefonoLabel}</a></p><p class="mi-az"><a class="btn btn-primary" href="#prenota" data-sede={l.frase}>Prenoti a {l.nome}</a><a class="mi-link" href={mapsHref(l.indirizzo, l.citta)} target="_blank" rel="noopener">Come arrivare</a></p></li>)}
+        <li class="mi-porti"><p class="mi-h3 font-head">Che cosa portare</p><p>Gli occhiali che usa adesso, le ricette vecchie, l’elenco dei farmaci. Dopo le gocce la pupilla resta larga per qualche ora: venga accompagnato e porti gli occhiali da sole.</p></li></ul></section>
+
+    <div class="stile-mi bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="mi-largo">
+      <h2 id="t-art" class={h2} data-reveal>Le risposte lunghe</h2>
+      <div class="mi-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="900" height="900" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="mi-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-lg border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="mi-ig"><div><img src={p.immagine} alt="" width="900" height="900" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="mi-ig mi-ig--n"><p class="font-head">{p.numero}</p><p>{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="mi-fine" data-cta-finale><div class="mi-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="mi-az mt-7"><a href={mail} class="btn mi-bianco"><Icona nome="mail" /> Mi scriva</a>{L.map((l) => <a href={telHref(l.telefono)} class="btn mi-bordo mi-bordo--c"><Icona nome="tel" /> {l.nome}, {l.telefonoLabel}</a>)}</div></div></div></section>
+  </main>
+  <script type="application/json" id="mi-dati" set:html={JSON.stringify({ I })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/peire.ts';</script>
+</Base>

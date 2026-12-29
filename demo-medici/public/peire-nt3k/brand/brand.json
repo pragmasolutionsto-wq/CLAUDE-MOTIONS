@@ -1,0 +1,30 @@
+{
+ "medico": "Dott. Diego Peirè",
+ "sito": "https://www.oculistadiegopeire.it/",
+ "specialita": "Oculistica (Alessandria, Genova)",
+ "logo": "logo.jpg (piccolo): il cerchio con la pupilla è ridisegnato in vettoriale, il nome è composto in Livvic",
+ "colori": {
+  "blu del logo": "#1F3F66",
+  "telo azzurro della foto": "#DDEAF3",
+  "pomello del microscopio": "#D9441E"
+ },
+ "foto_vere": [
+  "peire-microscopio.jpg (tolta una barra di scorrimento dello schermo rimasta sul bordo destro)"
+ ],
+ "contatti": {
+  "email": "diegoeye@tiscali.it",
+  "Alessandria": "349 4558254",
+  "Genova": "010 5957333 (sul sito è scritto +39 390 105957333)"
+ },
+ "da_confermare": [
+  "giorni e orari per sede",
+  "WhatsApp",
+  "numero di Genova",
+  "ritratto a viso scoperto"
+ ],
+ "repertorio": [
+  "genova-ponte-monumentale.jpg",
+  "genova-palazzi.jpg",
+  "bambina-occhiali.jpg (Unsplash, licenza gratuita)"
+ ]
+}
