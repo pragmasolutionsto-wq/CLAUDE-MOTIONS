@@ -1,0 +1,28 @@
+{
+ "medico": "Dott.ssa Ylenia Balice",
+ "sito": "https://yleniabalicedermatologa.it/",
+ "specialita": "Dermatologia e Venereologia (Lissone, MB)",
+ "logo": "nessun logo sul sito: logotipo di testo",
+ "colori": {
+  "blu del sito": "#284B80",
+  "azzurro del tema": "#3498DB"
+ },
+ "font_sito": "Open Sans",
+ "foto_vere": [
+  "scrivania.jpg (3446x3024, dermatoscopi sulla scrivania)",
+  "ritratto.jpg (originale 4900x4900, sul sito mostrata a 150 px)"
+ ],
+ "contatti": {
+  "telefono": "366 5981881",
+  "email": "yleniabalicedermatologa@gmail.com",
+  "whatsapp": null,
+  "miodottore": "link sul suo sito"
+ },
+ "da_confermare": [
+  "orari",
+  "patch test eseguito in studio?",
+  "WhatsApp sul cellulare?",
+  "incarichi dopo il 2017"
+ ],
+ "repertorio": "foto stock già presenti sul suo sito"
+}

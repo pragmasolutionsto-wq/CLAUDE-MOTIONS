@@ -1,0 +1,117 @@
+---
+// Layout "ingrandimento" (prima demo: Dott.ssa Ylenia Balice, dermatologa, Lissone).
+// Sulla sua scrivania c'è il suo dermatoscopio: la foto si apre, la camera entra nella lente e la pelle si ingrandisce da ×1 a ×700, fino alle cellule e agli anticorpi accesi dalla luce blu (scripts/cute.ts).
+// Jost + Sarabun, blu del suo sito, rosso dell'agenda sulla scrivania. Prefisso CSS zo-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[]; const L = x.sedi.luoghi[0];
+const mail = `mailto:${x.sedi.email}?subject=${encodeURIComponent(P.oggettoMail)}&body=${encodeURIComponent('Buongiorno Dottoressa, vorrei prenotare una visita.')}`;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Nella lente', '#come-lavoro'], ['Bolle', '#anticorpi'], ['Unghie', '#unghie'], ['Allergie', '#cerotti'], ['Prestazioni', '#aree'], ['Dove ricevo', '#sedi']]; const h2 = 'zo-h2 font-head';
+const vai = (h: string) => (h.startsWith('#') ? h : `/${m.slug}/${h}`);
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 border-b border-line bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="leading-[1.1]" aria-label="Dott.ssa Ylenia Balice, inizio pagina"><span class="block whitespace-nowrap font-head text-[20px] font-medium tracking-[-.01em] sm:text-[23px]">Dott.ssa Ylenia Balice</span><span class="block whitespace-nowrap text-[14.5px] text-muted">Dermatologa a Lissone</span></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[17px] font-medium xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="zo">
+    <section class="zo-scena" data-scena id="come-lavoro"><div class="zo-palco" data-palco>
+      <div class="zo-hero" data-hero-section data-pannello><div class="zo-hero__t">
+        <h1 class="zo-h1 font-head"><span class="zo-riga"><span data-riga>Guardo la pelle</span></span> <span class="zo-riga"><span data-riga>da vicino</span></span></h1>
+        <p class="zo-hero__p" data-entra>{x.hero.testo}</p>
+        <div class="zo-az" data-entra><a class="btn zo-bianco" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="zo-link" href={telHref(P.telefono)}>{P.telefonoLabel}</a></div></div></div>
+      <div class="zo-foto" data-foto><div data-camera><img src={`${I}studio.webp`} alt="La Dott.ssa Ylenia Balice alla scrivania del suo studio, con i dermatoscopi davanti" width="2000" height="1755" fetchpriority="high" /><img class="zo-foto__d" src={`${I}dermatoscopio.webp`} alt="" width="800" height="550" /></div></div>
+      <div class="zo-lente" data-lente><canvas data-c-scena role="img" aria-label="Un neo ingrandito fino alle cellule"></canvas></div>
+      <div class="zo-scala" data-scala aria-hidden="true"><b class="font-head" data-mag>×1</b><span><i data-barra></i><em data-mis>10 mm</em></span></div>
+      <button type="button" class="zo-senza" data-senza aria-pressed="false">Tolga il dermatoscopio</button>
+      <div class="zo-carta" data-carta>
+        <div class="zo-torre" data-torre>{passi.map((t, i) => <button type="button" data-vai={i}>{t.nome}</button>)}</div>
+        <ol class="zo-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="900" height="620" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+      </div>
+    </div></section>
+
+    <!-- CHI SONO -->
+    <section class="zo-chi" id="chi-sono" aria-labelledby="t-chi"><div class="zo-largo zo-chi__g">
+      <figure><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1410" height="1600" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2} data-reveal>Otto anni al Policlinico di Milano</h2>
+        <p>Mi sono laureata a Milano Bicocca con una tesi sui linfomi cutanei nei bambini. Poi sono entrata nella dermatologia del Policlinico: ambulatorio del melanoma, malattie autoimmuni della pelle, capelli.</p><p>La tesi di specialità l’ho dedicata al pemfigoide bolloso, una malattia che fa staccare la pelle. Oggi ricevo a Lissone, adulti e bambini.</p>
+        <dl data-stagger>{(x.anni as string[][]).map(([a, t]) => <div><dt class="font-head">{a}</dt><dd>{t}</dd></div>)}</dl></div></div></section>
+
+    <!-- ANTICORPI -->
+    <section class="zo-ant" id="anticorpi" aria-labelledby="t-ant"><div class="zo-ant__g">
+      <div class="zo-ant__v" data-box><canvas data-c-ant role="img" aria-label="Pelle in sezione al microscopio"></canvas><img data-ris hidden src={`${I}t-banda.webp`} alt="Linea verde di anticorpi alla base dell’epidermide" width="900" height="620" loading="lazy" /></div>
+      <div class="zo-ant__c"><h2 id="t-ant" class={h2}>Se la pelle si stacca, la luce blu dice dove</h2>
+        <div class="zo-mal" role="group" aria-label="Malattia">{(x.fluo as any[]).map((f, i) => <button type="button" data-mal={i} aria-pressed={i === 2 ? 'true' : 'false'}>{f.nome}</button>)}</div>
+        <div class="zo-modo" role="group" aria-label="Luce del microscopio"><button type="button" data-luce="0" aria-pressed="false">Luce bianca</button><button type="button" data-luce="1" aria-pressed="true">Luce blu</button></div>
+        <label class="zo-rng" data-bolla-l><span><b>La bolla</b><i data-bo></i></span><input type="range" min="0" max="100" value="0" step="1" data-bolla /></label>
+        <div class="zo-esito" aria-live="polite"><p class="zo-h3 font-head" data-an-t></p><p data-an-d></p></div>
+        <div class="zo-az mt-6"><a href="#prenota" class="btn zo-verde" data-motivo="Malattia autoimmune della pelle">Prenoti per delle bolle</a><a class="zo-link" href={`/${m.slug}/articolo`}>Bolle: quando non è un’irritazione</a></div></div>
+    </div></section>
+
+    <!-- UNGHIE -->
+    <section class="zo-ung" id="unghie" aria-labelledby="t-ung"><div class="zo-largo zo-ung__g">
+      <div class="zo-ung__t"><h2 id="t-ung" class={h2}>L’unghia è un calendario</h2><p>Cresce sempre alla stessa velocità, circa tre millimetri al mese. Porti il segno dove lo vede Lei e legga quando è cominciato.</p></div>
+      <div class="zo-ung__v" data-dito><canvas data-c-ung role="img" aria-label="Un dito con un segno sull’unghia, da spostare"></canvas><img data-ris hidden src={`${I}t-unghia.webp`} alt="Unghia con un solco trasversale" width="900" height="900" loading="lazy" /><div class="zo-mira" data-mira><span data-un-q></span></div></div>
+      <div class="zo-ung__c">
+        <div class="zo-segni" role="group" aria-label="Che cosa vede">{(x.unghie as any[]).map((u, i) => <button type="button" data-segno={i} aria-pressed={i === 0 ? 'true' : 'false'}>{u.nome}</button>)}</div>
+        <div class="zo-modo" role="group" aria-label="Mano o piede"><button type="button" data-arto="mano" aria-pressed="true">Mano</button><button type="button" data-arto="piede" aria-pressed="false">Piede</button></div>
+        <label class="zo-rng" data-un-l><span><b>Distanza dalla base</b><i data-un-m></i></span><input type="range" min="0" max="120" step="1" value="50" data-pos /></label>
+        <div class="zo-esito" aria-live="polite"><p class="zo-h3 font-head" data-un-t></p><p data-un-d></p></div>
+        <div class="zo-az"><button type="button" class="btn zo-bordo" data-cresce>Faccia passare i mesi</button><a href="#prenota" class="zo-link" data-motivo="Unghie">Prenoti per un’unghia</a></div></div>
+    </div></section>
+
+    <!-- CEROTTI -->
+    <section class="zo-cer" id="cerotti" aria-labelledby="t-cer"><div class="zo-largo"><div class="zo-testa"><h2 id="t-cer" class={h2}>Venti sostanze, quattro giorni</h2><p>Quando un oggetto o una crema irrita la pelle, il patch test cerca il colpevole. Scelga dove prude e segua i cerotti.</p></div>
+      <div class="zo-dove" role="group" aria-label="Dove prude">{(x.cerotti.dove as any[]).map((d, i) => <button type="button" data-prude={i} aria-pressed={i === 0 ? 'true' : 'false'}>{d.nome}</button>)}</div>
+      <div class="zo-cer__g"><div class="zo-cer__v" data-schiena><canvas data-c-sch role="img" aria-label="Schiena con i cerotti del patch test"></canvas><img data-ris hidden src={`${I}t-cerotti.webp`} alt="Reazione al nichel al quarto giorno" width="1100" height="760" loading="lazy" /><div data-num>{(x.cerotti.sost as string[]).map((s, i) => <button type="button" data-cella={i} aria-label={`Numero ${i + 1}: ${s}`}>{i + 1}</button>)}</div></div>
+        <div class="zo-cer__c"><div class="zo-giorni" role="group" aria-label="Giorno del test">{['Si mettono', 'Si tolgono', 'Si legge'].map((t, i) => <button type="button" data-giorno={i * 2} aria-pressed={i === 0 ? 'true' : 'false'}><b class="font-head">{t}</b><small data-data></small></button>)}</div>
+          <div class="zo-esito" aria-live="polite"><p class="zo-h3 font-head" data-ce-t></p><p data-ce-d></p></div>
+          <div class="zo-az"><a href="#prenota" class="btn btn-primary" data-motivo="Dermatite o allergia della pelle">Prenoti la visita</a><a class="zo-link" href={`/${m.slug}/blog/dermatite-da-contatto`}>Come ci si prepara</a></div></div></div>
+      <p class="zo-nota">Esempio con date vere a partire dal prossimo lunedì utile. Se il patch test serve davvero, si decide in visita.</p></div></section>
+
+    <!-- TEST -->
+    <section class="zo-tes" id="test" aria-labelledby="t-tes"><div class="zo-largo"><div class="zo-testa"><h2 id="t-tes" class={h2}>Un rapporto a rischio: quando fare il test</h2><p>Troppo presto, il test può risultare negativo anche se il contagio c’è stato. Indichi quanti giorni sono passati.</p></div>
+      <label class="zo-rng zo-tes__r"><span><b>Giorni passati</b><i data-te-g></i></span><input type="range" min="0" max="100" step="1" value="12" data-giorni /></label>
+      <div class="zo-righe" data-righe>{(x.test as any[]).map((t, i) => <div data-test={i}><p class="font-head">{t.nome}<small>{t.come}</small></p><div class="zo-bar" style={`--a:${t.a}%;--b:${t.b}%`}><i></i><i></i><u data-ago></u></div><p class="zo-stato" data-st></p></div>)}</div>
+      <p class="zo-tes__m" aria-live="polite" data-te-m></p>
+      <div class="zo-az mt-7"><a href="#prenota" class="btn btn-primary" data-motivo="Visita riservata">Prenoti in modo riservato</a><a class="zo-link" href={`/${m.slug}/blog/test-malattie-sessuali`}>Tempi e test, spiegati bene</a></div>
+      <p class="zo-nota">Tempi indicativi, valgono in assenza di sintomi. Con bruciore, perdite o piccole ferite non si aspetta: ci si fa vedere subito.</p></div></section>
+
+    <!-- AREE -->
+    <section class="zo-aree" id="aree" aria-labelledby="t-aree"><div class="zo-largo zo-aree__g"><div><h2 id="t-aree" class={h2} data-reveal>Per che cosa può venire</h2>
+        <ul>{(x.servizi as any[]).map((s, i) => <li><details name="zo-aree" open={i === 0} data-area={s.img}><summary class="font-head">{s.nome}</summary><div><p>{s.voci}</p><p class="zo-aree__l"><a href="#prenota" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={vai(s.href)}>{s.link || 'Legga'}</a>}</p></div></details></li>)}</ul></div>
+      <div class="zo-aree__f" data-galleria aria-hidden="true">{x.galleria.map((g: string, i: number) => <img src={`${I}${g}.webp`} data-gal={g} data-on={i === 0 ? 'si' : ''} alt="" width="1024" height="683" loading="lazy" />)}</div></div></section>
+
+    <section class="zo-sedi" id="sedi" aria-labelledby="t-sedi"><img src={`${I}sorriso.webp`} alt="La Dott.ssa Balice nel suo studio di Lissone" width="1100" height="1100" loading="lazy" />
+      <div class="zo-sedi__t"><h2 id="t-sedi" class={h2}>Lissone</h2><p class="zo-sedi__i">{L.indirizzo}<br />{L.citta}</p><p>Ricevo solo su appuntamento. Lo studio è a pochi chilometri da Monza.</p>
+        <dl><div><dt>Telefono</dt><dd><a href={telHref(P.telefono)}>{P.telefonoLabel}</a></dd></div><div><dt>Email</dt><dd><a href={mail}>{x.sedi.email}</a></dd></div><div><dt>Online</dt><dd><a href={x.miodottore} target="_blank" rel="noopener">Agenda su MioDottore</a></dd></div></dl>
+        <p><a class="btn zo-bianco" href={mapsHref(L.indirizzo, L.citta)} target="_blank" rel="noopener"><Icona nome="pin" /> Come arrivare</a></p></div></section>
+
+    <div class="stile-zo bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="zo-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere con calma</h2>
+      <div class="zo-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="900" height="620" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="zo-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-md border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="zo-ig"><div><img src={p.immagine} alt="" width="900" height="620" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="zo-ig zo-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="zo-fine" data-cta-finale><div class="zo-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="zo-az mt-7"><a href={telHref(P.telefono)} class="btn zo-bianco"><Icona nome="tel" /> {P.telefonoLabel}</a><a href={mail} class="btn zo-bordo zo-bordo--c"><Icona nome="mail" /> Scriva una mail</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="zo-dati" set:html={JSON.stringify({ I, fluo: x.fluo, unghie: x.unghie, cerotti: x.cerotti, test: x.test })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/balice.ts';</script>
+</Base>

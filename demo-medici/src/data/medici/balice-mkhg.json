@@ -1,0 +1,906 @@
+{
+ "slug": "balice-mkhg",
+ "layout": "ingrandimento",
+ "sitoOrigine": "https://yleniabalicedermatologa.it/",
+ "titolo": "Dott.ssa",
+ "nome": "Ylenia Balice",
+ "specialita": "Dermatologia e Venereologia",
+ "firma": "Dermatologa",
+ "citta": "Lissone",
+ "meta": {
+  "title": "Dott.ssa Ylenia Balice · Dermatologa a Lissone (Monza e Brianza)",
+  "description": "Dermatologa e venereologa a Lissone: controllo dei nei con dermatoscopio, dermatiti e allergie, malattie autoimmuni della pelle, capelli, unghie, bambini."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott.ssa Ylenia Balice, dermatologa"
+ },
+ "foto": {
+  "ritratto": "/balice-mkhg/img/ritratto.webp",
+  "volto": "/balice-mkhg/img/volto.webp",
+  "ritrattoAlt": "La Dott.ssa Ylenia Balice in camice bianco davanti alla libreria del suo studio"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Guardo la pelle da vicino",
+  "testo": "Sono dermatologa a Lissone. Curo pelle, capelli e unghie, di adulti e bambini. Quello che vede sulla scrivania è il mio dermatoscopio: scorra e ci entri.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "nome": "Visita dermatologica",
+   "frase": "un problema della pelle"
+  },
+  {
+   "nome": "Controllo dei nei",
+   "frase": "il controllo dei nei"
+  },
+  {
+   "nome": "Dermatite o allergia della pelle",
+   "frase": "una dermatite o un’allergia della pelle"
+  },
+  {
+   "nome": "Malattia autoimmune della pelle",
+   "frase": "una sospetta malattia autoimmune della pelle"
+  },
+  {
+   "nome": "Capelli e cuoio capelluto",
+   "frase": "capelli e cuoio capelluto"
+  },
+  {
+   "nome": "Unghie",
+   "frase": "un problema alle unghie"
+  },
+  {
+   "nome": "Visita per un bambino",
+   "frase": "mio figlio"
+  },
+  {
+   "nome": "Visita riservata",
+   "frase": "un motivo riservato"
+  },
+  {
+   "nome": "Peeling o biorivitalizzazione",
+   "frase": "un peeling o una biorivitalizzazione"
+  }
+ ],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "instagram": {
+  "handle": "dott.ssa.yleniabalice",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Lo stesso neo, dieci volte più vicino.",
+    "immagine": "/balice-mkhg/img/t-rete.webp",
+    "didascalia": "A occhio nudo è una macchia. Con il dermatoscopio si vede una rete, e la rete racconta se è tranquillo.",
+    "hashtag": "#nei #dermatologa #lissone"
+   },
+   {
+    "stile": "numero",
+    "numero": "3 mm",
+    "titolo": "al mese. È la velocità con cui cresce un’unghia della mano.",
+    "didascalia": "Per questo un solco a metà unghia racconta qualcosa di due o tre mesi fa.",
+    "hashtag": "#unghie #dermatologia #brianza"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Il verde sono gli anticorpi.",
+    "immagine": "/balice-mkhg/img/t-banda.webp",
+    "didascalia": "Una linea continua alla base della pelle. È così che si riconosce il pemfigoide bolloso.",
+    "hashtag": "#pemfigoide #pelle #monza"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "yleniabalicedermatologa@gmail.com",
+  "luoghi": [
+   {
+    "tipo": "Studio medico",
+    "nome": "Lissone",
+    "breve": "Lissone",
+    "indirizzo": "Via Antonio Gramsci 37",
+    "citta": "20851 Lissone (MB)",
+    "centro": "Studio medico",
+    "mappa": true,
+    "principale": true,
+    "frase": "il Suo studio di Lissone, Via Antonio Gramsci 37",
+    "telefono": "+393665981881",
+    "telefonoLabel": "366 5981881"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "miodottore": "https://www.miodottore.it/ylenia-balice/dermatologo/lissone",
+ "prenota": {
+  "titolo": "Mi mostri che cosa La preoccupa.",
+  "testo": "Un neo cambiato, un prurito che dura, un’unghia strana. Ricevo su appuntamento a Lissone, può telefonare o scrivermi.",
+  "whatsapp": null,
+  "telefono": "+393665981881",
+  "telefonoLabel": "366 5981881",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottoressa",
+  "oggettoMail": "Richiesta di visita dermatologica",
+  "calendario": {
+   "titolo": "Scelga il giorno",
+   "intro": "Mi dica quando Le farebbe comodo. Si apre una mail già scritta: riceve una risposta con il primo posto libero.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari indicativi. L’appuntamento vale dopo la conferma.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita dermatologica",
+    "Controllo dei nei",
+    "Dermatite o allergia della pelle",
+    "Malattia autoimmune della pelle",
+    "Capelli e cuoio capelluto",
+    "Unghie",
+    "Visita per un bambino",
+    "Visita riservata",
+    "Peeling o biorivitalizzazione"
+   ],
+   "motiviFrase": {
+    "Visita dermatologica": "un problema della pelle",
+    "Controllo dei nei": "il controllo dei nei",
+    "Dermatite o allergia della pelle": "una dermatite o un’allergia della pelle",
+    "Malattia autoimmune della pelle": "una sospetta malattia autoimmune della pelle",
+    "Capelli e cuoio capelluto": "capelli e cuoio capelluto",
+    "Unghie": "un problema alle unghie",
+    "Visita per un bambino": "mio figlio",
+    "Visita riservata": "un motivo riservato",
+    "Peeling o biorivitalizzazione": "un peeling o una biorivitalizzazione"
+   },
+   "luoghi": [
+    {
+     "nome": "Lissone, Via Antonio Gramsci 37",
+     "frase": "il Suo studio di Lissone, Via Antonio Gramsci 37"
+    }
+   ],
+   "notePlaceholder": "Es. un neo sulla schiena che è cambiato",
+   "privacy": null,
+   "privacyTesto": "I dati servono solo a rispondere alla Sua richiesta di appuntamento."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E8EEF5",
+   "ink": "#14233B",
+   "muted": "#51627A",
+   "line": "#C9D5E3",
+   "brand": "#284B80",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#1B355E",
+   "deep": "#06131A",
+   "deep-ink": "#C3D3D0",
+   "urgenza": "#B6303A"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Sarabun:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Jost",
+  "fontTesti": "Sarabun",
+  "fontUi": "Sarabun",
+  "favicon": "/balice-mkhg/img/favicon.png"
+ },
+ "repertorio": "Le immagini della pelle, delle unghie e del patch test sono generate al computer per questa anteprima. Alcune immagini sono foto di repertorio.",
+ "fonti": [
+  "https://yleniabalicedermatologa.it/",
+  "https://yleniabalicedermatologa.it/curriculum-vitae/",
+  "https://yleniabalicedermatologa.it/prestazioni/"
+ ],
+ "passi": [
+  {
+   "id": "occhio",
+   "nome": "×1",
+   "titolo": "A occhio nudo è una macchia",
+   "testo": "Un neo di sei millimetri. Si vedono il colore e il bordo, e poco altro. Per molte decisioni non basta."
+  },
+  {
+   "id": "rete",
+   "nome": "×10",
+   "titolo": "Con il dermatoscopio c’è un disegno",
+   "testo": "La sua luce toglie i riflessi e lascia vedere sotto la superficie. Compare una rete marrone. Qui è regolare: è un buon segno."
+  },
+  {
+   "id": "maglie",
+   "nome": "×40",
+   "titolo": "Si contano le maglie",
+   "testo": "Guardo se sono tutte uguali o se in un punto si allargano, si spezzano, cambiano colore. Se resta un dubbio, si confronta con una foto di qualche mese prima."
+  },
+  {
+   "id": "cellule",
+   "nome": "×500",
+   "titolo": "Le cellule, una per una",
+   "testo": "Qui la lente non arriva più: servono un microscopio e un piccolo prelievo. Ogni cellula è larga due centesimi di millimetro."
+  },
+  {
+   "id": "anticorpi",
+   "nome": "Luce blu",
+   "titolo": "Il verde non dovrebbe esserci",
+   "testo": "Sono anticorpi che attaccano la pelle, tra una cellula e l’altra. È così che si riconoscono le malattie che ho studiato al Policlinico."
+  }
+ ],
+ "anni": [
+  [
+   "2009",
+   "Laurea in Medicina a Milano Bicocca, 110 e lode"
+  ],
+  [
+   "2009–2011",
+   "Ambulatorio del melanoma e ambulatorio di immunopatologia cutanea, Policlinico di Milano"
+  ],
+  [
+   "2016",
+   "Specializzazione in Dermatologia e Venereologia, Università di Milano, 70 e lode"
+  ],
+  [
+   "2016",
+   "Ambulatorio delle malattie dei capelli, Policlinico di Milano"
+  ],
+  [
+   "2017",
+   "Day Hospital di dermatologia, Policlinico di Milano"
+  ],
+  [
+   "2020–2021",
+   "Corsi su dermatoscopia, tumori della pelle, capelli e unghie"
+  ]
+ ],
+ "fluo": [
+  {
+   "nome": "Pelle sana",
+   "bolla": false,
+   "titolo": "Tutto spento",
+   "testo": "Nella pelle sana non ci sono anticorpi attaccati alle cellule. Sotto la luce blu resta quasi tutto nero.",
+   "bianca": "L’epidermide, con le cellule viola, è ben ancorata al derma rosa. In superficie c’è lo strato corneo, che si sfalda ogni giorno."
+  },
+  {
+   "nome": "Pemfigo",
+   "bolla": true,
+   "titolo": "Una rete tra le cellule",
+   "testo": "Gli anticorpi rompono i legami tra una cellula e l’altra. La bolla è fragile e si apre subito: restano abrasioni, spesso prima di tutto in bocca.",
+   "bianca": "La pelle si stacca appena sopra l’ultima fila di cellule. Nella bolla ne galleggia qualcuna rimasta sola."
+  },
+  {
+   "nome": "Pemfigoide bolloso",
+   "bolla": true,
+   "titolo": "Una linea alla base",
+   "testo": "Gli anticorpi sono sull’ancoraggio tra epidermide e derma. Si solleva tutto insieme e la bolla resta tesa. Capita dopo i settant’anni, e può cominciare con mesi di solo prurito.",
+   "bianca": "L’epidermide si è staccata intera. Il tetto è spesso, per questo la bolla non si rompe facilmente."
+  },
+  {
+   "nome": "Dermatite erpetiforme",
+   "bolla": false,
+   "titolo": "Granelli in cima alle papille",
+   "testo": "Vescicole e prurito forte su gomiti, ginocchia e glutei. È legata alla celiachia: migliora togliendo il glutine.",
+   "bianca": "Con la luce normale si vede poco. È uno dei casi in cui la luce blu fa la differenza."
+  },
+  {
+   "nome": "Lupus",
+   "bolla": false,
+   "titolo": "Una banda di granelli",
+   "testo": "Depositi irregolari lungo tutta la base dell’epidermide. Sulla pelle dà chiazze rosse che peggiorano con il sole.",
+   "bianca": "Con la luce normale i segni sono sfumati. Servono anche gli esami del sangue."
+  }
+ ],
+ "unghie": [
+  {
+   "nome": "Un solco di traverso",
+   "data": true,
+   "pos": 5,
+   "titolo": "",
+   "testo": "In quei giorni l’unghia ha smesso di crescere: una febbre alta, un intervento, un trauma. Se c’è su molte dita, la causa è generale."
+  },
+  {
+   "nome": "Puntini bianchi",
+   "data": true,
+   "pos": 7,
+   "titolo": "",
+   "testo": "Sono piccoli colpi alla base, spesso della manicure. Il calcio non c’entra."
+  },
+  {
+   "nome": "Una macchia dopo un colpo",
+   "data": true,
+   "pos": 4,
+   "titolo": "",
+   "testo": "È sangue, e deve spostarsi in avanti con l’unghia. Se tra un mese è ancora ferma, venga a farla vedere."
+  },
+  {
+   "nome": "Una striscia scura",
+   "data": false,
+   "titolo": "Questa non ha una data",
+   "testo": "Parte dalla base e si rinnova insieme all’unghia. Quasi sempre è benigna, ma una striscia sola, comparsa da adulti o che si allarga, va guardata presto con il dermatoscopio."
+  },
+  {
+   "nome": "Tanti buchini",
+   "data": false,
+   "titolo": "Può essere psoriasi",
+   "testo": "A volte è l’unico segno. Mi dica anche se ha dolori alle dita o ai talloni: sono informazioni collegate."
+  },
+  {
+   "nome": "La punta gialla che si stacca",
+   "data": false,
+   "titolo": "Non è sempre un fungo",
+   "testo": "In circa metà dei casi il fungo non c’è. Prima di mesi di cura conviene un esame: si raschia un po’ di materiale e non fa male."
+  }
+ ],
+ "cerotti": {
+  "sost": [
+   "Nichel",
+   "Cobalto",
+   "Cromo",
+   "Profumi, primo gruppo",
+   "Profumi, secondo gruppo",
+   "Balsamo del Perù",
+   "Parafenilendiamina",
+   "Colofonia",
+   "Tiurami",
+   "Mercaptobenzotiazolo",
+   "Isotiazolinoni",
+   "Formaldeide",
+   "Neomicina",
+   "Benzocaina",
+   "Lanolina",
+   "Resina epossidica",
+   "Parabeni",
+   "Colla per pellami",
+   "Coloranti dei tessuti",
+   "Budesonide"
+  ],
+  "trova": [
+   "Bigiotteria, bottoni dei jeans, fibbie, chiavi.",
+   "Metalli insieme al nichel, coloranti blu.",
+   "Cemento, pelle conciata di scarpe e guanti.",
+   "Profumi, creme, detersivi.",
+   "Profumi e deodoranti più recenti.",
+   "Profumi, spezie, alcuni prodotti per la bocca.",
+   "Tinte scure per capelli, tatuaggi neri all’henné.",
+   "Cerotti, resine, pece per strumenti ad arco.",
+   "Guanti di gomma ed elastici.",
+   "Gomma di scarpe e guanti.",
+   "Conservanti di shampoo, salviette, vernici.",
+   "Conservante in cosmetici e tessuti che non si stirano.",
+   "Antibiotico in creme e polveri per ferite.",
+   "Anestetico in creme per scottature e punture.",
+   "Grasso di lana in pomate e balsami.",
+   "Colle a due componenti, vernici industriali.",
+   "Conservanti di creme. Danno allergia di rado.",
+   "Colla di scarpe e cinturini.",
+   "Fodere e tessuti sintetici scuri.",
+   "Cortisone in creme e spray. Sì, si può essere allergici anche a quello."
+  ],
+  "dove": [
+   {
+    "nome": "Lobi e polso",
+    "n": 0,
+    "sosp": "il nichel di orecchini e cinturini",
+    "fine": "Orecchini, orologio, bottone dei jeans. Non serve buttare tutto: esistono oggetti senza nichel e un test da pochi euro per controllare gli altri."
+   },
+   {
+    "nome": "Attaccatura dei capelli",
+    "n": 6,
+    "sosp": "la tinta",
+    "fine": "È nelle tinte scure permanenti e nei tatuaggi neri all’henné. Va detto al parrucchiere, che può scegliere un altro prodotto."
+   },
+   {
+    "nome": "Mani",
+    "n": 8,
+    "sosp": "i guanti di gomma",
+    "fine": "Servono ad ammorbidire la gomma. Restano nei guanti e negli elastici: si passa a guanti di vinile o di nitrile senza acceleranti."
+   },
+   {
+    "nome": "Viso e palpebre",
+    "n": 10,
+    "sosp": "un conservante delle creme",
+    "fine": "Sono conservanti, in etichetta finiscono in «-isothiazolinone». Si trovano anche in shampoo, detersivi e pitture per i muri."
+   },
+   {
+    "nome": "Ascelle",
+    "n": 3,
+    "sosp": "il profumo del deodorante",
+    "fine": "La parola da cercare è «parfum». «Senza profumo» e «ipoallergenico» non sono la stessa cosa."
+   },
+   {
+    "nome": "Piedi",
+    "n": 17,
+    "sosp": "la colla delle scarpe",
+    "fine": "Tiene insieme tomaia e suola, e con il sudore passa sulla pelle. Aiutano le scarpe cucite e le calze di cotone cambiate spesso."
+   }
+  ]
+ },
+ "test": [
+  {
+   "nome": "Clamidia e gonorrea",
+   "come": "Tampone o urine",
+   "a": 5,
+   "b": 14
+  },
+  {
+   "nome": "HIV",
+   "come": "Sangue, test di quarta generazione",
+   "a": 21,
+   "b": 40
+  },
+  {
+   "nome": "Sifilide",
+   "come": "Sangue",
+   "a": 30,
+   "b": 90
+  }
+ ],
+ "servizi": [
+  {
+   "nome": "Controllo dei nei",
+   "voci": "Li guardo uno per uno con il dermatoscopio e tengo d’occhio quelli da ricontrollare. L’esame non fa male.",
+   "mot": "Controllo dei nei",
+   "img": "r-visita_oncologica",
+   "href": "#come-lavoro",
+   "link": "Guardi un neo da vicino"
+  },
+  {
+   "nome": "Tumori e precancerosi",
+   "voci": "Cheratosi attiniche, carcinomi basocellulari e spinocellulari, malattia di Bowen, melanoma: riconoscerli presto cambia la cura.",
+   "mot": "Controllo dei nei",
+   "img": "r-visita_oncologica",
+   "href": null,
+   "link": null
+  },
+  {
+   "nome": "Dermatiti, allergie, orticaria",
+   "voci": "Dermatite da contatto, dermatite atopica, orticaria acuta e cronica.",
+   "mot": "Dermatite o allergia della pelle",
+   "img": "r-dermatologia_allergologica",
+   "href": "blog/dermatite-da-contatto",
+   "link": null
+  },
+  {
+   "nome": "Malattie autoimmuni",
+   "voci": "Diagnosi precoce, cura e controlli nel tempo. Ho dedicato a una di loro la tesi di specialità.",
+   "mot": "Malattia autoimmune della pelle",
+   "img": "r-dermatologia_allergologica",
+   "href": "articolo",
+   "link": null
+  },
+  {
+   "nome": "Capelli e cuoio capelluto",
+   "voci": "Caduta, diradamento, alopecia areata, dermatite seborroica, psoriasi. Uso la tricoscopia, cioè la lente sui capelli.",
+   "mot": "Capelli e cuoio capelluto",
+   "img": "r-visita_tricologica",
+   "href": null,
+   "link": null
+  },
+  {
+   "nome": "Unghie",
+   "voci": "Macchie, solchi, unghie che si staccano o si ispessiscono.",
+   "mot": "Unghie",
+   "img": "r-visita_tricologica",
+   "href": "blog/unghie",
+   "link": null
+  },
+  {
+   "nome": "Bambini e neonati",
+   "voci": "Dermatite atopica, angiomi, verruche, molluschi, infezioni della pelle.",
+   "mot": "Visita per un bambino",
+   "img": "r-dermatologia_pediatrica",
+   "href": null,
+   "link": null
+  },
+  {
+   "nome": "Malattie sessualmente trasmesse",
+   "voci": "Visita, esami e cura, senza domande inutili.",
+   "mot": "Visita riservata",
+   "img": "r-visita_oncologica",
+   "href": "blog/test-malattie-sessuali",
+   "link": null
+  },
+  {
+   "nome": "Peeling chimici",
+   "voci": "Per macchie, acne, esiti dell’acne e rughe superficiali. La profondità si sceglie in base alla pelle e alla stagione.",
+   "mot": "Peeling o biorivitalizzazione",
+   "img": "r-peeling",
+   "href": null,
+   "link": null
+  },
+  {
+   "nome": "Biorivitalizzazione",
+   "voci": "Piccole iniezioni superficiali di acido ialuronico, vitamine e antiossidanti sul viso.",
+   "mot": "Peeling o biorivitalizzazione",
+   "img": "r-peeling",
+   "href": null,
+   "link": null
+  }
+ ],
+ "galleria": [
+  "r-visita_oncologica",
+  "r-dermatologia_allergologica",
+  "r-visita_tricologica",
+  "r-dermatologia_pediatrica",
+  "r-peeling"
+ ],
+ "articolo": {
+  "id": "bolle",
+  "categoria": "Malattie autoimmuni",
+  "titolo": "Bolle sulla pelle: quando non è un’irritazione",
+  "img": "/balice-mkhg/img/t-banda.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+  "intro": "Una bolla dopo una passeggiata con le scarpe nuove non preoccupa nessuno. Ma quando le bolle compaiono senza motivo, su pelle che non è stata sfregata né scottata, bisogna capire che cosa le provoca. A una di queste malattie, il pemfigoide bolloso, ho dedicato la mia tesi di specialità.",
+  "sezioni": [
+   {
+    "titolo": "Come fa la pelle a restare attaccata",
+    "paragrafi": [
+     "La pelle è fatta di strati. Quello più esterno, l’epidermide, è sottile come un foglio ed è formato da cellule legate una all’altra. Sotto c’è il derma, più spesso, dove passano i vasi e i nervi. Tra i due c’è una zona di ancoraggio, una specie di chiusura a strappo microscopica.",
+     "Se la chiusura cede, il liquido si raccoglie nello spazio che si è aperto. Quella è la bolla. Può cedere per il calore, per lo sfregamento, per un’infezione. Oppure può essere il nostro sistema immunitario ad attaccarla per errore."
+    ]
+   },
+   {
+    "titolo": "Che cosa vuol dire autoimmune",
+    "paragrafi": [
+     "Gli anticorpi servono a riconoscere virus e batteri. A volte sbagliano bersaglio e si attaccano a una proteina della pelle. Dove si attaccano, richiamano cellule infiammatorie e il legame si rompe.",
+     "Non è una malattia contagiosa. Non dipende dall’igiene e non è una punizione per qualcosa che si è mangiato. In alcuni casi un farmaco può averla scatenata, e per questo in visita serve l’elenco completo delle medicine, comprese quelle iniziate mesi prima."
+    ]
+   },
+   {
+    "titolo": "Il pemfigoide bolloso",
+    "paragrafi": [
+     "È la forma più frequente e riguarda soprattutto persone sopra i settant’anni. Gli anticorpi colpiscono la zona di ancoraggio, quindi si stacca tutta l’epidermide. Il tetto della bolla è spesso e le bolle restano tese, piene di liquido chiaro, anche per giorni.",
+     "La cosa meno conosciuta è che può cominciare senza bolle. Per settimane, a volte per mesi, c’è solo un prurito forte, con macchie rosse che sembrano orticaria o eczema. In una persona anziana un prurito che non passa merita una visita, anche se la pelle sembra quasi normale."
+    ]
+   },
+   {
+    "titolo": "Il pemfigo",
+    "paragrafi": [
+     "Qui il bersaglio è diverso: sono i legami tra una cellula e l’altra dentro l’epidermide. Il tetto della bolla è fragile e si rompe subito. Quello che si vede, più che bolle, sono abrasioni che bruciano e faticano a chiudersi.",
+     "Spesso comincia dalla bocca. Afte che durano settimane, gengive che si sfaldano, dolore a mangiare. Molti pazienti passano prima dal dentista. È una malattia rara, ma va curata presto."
+    ]
+   },
+   {
+    "titolo": "Le altre cause, molto più comuni",
+    "paragrafi": [
+     "Prima di pensare a una malattia autoimmune si escludono le cose semplici."
+    ],
+    "elenco": [
+     "Punture d’insetto, che in alcune persone danno bolle anche grandi",
+     "Impetigine, un’infezione batterica frequente nei bambini",
+     "Herpes e fuoco di Sant’Antonio, con vescicole piccole e raggruppate",
+     "Dermatite da contatto, per esempio con una pianta o una tinta",
+     "Scottature, anche solari",
+     "Gonfiore importante delle gambe"
+    ],
+    "chiusura": "Quasi sempre basta guardare la pelle e fare qualche domanda per orientarsi."
+   },
+   {
+    "titolo": "Come si arriva alla diagnosi",
+    "paragrafi": [
+     "Se il sospetto rimane, serve un piccolo prelievo di pelle, in anestesia locale. Se ne prendono di solito due frammenti di pochi millimetri: uno dal bordo di una bolla, uno dalla pelle vicina che sembra sana. Un punto o due, e si torna a casa.",
+     "Il primo frammento si guarda con la luce normale e mostra a che altezza la pelle si è staccata. Il secondo si tratta con una sostanza che diventa verde sotto la luce blu e che si attacca agli anticorpi. Se ci sono, si accendono. Una linea continua alla base dell’epidermide fa pensare al pemfigoide. Un disegno a rete, tra una cellula e l’altra, fa pensare al pemfigo.",
+     "Si aggiunge un esame del sangue, che cerca gli stessi anticorpi e serve anche a seguire l’andamento nel tempo."
+    ]
+   },
+   {
+    "titolo": "La cura",
+    "paragrafi": [
+     "Dipende da quanto la malattia è estesa, dall’età e dalle altre condizioni di salute. Nel pemfigoide localizzato si comincia spesso con creme al cortisone potenti, applicate con uno schema preciso. Nelle forme più diffuse servono farmaci per bocca, e in alcuni casi terapie che si fanno in ospedale.",
+     "L’obiettivo è fermare le bolle nuove e poi scendere piano con le dosi. Ci vogliono mesi, e le ricadute possono capitare. Per questo i controlli contano quanto la terapia."
+    ]
+   },
+   {
+    "titolo": "Nell’attesa della visita",
+    "paragrafi": [
+     "Qualche regola pratica se le bolle ci sono già."
+    ],
+    "elenco": [
+     "Non tolga la pelle sopra la bolla: protegge quello che c’è sotto",
+     "Se una bolla è grande e tesa, la faccia svuotare da un medico o da un infermiere",
+     "Lavi con acqua tiepida e un detergente delicato, senza strofinare",
+     "Eviti i cerotti che si attaccano direttamente alla pelle",
+     "Fotografi le bolle, con la data",
+     "Prepari l’elenco dei farmaci"
+    ],
+    "chiusura": "Le foto sono molto utili: quando si arriva in studio le bolle fresche a volte non ci sono più."
+   },
+   {
+    "titolo": "Quando non bisogna aspettare",
+    "paragrafi": [
+     "Se le bolle si estendono in poche ore, se c’è febbre, se sono coinvolti gli occhi o la bocca, o se sono comparse dopo aver iniziato un farmaco nuovo, non aspetti un appuntamento. Vada in Pronto Soccorso.",
+     "In tutti gli altri casi una visita entro pochi giorni va bene."
+    ]
+   }
+  ],
+  "tempoLettura": "5 minuti"
+ },
+ "blog": [
+  {
+   "id": "dermatite-da-contatto",
+   "categoria": "Allergie",
+   "titolo": "Dermatite da contatto: come si cerca il colpevole",
+   "img": "/balice-mkhg/img/t-cerotti.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+   "intro": "Mani che si spaccano, palpebre gonfie, una chiazza sotto l’orologio. Spesso è la pelle che reagisce a qualcosa che tocca tutti i giorni. Il difficile è capire che cosa. Ecco come si ragiona, e come funziona il patch test.",
+   "sezioni": [
+    {
+     "titolo": "Irritazione o allergia",
+     "paragrafi": [
+      "Sono due cose diverse, anche se si assomigliano. L’irritazione viene a chiunque, se la dose è sufficiente: acqua, detersivi, solventi. Le mani di chi lava i piatti tutto il giorno si rovinano senza che ci sia nessuna allergia.",
+      "L’allergia invece riguarda solo chi si è sensibilizzato. Il sistema immunitario ha imparato a riconoscere una sostanza e reagisce ogni volta che la incontra, anche in quantità minime. Può comparire dopo anni di uso tranquillo. Usare una crema da sempre non la esclude: anzi, è proprio il contatto ripetuto che sensibilizza."
+     ]
+    },
+    {
+     "titolo": "Il tempo inganna",
+     "paragrafi": [
+      "La reazione non è immediata. Arriva dopo uno, due, a volte tre giorni. Quando la pelle comincia a prudere, il contatto risale a martedì, e nessuno ci pensa più. Per questo tenere un piccolo diario aiuta: che cosa ha usato, che cosa ha toccato, quando è cominciato.",
+      "L’orticaria si comporta in modo opposto. Compare in pochi minuti e sparisce in poche ore. Se i pomfi vanno e vengono, il patch test non è l’esame giusto."
+     ]
+    },
+    {
+     "titolo": "Il posto dice molto",
+     "paragrafi": [
+      "La prima cosa che guardo è dove si trova la chiazza."
+     ],
+     "elenco": [
+      "Lobi, polso, ombelico: metalli, soprattutto nichel",
+      "Palpebre: smalti, cosmetici, a volte quello che si ha sulle mani",
+      "Attaccatura dei capelli e orecchie: tinte",
+      "Dorso delle mani: guanti di gomma, prodotti per la casa",
+      "Ascelle: deodoranti profumati e coloranti dei tessuti",
+      "Pianta e dorso dei piedi: colle e pelli delle scarpe"
+     ],
+     "chiusura": "Poi viene il lavoro. Parrucchieri, muratori, infermieri, meccanici e chi fa pulizie hanno allergie tipiche."
+    },
+    {
+     "titolo": "Come funziona il patch test",
+     "paragrafi": [
+      "Sulla schiena si applicano delle strisce con tante piccole celle. In ogni cella c’è una sostanza diversa, in una concentrazione che di norma non irrita. Le sostanze di base sono alcune decine e coprono i casi più comuni. Se serve, se ne aggiungono altre legate al lavoro o ai prodotti che usa Lei.",
+      "Non ci sono aghi e non si fa sanguinare la pelle. Le strisce restano ferme per due giorni."
+     ]
+    },
+    {
+     "titolo": "Tre appuntamenti in una settimana",
+     "paragrafi": [
+      "Il primo giorno si mettono i cerotti. Dopo quarantotto ore si tolgono e si fa una prima lettura. Uno o due giorni più tardi si fa la seconda, che è la più importante. Un rossore che al primo controllo c’è e al secondo sta sparendo era un’irritazione. Uno che cresce, con piccoli rilievi e prurito, è un’allergia.",
+      "In quei giorni la schiena non si può bagnare. Quindi doccia solo dalla vita in giù, niente palestra e niente sauna. Conviene scegliere una settimana tranquilla, e non luglio."
+     ]
+    },
+    {
+     "titolo": "Che cosa sospendere prima",
+     "paragrafi": [
+      "Il cortisone preso per bocca può nascondere la reazione. Lo stesso vale per le creme al cortisone messe sulla schiena. Va evitata anche l’esposizione al sole nelle settimane precedenti. Gli antistaminici di solito disturbano poco, ma me lo dica.",
+      "Non sospenda nulla da solo. Se il cortisone serve per un’altra malattia, si parla con il medico che lo ha prescritto e si sceglie il momento giusto. In gravidanza in genere si rimanda."
+     ]
+    },
+    {
+     "titolo": "Un risultato positivo non basta",
+     "paragrafi": [
+      "Se la cella del nichel si arrossa vuol dire che Lei è sensibile al nichel. Non vuol dire per forza che la chiazza sulle palpebre dipenda da quello. Bisogna trovare il collegamento con la vita di tutti i giorni. È la parte più lunga della visita, e quella più utile.",
+      "Alla fine serve un elenco preciso: il nome della sostanza, i suoi sinonimi in etichetta, gli oggetti in cui si trova e le alternative possibili."
+     ]
+    },
+    {
+     "titolo": "E la dieta senza nichel?",
+     "paragrafi": [
+      "È una domanda frequente. Per la dermatite da contatto quello che conta è il contatto: orecchini, bottoni, fibbie, chiavi. Le diete vanno valutate solo in casi particolari. Togliere per mesi pomodori, legumi e cereali integrali senza una ragione precisa fa più danni che benefici."
+     ]
+    },
+    {
+     "titolo": "Curare la chiazza che c’è già",
+     "paragrafi": [
+      "Nella fase acuta si usano creme al cortisone, per pochi giorni e con la potenza adatta alla zona. Sulle palpebre e sul viso servono prodotti diversi. Poi si ricostruisce la barriera con creme semplici, senza profumo.",
+      "Se il contatto continua, però, la dermatite torna. Trovare la causa è la vera cura."
+     ]
+    },
+    {
+     "titolo": "Quando prenotare",
+     "paragrafi": [
+      "Se una chiazza dura da più di tre settimane, se torna sempre nello stesso posto o se peggiora nei giorni di lavoro, vale la pena capire. Porti i prodotti che usa o fotografi le etichette. A volte la risposta è già lì, tra gli ingredienti.",
+      "Se la chiazza compare solo d’estate, mi dica anche quali creme solari e quali profumi ha usato. Alcune sostanze danno problemi soltanto quando la pelle prende il sole."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "unghie",
+   "categoria": "Unghie",
+   "titolo": "Unghie che cambiano: che cosa guardare e quando farsi vedere",
+   "img": "/balice-mkhg/img/t-unghia.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+   "intro": "Un solco, una macchia, un bordo che si solleva. Le unghie cambiano lentamente e registrano quello che è successo mesi prima. Molti segni sono innocui. Alcuni no, e uno in particolare va controllato senza aspettare.",
+   "sezioni": [
+    {
+     "titolo": "L’unghia cresce, il segno si sposta",
+     "paragrafi": [
+      "L’unghia nasce sotto la pelle, qualche millimetro prima della cuticola. Lì c’è la matrice, la parte viva. Quello che vediamo è già formato e viene spinto in avanti: circa tre millimetri al mese nelle mani, la metà nei piedi.",
+      "Vuol dire che un’unghia della mano impiega quasi sei mesi per rinnovarsi, quella dell’alluce un anno o più. E vuol dire anche che la posizione di un segno racconta quando è nato. Se un solco è a metà dell’unghia della mano, il problema risale a due o tre mesi fa."
+     ]
+    },
+    {
+     "titolo": "I solchi trasversali",
+     "paragrafi": [
+      "Una linea incavata che attraversa l’unghia da un lato all’altro indica che per qualche giorno la crescita si è fermata. Può essere stata una febbre alta, un intervento, un farmaco, un periodo di forte stress fisico. Se il solco c’è su molte dita alla stessa altezza, la causa è generale. Se è su un dito solo, più probabilmente è stato un trauma.",
+      "Non c’è niente da curare. Si aspetta che arrivi in punta."
+     ]
+    },
+    {
+     "titolo": "I puntini bianchi",
+     "paragrafi": [
+      "Quasi tutti hanno sentito dire che manca il calcio. Non è vero. Sono piccoli traumi della matrice: colpi, manicure energiche, l’abitudine di spingere indietro le cuticole. Nei bambini sono comunissimi."
+     ]
+    },
+    {
+     "titolo": "La macchia scura dopo un colpo",
+     "paragrafi": [
+      "Una porta, un martello, una scarpa stretta in discesa. Il sangue resta intrappolato sotto l’unghia e diventa rosso scuro, poi quasi nero. Se il dolore è forte e l’unghia è gonfia, nelle prime ore si può far uscire il sangue con un piccolo foro, fatto da un medico.",
+      "Poi si osserva. Un ematoma si sposta in avanti insieme all’unghia. È la prova più semplice: si fa una foto oggi e una tra un mese. Se la macchia è avanzata e alla base è ricresciuta unghia chiara, va bene."
+     ]
+    },
+    {
+     "titolo": "La striscia scura che non si sposta",
+     "paragrafi": [
+      "È il segno da non trascurare. Una banda marrone o nera che va dalla base alla punta viene dalla matrice, dove ci sono cellule che producono pigmento. Nella maggior parte dei casi è benigna. È frequente nelle persone con la pelle scura e può comparire con alcuni farmaci.",
+      "A volte però è un melanoma dell’unghia, che è raro e spesso viene riconosciuto tardi perché somiglia a un livido."
+     ],
+     "elenco": [
+      "La striscia è una sola, su un dito solo",
+      "È comparsa in età adulta",
+      "Si allarga o cambia colore",
+      "Il bordo non è netto",
+      "Il colore passa sulla pelle vicina, alla base o ai lati"
+     ],
+     "chiusura": "Se riconosce anche solo una di queste cose, prenoti. Con il dermatoscopio si guardano le linee una per una."
+    },
+    {
+     "titolo": "Buchini, scaglie, unghie che si sollevano",
+     "paragrafi": [
+      "Tanti piccoli avvallamenti, come fatti con uno spillo, fanno pensare alla psoriasi. A volte è l’unico segno, e in chi ha dolori alle articolazioni è un’informazione preziosa. Anche l’alopecia areata può dare buchini, più regolari.",
+      "Quando invece la punta si stacca e sotto diventa bianca o gialla le cause sono molte: un trauma ripetuto, l’acqua, lo smalto semipermanente tolto male, la psoriasi, un fungo."
+     ]
+    },
+    {
+     "titolo": "Non è sempre un fungo",
+     "paragrafi": [
+      "Un’unghia spessa e gialla viene chiamata micosi per abitudine, e curata per mesi. In circa la metà dei casi il fungo non c’è. Per questo prima di una terapia lunga conviene un esame: si raschia un po’ di materiale da sotto l’unghia e si manda in laboratorio. Non fa male.",
+      "Per farlo bene bisogna aver sospeso smalti e prodotti antifungini da qualche settimana."
+     ]
+    },
+    {
+     "titolo": "Come preparare la visita",
+     "paragrafi": [
+      "Tolga lo smalto, da tutte le dita, anche dei piedi. Se ha una ricostruzione in gel, la rimuova qualche giorno prima. Porti le foto vecchie, se ne ha: una mano fotografata per caso a una festa può dire da quanto tempo c’è una striscia.",
+      "Mi dica che lavoro fa, se ha le mani spesso bagnate e quali medicine prende. L’elenco conta più di quanto sembri: alcuni farmaci cambiano il colore o la crescita di tutte le unghie."
+     ]
+    },
+    {
+     "titolo": "Abitudini che aiutano",
+     "paragrafi": [
+      "Poche cose, ma costanti."
+     ],
+     "elenco": [
+      "Tagli le unghie dritte e non troppo corte",
+      "Lasci stare le cuticole: sono un sigillo contro acqua e germi",
+      "Usi guanti con l’interno in cotone per i lavori con l’acqua",
+      "Dopo il semipermanente faccia una pausa",
+      "Controlli anche i piedi, una volta al mese"
+     ],
+     "chiusura": "E abbia pazienza. Qualunque cura si faccia, l’unghia nuova arriva alla sua velocità. Un miglioramento si giudica dopo tre mesi nelle mani e dopo sei nei piedi, guardando la parte appena nata vicino alla cuticola: è quella che dice se la strada è giusta."
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "test-malattie-sessuali",
+   "categoria": "Venereologia",
+   "titolo": "Test per le malattie sessuali: quanto bisogna aspettare",
+   "img": "/balice-mkhg/img/r-visita_oncologica.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+   "intro": "Dopo un rapporto non protetto la domanda è sempre la stessa: quando posso fare il test e stare tranquillo? Dipende dalla malattia. Se ci si muove troppo presto il risultato può essere negativo per errore. Ecco i tempi, e che cosa fare intanto.",
+   "sezioni": [
+    {
+     "titolo": "Il dermatologo si occupa anche di questo",
+     "paragrafi": [
+      "La mia specializzazione si chiama Dermatologia e Venereologia. La seconda parola indica proprio le infezioni che si trasmettono con i rapporti sessuali. Molte danno segni sulla pelle o sulle mucose, e per questo storicamente le cura il dermatologo.",
+      "In visita non si giudica nessuno. Le domande che faccio servono solo a capire quali esami hanno senso. Quello che mi dice resta tra noi."
+     ]
+    },
+    {
+     "titolo": "Che cos’è il periodo finestra",
+     "paragrafi": [
+      "Dopo il contagio serve un po’ di tempo perché il germe si moltiplichi o perché il corpo produca anticorpi. Finché non succede, il test non li trova. Questo intervallo si chiama periodo finestra.",
+      "Un test negativo fatto durante la finestra non è sbagliato. Semplicemente non può ancora rispondere. Va ripetuto alla data giusta."
+     ]
+    },
+    {
+     "titolo": "Clamidia e gonorrea",
+     "paragrafi": [
+      "Si cercano con un tampone o con le urine del primo mattino, usando un esame che riconosce il materiale genetico del batterio. Il risultato è attendibile dopo circa due settimane dal rapporto.",
+      "La clamidia spesso non dà nessun disturbo, soprattutto nelle donne, e senza cura può lasciare conseguenze sulla fertilità. La gonorrea di solito si fa sentire prima, con bruciore e perdite. Entrambe si curano con antibiotici. Se c’è stato un rapporto orale o anale il tampone va fatto anche lì, altrimenti l’infezione sfugge."
+     ]
+    },
+    {
+     "titolo": "Sifilide",
+     "paragrafi": [
+      "È tornata frequente. Il primo segno è una piccola ferita che non fa male, nel punto del contatto, dopo circa tre settimane. Guarisce da sola, e questo inganna: l’infezione continua. Qualche settimana più tardi possono comparire macchie rosa sul corpo, anche sui palmi delle mani.",
+      "L’esame è un prelievo di sangue. Può diventare positivo dopo un mese, ma per escluderla con sicurezza si arriva a novanta giorni. Si cura con la penicillina."
+     ]
+    },
+    {
+     "titolo": "HIV",
+     "paragrafi": [
+      "I test di oggi, quelli chiamati di quarta generazione, cercano insieme gli anticorpi e una parte del virus. Danno una risposta definitiva a quaranta giorni. Un primo controllo si può fare già dopo tre settimane, sapendo che andrà confermato. I test rapidi e quelli da fare a casa cercano solo gli anticorpi e richiedono novanta giorni.",
+      "C’è poi una cosa da sapere prima di tutte le altre. Se il rischio è stato alto e sono passate poche ore, esiste una terapia che riduce la probabilità di contagio. Va iniziata il prima possibile, meglio entro quattro ore e comunque entro quarantotto. Si va in Pronto Soccorso o in un reparto di malattie infettive, subito, anche di notte."
+     ]
+    },
+    {
+     "titolo": "Herpes, condilomi, mollusco",
+     "paragrafi": [
+      "Per questi non serve un esame del sangue: si vedono. L’herpes dà vescicole piccole e dolorose, e conviene venire nei primi due giorni, quando la cura funziona meglio e il tampone è più affidabile. I condilomi sono piccole escrescenze che possono comparire mesi dopo il contatto. Chiedersi da chi li si è presi spesso non porta a nulla."
+     ]
+    },
+    {
+     "titolo": "Se ci sono sintomi, i tempi non contano",
+     "paragrafi": [
+      "Le finestre valgono per chi sta bene. Se invece c’è un segno, ci si fa vedere subito."
+     ],
+     "elenco": [
+      "Bruciore quando si fa pipì",
+      "Perdite",
+      "Una ferita, anche se non fa male",
+      "Vescicole o croste nella zona genitale",
+      "Macchie sui palmi o sulle piante",
+      "Dolore al basso ventre"
+     ],
+     "chiusura": "Meglio non mettere creme e non prendere antibiotici avanzati da un’altra volta: rendono tutto più difficile da leggere."
+    },
+    {
+     "titolo": "Che cosa fare nell’attesa",
+     "paragrafi": [
+      "Usare il preservativo con chiunque, compreso il partner abituale, finché non arrivano i risultati. Non donare il sangue. Segnarsi la data del rapporto, che è l’informazione più importante di tutte.",
+      "Se poi un test risulta positivo, vanno avvisate le persone con cui si è stati. È la parte che pesa di più. In visita vediamo insieme come farlo, anche in modo discreto."
+     ]
+    },
+    {
+     "titolo": "Chi non ha avuto rischi particolari",
+     "paragrafi": [
+      "Un controllo ha senso anche senza un episodio preciso. Per esempio all’inizio di una relazione stabile, prima di smettere il preservativo, o quando si cerca una gravidanza. Spesso basta un prelievo e un esame delle urine.",
+      "Esistono anche due vaccini. Quello per il papillomavirus protegge dai tipi più pericolosi e da quelli che causano la maggior parte dei condilomi, ed è utile anche da adulti. Quello per l’epatite B in Italia si fa da bambini, ma chi è nato prima del 1979 può non averlo mai fatto."
+     ]
+    },
+    {
+     "titolo": "Prenotare senza spiegare",
+     "paragrafi": [
+      "Nella richiesta può scegliere «Visita riservata». Non deve scrivere altro. Il motivo me lo dice a voce, in studio, con la porta chiusa. Se può, porti la data del rapporto e gli esami già fatti, anche vecchi: servono a non ripetere quello che non serve."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  }
+ ]
+}
