@@ -1,0 +1,33 @@
+{
+ "medico": "Dott.ssa Vittoria De Rosa",
+ "specialita": "Oculista per adulti e bambini",
+ "sito": "https://www.vittoriaderosa.com/",
+ "instagram": "@vittoria_de_rosa (profilo personale, non linkato dal sito)",
+ "logo": "marchio di mezzelune ed ellissi concentriche + VITTORIA DE ROSA OCULISTA, png 1000x1000",
+ "colori": {
+  "blu_marchio": "#4F7299",
+  "indaco_scritta": "#43518C",
+  "verde_divisa": "#0A9C9E"
+ },
+ "font_demo": "Kumbh Sans + Ubuntu Sans",
+ "foto": "vere: 5 (scrivania, 2 alla lampada, sguardo, oftalmoscopio binoculare)",
+ "repertorio": {
+  "forottero": "stock del suo sito",
+  "bambina": "https://images.unsplash.com/photo-1594918794521-a0c01cdff8c0",
+  "lettura": "https://images.unsplash.com/photo-1797277953014-d53679950505"
+ },
+ "modello3d": "muscoli, nervi e cranio Z-Anatomy / BodyParts3D CC BY-SA 4.0 (credito nel footer)",
+ "discrepanze": [
+  "mail visibile con link a info@mysite.com",
+  "telefono in fondo linkato a una ricerca Google",
+  "copyright 2035",
+  "Casa di Cura San Marco finita nel 2022",
+  "altri siti la danno anche a Cisterna di Latina: da chiedere",
+  "nessun orario sul sito"
+ ],
+ "contatti": {
+  "telefono": "393 565 8199",
+  "email": "derosa.vit@gmail.com",
+  "whatsapp": "non dichiarato sul sito"
+ }
+}

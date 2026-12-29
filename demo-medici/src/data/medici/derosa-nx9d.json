@@ -1,0 +1,795 @@
+{
+ "slug": "derosa-nx9d",
+ "layout": "binocolo",
+ "sitoOrigine": "https://www.vittoriaderosa.com/",
+ "titolo": "Dott.ssa",
+ "nome": "Vittoria De Rosa",
+ "specialita": "Oculista per adulti e bambini",
+ "firma": "Oculista",
+ "citta": "Latina",
+ "meta": {
+  "title": "Dott.ssa Vittoria De Rosa · Oculista a Latina, adulti e bambini",
+  "description": "Oculista a Latina, in via Pastrengo 35: visite per adulti e bambini, esame ortottico, cataratta, palpebre, pterigio, OCT e campo visivo. Faccia seguire il dito a due occhi in 3D e scopra come lavorano insieme."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott.ssa Vittoria De Rosa, oculista",
+  "marchio": "/derosa-nx9d/img/marchio.png",
+  "logoChiaro": "/derosa-nx9d/img/marchio.png"
+ },
+ "foto": {
+  "ritratto": "/derosa-nx9d/img/ritratto.webp",
+  "volto": "/derosa-nx9d/img/volto.webp",
+  "ritrattoAlt": "La Dott.ssa Vittoria De Rosa alla scrivania del suo studio, in divisa verde acqua"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Oculista per adulti e bambini, a Latina",
+  "testo": "Sono Vittoria De Rosa. Controllo la vista, faccio gli esami e opero. Mi interessa soprattutto una cosa: che i Suoi due occhi lavorino insieme.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "nome": "Visita oculistica",
+   "frase": "un controllo completo della vista"
+  },
+  {
+   "nome": "Visita di un bambino",
+   "frase": "mio figlio"
+  },
+  {
+   "nome": "Vedo doppio",
+   "frase": "capire perché vedo doppio"
+  },
+  {
+   "nome": "Esame ortottico",
+   "frase": "un esame ortottico"
+  },
+  {
+   "nome": "Cataratta",
+   "frase": "la cataratta"
+  },
+  {
+   "nome": "Calazio o palpebre",
+   "frase": "un problema alla palpebra"
+  },
+  {
+   "nome": "Pterigio",
+   "frase": "uno pterigio"
+  },
+  {
+   "nome": "Pressione dell’occhio",
+   "frase": "controllare la pressione dell’occhio"
+  },
+  {
+   "nome": "Esami strumentali",
+   "frase": "fare degli esami strumentali"
+  }
+ ],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "articolo": {
+  "id": "cataratta",
+  "categoria": "Cataratta",
+  "titolo": "Cataratta: come cambia la vista, quando si opera, che cosa succede dopo",
+  "img": "/derosa-nx9d/img/lettura.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+  "intro": "La cataratta non è una pellicola che cresce sull’occhio. È una lente naturale, il cristallino, che con gli anni perde trasparenza. Succede piano, e per questo spesso ci si accorge tardi di quanto si vedeva meglio prima. Qui trova le domande che mi fanno più spesso in ambulatorio.",
+  "sezioni": [
+   {
+    "titolo": "Che cosa si è opacizzato",
+    "paragrafi": [
+     "Dietro l’iride, la parte colorata dell’occhio, c’è una lente grande più o meno come una lenticchia. Si chiama cristallino. Serve a mettere a fuoco, insieme alla cornea.",
+     "Da giovani è limpida ed elastica. Verso i quarantacinque anni perde elasticità, e servono gli occhiali per leggere. Più avanti comincia a ingiallire e poi a diventare torbida. Quando questa opacità disturba la vista si parla di cataratta.",
+     "Nella maggior parte dei casi la causa è l’età. Ci sono però situazioni in cui arriva prima: il diabete, l’uso prolungato di cortisone, un trauma all’occhio, una forte miopia, altre malattie dell’occhio. Esiste anche una forma presente dalla nascita, rara, che va riconosciuta subito."
+    ]
+   },
+   {
+    "titolo": "Come me ne accorgo",
+    "paragrafi": [
+     "La cataratta non fa male e non arrossa l’occhio. I segnali sono altri, e di solito compaiono uno alla volta:"
+    ],
+    "elenco": [
+     "La sera, guidando, i fari abbagliano più di prima",
+     "I colori sembrano spenti o giallastri",
+     "Serve più luce per leggere",
+     "La gradazione degli occhiali cambia spesso, soprattutto verso la miopia",
+     "Con un occhio solo si vedono contorni doppi o fantasmi"
+    ],
+    "chiusura": "C’è un segnale curioso: qualcuno torna a leggere senza occhiali e pensa di essere migliorato. Spesso è il cristallino che si sta addensando. È un buon motivo per farsi controllare."
+   },
+   {
+    "titolo": "Che cosa guardo durante la visita",
+    "paragrafi": [
+     "Per prima cosa misuro quanto vede, da lontano e da vicino, con la correzione migliore. Poi La faccio appoggiare alla lampada a fessura, che è un microscopio con una luce sottile, e guardo direttamente il cristallino: quanto è opaco, e in quale punto.",
+     "Dilato la pupilla con un collirio e osservo il fondo dell’occhio. È un passaggio che non salto mai. Se la retina o il nervo ottico hanno un problema, togliere la cataratta da solo non basta a vedere bene, e bisogna saperlo prima.",
+     "Dopo le gocce la vista resta annebbiata per qualche ora e la luce dà fastidio. Venga con gli occhiali da sole e con qualcuno che guidi al posto Suo."
+    ]
+   },
+   {
+    "titolo": "Quando si opera",
+    "paragrafi": [
+     "Oggi non si aspetta più che la cataratta sia «matura», come si diceva una volta. Una cataratta molto dura è più difficile da togliere. Non c’è però nemmeno bisogno di correre: nella maggior parte dei casi il momento lo decide Lei insieme a me.",
+     "La domanda che faccio è semplice. C’è qualcosa che vorrebbe fare e che non riesce più a fare bene? Leggere, cucire, guidare di sera, riconoscere le persone per strada. Se la risposta è sì, e il resto dell’occhio è a posto, ha senso parlarne. Se invece vede ancora bene per quello che Le serve, si controlla nel tempo.",
+     "Ci sono anche casi in cui consiglio di non aspettare: quando l’opacità mi impedisce di controllare la retina di una persona diabetica, o quando il cristallino gonfio alza la pressione dell’occhio."
+    ]
+   },
+   {
+    "titolo": "Come si svolge l’intervento",
+    "paragrafi": [
+     "Si fa in anestesia locale, quasi sempre con sole gocce, e senza passare la notte in ospedale. Lei è sveglia o sveglio, sente la mia voce e vede delle luci. Attraverso un taglio di pochi millimetri si frammenta il cristallino con gli ultrasuoni, lo si aspira e al suo posto si mette una lente artificiale che resta lì per sempre.",
+     "La lente si sceglie prima, con misure precise dell’occhio e della cornea. Si decide anche per quale distanza: di solito si privilegia il lontano e si usano gli occhiali per leggere. Esistono altre lenti, che riducono il bisogno di occhiali, ma non vanno bene per tutti gli occhi e per tutti i lavori. Ne parliamo con le misure davanti.",
+     "Se la cataratta è in tutti e due gli occhi, di norma si operano in due momenti diversi."
+    ]
+   },
+   {
+    "titolo": "I giorni dopo",
+    "paragrafi": [
+     "Il giorno stesso si torna a casa con l’occhio protetto. La vista può essere annebbiata all’inizio e migliora nei giorni successivi. Si usano colliri per alcune settimane e si fanno controlli già stabiliti.",
+     "Nei primi giorni non si strofina l’occhio, si evita l’acqua sporca, la piscina, la polvere e gli sforzi pesanti. Leggere e guardare la televisione si può, senza esagerare.",
+     "Come ogni intervento, anche questo ha dei rischi. Sono poco frequenti, ma vanno conosciuti. Mi chiami subito se l’occhio diventa molto rosso, se fa male, se la vista cala all’improvviso, se compaiono lampi o una tenda scura da un lato."
+    ]
+   },
+   {
+    "titolo": "Può tornare?",
+    "paragrafi": [
+     "La cataratta no, perché il cristallino non c’è più. Può succedere però che la membrana sottile lasciata a sostegno della lente si opacizzi mesi o anni dopo. La vista si annebbia di nuovo e sembra di essere tornati indietro. Si risolve in ambulatorio con un laser, senza riaprire l’occhio.",
+     "Gli occhiali che usava prima non andranno più bene. Quelli nuovi si prescrivono quando l’occhio si è stabilizzato, in genere dopo qualche settimana."
+    ]
+   },
+   {
+    "titolo": "Che cosa portare alla visita",
+    "paragrafi": [
+     "Per ragionare bene mi servono poche cose, e molte le ha già in casa."
+    ],
+    "elenco": [
+     "Gli occhiali che usa adesso, tutti",
+     "L’ultima ricetta delle lenti, se la trova",
+     "L’elenco dei farmaci, compresi quelli per la prostata, la pressione e per rendere fluido il sangue",
+     "Le lettere di altri interventi agli occhi",
+     "Le domande che Le vengono in mente: se le scriva"
+    ],
+    "chiusura": "I farmaci per la prostata contano davvero: alcuni cambiano il modo in cui si comporta l’iride durante l’intervento, e saperlo prima aiuta."
+   }
+  ],
+  "tempoLettura": "5 min"
+ },
+ "blog": [
+  {
+   "id": "occhio-pigro",
+   "categoria": "Bambini",
+   "titolo": "Strabismo e occhio pigro: che cosa guardare, e quando portarlo a visita",
+   "img": "/derosa-nx9d/img/bambina.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Un bambino che vede male da un occhio solo quasi mai se ne lamenta. Per lui è normale così. Gioca, corre, guarda i cartoni. Per questo tocca agli adulti accorgersene, e per questo i controlli si fanno anche quando sembra tutto a posto.",
+   "sezioni": [
+    {
+     "titolo": "Due parole che si confondono",
+     "paragrafi": [
+      "Lo strabismo riguarda la posizione: gli occhi non guardano nello stesso punto. Uno può andare in dentro, in fuori, in alto o in basso, sempre o solo ogni tanto.",
+      "L’occhio pigro, che si chiama ambliopia, riguarda la vista: un occhio non ha imparato a vedere bene, anche se è fatto bene. Spesso le due cose vanno insieme, ma non sempre. Un bambino può avere gli occhi dritti e un occhio pigro. È il caso più insidioso, perché da fuori non si nota nulla."
+     ]
+    },
+    {
+     "titolo": "Perché un occhio diventa pigro",
+     "paragrafi": [
+      "Alla nascita gli occhi sono quasi pronti, il cervello no. A vedere si impara nei primi anni, mettendo insieme le immagini dei due occhi. Se una delle due arriva sfocata, storta o coperta, il cervello sceglie la migliore e trascura l’altra.",
+      "Le cause più frequenti sono tre. Lo strabismo, perché le due immagini non combaciano. Una differenza di gradazione tra i due occhi, perché una è sempre meno nitida. Qualcosa che copre la vista, come una palpebra molto abbassata o una cataratta presente dalla nascita: è la causa più rara, ed è quella più urgente."
+     ]
+    },
+    {
+     "titolo": "Che cosa può notare a casa",
+     "paragrafi": [
+      "Nei primi mesi di vita gli occhi possono deviare ogni tanto, perché la coordinazione sta ancora maturando. Se succede dopo i quattro o cinque mesi, o se un occhio è storto sempre, va controllato. Altri segnali da raccontarmi:"
+     ],
+     "elenco": [
+      "Un occhio che scappa quando il bambino è stanco, ha la febbre o guarda lontano",
+      "La testa sempre inclinata o girata dallo stesso lato",
+      "Un occhio che si chiude al sole",
+      "Il bambino che protesta se gli si copre un occhio e non l’altro",
+      "Nelle foto con il flash, un riflesso bianco in una pupilla invece che rosso"
+     ],
+     "chiusura": "L’ultimo punto non deve aspettare. Un riflesso bianco nella pupilla va mostrato subito a un medico, anche se il bambino sembra stare benissimo."
+    },
+    {
+     "titolo": "Quando sembra storto ma non lo è",
+     "paragrafi": [
+      "Molti bambini piccoli hanno la radice del naso larga e una piega di pelle all’angolo interno dell’occhio. Copre un po’ di bianco, e l’occhio sembra andare in dentro. Con la crescita del viso l’effetto si riduce.",
+      "Per capirlo si guarda il riflesso di una luce: se cade nello stesso punto delle due pupille, gli occhi sono allineati. In visita uso anche il cover test, cioè copro un occhio alla volta e osservo se l’altro si muove. Dura un minuto e dice molto."
+     ]
+    },
+    {
+     "titolo": "A che età fare i controlli",
+     "paragrafi": [
+      "Alla nascita e nei primi mesi il pediatra controlla il riflesso rosso della pupilla. Se qualcosa non convince, la visita oculistica si fa subito.",
+      "Se non ci sono segnali, un primo controllo oculistico verso i tre anni è una buona abitudine: a quell’età i bambini collaborano e c’è tempo per intervenire. Un altro controllo ha senso prima o all’inizio della scuola primaria. Se in famiglia ci sono strabismo, occhio pigro, forti miopie o ipermetropie, conviene anticipare.",
+      "Per misurare la vista non serve saper leggere. Ci sono figure, disegni e prove adatte a ogni età."
+     ]
+    },
+    {
+     "titolo": "Come si svolge la visita di un bambino",
+     "paragrafi": [
+      "Comincio con quello che somiglia di più a un gioco: guardare un oggetto che si muove, riconoscere le figure, trovare quella che esce dal foglio. È la prova della stereopsi, cioè la capacità di vedere la profondità, e funziona solo se i due occhi lavorano insieme.",
+      "Poi metto le gocce che dilatano la pupilla e rilassano la messa a fuoco. Bruciano per qualche secondo. Servono perché i bambini mettono a fuoco con molta forza e senza gocce la gradazione vera non si vede. Dopo, per qualche ora, la vista da vicino resta sfocata: meglio non venire il giorno prima di una verifica.",
+      "Gli dica prima che cosa succederà, con parole semplici. Se ha un pupazzo preferito, lo porti. Va benissimo che resti in braccio."
+     ]
+    },
+    {
+     "titolo": "Come si cura",
+     "paragrafi": [
+      "Il primo passo sono spesso gli occhiali. A volte bastano a raddrizzare gli occhi o a recuperare vista. Vanno portati tutto il giorno, non solo per leggere.",
+      "Se un occhio resta indietro si copre quello che vede meglio, per alcune ore al giorno. Si chiama bendaggio, o occlusione. L’occhio pigro è costretto a lavorare. Le ore e i mesi cambiano da bambino a bambino, e il programma si aggiusta a ogni controllo. La costanza conta più di tutto il resto, e so bene che non è facile.",
+      "L’intervento sui muscoli serve quando gli occhi restano storti nonostante gli occhiali. Riallinea gli occhi, ma non sostituisce il lavoro sulla vista, che si fa prima e spesso continua dopo."
+     ]
+    },
+    {
+     "titolo": "Fino a quando c’è tempo",
+     "paragrafi": [
+      "Prima si comincia, meglio risponde il cervello. I risultati migliori si ottengono di solito nei primi sei o sette anni. Dopo diventa più difficile, ma non è detto che sia inutile: anche in età scolare vale la pena di provare, con aspettative realistiche.",
+      "Se ha un dubbio, anche piccolo, mi scriva. Un controllo che non trova niente è un buon controllo. Se riesce, porti una o due foto del bambino in cui si vede l’occhio che scappa: a volte in ambulatorio, per l’emozione, non succede."
+     ]
+    }
+   ],
+   "tempoLettura": "5 min"
+  },
+  {
+   "id": "vedere-doppio",
+   "categoria": "Ortottica",
+   "titolo": "Vedo doppio: la prova da fare subito, e quando andare al pronto soccorso",
+   "img": "/derosa-nx9d/img/forottero.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Vedere doppio spaventa, ed è giusto prenderlo sul serio. Prima di tutto però c’è una prova che può fare da solo in tre secondi. Dice già da che parte cercare la causa.",
+   "sezioni": [
+    {
+     "titolo": "Copra un occhio, poi l’altro",
+     "paragrafi": [
+      "Guardi un oggetto lontano, per esempio una lampada, e copra un occhio con la mano. Poi scopra e copra l’altro.",
+      "Se il doppio sparisce coprendo uno qualunque dei due, il problema sta nell’allineamento: ogni occhio da solo vede bene, ma i due non guardano nello stesso punto. Si chiama diplopia binoculare.",
+      "Se invece con un occhio solo il doppio resta, il problema è dentro quell’occhio. Si chiama diplopia monoculare. Di solito è un difetto di vista non corretto, un occhio secco, una cornea irregolare o una cataratta che comincia. Va controllata, ma raramente è urgente."
+     ]
+    },
+    {
+     "titolo": "Quando non si aspetta la visita",
+     "paragrafi": [
+      "Un doppio binoculare comparso all’improvviso va valutato in giornata, in pronto soccorso. A volte la causa è banale, altre volte riguarda un nervo, un vaso sanguigno o il cervello. Ci vada subito, o chiami il 118, se insieme al doppio c’è uno di questi segni:"
+     ],
+     "elenco": [
+      "Una palpebra che si è abbassata o una pupilla più grande dell’altra",
+      "Un mal di testa forte e improvviso",
+      "Debolezza a un braccio o a una gamba, bocca storta, parole confuse",
+      "Difficoltà a deglutire o a respirare",
+      "Un trauma alla testa o all’occhio nei giorni prima",
+      "Dopo i sessant’anni, dolore alle tempie o alla mandibola mentre mastica"
+     ],
+     "chiusura": "Fino a quando non è stato visitato, non guidi. Se il doppio La disturba, può coprire un occhio: non lo rovina."
+    },
+    {
+     "titolo": "Come funzionano i dodici muscoli",
+     "paragrafi": [
+      "Ogni occhio è mosso da sei muscoli: quattro retti e due obliqui. Il retto laterale lo porta in fuori, il retto mediale in dentro, gli altri lo alzano, lo abbassano e lo fanno ruotare. Dodici muscoli in tutto, che devono lavorare insieme.",
+      "A comandarli sono tre nervi per lato. Se uno di questi non funziona bene, l’occhio resta indietro quando si guarda in una certa direzione. In quella direzione le due immagini si allontanano, nella direzione opposta si avvicinano. È per questo che Le chiederò di seguire il mio dito."
+     ]
+    },
+    {
+     "titolo": "Quello che mi può raccontare",
+     "paragrafi": [
+      "Le parole che usa per descriverlo mi aiutano già. Provi a farci caso prima di venire."
+     ],
+     "elenco": [
+      "Le due immagini sono una accanto all’altra o una sopra l’altra?",
+      "Si allontanano guardando a destra, a sinistra, in basso?",
+      "È peggio da lontano o da vicino?",
+      "È sempre presente, o arriva la sera e quando è stanco?",
+      "Ha preso l’abitudine di girare o inclinare la testa?"
+     ],
+     "chiusura": "Due immagini affiancate che si allontanano guardando di lato fanno pensare al retto laterale. Una sopra l’altra, soprattutto scendendo le scale o leggendo, fa pensare all’obliquo superiore. Un doppio che la mattina non c’è e la sera sì merita esami specifici."
+    },
+    {
+     "titolo": "L’esame ortottico",
+     "paragrafi": [
+      "Non fa male, non richiede aghi e dura poco. Guardo come si muovono gli occhi nelle nove direzioni dello sguardo, copro un occhio alla volta per vedere se l’altro si sposta, e misuro la deviazione con delle barrette di prismi.",
+      "Controllo anche la convergenza, cioè la capacità di girare gli occhi in dentro per guardare da vicino, e la stereopsi, cioè la visione della profondità. Poi completo la visita: la vista, la lampada a fessura, il fondo dell’occhio.",
+      "Se i dati fanno pensare a un nervo o a una malattia generale, La indirizzo agli accertamenti giusti, che possono essere una risonanza, esami del sangue o una visita neurologica. Chi ha il diabete o la pressione alta può avere un blocco temporaneo di uno di questi nervi, che spesso migliora in alcune settimane o mesi. Va comunque seguito."
+     ]
+    },
+    {
+     "titolo": "Quando a stancarsi è la convergenza",
+     "paragrafi": [
+      "C’è un disturbo molto comune in chi passa ore tra computer e telefono. Dopo un po’ le righe si sdoppiano o si muovono, gli occhi tirano, arriva il mal di testa. Chiudendo un occhio va meglio.",
+      "Può essere una convergenza debole. Si misura avvicinando lentamente una punta verso il naso: a un certo punto uno dei due occhi molla. Provi con una penna. Se il doppio compare ancora lontano dal naso, a più di dieci centimetri circa, vale la pena di controllare. Spesso si lavora con esercizi mirati, che si imparano in ambulatorio e si continuano a casa."
+     ]
+    },
+    {
+     "titolo": "Che cosa si può fare",
+     "paragrafi": [
+      "La cura dipende dalla causa, quindi non c’è una risposta unica. Nel frattempo si può eliminare il fastidio coprendo un occhio o mettendo un prisma sulla lente degli occhiali: è una pellicola sottile che sposta un’immagine fino a farla combaciare con l’altra.",
+      "Se la deviazione si stabilizza e non passa, si valuta se usare prismi definitivi o intervenire sui muscoli. Di solito si aspettano alcuni mesi, perché tanti casi migliorano da soli.",
+      "Quando viene porti gli occhiali che usa, l’elenco dei farmaci e, se ha il diabete, gli ultimi esami. Se il doppio è cominciato in un giorno preciso, se lo segni. Anche una vecchia foto aiuta: a volte la testa era già inclinata anni fa, e questo cambia la lettura di tutto."
+     ]
+    }
+   ],
+   "tempoLettura": "4 min"
+  },
+  {
+   "id": "palpebre",
+   "categoria": "Palpebre",
+   "titolo": "Calazio, pterigio, palpebra che gira: piccoli problemi che danno tanto fastidio",
+   "img": "/derosa-nx9d/img/lampada.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Un nodulo che non va via, una piega rosata che avanza sull’occhio, le ciglia che graffiano. Non sono problemi gravi nella maggior parte dei casi, ma si sentono tutto il giorno. Vediamo come riconoscerli e che cosa si può fare, a casa e in ambulatorio.",
+   "sezioni": [
+    {
+     "titolo": "Il calazio e l’orzaiolo non sono la stessa cosa",
+     "paragrafi": [
+      "L’orzaiolo è un’infezione. Compare in fretta sul bordo della palpebra, è rosso, caldo e fa male, come un brufolo. In genere si apre e passa in una settimana.",
+      "Il calazio è più lento. Nel bordo delle palpebre ci sono decine di ghiandole che producono la parte grassa delle lacrime. Se l’uscita di una si chiude, il contenuto resta dentro e si forma un nodulo duro. All’inizio può essere rosso, poi resta una pallina che di solito non fa male."
+     ]
+    },
+    {
+     "titolo": "Che cosa fare a casa",
+     "paragrafi": [
+      "Il calore è la prima cura per tutti e due, perché scioglie il grasso e aiuta la ghiandola a svuotarsi."
+     ],
+     "elenco": [
+      "Una compressa tiepida, pulita, sull’occhio chiuso per dieci minuti, tre o quattro volte al giorno",
+      "Subito dopo, un massaggio leggero verso il bordo della palpebra",
+      "Pulire il bordo delle ciglia con una garza dedicata",
+      "Niente trucco e niente lenti a contatto finché è infiammato",
+      "Non schiacciarlo e non bucarlo, mai"
+     ],
+     "chiusura": "Ci vuole pazienza: un calazio può metterci settimane. Se dopo un mese è ancora lì, se cresce o se preme sull’occhio e annebbia la vista, si può togliere con un piccolo intervento in anestesia locale. Si passa dall’interno della palpebra, quindi di solito non resta una cicatrice visibile."
+    },
+    {
+     "titolo": "Quando il calazio torna sempre nello stesso punto",
+     "paragrafi": [
+      "Un nodulo che si riforma sempre lì, soprattutto dopo i sessant’anni, o che fa cadere le ciglia, va controllato con più attenzione. Quasi sempre è una ghiandola che lavora male. In qualche caso però serve analizzare il tessuto, per escludere altro.",
+      "Mi preoccupa anche una palpebra gonfia, rossa e calda insieme a febbre, dolore a muovere l’occhio o vista calata. In questo caso non si aspetta: si va in pronto soccorso, soprattutto se si tratta di un bambino."
+     ]
+    },
+    {
+     "titolo": "Lo pterigio, la piega che avanza",
+     "paragrafi": [
+      "Lo pterigio è una piega di congiuntiva, con i suoi vasi sanguigni, che cresce dall’angolo dell’occhio verso la cornea. Quasi sempre parte dal lato del naso. È più frequente in chi ha passato anni al sole, al vento e alla polvere: chi lavora in campagna, in mare, nei cantieri.",
+      "All’inizio dà rossore e sensazione di sabbia. Bastano spesso lacrime artificiali, occhiali da sole avvolgenti e un cappello con la visiera. Se avanza può deformare la cornea e far comparire un astigmatismo. Se arriva vicino alla pupilla, copre la vista.",
+      "L’intervento si valuta quando cresce, quando dà molto fastidio o quando toglie vista. Si asporta la piega e si copre la zona con un piccolo lembo di congiuntiva sana, che serve a ridurre la probabilità che torni. Può comunque riformarsi, e gli occhiali da sole restano importanti anche dopo."
+     ]
+    },
+    {
+     "titolo": "Ectropion: la palpebra che va in fuori",
+     "paragrafi": [
+      "Con gli anni i tessuti che tengono tesa la palpebra inferiore si allentano. Se il bordo si allontana dall’occhio e si gira in fuori si parla di ectropion. L’interno resta scoperto, si arrossa e si secca.",
+      "Il segno più tipico sembra un controsenso: l’occhio è secco, eppure lacrima. Succede perché le lacrime non trovano più la strada per scendere nel naso, e scorrono sulla guancia. Capita di più all’aperto, con il vento e con il freddo, e la pelle della guancia si irrita. Asciugarle strofinando verso il basso peggiora le cose. Meglio tamponare verso l’alto e verso il naso."
+     ]
+    },
+    {
+     "titolo": "Entropion: la palpebra che va in dentro",
+     "paragrafi": [
+      "È il movimento opposto. Il bordo si gira verso l’occhio e le ciglia strofinano sulla cornea a ogni battito. Si sente come un granello che non va via, con rossore e lacrime. Alla lunga la cornea si può graffiare e infettare.",
+      "Va visto presto. In attesa della visita un gel lubrificante protegge un po’, e un cerotto messo bene può tenere la palpebra tirata in fuori: Le mostro come si fa. La soluzione stabile di solito è un piccolo intervento."
+     ]
+    },
+    {
+     "titolo": "Come si interviene sulle palpebre",
+     "paragrafi": [
+      "Per tutti e due i casi l’intervento si fa in anestesia locale e si torna a casa lo stesso giorno. Si ritende la palpebra e si rimette il bordo nella sua posizione. Per una o due settimane ci sono gonfiore e lividi, poi si tolgono i punti.",
+      "I rischi ci sono, come in ogni intervento: un’asimmetria, un’infezione, la possibilità che con gli anni il problema si ripresenti. Ne parliamo prima, con calma, guardando il Suo caso.",
+      "Per la visita mi porti l’elenco dei farmaci, soprattutto quelli che rendono fluido il sangue. Non li sospenda di Sua iniziativa: lo decidiamo insieme al medico che glieli ha prescritti. Venga senza trucco, e se il problema va e viene, faccia una foto nel momento peggiore: a volte vale più di tante spiegazioni."
+     ]
+    }
+   ],
+   "tempoLettura": "4 min"
+  }
+ ],
+ "instagram": {
+  "handle": "dott.ssa.vittoriaderosa",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Vede doppio? Copra un occhio.",
+    "immagine": "/derosa-nx9d/img/sguardo.webp",
+    "didascalia": "Se coprendone uno il doppio sparisce, gli occhi non sono allineati. Se resta, il problema è dentro quell’occhio. Se è comparso all’improvviso, vada in pronto soccorso.",
+    "hashtag": "#vederedoppio #ortottica #oculistalatina"
+   },
+   {
+    "stile": "numero",
+    "numero": "3 anni",
+    "titolo": "L’età giusta per il primo controllo, se non ci sono segnali prima.",
+    "didascalia": "Un bambino che vede male da un occhio solo non lo dice, perché per lui è normale. Per misurare la vista non serve saper leggere: usiamo le figure.",
+    "hashtag": "#occhiopigro #bambini #latina"
+   },
+   {
+    "stile": "foto",
+    "titolo": "A che cosa serve questo casco.",
+    "immagine": "/derosa-nx9d/img/casco.webp",
+    "didascalia": "È un oftalmoscopio binoculare. Mi lascia le mani libere e mi fa vedere in rilievo la retina fino ai bordi. Lei vede solo una luce forte.",
+    "hashtag": "#retina #fondooculare #oculista"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "derosa.vit@gmail.com",
+  "luoghi": [
+   {
+    "tipo": "Studio di Latina",
+    "nome": "Latina",
+    "breve": "Via Pastrengo 35",
+    "indirizzo": "Via Pastrengo 35",
+    "citta": "04100 Latina",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di Latina"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Venga a farsi vedere.",
+  "testo": "Mi scriva o mi telefoni. Porti gli occhiali che usa e, se li ha, gli ultimi esami.",
+  "telefono": "+393935658199",
+  "telefonoLabel": "393 565 8199",
+  "chiamaLabel": "la dottoressa",
+  "saluto": "Dottoressa",
+  "oggettoMail": "Richiesta di visita oculistica",
+  "calendario": {
+   "titolo": "Scelga giorno e orario",
+   "intro": "Ricevo su appuntamento in via Pastrengo 35, a Latina. Scelga quando Le farebbe comodo: Le rispondo per confermare.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "notaOrari": "Giorni e orari indicativi, da confermare con la dottoressa.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita oculistica",
+    "Visita di un bambino",
+    "Vedo doppio",
+    "Esame ortottico",
+    "Cataratta",
+    "Calazio o palpebre",
+    "Pterigio",
+    "Pressione dell’occhio",
+    "Esami strumentali"
+   ],
+   "motiviFrase": [
+    "un controllo completo della vista",
+    "mio figlio",
+    "capire perché vedo doppio",
+    "un esame ortottico",
+    "la cataratta",
+    "un problema alla palpebra",
+    "uno pterigio",
+    "controllare la pressione dell’occhio",
+    "fare degli esami strumentali"
+   ],
+   "luoghi": [
+    {
+     "nome": "Latina · Via Pastrengo 35",
+     "frase": "lo studio di Latina"
+    }
+   ],
+   "privacy": null,
+   "privacyTesto": "I dati inseriti servono solo a preparare il messaggio di richiesta: non vengono salvati da questa pagina.",
+   "notePlaceholder": "Per esempio l’età del bambino, o da quanto tempo ha il disturbo"
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E8EFF1",
+   "ink": "#182040",
+   "muted": "#56607A",
+   "line": "#CBD6DB",
+   "brand": "#3D4B8E",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#0A7C80",
+   "deep": "#151C38",
+   "deep-ink": "#BAC4DD",
+   "urgenza": "#B3261E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400..800&family=Ubuntu+Sans:wght@400..700&display=swap",
+  "fontTitoli": "Kumbh Sans",
+  "fontTesti": "Ubuntu Sans",
+  "fontUi": "Ubuntu Sans",
+  "favicon": "/derosa-nx9d/img/favicon.png"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. Modello 3D di muscoli, nervi e cranio: Z-Anatomy / BodyParts3D, licenza CC BY-SA 4.0.",
+ "fonti": [
+  "https://www.vittoriaderosa.com/"
+ ],
+ "tappe": [
+  {
+   "id": "due",
+   "titolo": "Ogni occhio vede la sua immagine",
+   "testo": "Sono quasi uguali, ma non identiche: tra una pupilla e l’altra ci sono circa sei centimetri."
+  },
+  {
+   "id": "muscoli",
+   "titolo": "Sei muscoli per ogni occhio",
+   "testo": "Lo girano, lo alzano, lo ruotano, in coppia con quelli dell’altro. Se uno lavora meno, si vede doppio."
+  },
+  {
+   "id": "vicino",
+   "titolo": "Da vicino si girano in dentro",
+   "testo": "Più la cosa è vicina, più gli occhi convergono. Se la convergenza è debole, leggere stanca."
+  },
+  {
+   "id": "cervello",
+   "titolo": "Nel cervello diventano una sola",
+   "testo": "Metà delle fibre di ogni occhio passa dall’altra parte. Così quello che sta a destra arriva tutto a sinistra, e viceversa."
+  },
+  {
+   "id": "bambino",
+   "titolo": "Nei bambini, una può spegnersi",
+   "testo": "Se un occhio devia, il cervello impara a ignorarlo. Coprendo l’altro, lo si costringe a lavorare."
+  }
+ ],
+ "muscoli": [
+  {
+   "id": "sano",
+   "nome": "Lavorano tutti",
+   "sub": "",
+   "titolo": "Una sola immagine, ovunque guardi",
+   "testo": "Quando gli occhi si muovono insieme, il dito resta uno. È quello che controllo in nove direzioni.",
+   "frase": "un esame ortottico"
+  },
+  {
+   "id": "laterale",
+   "nome": "Il retto laterale è fermo",
+   "sub": "",
+   "titolo": "Il doppio è affiancato",
+   "testo": "L’occhio destro non riesce ad andare in fuori. Le due immagini si allontanano guardando a destra, soprattutto da lontano. Per evitarlo, si gira la testa verso destra.",
+   "frase": "capire perché vedo doppio, con le immagini una accanto all’altra"
+  },
+  {
+   "id": "obliquo",
+   "nome": "L’obliquo superiore è fermo",
+   "sub": "",
+   "titolo": "Il doppio è uno sopra l’altro",
+   "testo": "L’occhio destro resta più alto. Dà fastidio scendendo le scale o leggendo. Molti inclinano la testa verso la spalla opposta, e spesso lo fanno da anni.",
+   "frase": "capire perché vedo doppio, con le immagini una sopra l’altra"
+  },
+  {
+   "id": "terzo",
+   "nome": "Il terzo nervo è fermo",
+   "sub": "",
+   "titolo": "L’occhio va in fuori e in basso",
+   "testo": "Quattro muscoli su sei si fermano insieme, e di solito si abbassa anche la palpebra. Se è comparso all’improvviso, è un’emergenza: chiami il 118.",
+   "frase": "un controllo dopo una paralisi del terzo nervo"
+  }
+ ],
+ "cover": [
+  {
+   "id": "dritti",
+   "nome": "Occhi dritti",
+   "t": {
+    "n": "I due occhi guardano nello stesso punto. Copra uno dei due.",
+    "s": "L’altro resta fermo: stava già guardando il punto giusto.",
+    "d": "L’altro resta fermo: stava già guardando il punto giusto."
+   }
+  },
+  {
+   "id": "dentro",
+   "nome": "Uno va in dentro",
+   "t": {
+    "n": "L’occhio destro è girato verso il naso. Copra quello buono, il sinistro.",
+    "s": "Il destro si raddrizza di scatto: ora tocca a lui guardare. È questo movimento che conferma lo strabismo.",
+    "d": "Non succede niente: il sinistro stava già guardando."
+   }
+  },
+  {
+   "id": "fuori",
+   "nome": "Uno va in fuori",
+   "t": {
+    "n": "L’occhio destro scappa verso l’esterno. Nei bambini si nota di più quando sono stanchi. Copra il sinistro.",
+    "s": "Il destro rientra per guardare. Togliendo la paletta, di solito scappa di nuovo.",
+    "d": "Non succede niente: il sinistro stava già guardando."
+   }
+  },
+  {
+   "id": "nascosto",
+   "nome": "Strabismo nascosto",
+   "t": {
+    "n": "Sembrano dritti. Copra un occhio e guardi che cosa fa sotto la paletta.",
+    "s": "Il sinistro, coperto, si rilassa e va in fuori. Quando lo scopro, torna al suo posto. È una foria: molti ce l’hanno e non se ne accorgono.",
+    "d": "Il destro, coperto, si rilassa e va in fuori. Quando lo scopro, torna al suo posto. È una foria: molti ce l’hanno e non se ne accorgono."
+   }
+  }
+ ],
+ "casi": [
+  {
+   "id": "cataratta",
+   "nome": "Cataratta",
+   "mot": "Cataratta",
+   "art": "articolo",
+   "liv": [
+    "Il cristallino è trasparente: la pupilla è nera.",
+    "Comincia a velarsi. I fari di notte abbagliano, i colori si spengono.",
+    "La pupilla è grigia. Serve sempre più luce, e gli occhiali nuovi non bastano."
+   ],
+   "cosa": "Si toglie il cristallino opaco e si mette una lente artificiale. In anestesia locale, senza notte in ospedale."
+  },
+  {
+   "id": "calazio",
+   "nome": "Calazio",
+   "mot": "Calazio o palpebre",
+   "art": "blog/palpebre",
+   "liv": [
+    "Il bordo della palpebra è liscio.",
+    "Una ghiandola si è chiusa. Impacchi tiepidi, dieci minuti, tre o quattro volte al giorno.",
+    "Il nodulo è duro e preme sull’occhio. Se dopo un mese è ancora lì, si può togliere."
+   ],
+   "cosa": "Un piccolo taglio dall’interno della palpebra, in anestesia locale. Di solito fuori non si vede nulla."
+  },
+  {
+   "id": "pterigio",
+   "nome": "Pterigio",
+   "mot": "Pterigio",
+   "art": "blog/palpebre",
+   "liv": [
+    "La cornea è libera.",
+    "Una piega di congiuntiva arriva al bordo dell’iride. Occhiali da sole e lacrime artificiali.",
+    "Avanza verso la pupilla: può deformare la cornea e coprire la vista."
+   ],
+   "cosa": "Si asporta la piega e si copre la zona con congiuntiva sana. Può riformarsi: il sole va evitato anche dopo."
+  },
+  {
+   "id": "ectropion",
+   "nome": "Ectropion",
+   "mot": "Calazio o palpebre",
+   "art": "blog/palpebre",
+   "liv": [
+    "La palpebra appoggia bene sull’occhio.",
+    "Il bordo si stacca. L’occhio lacrima, perché le lacrime non trovano più lo scarico.",
+    "L’interno resta scoperto, si arrossa e si secca."
+   ],
+   "cosa": "Si ritende la palpebra e si rimette il bordo al suo posto, in anestesia locale."
+  },
+  {
+   "id": "entropion",
+   "nome": "Entropion",
+   "mot": "Calazio o palpebre",
+   "art": "blog/palpebre",
+   "liv": [
+    "Le ciglia guardano in fuori.",
+    "Il bordo comincia a girarsi verso l’occhio. Sembra di avere un granello.",
+    "Le ciglia strofinano sulla cornea a ogni battito. Va visto presto."
+   ],
+   "cosa": "Un piccolo intervento riporta in fuori il bordo con le ciglia. Intanto un gel protegge la cornea."
+  }
+ ],
+ "retina": [
+  {
+   "id": "nervo",
+   "nome": "Nervo ottico",
+   "testo": "Il disco chiaro da cui partono i vasi. Guardo il bordo e la conca al centro: se si allarga, penso al glaucoma e chiedo un campo visivo."
+  },
+  {
+   "id": "macula",
+   "nome": "Macula",
+   "testo": "La zona scura al centro. È grande pochi millimetri, e con quella legge e riconosce i volti. Se le righe Le sembrano storte, si comincia da qui."
+  },
+  {
+   "id": "vasi",
+   "nome": "Vasi",
+   "testo": "Le arterie sono sottili e chiare, le vene più grosse e scure. Qui si vedono i segni del diabete e della pressione alta, anche prima dei sintomi."
+  },
+  {
+   "id": "bordi",
+   "nome": "Periferia",
+   "testo": "Qui la retina è più sottile e può rompersi. Ci guardo sempre se è molto miope, o se vede lampi e mosche nuove. Se compare una tenda scura, vada subito in pronto soccorso."
+  }
+ ],
+ "esami": [
+  {
+   "nome": "Campo visivo computerizzato",
+   "cosa": "Quanto spazio vede intorno, senza muovere gli occhi. Serve soprattutto per il glaucoma.",
+   "come": "Guarda un punto e preme un pulsante quando compare una luce. Un occhio alla volta.",
+   "gocce": "No"
+  },
+  {
+   "nome": "OCT",
+   "cosa": "Uno spaccato della retina, strato per strato. Serve per macula, diabete e nervo ottico.",
+   "come": "Fissa una luce per pochi secondi. Lo strumento non tocca l’occhio.",
+   "gocce": "Di solito no"
+  },
+  {
+   "nome": "Topografia corneale",
+   "cosa": "La forma della cornea, come una mappa. Trova gli astigmatismi irregolari e il cheratocono.",
+   "come": "Fissa una luce al centro di alcuni anelli. Tolga prima le lenti a contatto: Le dico quanti giorni prima.",
+   "gocce": "No"
+  },
+  {
+   "nome": "Tonometria",
+   "cosa": "La pressione dentro l’occhio.",
+   "come": "Un tocco leggero sulla cornea, che non sente grazie a una goccia di anestetico.",
+   "gocce": "Solo anestetico"
+  },
+  {
+   "nome": "Pachimetria",
+   "cosa": "Lo spessore della cornea. Serve a leggere bene la pressione.",
+   "come": "Dura pochi secondi per occhio.",
+   "gocce": "A volte anestetico"
+  },
+  {
+   "nome": "Foto del segmento anteriore e posteriore",
+   "cosa": "Immagini della parte davanti dell’occhio e della retina, per confrontarle nel tempo.",
+   "come": "Uno scatto con la luce, come una fotografia.",
+   "gocce": "Spesso sì, per la retina"
+  }
+ ],
+ "servizi": [
+  {
+   "nome": "Visita oculistica",
+   "mot": "Visita oculistica",
+   "voci": [
+    "Valutazione del visus",
+    "Tono oculare",
+    "Esame obiettivo",
+    "Fondo oculare",
+    "Oftalmologia pediatrica"
+   ]
+  },
+  {
+   "nome": "Esame ortottico",
+   "mot": "Esame ortottico",
+   "voci": [
+    "Movimenti oculari",
+    "Riabilitazione visiva",
+    "Funzionalità motorie della visione binoculare",
+    "Stereopsi"
+   ]
+  },
+  {
+   "nome": "Esami strumentali",
+   "mot": "Esami strumentali",
+   "voci": [
+    "Campo visivo computerizzato",
+    "Topografia corneale",
+    "Foto del segmento anteriore e posteriore",
+    "Tonometria",
+    "OCT",
+    "Pachimetria"
+   ]
+  },
+  {
+   "nome": "Chirurgia",
+   "mot": "Cataratta",
+   "voci": [
+    "Cataratta",
+    "Calazio",
+    "Pterigio",
+    "Ectropion",
+    "Entropion"
+   ]
+  }
+ ]
+}

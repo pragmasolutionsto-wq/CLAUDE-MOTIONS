@@ -1,0 +1,142 @@
+---
+// Layout "binocolo" (prima demo: Dott.ssa Vittoria De Rosa, oculista per adulti e bambini, Latina).
+// La sua foto arriva doppia e si fonde in una; allo scroll torna due cerchi, che diventano due occhi 3D con i loro muscoli (scripts/occhi3d.ts).
+// Kumbh Sans + Ubuntu Sans, indaco del logo #3D4B8E, verde acqua della divisa #0A7C80, ghiaccio #E8EFF1. Prefisso CSS bi-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const mot = x.motivi as any[]; const mail = x.sedi.email;
+const scrivi = (t: string) => `mailto:${mail}?subject=${encodeURIComponent(P.oggettoMail)}&body=${encodeURIComponent(t)}`; const primaRiga = 'Buongiorno Dottoressa, vorrei prenotare una visita';
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Vede doppio?', '#dito'], ['Bambini', '#bambini'], ['La retina', '#retina'], ['Interventi', '#interventi'], ['Esami', '#esami'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'bi-h2 font-head';
+const dir = [['In alto a destra', -1, 1], ['In alto', 0, 1], ['In alto a sinistra', 1, 1], ['A destra', -1, 0], ['Dritto', 0, 0], ['A sinistra', 1, 0], ['In basso a destra', -1, -1], ['In basso', 0, -1], ['In basso a sinistra', 1, -1]] as [string, number, number][];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="flex min-w-0 items-center gap-3" aria-label="Dott.ssa Vittoria De Rosa, inizio pagina"><img src={`${I}marchio.png`} alt="" width="293" height="319" class="h-10 w-auto" /><span class="font-head leading-[1.1]"><span class="block whitespace-nowrap text-[17px] font-bold text-brand sm:text-[19px]">Vittoria De Rosa</span><span class="block whitespace-nowrap font-sans text-[13px] text-muted">Oculista a Latina</span></span></a>
+    <nav class="hidden items-center gap-6 whitespace-nowrap text-[15.5px] font-medium xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+    <div class="flex shrink-0 items-center gap-5"><a href={telHref(P.telefono)} class="hidden text-[16px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a><a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15px]">Prenoti</a></div>
+  </div></header>
+
+  <main class="bi">
+    <section class="bi-scena" data-scena id="come-lavoro">
+      <div class="bi-hero" data-hero-section>
+        <figure class="bi-hero__f"><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1500" height="1500" fetchpriority="high" /></figure>
+        <div class="bi-hero__t" data-pannello>
+          <h1 class="bi-h1 font-head"><span class="bi-riga"><span data-riga>Oculista per adulti</span></span><span class="bi-riga"><span data-riga>e bambini, a Latina</span></span></h1>
+          <p class="mt-4 max-w-[31rem] text-[18.5px] leading-relaxed" data-entra>{x.hero.testo}</p>
+          <div class="bi-box mt-7" data-entra>
+            <div class="bi-interr" role="group" aria-label="Per chi è la visita"><button type="button" data-chi="me" aria-pressed="true">Per me</button><button type="button" data-chi="bimbo" aria-pressed="false">Per un bambino</button></div>
+            <label data-lab-me><span>Che cosa Le serve?</span><select data-motivo-h>{mot.filter((k) => k.nome !== 'Visita di un bambino').map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label>
+            <label data-lab-bimbo hidden><span>Quanti anni ha?</span><select data-eta-h><option value="meno di un anno">Meno di un anno</option>{[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14].map((n) => <option value={n === 1 ? '1 anno' : `${n} anni`} selected={n === 3}>{n === 1 ? '1 anno' : `${n} anni`}</option>)}</select></label>
+            <div class="bi-box__b"><a class="btn btn-primary" data-invia href={scrivi(`${primaRiga} per ${mot[0].frase}.`)}><Icona nome="mail" /> Mi scriva</a><a class="btn bi-bordo-s" href={telHref(P.telefono)}><Icona nome="tel" /> {P.telefonoLabel}</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="bi-palco" data-palco>
+        <canvas data-c-scena aria-hidden="true"></canvas>
+        <div class="bi-cerchio" data-cerchio="0" aria-hidden="true"><img src={foto.ritratto} alt="" width="1500" height="1500" /></div><div class="bi-cerchio" data-cerchio="1" aria-hidden="true"><img src={foto.ritratto} alt="" width="1500" height="1500" /></div>
+        <ol class="bi-tappe">{(x.tappe as any[]).map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="800" height="600" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+      </div>
+    </section>
+
+    <!-- SEGUA IL DITO -->
+    <section class="bi-dito" id="dito" aria-labelledby="t-dito"><div class="bi-largo bi-due">
+      <div class="bi-dito__v"><canvas data-c-dito role="img" aria-label="Due occhi con i loro muscoli che seguono una pallina"></canvas><img data-ris hidden src={`${I}t-due.webp`} alt="Due occhi con i loro muscoli" width="800" height="600" loading="lazy" />
+        <div class="bi-pad" role="group" aria-label="Direzione dello sguardo">{dir.map(([n, a, b]) => <button type="button" data-dir={`${a},${b}`} aria-label={n} aria-pressed={!a && !b ? 'true' : 'false'}><i></i></button>)}</div></div>
+      <div><h2 id="t-dito" class={h2}>Segua il dito</h2>
+        <p class="mt-4 max-w-lg text-[18px] leading-relaxed">È la prova con cui controllo i dodici muscoli. Muova la pallina sugli occhi, poi ne fermi uno.</p>
+        <div class="bi-scelte" role="group" aria-label="Quale muscolo è fermo">{(x.muscoli as any[]).map((k, i) => <button type="button" data-musc={k.id} aria-pressed={i === 0 ? 'true' : 'false'}>{k.nome}</button>)}</div>
+        <div class="bi-vede"><div class="bi-vede__q" aria-hidden="true"><i data-palla-a></i><i data-palla-b></i></div><div><p class="text-[15px] font-semibold text-muted">Quello che vede il paziente</p><h3 class="font-head" data-musc-t aria-live="polite"></h3></div></div>
+        <p class="mt-4 max-w-lg text-[17.5px] leading-relaxed" data-musc-d></p><p class="mt-3 max-w-lg text-[16px] text-muted" data-lavora></p>
+        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3"><a class="btn btn-primary" data-dito-m href={scrivi(`${primaRiga} per un esame ortottico.`)}><Icona nome="mail" /> Me lo descriva</a><a href={`/${m.slug}/blog/vedere-doppio`} class="bi-link">Vedo doppio: che cosa faccio?</a></div></div>
+    </div>
+    <div class="bi-prova"><div class="bi-largo"><h3 class="font-head">Vede doppio adesso? Copra un occhio.</h3><div class="bi-interr" role="group" aria-label="Il doppio resta?"><button type="button" data-doppio="via" aria-pressed="false">Sparisce</button><button type="button" data-doppio="resta" aria-pressed="false">Resta</button></div><p data-doppio-t aria-live="polite">Guardi qualcosa di lontano e copra prima un occhio, poi l’altro.</p></div></div></section>
+
+    <!-- BAMBINI -->
+    <section class="bi-bimbi" id="bambini" aria-labelledby="t-bimbi"><div class="bi-largo">
+      <h2 id="t-bimbi" class={h2}>Copro un occhio e guardo l’altro</h2>
+      <p class="mt-4 max-w-2xl text-[18.5px] leading-relaxed">Si chiama cover test. Lo faccio a tutti i bambini, dura un minuto e trova anche gli strabismi che non si vedono. Lo provi: scelga un caso e copra.</p>
+      <div class="bi-schede" role="group" aria-label="Caso">{(x.cover as any[]).map((k, i) => <button type="button" data-caso-c={k.id} aria-pressed={i === 1 ? 'true' : 'false'}>{k.nome}</button>)}</div>
+      <div class="bi-cover"><canvas data-c-cover role="img" aria-label="Due occhi visti di fronte: tocchi un occhio per coprirlo"></canvas><img data-ris hidden src={`${I}t-bambino.webp`} alt="Un occhio devia, l’altro è coperto" width="800" height="600" loading="lazy" />
+        <div class="bi-cover__b"><button type="button" data-copri="d" aria-pressed="false">Copra il destro</button><button type="button" data-copri="s" aria-pressed="false">Copra il sinistro</button></div></div>
+      <p class="bi-cover__t font-head" data-cover-t aria-live="polite"></p>
+    </div>
+    <div class="bi-largo bi-quando"><img src={`${I}bambina.webp`} alt="Una bambina con gli occhiali seduta al banco" width="1500" height="1123" loading="lazy" />
+      <div><h3 class="font-head">Quando portarlo</h3><dl><div><dt>Subito</dt><dd>Se in una foto una pupilla è bianca invece che rossa, o se un occhio è sempre storto.</dd></div><div><dt>Verso i 3 anni</dt><dd>Se non ha mai avuto segnali. A quell’età collabora, e c’è tempo per lavorare.</dd></div><div><dt>Prima della scuola</dt><dd>Un altro controllo, anche se legge già i cartelli da lontano.</dd></div><div><dt>In anticipo</dt><dd>Se in famiglia ci sono strabismo, occhio pigro o forti difetti di vista.</dd></div></dl>
+        <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#prenota" class="btn bi-bianco" data-motivo="Visita di un bambino">Prenoti per Suo figlio</a><a href={`/${m.slug}/blog/occhio-pigro`} class="bi-link bi-link--sc">Come si cura l’occhio pigro</a></div></div></div></section>
+
+    <!-- RETINA -->
+    <section class="bi-ret" id="retina" aria-labelledby="t-ret"><figure class="bi-ret__f"><img src={`${I}casco.webp`} alt="La Dott.ssa De Rosa si sistema l’oftalmoscopio binoculare sulla testa" width="1900" height="1708" loading="lazy" /></figure>
+      <div class="bi-ret__t"><h2 id="t-ret" class={h2}>Che cosa vedo con il casco</h2>
+        <p class="mt-4 max-w-lg text-[18px] leading-relaxed text-deep-ink">La Sua retina, in rilievo e capovolta. Muova la lente come faccio io, e cerchi i quattro punti che controllo sempre.</p>
+        <canvas data-c-ret role="img" aria-label="Fondo dell’occhio visto attraverso la lente"></canvas>
+        <div class="bi-schede bi-schede--sc" role="group" aria-label="Punto della retina">{(x.retina as any[]).map((k) => <button type="button" data-ret={k.id} aria-pressed="false">{k.nome}</button>)}</div>
+        <p class="bi-ret__p" data-ret-t aria-live="polite">Servono le gocce che dilatano la pupilla. Dopo, per qualche ora, non guidi.</p></div></section>
+
+    <!-- CIECA -->
+    <section class="bi-cieca" id="punto-cieco" aria-labelledby="t-cieca"><div class="bi-largo">
+      <h2 id="t-cieca" class={h2}>C’è un punto in cui non vede</h2>
+      <p class="mt-4 max-w-2xl text-[18.5px] leading-relaxed" data-cieca-i></p>
+      <div class="bi-interr mt-6" role="group" aria-label="Occhio aperto"><button type="button" data-aperto="d" aria-pressed="true">Provo il destro</button><button type="button" data-aperto="s" aria-pressed="false">Provo il sinistro</button></div>
+      <div class="bi-campo" data-campo><b aria-hidden="true"></b><i data-punto aria-hidden="true"></i></div>
+      <div class="bi-cieca__c"><button type="button" class="btn btn-primary" data-parti>Muova il punto</button><button type="button" class="btn bi-bordo-s" data-sparito>È sparito</button><label><span>Oppure lo sposti Lei</span><input type="range" min="0" max="100" value="100" data-pos aria-label="Distanza del punto dalla croce" /></label></div>
+      <div class="bi-cieca__e" data-cieca-e hidden aria-live="polite"><p class="font-head">Lì esce il nervo ottico, e non c’è retina.</p><p>Ce l’abbiamo tutti. Con due occhi aperti non se ne accorge, perché quello che manca a uno lo mette l’altro. Per lo stesso motivo chi ha un glaucoma perde pezzi di campo visivo senza notarlo. Il campo visivo computerizzato serve a trovarli.</p><a href="#prenota" class="bi-link" data-motivo="Pressione dell’occhio">Prenoti un controllo della pressione</a></div>
+    </div></section>
+
+    <!-- INTERVENTI -->
+    <section class="bi-int" id="interventi" aria-labelledby="t-int"><div class="bi-largo bi-due bi-due--i">
+      <div><h2 id="t-int" class={h2}>Le cose che opero</h2>
+        <div class="bi-tab" role="group" aria-label="Problema">{(x.casi as any[]).map((k, i) => <button type="button" data-caso={k.id} aria-pressed={i === 0 ? 'true' : 'false'}>{k.nome}</button>)}</div>
+        <label class="bi-rng"><span><b>Occhio sano</b><b>Avanzato</b></span><input type="range" min="0" max="100" value="70" data-grado aria-label="Quanto è avanzato" /></label>
+        <p class="bi-int__p font-head" data-caso-t aria-live="polite"></p>
+        <p class="mt-4 max-w-lg text-[17.5px] leading-relaxed"><b>L’intervento.</b> <span data-caso-i></span></p>
+        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#prenota" class="btn btn-primary" data-caso-m data-motivo="Cataratta">Prenoti una visita</a><a href={`/${m.slug}/articolo`} class="bi-link" data-caso-a>Legga di più</a></div></div>
+      <div class="bi-int__v"><canvas data-c-caso role="img" aria-label="Un occhio in primo piano che cambia con il problema scelto"></canvas><img data-ris-caso hidden src={`${I}c-cataratta.webp`} alt="" width="900" height="700" loading="lazy" /></div>
+    </div></section>
+
+    <!-- ESAMI -->
+    <section class="bi-es" id="esami" aria-labelledby="t-es"><div class="bi-es__f"><img src={`${I}forottero.webp`} alt="" width="1700" height="1133" loading="lazy" data-scorre /></div>
+      <div class="bi-largo"><h2 id="t-es" class={h2} data-reveal>Perché Le chiedo quell’esame</h2>
+        <div class="bi-righe">{(x.esami as any[]).map((e) => <article><h3 class="font-head">{e.nome}</h3><p>{e.cosa}</p><p>{e.come}</p><p class="bi-gocce"><span>Gocce</span>{e.gocce}</p></article>)}</div>
+        <a href="#prenota" class="btn btn-primary mt-8" data-motivo="Esami strumentali">Prenoti gli esami</a></div></section>
+
+    <!-- AREE -->
+    <section class="bi-aree" id="aree" aria-labelledby="t-aree"><div class="bi-largo"><h2 id="t-aree" class={h2} data-reveal>Che cosa faccio</h2>
+      <div class="bi-aree__g">{(x.servizi as any[]).map((s) => <div><h3 class="font-head">{s.nome}</h3><ul>{s.voci.map((v: string) => <li>{v}</li>)}</ul><a href="#prenota" class="bi-link bi-link--sc" data-motivo={s.mot}>Prenoti</a></div>)}</div></div></section>
+
+    <!-- CHI SONO -->
+    <section class="bi-chi" id="chi-sono" aria-labelledby="t-chi"><figure><img src={`${I}sguardo.webp`} alt="La Dott.ssa Vittoria De Rosa durante una visita alla lampada a fessura" width="1800" height="1333" loading="lazy" /></figure>
+      <div class="bi-largo"><div><h2 id="t-chi" class={h2} data-reveal>Chi sono</h2><p class="mt-5 font-head text-[22px] font-medium leading-snug sm:text-[27px]">Lavoro all’Ospedale Santa Maria Goretti di Latina, dove visito adulti e bambini. Fuori dall’ospedale ricevo in via Pastrengo.</p></div>
+        <dl class="bi-dati"><div><dt>Dal 2020</dt><dd>Dirigente medico di primo livello, Oculistica, Ospedale Santa Maria Goretti di Latina</dd></div><div><dt>2018-2022</dt><dd>Oculista alla Casa di Cura San Marco di Latina</dd></div><div><dt>2018</dt><dd>Specializzazione in Oftalmologia con lode, Sapienza Università di Roma</dd></div><div><dt>Formazione</dt><dd>Nei reparti di oculistica del Goretti di Latina e del Fiorini di Terracina, soprattutto su segmento anteriore e cataratta</dd></div><div><dt>2012</dt><dd>Laurea in Medicina e Chirurgia con lode, Sapienza</dd></div><div><dt>Ricerca</dt><dd>Pubblicazioni su riviste scientifiche nazionali e internazionali</dd></div></dl></div></section>
+
+    <!-- SEDI -->
+    <section class="bi-sedi" id="sedi" aria-labelledby="t-sedi"><div class="bi-largo bi-due"><img src={`${I}lampada.webp`} alt="Una visita alla lampada a fessura" width="1900" height="1264" loading="lazy" />
+      <div><h2 id="t-sedi" class={h2} data-reveal>Dove ricevo</h2><p class="bi-via font-head">Via Pastrengo 35<br />04100 Latina</p><p class="mt-4 text-[18px]">Ricevo su appuntamento.</p>
+        <div class="mt-6 flex flex-wrap gap-3"><a href={mapsHref('Via Pastrengo 35', '04100 Latina')} target="_blank" rel="noopener" class="btn btn-primary"><Icona nome="pin" /> Come arrivare</a><a href={telHref(P.telefono)} class="btn bi-bordo-s"><Icona nome="tel" /> {P.telefonoLabel}</a></div><p class="mt-5"><a href={`mailto:${mail}`} class="bi-link">{mail}</a></p>
+        <p class="mt-6 max-w-md text-[16.5px] leading-relaxed text-muted">Se devo dilatarLe la pupilla, per qualche ora vedrà annebbiato e la luce darà fastidio. Porti gli occhiali da sole e si faccia accompagnare.</p></div></div></section>
+
+    <div class="stile-bi bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section id="articoli" class="px-4 py-16 sm:px-8 sm:py-28"><div class="mx-auto max-w-[1360px]">
+      <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Da leggere prima</h2><a href={`/${m.slug}/blog`} class="bi-link">Tutti gli articoli</a></div>
+      <div class="bi-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1200" height="800" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[2.1rem] font-bold leading-none sm:text-[2.7rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="bi-ig"><div><img src={p.immagine} alt="" width="1200" height="800" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="bi-ig bi-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[14.5px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand2">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="bi-fine" data-cta-finale><canvas data-c-fine aria-hidden="true"></canvas><div class="bi-largo"><h2 class={h2}>{P.titolo}</h2><p class="mt-5 max-w-lg text-[18.5px] leading-relaxed">{P.testo}</p><div class="mt-8 flex flex-wrap gap-3"><a href={scrivi(`${primaRiga}.`)} class="btn bi-bianco"><Icona nome="mail" /> Mi scriva</a><a href={telHref(P.telefono)} class="btn bi-bordo"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div></section>
+  </main>
+  <script type="application/json" id="bi-dati" set:html={JSON.stringify({ I, slug: m.slug, mail, ogg: P.oggettoMail, muscoli: x.muscoli, cover: x.cover, casi: x.casi, retina: x.retina })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/derosa.ts';</script>
+</Base>
