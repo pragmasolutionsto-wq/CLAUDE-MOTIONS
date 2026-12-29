@@ -1,0 +1,27 @@
+{
+ "medico": "Dott.ssa Alessandra Lo Presti",
+ "specialita": "Ginecologia e ostetricia",
+ "sito": "https://www.loprestialessandra.it/",
+ "instagram": null,
+ "logo": "monogramma AL bianco su cerchio blu notte + nome in corsivo, png 219x93",
+ "colori": {
+  "viola": "#8A50A8",
+  "ciano": "#18D5D7",
+  "lilla": "#E8CEF5",
+  "blu_notte": "#1C2250"
+ },
+ "font_sito": "Montserrat, Lato, Source Sans",
+ "font_demo": "Familjen Grotesk + Golos Text",
+ "foto": "vere: dott1, dott2, s1 (laser DuoGlide), s2 (colposcopio-laser), 6 foto dello studio da 490px, schermate di ecografie 3D (non usate: immagini di pazienti)",
+ "discrepanze": [
+  "isteroscopia: I livello nel CV, II livello nella pagina: in demo solo albo degli isteroscopisti",
+  "«Da 22 anni» non aggiornato: omesso",
+  "carosello del laser con testi segnaposto: Titolo diapositiva, Scrivi qui la tua didascalia, Pulsante"
+ ],
+ "contatti": {
+  "telefono": "091 333096",
+  "mobile": "340 4898088",
+  "email": "lopale@libero.it",
+  "whatsapp": "non dichiarato sul sito"
+ }
+}

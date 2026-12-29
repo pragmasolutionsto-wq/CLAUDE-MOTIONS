@@ -1,5 +1,5 @@
 // Calendario di richiesta prenotazione: giorno → orario → dati → invio (WhatsApp o mail già compilati).
-type Cfg = { giorni: number[]; mattina: string[]; pomeriggio: string[]; settimane: number; wa: string; email: string; oggetto: string; saluto?: string };
+type Cfg = { giorni: number[]; mattina: string[]; pomeriggio: string[]; settimane: number; wa: string; email: string; oggetto: string; saluto?: string; soloPom?: number[] };
 
 const sez = document.querySelector<HTMLElement>('[data-calendario]');
 if (sez) {
@@ -65,6 +65,8 @@ if (sez) {
       const box = sez.querySelector<HTMLElement>(`[data-slot="${k}"]`);
       if (!box) return;
       box.innerHTML = '';
+      const via = k === 'mattina' && !!cfg.soloPom?.includes(giorno!.getDay()); // giorni con solo il pomeriggio
+      box.hidden = via; box.classList.toggle('hidden', via); box.previousElementSibling?.classList.toggle('hidden', via); if (via) { if (ora && cfg.mattina.includes(ora)) { ora = null; aggiornaRiep(); } return; }
       cfg[k].forEach((h) => {
         const b = document.createElement('button');
         b.type = 'button'; b.className = 'slot'; b.textContent = h; b.dataset.ora = h;

@@ -1,0 +1,156 @@
+---
+// Layout "ottica" (prima demo: Dott.ssa Alessandra Lo Presti, ginecologa ed endoscopista, Palermo).
+// Dalla sua foto al colposcopio si entra nell'oculare e si percorre un'isteroscopia 3D; poi l'ottica la guida il paziente. Tre viste WebGL in scripts/ottica.ts (utero, collo dell'utero con i due liquidi, ecografia del follicolo).
+// Familjen Grotesk + Golos Text, viola della divisa #7C429B, blu notte del marchio #12163A. Prefisso CSS ot-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const mot = x.motivi as any[]; const L = x.sedi.luoghi as any[];
+const mail = `mailto:${x.sedi.email}?subject=${encodeURIComponent(P.oggettoMail)}&body=${encodeURIComponent(`Buongiorno Dottoressa, vorrei prenotare una visita per ${mot[0].frase}.`)}`;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Isteroscopia', '#guidi'], ['Il giorno giusto', '#giorno'], ['Colposcopia', '#colposcopia'], ['Menopausa', '#menopausa'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'ot-h2 font-head';
+const fasci = [70, 150, 230, 310, 390, 470, 550];
+const fibre = Array.from({ length: 9 }, (_, i) => { const y = 176 + i * 22; return `M0 ${y}` + Array.from({ length: 8 }, (_, k) => `q38.75 ${(k + i) % 2 ? 13 : -13} 77.5 0`).join(''); });
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="flex min-w-0 items-center gap-2.5" aria-label="Dott.ssa Alessandra Lo Presti, inizio pagina"><img src={x.brand.marchio} alt="" width="44" height="44" class="h-11 w-11 shrink-0" /><span class="font-head text-[17px] font-semibold leading-[1.05] sm:whitespace-nowrap sm:text-[19px]">Dott.ssa<br class="sm:hidden" /> Alessandra Lo Presti</span></a>
+    <nav class="hidden items-center gap-5 whitespace-nowrap text-[15px] font-medium xl:flex 2xl:gap-7" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+    <div class="flex shrink-0 items-center gap-5"><a href={telHref(P.telefono)} class="hidden text-[16px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a><a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15px]">Prenoti</a></div>
+  </div></header>
+
+  <main class="ot">
+    <section class="ot-hero" data-hero-section>
+      <figure class="ot-hero__f" data-hero-f><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1500" height="1500" fetchpriority="high" /></figure>
+      <div class="ot-hero__t">
+        <h1 class="ot-h1 font-head"><span class="ot-riga"><span data-riga>La ginecologia</span></span><span class="ot-riga"><span data-riga>vista da vicino.</span></span></h1>
+        <p class="mt-5 max-w-[31rem] text-[18px] leading-relaxed" data-entra>{x.hero.testo}</p>
+        <div class="ot-box mt-7" data-entra><label><span>Perché vuole venire?</span><select data-motivo-h>{mot.map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label><div><a class="btn btn-primary" data-invia href={mail}><Icona nome="mail" /> Scriva una mail</a><a class="btn ot-bordo-s" href={telHref(P.telefono)}><Icona nome="tel" /> {P.telefonoLabel}</a></div></div>
+        <p class="mt-4 text-[15.5px] text-muted" data-entra>Piazza Sant’Oliva 37, Palermo. Ricevo anche a San Giovanni Gemini.</p>
+      </div>
+    </section>
+
+    <!-- SCENA: dall'oculare all'utero -->
+    <section class="ot-scena" data-scena id="come-lavoro" aria-label="Come vedo durante un’isteroscopia"><div class="ot-palco" data-palco>
+      <img class="ot-s2" data-s2 src={`${I}colposcopio.webp`} alt="La Dott.ssa Lo Presti guarda negli oculari del colposcopio" width="1600" height="1200" loading="lazy" />
+      <p class="ot-invito font-head" data-invito>Guardi dentro con me.</p>
+      <canvas class="ot-tondo" data-ist aria-hidden="true"></canvas>
+      <ol class="ot-tappe">{(x.tappe as any[]).map((t, i) => <li data-tappa={i}><img src={`${I}ist-${t.id}.webp`} alt="" width="520" height="520" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+    </div></section>
+
+    <!-- GUIDI LEI -->
+    <section class="ot-guidi" id="guidi" aria-labelledby="t-guidi"><div class="ot-largo">
+      <div class="ot-guidi__v"><canvas class="ot-tondo" data-gui tabindex="0" role="img" aria-label="Interno dell’utero, disegno interattivo. Con le frecce si gira l’ottica, con i tasti più e meno si va avanti e indietro."></canvas><img class="ot-tondo" data-gui-r hidden src={`${I}ist-normale.webp`} alt="Disegno dell’interno dell’utero" width="520" height="520" loading="lazy" /><p class="ot-aiuto" data-gui-a>Trascini per girare l’ottica</p></div>
+      <div class="ot-guidi__t">
+        <h2 id="t-guidi" class={h2}>Ora guidi Lei</h2>
+        <div class="ot-chips ot-chips--sc mt-6" role="group" aria-label="Che cosa vuole vedere">{(x.casi as any[]).map((c, i) => <button type="button" data-caso={c.id} aria-pressed={i === 0 ? 'true' : 'false'}>{c.nome}</button>)}</div>
+        <div aria-live="polite" class="ot-guidi__d"><p data-caso-t>{x.casi[0].testo}</p><p data-caso-c>{x.casi[0].come}</p></div>
+        <label class="ot-prof">Avanti e indietro<input type="range" min="0" max="100" value="58" data-prof /></label>
+        <p class="ot-osti" aria-live="polite">Riesce a trovare i due osti delle tube? <span data-osto="dx">Destro</span> <span data-osto="sx">Sinistro</span></p>
+        <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#prenota" class="btn btn-primary" data-motivo="Isteroscopia">Prenoti l’isteroscopia</a><a href={`/${m.slug}/articolo`} class="ot-link ot-link--sc">Come si svolge l’esame</a></div>
+      </div>
+    </div></section>
+
+    <!-- IL GIORNO GIUSTO -->
+    <section class="ot-giorno" id="giorno" aria-labelledby="t-giorno"><div class="ot-largo">
+      <div class="ot-giorno__s"><h2 id="t-giorno" class={h2} data-reveal>Ogni esame ha il suo giorno</h2>
+        <div><label class="ot-campo">Primo giorno dell’ultima mestruazione<input type="date" data-um /></label><label class="ot-campo">Il ciclo dura <b><span data-ciclo-n>28</span> giorni</b><input type="range" min="23" max="35" value="28" data-ciclo aria-label="Durata del ciclo in giorni" /></label></div></div>
+      <div class="ot-ciclo" data-ciclo-g><div class="ot-ciclo__n" data-numeri aria-hidden="true"></div>{(x.esami as any[]).map((e, i) => <button type="button" class="ot-ciclo__r" data-esame={e.id} aria-pressed={i === 0 ? 'true' : 'false'}><span>{e.nome}</span><i><em></em></i></button>)}<div class="ot-ciclo__o" data-oggi hidden><span>oggi</span></div></div>
+      <div class="ot-esito" aria-live="polite"><p class="font-head" data-esito-d></p><div><p data-esito-t></p><p class="text-muted text-[15.5px]" data-esito-n></p></div><a href="#prenota" class="btn btn-primary" data-esito-m data-motivo="Isteroscopia">Prenoti</a></div>
+    </div></section>
+
+    <!-- COLPOSCOPIA -->
+    <section class="ot-colpo" id="colposcopia" aria-labelledby="t-colpo"><div class="ot-largo">
+      <div class="ot-colpo__t"><h2 id="t-colpo" class={h2} data-reveal>Perché uso l’aceto</h2>
+        <p class="mt-5 max-w-lg text-[17.5px] leading-relaxed">In colposcopia guardo il collo dell’utero ingrandito e ci passo due liquidi. Scelga il tampone e lo passi sull’immagine.</p>
+        <div class="ot-tamponi" role="group" aria-label="Tampone"><button type="button" data-liq="0" aria-pressed="true"><i style="background:#E9F0F6"></i><b>Acido acetico</b><small>un aceto leggero</small></button><button type="button" data-liq="1" aria-pressed="false"><i style="background:#6B3413"></i><b>Lugol</b><small>a base di iodio</small></button></div>
+        <p class="ot-colpo__d" data-colpo-d aria-live="polite"></p>
+        <div class="ot-interr" role="group" aria-label="Che cosa vuole vedere"><button type="button" data-area="1" aria-pressed="true">Con un’area da studiare</button><button type="button" data-area="0" aria-pressed="false">Tutto regolare</button></div>
+        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3"><button type="button" class="btn ot-bordo-s" data-tutto>Lo passi dappertutto</button><button type="button" class="ot-link" data-pulisci>Ricominci</button></div>
+        <p class="mt-7 text-[17px]"><a href="#prenota" class="ot-link" data-motivo="Pap test, HPV, colposcopia">Prenoti pap test o colposcopia</a></p></div>
+      <div class="ot-colpo__v"><canvas class="ot-tondo" data-colpo role="img" aria-label="Collo dell’utero visto al colposcopio, disegno su cui passare i due liquidi"></canvas><img class="ot-tondo" data-colpo-r hidden src={`${I}colpo-base.webp`} alt="Disegno del collo dell’utero al colposcopio" width="520" height="520" loading="lazy" /><span class="ot-pennello" data-pennello aria-hidden="true"></span></div>
+    </div></section>
+
+    <!-- FOLLICOLO -->
+    <section class="ot-folli" id="fertilita" aria-labelledby="t-folli"><div class="ot-largo">
+      <div class="ot-folli__v"><canvas data-folli role="img" aria-label="Ecografia di un’ovaia con il follicolo che cresce"></canvas><img data-folli-r hidden src={`${I}folli-12.webp`} alt="Disegno di un’ecografia dell’ovaio" width="800" height="600" loading="lazy" /></div>
+      <div><h2 id="t-folli" class={h2}>Un follicolo, giorno per giorno</h2>
+        <p class="ot-folli__g font-head"><b data-fg>Giorno 12</b><span><i data-fm>18</i> mm</span></p>
+        <label class="sr-only" for="fgi">Giorno del ciclo</label><input id="fgi" type="range" min="3" max="21" step="0.1" value="12" data-fgi />
+        <p class="ot-folli__d" data-fd aria-live="polite"></p>
+        <p class="mt-5 max-w-lg text-[17px] leading-relaxed text-deep-ink">Se un figlio non arriva, comincio da qui: due o tre ecografie ravvicinate dicono se l’ovulazione c’è, e quando. Intanto si studia anche Lui, con l’aiuto di un urologo.</p>
+        <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#prenota" class="btn btn-primary" data-motivo="Fertilità">Venite in due</a><a href={`/${m.slug}/blog/gravidanza-che-non-arriva`} class="ot-link ot-link--sc">I primi esami da fare</a></div></div>
+    </div></section>
+
+    <!-- LASER -->
+    <section class="ot-laser" id="laser" aria-labelledby="t-laser">
+      <figure><img src={`${I}laser.webp`} alt="La Dott.ssa Lo Presti in studio con il laser DuoGlide" width="1300" height="1733" loading="lazy" /></figure>
+      <div class="ot-laser__t"><h2 id="t-laser" class={h2} data-reveal>Un laser, due luci</h2><p class="mt-5 max-w-lg text-[17.5px] leading-relaxed">In studio uso un DuoGlide. Le due luci arrivano a profondità diverse: le provi.</p>
+        <div class="ot-interr mt-5" role="group" aria-label="Luce">{[['co2', 'CO₂'], ['er', '1540 nm'], ['due', 'Insieme']].map(([id, n], i) => <button type="button" data-luce={id} aria-pressed={i === 2 ? 'true' : 'false'}>{n}</button>)}</div>
+        <svg class="ot-tess" viewBox="0 56 620 324" role="img" aria-label="Sezione schematica della mucosa colpita dal laser" data-tess>
+          <rect y="120" width="620" height="260" fill="#F3C3BE" /><path d="M0 120H620V152Q581 168 542 152T465 152T387 152T310 152T232 152T155 152T77 152T0 152Z" fill="#E39A96" />
+          {fibre.map((f) => <path d={f} fill="none" stroke="#D98F92" stroke-width="2.4" opacity=".7" />)}
+          {fasci.map((c) => <g data-fascio={c}><path data-cono d={`M${c - 9} 152Q${c - 26} 240 ${c} 318Q${c + 26} 240 ${c + 9} 152Z`} fill="#F0623F" opacity="0" /><path data-pozzo d={`M${c - 8} 119H${c + 8}L${c + 4} 176Q${c} 186 ${c - 4} 176Z`} fill="#fff" opacity="0" /><line data-raggio x1={c} x2={c} y1="0" y2="120" stroke-width="5" opacity="0" /></g>)}
+        </svg>
+        <p class="ot-laser__d" data-luce-t aria-live="polite"></p>
+        <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3"><button type="button" class="btn ot-bordo-s" data-impulso>Dia un impulso</button><a href="#prenota" class="ot-link" data-motivo="Laser">Chieda se è adatto a Lei</a></div></div>
+    </section>
+
+    <!-- MENOPAUSA -->
+    <section class="ot-meno" id="menopausa" aria-labelledby="t-meno"><div class="ot-largo">
+      <div class="ot-meno__s"><h2 id="t-meno" class={h2} data-reveal>«È l’età» non è una risposta</h2><p class="max-w-md text-[17.5px] leading-relaxed">Gli estrogeni non calano in un giorno. Prima vanno su e giù, e spesso è quello il periodo più faticoso.</p></div>
+      <div class="ot-curva"><svg viewBox="0 0 1200 330" preserveAspectRatio="none" aria-hidden="true"><path data-curva-f /><path data-curva-p /></svg><span class="ot-curva__p" data-curva-o></span><p class="font-head" data-eta-n>49 anni</p></div>
+      <label class="sr-only" for="eta">La Sua età</label><input id="eta" type="range" min="38" max="64" value="49" data-eta />
+      <p class="ot-eta-t" data-eta-t aria-live="polite"></p>
+      <div class="ot-sint"><div><h3 class="font-head">Che cosa sente?</h3><div class="ot-chips mt-4" role="group" aria-label="I Suoi disturbi">{(x.sintomi as any[]).map((s, i) => <button type="button" data-sint={s.id} aria-pressed={i < 2 ? 'true' : 'false'}>{s.nome}</button>)}</div></div>
+        <div aria-live="polite"><h3 class="font-head">Che cosa guardo</h3><ul data-sint-l></ul><div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3"><a class="btn btn-primary" data-sint-m href={mail}><Icona nome="mail" /> Me lo scriva</a><a href={`/${m.slug}/blog/menopausa`} class="ot-link">Che cosa si può fare</a></div></div></div>
+    </div></section>
+
+    <!-- SERVIZI -->
+    <section class="ot-serv" id="aree" aria-labelledby="t-serv"><div class="ot-largo"><h2 id="t-serv" class={h2} data-reveal>Di che cosa mi occupo</h2>
+      <dl>{(x.servizi as any[]).map((s) => <div data-serv><dt class="font-head">{s.nome}</dt><dd><ul>{s.voci.map((k: string) => <li>{k}</li>)}</ul></dd></div>)}</dl></div></section>
+
+    <!-- CHI SONO -->
+    <section class="ot-chi" id="chi-sono" aria-labelledby="t-chi"><div class="ot-largo">
+      <figure><img src={`${I}sorriso.webp`} alt="La Dott.ssa Alessandra Lo Presti sorride" width="687" height="829" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2} data-reveal>Chi sono</h2><p class="mt-6 font-head text-[25px] font-medium leading-snug sm:text-[30px]">Nel 1999 ho passato sei mesi a Negrar, vicino a Verona, a imparare la chirurgia endoscopica.</p>
+        <p class="mt-5 max-w-xl text-[17.5px] leading-relaxed">In quei mesi ho eseguito circa 200 interventi in laparoscopia da prima operatrice e più di 300 da aiuto. Poi sono tornata a Palermo, dove dal 2000 opero alla Casa di Cura Candela. In studio faccio tutto il resto: visite, ecografie, colposcopie, isteroscopie.</p>
+        <dl class="ot-studi" data-stagger>{(x.studi as string[][]).map(([a, t, d]) => <div><dt>{a}</dt><dd><b>{t}</b>{d}</dd></div>)}</dl>
+        <button type="button" class="btn ot-bordo-s mt-7" data-video={x.video}>Guardi il video di presentazione</button><div data-video-q></div></div>
+    </div>
+      <div class="ot-studio" aria-label="Il mio studio"><div data-studio>{[['007', 'L’ingresso con il banco della segreteria'], ['008', 'La sala d’attesa'], ['009', 'La scrivania davanti alla finestra'], ['010', 'La stanza delle visite'], ['011', 'Il colposcopio con lo schermo'], ['012', 'L’ecografo']].map(([n, a]) => <img src={`${I}studio-${n}.webp`} alt={a} width="490" height="368" loading="lazy" />)}</div></div>
+    </section>
+
+    <!-- SEDI -->
+    <section class="ot-sedi" id="sedi" aria-labelledby="t-sedi"><div class="ot-sedi__i"><img src={`${I}palermo.webp`} alt="I tetti di Palermo con le montagne sullo sfondo" width="1800" height="1089" loading="lazy" data-scorre /></div><div class="ot-largo">
+      <h2 id="t-sedi" class={h2} data-reveal>Dove ricevo</h2>
+      <div class="ot-sedi__g">{L.map((l) => <div><h3 class="font-head">{l.nome}</h3><p>{l.indirizzo}<br />{l.citta}</p><p class="mt-4"><a href={mapsHref(l.indirizzo, l.citta)} target="_blank" rel="noopener" class="ot-link">Come arrivare</a></p></div>)}
+        <div><h3 class="font-head">In sala operatoria</h3><p>Casa di Cura Candela<br />Via Villareale, Palermo</p><p class="mt-4 text-muted">Lo studio è privato, non convenzionato con il Servizio sanitario.</p></div>
+        <div class="ot-orari"><h3 class="font-head">Orari</h3><dl data-orari-s>{(x.orari as string[][]).map(([g, o], i) => <div data-g={(i + 1) % 7}><dt>{g}</dt><dd>{o}</dd></div>)}</dl></div></div>
+      <p class="ot-tel"><a href={telHref(P.telefono)}>{P.telefonoLabel}</a><a href="tel:+393404898088">340 4898088</a><a href={`mailto:${x.sedi.email}`}>{x.sedi.email}</a></p>
+    </div></section>
+
+    <div class="stile-ottica bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section id="articoli" class="px-4 py-16 sm:px-8 sm:py-28"><div class="mx-auto max-w-[1360px]">
+      <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Da leggere con calma</h2><a href={`/${m.slug}/blog`} class="ot-link">Tutti gli articoli</a></div>
+      <div class="ot-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1500" height="1000" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[2.3rem] font-semibold leading-none sm:text-[3rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="ot-post"><div><img src={p.immagine} alt="" width="1500" height="1000" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="flex aspect-square flex-col justify-between bg-brand p-6 text-white"><p class="font-head text-[7rem] font-semibold leading-[.8] tracking-tight">{p.numero}</p><p class="font-head text-[1.95rem] font-semibold leading-[1.08]">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[14.5px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="ot-fine" data-cta-finale><svg viewBox="0 0 600 600" aria-hidden="true" data-cerchi>{[90, 165, 240, 295].map((r) => <circle cx="300" cy="300" r={r} />)}</svg><div class="ot-largo"><h2 class={h2}>{P.titolo}</h2><p class="mt-5 max-w-lg text-[18px] leading-relaxed">{P.testo}</p><div class="mt-8 flex flex-wrap gap-3"><a href="#prenota" class="btn ot-chiaro"><Icona nome="calendario" /> Scelga un giorno</a><a href={telHref(P.telefono)} class="btn ot-bordo"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div></section>
+  </main>
+  <script type="application/json" id="ot-dati" set:html={JSON.stringify({ I, mail: x.sedi.email, ogg: P.oggettoMail, casi: x.casi, esami: x.esami, sintomi: x.sintomi })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/lopresti.ts';</script>
+</Base>

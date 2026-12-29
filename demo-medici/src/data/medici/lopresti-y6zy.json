@@ -1,0 +1,852 @@
+{
+ "slug": "lopresti-y6zy",
+ "layout": "ottica",
+ "sitoOrigine": "https://www.loprestialessandra.it/",
+ "titolo": "Dott.ssa",
+ "nome": "Alessandra Lo Presti",
+ "specialita": "Medico chirurgo, specialista in ginecologia e ostetricia",
+ "firma": "Ginecologa",
+ "citta": "Palermo",
+ "meta": {
+  "title": "Dott.ssa Alessandra Lo Presti · Ginecologa a Palermo",
+  "description": "Ginecologa a Palermo e San Giovanni Gemini: isteroscopia, colposcopia, chirurgia laparoscopica, gravidanza, fertilità, menopausa. Provi a guidare l’ottica e trovi il giorno giusto per il Suo esame."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott.ssa Alessandra Lo Presti",
+  "marchio": "/lopresti-y6zy/img/marchio.png",
+  "logoChiaro": "/lopresti-y6zy/img/marchio.png"
+ },
+ "foto": {
+  "ritratto": "/lopresti-y6zy/img/ritratto.webp",
+  "volto": "/lopresti-y6zy/img/volto.webp",
+  "ritrattoAlt": "La Dott.ssa Alessandra Lo Presti in camice bianco nel suo studio"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "La ginecologia vista da vicino.",
+  "testo": "Sono Alessandra Lo Presti, ginecologa a Palermo. Visito, seguo le gravidanze e mi occupo di isteroscopia, colposcopia e chirurgia laparoscopica.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "id": "visita",
+   "nome": "Visita ginecologica",
+   "frase": "un controllo ginecologico"
+  },
+  {
+   "id": "gravidanza",
+   "nome": "Gravidanza ed ecografie",
+   "frase": "seguire la gravidanza"
+  },
+  {
+   "id": "isteroscopia",
+   "nome": "Isteroscopia",
+   "frase": "un’isteroscopia"
+  },
+  {
+   "id": "colposcopia",
+   "nome": "Pap test, HPV, colposcopia",
+   "frase": "pap test, HPV o colposcopia"
+  },
+  {
+   "id": "ecografia",
+   "nome": "Ecografia",
+   "frase": "un’ecografia"
+  },
+  {
+   "id": "fertilita",
+   "nome": "Fertilità",
+   "frase": "difficoltà ad avere un figlio"
+  },
+  {
+   "id": "menopausa",
+   "nome": "Menopausa",
+   "frase": "la menopausa"
+  },
+  {
+   "id": "laser",
+   "nome": "Laser",
+   "frase": "un trattamento laser"
+  },
+  {
+   "id": "intervento",
+   "nome": "Parere su un intervento",
+   "frase": "un parere su un intervento"
+  },
+  {
+   "id": "contraccezione",
+   "nome": "Contraccezione",
+   "frase": "la contraccezione"
+  }
+ ],
+ "aree": {
+  "titolo": "",
+  "intro": "",
+  "voci": []
+ },
+ "fiducia": [],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "metodo": {
+  "titolo": "",
+  "intro": "",
+  "punti": []
+ },
+ "banda": {
+  "img": "",
+  "titolo": "",
+  "testo": ""
+ },
+ "articolo": {
+  "id": "isteroscopia",
+  "categoria": "Isteroscopia",
+  "titolo": "Isteroscopia in ambulatorio: a che cosa serve, quando si fa, che cosa si sente",
+  "img": "/lopresti-y6zy/img/agenda.webp",
+  "tempoLettura": "7 min",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+  "intro": "Un’ecografia vede l’utero da fuori. L’isteroscopia ci entra: un’ottica sottile passa dal collo dell’utero e mi mostra la cavità su uno schermo. Dura pochi minuti e nella maggior parte dei casi si fa in ambulatorio.",
+  "sezioni": [
+   {
+    "titolo": "Che cos’è, in parole semplici",
+    "paragrafi": [
+     "L’utero ha una cavità interna, piccola e appiattita, rivestita da una mucosa che si chiama endometrio. È lì che si annida l’embrione, ed è quella mucosa che si sfalda con la mestruazione. Quando qualcosa non va in quello spazio, guardarlo direttamente è il modo più chiaro per capire.",
+     "Lo strumento si chiama isteroscopio. È un’ottica sottile collegata a una luce e a una telecamera. Per vedere bene la cavità la si distende con un po’ di soluzione fisiologica, cioè acqua e sale. Le pareti si allontanano e posso guardarle una per una, fino ai due punti da cui partono le tube."
+    ]
+   },
+   {
+    "titolo": "Quando la propongo",
+    "paragrafi": [
+     "Non è un esame di routine. Lo chiedo quando c’è una domanda precisa, spesso nata da un sintomo o da un’ecografia. I motivi più frequenti sono questi:"
+    ],
+    "elenco": [
+     "Sanguinamenti anomali: cicli troppo abbondanti, perdite tra una mestruazione e l’altra, perdite dopo la menopausa",
+     "Un endometrio che all’ecografia appare troppo spesso",
+     "Il sospetto di un polipo o di un mioma che sporge nella cavità",
+     "Aborti ripetuti",
+     "Una gravidanza che non arriva",
+     "Il sospetto di un setto o di un’altra malformazione dell’utero",
+     "Tentativi di fecondazione assistita non riusciti"
+    ],
+    "chiusura": "Una perdita di sangue dopo la menopausa va sempre controllata, anche se è una sola e anche se è poca. Spesso la causa è banale, ma non si può saperlo senza guardare."
+   },
+   {
+    "titolo": "Il giorno giusto",
+    "paragrafi": [
+     "Nelle donne che hanno ancora il ciclo l’esame si fa di solito tra il settimo e il tredicesimo giorno, contando come primo giorno quello in cui comincia la mestruazione. In quel periodo l’endometrio è sottile e la cavità si vede bene. Prima c’è ancora sangue, dopo la mucosa si ispessisce e può nascondere le lesioni più piccole.",
+     "C’è anche un altro motivo: in quei giorni una gravidanza iniziale è molto improbabile. Se c’è anche solo un dubbio, si fa prima un test. In menopausa, invece, il giorno non conta."
+    ]
+   },
+   {
+    "titolo": "Come si svolge",
+    "paragrafi": [
+     "Lei si sdraia sul lettino, come per una visita. Nella maggior parte dei casi non servono anestesia né digiuno. Inserisco l’ottica e avanzo piano nel canale del collo dell’utero, guardando lo schermo. Entrata nella cavità, osservo il fondo, le pareti e i due osti delle tube. Se vuole, può guardare anche Lei.",
+     "Se vedo una zona che merita un approfondimento posso prelevare un piccolo frammento di mucosa da mandare in laboratorio. È la biopsia endometriale. Serve a escludere lesioni importanti e, in chi cerca una gravidanza, può dare informazioni sull’ambiente in cui l’embrione dovrebbe annidarsi.",
+     "L’esame dura pochi minuti. Dopo ne parliamo subito, con le immagini davanti. Per il risultato della biopsia, invece, bisogna aspettare il laboratorio."
+    ]
+   },
+   {
+    "titolo": "Fa male?",
+    "paragrafi": [
+     "È la domanda che mi fanno tutte, e la risposta onesta è: dipende. Molte donne sentono un fastidio simile ai crampi del ciclo, che passa in fretta. Altre lo sentono di più, soprattutto se non hanno mai partorito o se il collo dell’utero è stretto, per esempio dopo la menopausa.",
+     "Per questo ne parliamo prima. In alcuni casi consiglio un antidolorifico da prendere un’ora prima. E se durante l’esame il dolore è troppo, ci si ferma: basta dirmelo. In una piccola parte dei casi, tra l’uno e il sette per cento, l’esame in ambulatorio non si riesce a completare. Allora si valuta se ripeterlo in sala operatoria con un’anestesia leggera."
+    ]
+   },
+   {
+    "titolo": "Dopo l’esame",
+    "paragrafi": [
+     "Di solito si torna a casa subito e si riprendono le proprie attività. Nei giorni seguenti è normale avere piccole perdite di sangue o di liquido e qualche crampo. Per qualche giorno è meglio evitare rapporti, tamponi interni e bagni in piscina.",
+     "Mi chiami invece se compaiono febbre, dolore forte che non passa, perdite abbondanti o perdite con cattivo odore. Sono evenienze rare, ma vanno viste presto."
+    ]
+   },
+   {
+    "titolo": "Quando serve intervenire",
+    "paragrafi": [
+     "L’isteroscopia non serve solo a guardare. Con gli stessi principi, e con strumenti un po’ diversi, si possono togliere polipi e miomi che sporgono nella cavità, oppure correggere un setto. Si chiama isteroscopia operativa. Non ci sono tagli sulla pancia, perché si passa dalla via naturale. Gli interventi che richiedono la sala operatoria li eseguo in clinica, a Palermo.",
+     "Non tutto quello che si vede va tolto. Un polipo piccolo in una donna giovane e senza sintomi, per esempio, a volte si può solo controllare. La decisione si prende insieme, tenendo conto dei disturbi, dell’età e del desiderio di avere figli."
+    ]
+   },
+   {
+    "titolo": "Come prepararsi",
+    "paragrafi": [
+     "Poche cose, ma utili:"
+    ],
+    "elenco": [
+     "Segni la data dell’ultima mestruazione e la porti con sé",
+     "Porti le ecografie, il pap test e gli esami già fatti",
+     "Mi dica quali farmaci prende, soprattutto quelli che fluidificano il sangue",
+     "Mi avvisi se ha una spirale, se ha allergie o se ha avuto infezioni di recente",
+     "Se c’è la possibilità di una gravidanza, lo dica prima"
+    ],
+    "chiusura": "Se il ciclo arriva in anticipo o in ritardo, telefoni: spostare l’appuntamento di qualche giorno è meglio che fare un esame poco leggibile."
+   }
+  ]
+ },
+ "blog": [
+  {
+   "id": "colposcopia",
+   "categoria": "Prevenzione",
+   "titolo": "Colposcopia: che cosa guardo e perché un pap test alterato non deve spaventare",
+   "img": "/lopresti-y6zy/img/colposcopio.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+   "intro": "Arriva la lettera del pap test, c’è scritto che va fatta una colposcopia e la notte non si dorme. Capita a molte. Vediamo insieme che cos’è, come si fa e che cosa può dire.",
+   "sezioni": [
+    {
+     "titolo": "Pap test, HPV test e colposcopia: tre cose diverse",
+     "paragrafi": [
+      "Il pap test raccoglie qualche cellula dal collo dell’utero e le guarda al microscopio. L’HPV test cerca il DNA del papillomavirus, il virus che con il tempo può provocare alterazioni di quelle cellule. Si possono fare insieme, con un solo prelievo.",
+      "Sono esami di selezione. Dicono «qui guardiamo meglio», non dicono che c’è una malattia. A guardare meglio ci pensa la colposcopia: osservo il collo dell’utero dal vivo, molto ingrandito, con una luce forte."
+     ]
+    },
+    {
+     "titolo": "Perché può servire",
+     "paragrafi": [
+      "La colposcopia si propone soprattutto quando un esame ha dato un risultato da chiarire. I casi più comuni:"
+     ],
+     "elenco": [
+      "Un pap test con cellule alterate",
+      "Un HPV test positivo che resta tale nel tempo o che si accompagna a un pap test alterato",
+      "Perdite di sangue dopo i rapporti",
+      "Un aspetto insolito del collo dell’utero durante la visita",
+      "Il controllo dopo un trattamento già fatto",
+      "La presenza di condilomi"
+     ],
+     "chiusura": "L’infezione da HPV è molto frequente e nella maggior parte dei casi il corpo la elimina da solo. Un risultato positivo quindi non è una diagnosi di tumore. È un motivo per controllare con calma."
+    },
+    {
+     "titolo": "Come si svolge",
+     "paragrafi": [
+      "La posizione è quella della visita ginecologica. Si mette lo speculum, come per il pap test, e io guardo attraverso il colposcopio. Lo strumento resta fuori: non La tocca. L’immagine può comparire anche sullo schermo.",
+      "Poi uso due liquidi. Il primo è acido acetico molto diluito, in pratica un aceto leggero. Le zone dove le cellule si moltiplicano più in fretta diventano bianche per qualche minuto. Il secondo è il liquido di Lugol, a base di iodio: la mucosa sana si colora di marrone scuro, quella alterata resta chiara. Così le aree da studiare si disegnano da sole.",
+      "Può sentire un po’ di freddo, a volte un leggero bruciore. Tutto dura pochi minuti."
+     ]
+    },
+    {
+     "titolo": "Se faccio una biopsia",
+     "paragrafi": [
+      "Quando vedo una zona sospetta prelevo un frammento piccolissimo, di pochi millimetri. Ci vogliono pochi secondi e di solito non serve l’anestesia: si avverte un pizzico. Il campione va in laboratorio, ed è quel risultato a dire con precisione che cosa c’è.",
+      "Dopo una biopsia si possono avere piccole perdite per qualche giorno. Meglio evitare i rapporti e i tamponi interni fino a quando sono finite."
+     ]
+    },
+    {
+     "titolo": "Che cosa può venire fuori",
+     "paragrafi": [
+      "Molto spesso l’esame è rassicurante e si torna ai controlli normali. Altre volte si trovano lesioni lievi, che hanno buone probabilità di regredire da sole e che si tengono d’occhio. In altri casi ancora le alterazioni sono più marcate e conviene trattarle prima che diventino altro.",
+      "È proprio questo il senso della prevenzione: il tumore del collo dell’utero impiega di solito anni a formarsi, e in quegli anni c’è il tempo per fermarlo. Il trattamento dipende dal tipo di lesione, dalla sua estensione, dall’età e dal desiderio di gravidanze. Può essere un’asportazione limitata oppure, in casi scelti, un trattamento laser guidato dal colposcopio."
+     ]
+    },
+    {
+     "titolo": "Quando prenotarla",
+     "paragrafi": [
+      "Lontano dalla mestruazione, perché il sangue copre tutto. Nei due giorni prima è bene evitare rapporti, lavande, creme e ovuli. Se sta facendo una cura per un’infezione, aspetti di averla finita e me lo dica.",
+      "La colposcopia si può fare anche in gravidanza. In quel caso si evita la biopsia, a meno che non sia davvero necessaria."
+     ],
+     "elenco": [
+      "Porti l’ultimo pap test e l’ultimo HPV test",
+      "Porti i referti di colposcopie o interventi precedenti",
+      "Mi dica se prende anticoagulanti",
+      "Segni la data dell’ultima mestruazione"
+     ]
+    },
+    {
+     "titolo": "Il vaccino serve anche dopo?",
+     "paragrafi": [
+      "Il vaccino contro l’HPV dà il meglio prima dell’inizio dei rapporti, ma può essere utile anche a donne adulte, e in alcuni casi anche a chi è già stata trattata per una lesione. Non cura un’infezione in corso. Protegge dai tipi di virus che non si sono ancora incontrati. Ne parliamo in visita, guardando la Sua situazione.",
+      "E anche chi è vaccinata continua a fare i controlli: il vaccino copre i tipi di virus più pericolosi, non tutti."
+     ]
+    },
+    {
+     "titolo": "E se devo ripeterla?",
+     "paragrafi": [
+      "Succede spesso, e non è un cattivo segno. Una lesione lieve si ricontrolla dopo alcuni mesi per vedere se è rimasta uguale, se è sparita o se è cambiata. Confronto le immagini nuove con quelle precedenti, e per questo è utile fare i controlli sempre nello stesso posto o almeno portare i referti.",
+      "Dopo un trattamento i controlli sono più ravvicinati all’inizio, poi si diradano. Il calendario lo scrivo io, così non deve ricordarselo da sola."
+     ]
+    },
+    {
+     "titolo": "Una cosa da ricordare",
+     "paragrafi": [
+      "Se ha in mano un referto che non capisce, non cerchi le sigle una per una su internet di notte. Mi telefoni, lo porti in studio e lo leggiamo insieme. Molte volte la spiegazione prende meno tempo della paura."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gravidanza-che-non-arriva",
+   "categoria": "Fertilità",
+   "titolo": "Un figlio che non arriva: da dove si comincia, in due",
+   "img": "/lopresti-y6zy/img/coppia.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+   "intro": "Mesi di tentativi, un test dopo l’altro, i consigli di tutti. Prima di arrivare a cure complesse ci sono alcuni passaggi semplici e ordinati. Li racconto come li faccio in studio.",
+   "sezioni": [
+    {
+     "titolo": "Dopo quanto tempo ha senso muoversi",
+     "paragrafi": [
+      "In genere si parla di difficoltà dopo un anno di rapporti regolari senza contraccezione. Se la donna ha più di 35 anni conviene non aspettare tanto: sei mesi bastano per un primo controllo. Dopo i 40 si può venire subito.",
+      "Ci sono poi situazioni in cui il tempo non c’entra e vale la pena parlarne prima: cicli molto irregolari o assenti, endometriosi nota, infezioni pelviche passate, interventi all’utero o alle ovaie, problemi noti ai testicoli, cure oncologiche."
+     ]
+    },
+    {
+     "titolo": "Si viene in due",
+     "paragrafi": [
+      "La fertilità riguarda la coppia. La causa può essere femminile, maschile, di tutti e due, e in una parte dei casi non si trova. Studiare solo la donna fa perdere mesi. Per questo la prima visita La vorrei fare a entrambi, e se serve chiedo la consulenza di un urologo.",
+      "Il primo appuntamento è soprattutto una conversazione: da quanto tempo ci provate, com’è il ciclo, quali malattie e interventi ci sono stati, quali farmaci prendete, che lavoro fate, se fumate."
+     ]
+    },
+    {
+     "titolo": "I primi esami",
+     "paragrafi": [
+      "Non servono decine di analisi. Per cominciare bastano quelle che rispondono a tre domande: l’ovulazione c’è? Le tube sono aperte e l’utero è in ordine? Il liquido seminale va bene?"
+     ],
+     "elenco": [
+      "Dosaggi ormonali nei giorni giusti del ciclo",
+      "Ecografia transvaginale, per guardare utero, ovaie e riserva di follicoli",
+      "Spermiogramma",
+      "Isterosalpingografia, per vedere se le tube sono pervie",
+      "Isteroscopia, se c’è il sospetto di un problema dentro la cavità",
+      "Tamponi, quando servono"
+     ],
+     "chiusura": "L’ordine non è sempre lo stesso. Dipende dall’età, dalla storia di ognuno e da ciò che gli esami precedenti hanno già chiarito."
+    },
+    {
+     "titolo": "Seguire l’ovulazione con l’ecografo",
+     "paragrafi": [
+      "Ogni mese, di solito, un follicolo cresce più degli altri. È una bollicina piena di liquido che contiene l’ovocita. All’inizio del ciclo misura pochi millimetri, poi aumenta di circa due millimetri al giorno. Quando arriva intorno ai venti si rompe e libera l’ovocita: è l’ovulazione.",
+      "Con due o tre ecografie ravvicinate si vede tutto questo dal vivo, e nello stesso tempo si controlla che l’endometrio diventi abbastanza spesso. Serve a capire se l’ovulazione avviene davvero, e in quale giorno. È un’informazione più precisa di quella delle app, che calcolano una media."
+     ]
+    },
+    {
+     "titolo": "Le prime cure",
+     "paragrafi": [
+      "A volte basta poco: correggere la tiroide, curare un’infezione, togliere un polipo, regolare l’ovulazione con un farmaco e scegliere i giorni giusti. Se non è sufficiente si può pensare all’inseminazione intrauterina, una tecnica di primo livello: il liquido seminale, preparato in laboratorio, viene depositato direttamente nell’utero nel momento dell’ovulazione.",
+      "Quando serve una fecondazione in vitro, la coppia si rivolge a un centro di procreazione medicalmente assistita. In quel caso continuo a seguirvi: preparo gli esami, controllo la crescita dei follicoli e l’endometrio, resto un punto di riferimento vicino a casa."
+     ]
+    },
+    {
+     "titolo": "L’età conta, ma non decide tutto",
+     "paragrafi": [
+      "La fertilità femminile diminuisce con gli anni, più in fretta dopo i 35. Cala il numero degli ovociti e cala la loro qualità. È un dato di biologia e va detto con chiarezza, perché serve a scegliere i tempi. Non è però una sentenza: a parità di età, due donne possono avere situazioni molto diverse.",
+      "Per questo misuro la riserva ovarica con un’ecografia, contando i piccoli follicoli presenti all’inizio del ciclo, e con un dosaggio nel sangue. Il risultato dice quanti ovociti restano, non se arriverà una gravidanza. Va letto insieme a tutto il resto."
+     ]
+    },
+    {
+     "titolo": "L’isterosalpingografia, in breve",
+     "paragrafi": [
+      "È una radiografia dell’utero e delle tube. Si introduce un liquido di contrasto dal collo dell’utero e si guarda dove passa. Si fa in clinica, nella prima parte del ciclo, dopo la fine della mestruazione e prima dell’ovulazione. Può dare crampi per qualche minuto. Dice se le tube sono aperte e se la cavità ha una forma regolare."
+     ]
+    },
+    {
+     "titolo": "Quando gli embrioni non si annidano",
+     "paragrafi": [
+      "Ci sono coppie con esami in ordine e più tentativi falliti. In questi casi guardo con attenzione l’endometrio. Un’isteroscopia può mostrare piccoli polipi o segni di infiammazione, e una biopsia permette di cercare alcune cellule particolari o di studiare i batteri presenti. Non sono esami per tutte, e non spiegano sempre l’accaduto. Si propongono quando possono davvero cambiare la strada da prendere."
+     ]
+    },
+    {
+     "titolo": "Quello che potete fare voi",
+     "paragrafi": [
+      "Nessuna abitudine garantisce una gravidanza, ma alcune aiutano, e valgono per tutti e due:"
+     ],
+     "elenco": [
+      "Smettere di fumare",
+      "Tenere un peso adeguato: un indice di massa corporea tra 18,5 e 25 è un buon riferimento",
+      "Mangiare in modo vario, sul modello mediterraneo",
+      "Limitare l’alcol",
+      "Prendere l’acido folico già prima del concepimento, su indicazione del medico",
+      "Avere rapporti ogni due o tre giorni, senza trasformarli in un compito"
+     ],
+     "chiusura": "Se avete già fatto esami altrove, portateli tutti, anche quelli vecchi. Ripeterli senza motivo costa tempo, soldi e pazienza."
+    }
+   ]
+  },
+  {
+   "id": "menopausa",
+   "categoria": "Menopausa",
+   "titolo": "Menopausa: vampate, sonno, secchezza. Che cosa si può fare davvero",
+   "img": "/lopresti-y6zy/img/menopausa.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+   "intro": "«È l’età, deve avere pazienza». Molte donne arrivano in studio dopo averlo sentito per anni. La menopausa non è una malattia, ma i disturbi che porta si possono ascoltare, misurare e in molti casi trattare.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa succede",
+     "paragrafi": [
+      "Si parla di menopausa quando sono passati dodici mesi dall’ultima mestruazione. In Italia capita in media intorno ai 50-51 anni. Prima dei 40 si parla di menopausa precoce, che va sempre studiata.",
+      "Il cambiamento però comincia prima. Negli anni che precedono, le ovaie lavorano a singhiozzo: gli estrogeni salgono e scendono, i cicli si accorciano, saltano, diventano abbondanti. È la perimenopausa, e spesso è il periodo più faticoso, proprio perché le mestruazioni ci sono ancora e nessuno pensa agli ormoni."
+     ]
+    },
+    {
+     "titolo": "I disturbi più comuni",
+     "paragrafi": [
+      "Ogni donna ha la sua storia. C’è chi non si accorge quasi di nulla e chi vede cambiare le giornate. I disturbi di cui si parla di più sono questi:"
+     ],
+     "elenco": [
+      "Vampate di calore e sudorazioni, anche di notte",
+      "Sonno leggero e risvegli",
+      "Sbalzi d’umore, irritabilità, difficoltà a concentrarsi",
+      "Secchezza vaginale, bruciore, dolore nei rapporti",
+      "Bisogno frequente di urinare, cistiti che ritornano",
+      "Dolori alle articolazioni",
+      "Calo del desiderio"
+     ],
+     "chiusura": "Vampate e sonno spesso migliorano con il tempo. La secchezza, invece, tende ad aumentare se non si fa niente."
+    },
+    {
+     "titolo": "La visita",
+     "paragrafi": [
+      "Comincio dai Suoi disturbi e da quanto pesano sulla vita di tutti i giorni. Poi guardo la storia familiare e personale: trombosi, tumori, pressione, emicrania, ossa. Seguono la visita, l’ecografia transvaginale e il pap test o l’HPV test se sono da rifare.",
+      "Quando serve chiedo gli esami del sangue per studiare il profilo ormonale, la tiroide, il metabolismo, e una valutazione delle ossa. Dopo i 45 anni, con cicli che cambiano e sintomi tipici, la diagnosi si fa soprattutto parlando: non sempre un dosaggio aggiunge qualcosa."
+     ]
+    },
+    {
+     "titolo": "La terapia ormonale",
+     "paragrafi": [
+      "È il trattamento più efficace per vampate e sudorazioni. Si usano estrogeni, a cui si aggiunge un progestinico o un progesterone per chi ha ancora l’utero. Esistono anche ormoni con la stessa struttura di quelli prodotti dal corpo, i cosiddetti bioidentici, disponibili in medicinali registrati.",
+      "Non va bene per tutte. Chi ha avuto un tumore al seno, una trombosi o una malattia grave del fegato, per esempio, di regola non può farla. In generale il rapporto tra benefici e rischi è più favorevole se si comincia prima dei 60 anni, o entro dieci anni dall’ultima mestruazione. La dose è la più bassa che funziona, e si rivede a ogni controllo.",
+      "La decisione si prende dopo la visita, non da una pubblicità né da un’amica che «con il cerotto è rinata»."
+     ]
+    },
+    {
+     "titolo": "Se gli ormoni non si possono o non si vogliono usare",
+     "paragrafi": [
+      "Ci sono altre strade. Per le vampate esistono farmaci non ormonali. Per il sonno e per l’umore aiutano percorsi mirati e il movimento regolare. Per la secchezza si parte da idratanti e lubrificanti, e si può valutare un trattamento locale, cioè usato solo lì dove serve.",
+      "In studio uso anche il laser frazionato per l’atrofia vaginale. È un trattamento ambulatoriale, di solito in più sedute. Non è adatto a ogni situazione e la risposta cambia da donna a donna: prima si fa una visita, con un pap test recente, e si parla di che cosa ci si può aspettare."
+     ]
+    },
+    {
+     "titolo": "E la contraccezione?",
+     "paragrafi": [
+      "In perimenopausa l’ovulazione c’è ancora, anche se capita di rado. Una gravidanza è poco probabile ma possibile. In genere si consiglia di continuare con un metodo contraccettivo per un anno dopo l’ultima mestruazione, due se la menopausa è arrivata prima dei 50 anni. La terapia ormonale della menopausa non è un contraccettivo: sono dosi diverse, con un altro scopo.",
+      "Alcuni metodi, come la spirale al progesterone, in questi anni aiutano anche a ridurre i cicli troppo abbondanti."
+     ]
+    },
+    {
+     "titolo": "Le abitudini che contano",
+     "paragrafi": [
+      "Dopo la menopausa aumentano il rischio cardiovascolare e la perdita di massa ossea. Qui il quotidiano pesa quanto le medicine."
+     ],
+     "elenco": [
+      "Camminare ogni giorno e fare esercizi di forza due volte alla settimana",
+      "Mangiare mediterraneo, con abbastanza proteine e calcio",
+      "Non fumare",
+      "Tenere d’occhio pressione, colesterolo e glicemia",
+      "Limitare l’alcol, che peggiora anche vampate e sonno",
+      "Dormire in una stanza fresca"
+     ],
+     "chiusura": "Non serve cambiare tutto in una settimana. Meglio una cosa sola, tenuta per mesi. In visita scegliamo insieme da dove cominciare, partendo da ciò che per Lei è più facile e da quello che gli esami dicono. Dopo tre mesi ci si rivede e si aggiusta il tiro."
+    },
+    {
+     "titolo": "Un segnale da non rimandare",
+     "paragrafi": [
+      "Se dopo un anno senza ciclo compare una perdita di sangue, anche minima, mi chiami. Nella maggior parte dei casi non è nulla di grave, ma va controllata sempre, con un’ecografia e se serve con un’isteroscopia.",
+      "Per tutto il resto, venga quando il disturbo comincia a togliere qualcosa: il sonno, il lavoro, l’intimità. Non c’è una soglia da superare per avere il diritto di chiedere."
+     ]
+    }
+   ]
+  }
+ ],
+ "instagram": {
+  "handle": "dott.ssa.alessandra.lopresti",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Perché alla colposcopia uso l’aceto.",
+    "immagine": "/lopresti-y6zy/img/colposcopio.webp",
+    "didascalia": "È acido acetico molto diluito. Le zone da studiare diventano bianche per qualche minuto. Poi passo lo iodio: dove la mucosa è sana diventa marrone.",
+    "hashtag": "#colposcopia #prevenzione #ginecologapalermo"
+   },
+   {
+    "stile": "numero",
+    "numero": "7-13",
+    "titolo": "I giorni del ciclo in cui si fa l’isteroscopia.",
+    "didascalia": "Il giorno 1 è quello in cui comincia la mestruazione. In quei giorni l’endometrio è sottile e la cavità si vede bene. In menopausa va bene qualunque giorno.",
+    "hashtag": "#isteroscopia #ciclo #palermo"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Una perdita dopo la menopausa va sempre controllata.",
+    "immagine": "/lopresti-y6zy/img/menopausa.webp",
+    "didascalia": "Anche se è una sola, anche se è poca. Quasi sempre la causa è banale, ma bisogna guardare: ecografia e, se serve, isteroscopia.",
+    "hashtag": "#menopausa #ginecologia #palermo"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "lopale@libero.it",
+  "luoghi": [
+   {
+    "tipo": "Studio di Palermo",
+    "nome": "Palermo",
+    "breve": "Piazza Sant’Oliva 37",
+    "indirizzo": "Piazza Sant’Oliva 37",
+    "citta": "90141 Palermo",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di Palermo"
+   },
+   {
+    "tipo": "Studio di San Giovanni Gemini",
+    "nome": "San Giovanni Gemini",
+    "breve": "Corso Francesco Crispi 199",
+    "indirizzo": "Corso Francesco Crispi 199",
+    "citta": "92020 San Giovanni Gemini (AG)",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di San Giovanni Gemini"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Mi racconti che cosa La preoccupa.",
+  "testo": "Scriva due righe o telefoni. Se ha già fatto esami o ecografie, li porti: li guardiamo insieme.",
+  "telefono": "+39091333096",
+  "telefonoLabel": "091 333096",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottoressa",
+  "oggettoMail": "Richiesta di visita ginecologica",
+  "calendario": {
+   "titolo": "Scelga giorno e orario",
+   "intro": "Ricevo su appuntamento. Lunedì, mercoledì e giovedì dalle 9 alle 19; martedì e venerdì solo di pomeriggio, dalle 15. Lo studio La ricontatta per confermare.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "soloPomeriggio": [
+    2,
+    5
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari indicativi, da confermare con lo studio. Per San Giovanni Gemini i giorni si concordano al telefono.",
+   "tipi": [
+    "Prima visita",
+    "Controllo",
+    "Ecografia"
+   ],
+   "motivi": [
+    "Visita ginecologica",
+    "Gravidanza ed ecografie",
+    "Isteroscopia",
+    "Pap test, HPV, colposcopia",
+    "Ecografia",
+    "Fertilità",
+    "Menopausa",
+    "Laser",
+    "Parere su un intervento",
+    "Contraccezione"
+   ],
+   "motiviFrase": [
+    "un controllo ginecologico",
+    "seguire la gravidanza",
+    "un’isteroscopia",
+    "pap test, HPV o colposcopia",
+    "un’ecografia",
+    "difficoltà ad avere un figlio",
+    "la menopausa",
+    "un trattamento laser",
+    "un parere su un intervento",
+    "la contraccezione"
+   ],
+   "luoghi": [
+    {
+     "nome": "Palermo · Piazza Sant’Oliva 37",
+     "frase": "lo studio di Palermo"
+    },
+    {
+     "nome": "San Giovanni Gemini · Corso Crispi 199",
+     "frase": "lo studio di San Giovanni Gemini"
+    }
+   ],
+   "privacy": null,
+   "privacyTesto": "I dati inseriti servono solo a preparare il messaggio di richiesta: non vengono salvati da questa pagina.",
+   "notePlaceholder": "Per esempio la data dell’ultima mestruazione o gli esami già fatti"
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#F4EFF8",
+   "ink": "#171A3A",
+   "muted": "#5C5F7C",
+   "line": "#DAD5E6",
+   "brand": "#7C429B",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#CDA9E0",
+   "deep": "#12163A",
+   "deep-ink": "#C3C7E4",
+   "urgenza": "#B3261E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Golos+Text:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Familjen Grotesk",
+  "fontTesti": "Golos Text",
+  "fontUi": "Golos Text",
+  "favicon": "/lopresti-y6zy/img/marchio.png"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. Le viste dell’isteroscopio, del colposcopio e dell’ecografo sono illustrazioni generate al computer: non mostrano pazienti e non servono a fare diagnosi.",
+ "fonti": {
+  "brand": "/lopresti-y6zy/brand/brand.json",
+  "pagine": [
+   "https://www.loprestialessandra.it/"
+  ]
+ },
+ "tappe": [
+  {
+   "id": "canale",
+   "titolo": "Si entra dal collo dell’utero",
+   "testo": "L’ottica è sottile e passa dalla via naturale, senza tagli. Avanzo piano, guardando lo schermo."
+  },
+  {
+   "id": "cavita",
+   "titolo": "Questa è la cavità",
+   "testo": "La distendo con un po’ di soluzione fisiologica. Le pareti si allontanano e le posso guardare una per una."
+  },
+  {
+   "id": "tuba",
+   "titolo": "Da qui parte una tuba",
+   "testo": "In fondo, ai due lati, ci sono gli osti: i piccoli fori da cui l’embrione arriva nell’utero."
+  },
+  {
+   "id": "polipo",
+   "titolo": "E questo è un polipo",
+   "testo": "All’ecografia era un’ombra. Così vedo dove nasce, quanto è grande e se conviene toglierlo."
+  }
+ ],
+ "casi": [
+  {
+   "id": "normale",
+   "nome": "Tutto regolare",
+   "testo": "Mucosa rosa e uniforme, due osti liberi. È quello che spero di vedere, e di solito è quello che vedo.",
+   "come": "Se i disturbi restano, cerco la causa altrove."
+  },
+  {
+   "id": "polipo",
+   "nome": "Un polipo",
+   "testo": "Una crescita morbida della mucosa, attaccata con un peduncolo. Può dare perdite fuori ciclo o non dare niente.",
+   "come": "Se dà disturbi o se si cerca una gravidanza, di solito si toglie in isteroscopia."
+  },
+  {
+   "id": "mioma",
+   "nome": "Un mioma",
+   "testo": "Un nodulo duro e chiaro, che nasce dal muscolo e sporge nella cavità. Spesso rende i cicli molto abbondanti.",
+   "come": "Quello che sporge si può asportare da dentro. Gli altri si valutano con l’ecografia e, se serve, in laparoscopia."
+  },
+  {
+   "id": "setto",
+   "nome": "Un setto",
+   "testo": "Una parete che divide la cavità in due. C’è dalla nascita, e molte lo scoprono solo dopo un aborto.",
+   "come": "In casi scelti si incide in isteroscopia. Prima serve un’ecografia 3D, per distinguerlo dall’utero bicorne."
+  }
+ ],
+ "esami": [
+  {
+   "id": "isteroscopia",
+   "nome": "Isteroscopia",
+   "mot": "Isteroscopia",
+   "testo": "L’endometrio è sottile e la cavità si vede bene."
+  },
+  {
+   "id": "pap",
+   "nome": "Pap test, HPV e colposcopia",
+   "mot": "Pap test, HPV, colposcopia",
+   "testo": "Qualunque giorno senza sangue. Nei due giorni prima niente rapporti, ovuli o lavande."
+  },
+  {
+   "id": "eco",
+   "nome": "Ecografia pelvica",
+   "mot": "Ecografia",
+   "testo": "Si può fare sempre. Subito dopo il ciclo si leggono meglio endometrio e ovaie."
+  },
+  {
+   "id": "monitoraggio",
+   "nome": "Monitoraggio dell’ovulazione",
+   "mot": "Fertilità",
+   "testo": "Due o tre ecografie ravvicinate, per vedere crescere il follicolo."
+  },
+  {
+   "id": "isg",
+   "nome": "Isterosalpingografia",
+   "mot": "Fertilità",
+   "testo": "Prima dell’ovulazione, per vedere se le tube sono aperte. Si fa in clinica."
+  }
+ ],
+ "sintomi": [
+  {
+   "id": "vampate",
+   "nome": "Vampate",
+   "voce": "Pressione, storia familiare e profilo ormonale, per capire se una terapia è adatta a Lei"
+  },
+  {
+   "id": "sonno",
+   "nome": "Dormo male",
+   "voce": "Tiroide e risvegli notturni: spesso dietro ci sono le vampate"
+  },
+  {
+   "id": "secchezza",
+   "nome": "Secchezza o dolore nei rapporti",
+   "voce": "La mucosa, durante la visita: idratanti, terapia locale o laser"
+  },
+  {
+   "id": "cicli",
+   "nome": "Cicli irregolari o abbondanti",
+   "voce": "L’endometrio, con l’ecografia transvaginale"
+  },
+  {
+   "id": "cistiti",
+   "nome": "Cistiti o urgenza di urinare",
+   "voce": "Esame delle urine e pavimento pelvico"
+  },
+  {
+   "id": "umore",
+   "nome": "Umore e concentrazione",
+   "voce": "Come sta dormendo, i farmaci che prende, gli ormoni"
+  },
+  {
+   "id": "perdita",
+   "nome": "Una perdita dopo mesi senza ciclo",
+   "voce": "Ecografia e, se serve, isteroscopia. Questa non la rimandi: telefoni"
+  }
+ ],
+ "servizi": [
+  {
+   "nome": "Visite e prevenzione",
+   "voci": [
+    "Visita ginecologica, anche per le ragazze",
+    "Pap test e duo pap test con ricerca dell’HPV",
+    "Colposcopia e biopsie mirate",
+    "Ecografia pelvica e transvaginale",
+    "Contraccezione",
+    "Infezioni e condilomi"
+   ]
+  },
+  {
+   "nome": "Dentro l’utero",
+   "voci": [
+    "Isteroscopia diagnostica in ambulatorio",
+    "Isteroscopia operativa: polipi, miomi, setto",
+    "Biopsia endometriale",
+    "Perdite e cicli abbondanti"
+   ]
+  },
+  {
+   "nome": "Chirurgia laparoscopica",
+   "voci": [
+    "Endometriosi e dolore pelvico cronico",
+    "Fibromi",
+    "Malformazioni dell’utero",
+    "Prolasso e incontinenza",
+    "Lesioni precancerose del collo dell’utero"
+   ]
+  },
+  {
+   "nome": "Gravidanza",
+   "voci": [
+    "Visita prima del concepimento",
+    "Controlli per tutta la gravidanza",
+    "Ecografie ostetriche, anche in 3D"
+   ]
+  },
+  {
+   "nome": "Fertilità",
+   "voci": [
+    "Studio della coppia, con la consulenza di un urologo",
+    "Monitoraggio dell’ovulazione",
+    "Isterosalpingografia",
+    "Inseminazione intrauterina in centro autorizzato",
+    "Affiancamento a chi fa la fecondazione assistita"
+   ]
+  }
+ ],
+ "studi": [
+  [
+   "1996",
+   "Laurea in Medicina e Chirurgia, 110 e lode",
+   "Università di Palermo"
+  ],
+  [
+   "1999",
+   "Sei mesi di chirurgia endoscopica ginecologica",
+   "Ospedale Sacro Cuore, Negrar (Verona), con il dott. Luca Minelli"
+  ],
+  [
+   "2000",
+   "Master in sutura laparoscopica e Servizio di Isteroscopia",
+   "Verona e Policlinico Sant’Orsola, Bologna"
+  ],
+  [
+   "2000",
+   "Specializzazione in Ginecologia e Ostetricia, 50 e lode",
+   "Università di Palermo, fisiopatologia della riproduzione"
+  ],
+  [
+   "Dottorato",
+   "Fisiopatologia della riproduzione umana",
+   "Università di Palermo"
+  ],
+  [
+   "2011",
+   "Albo dei laparoscopisti, secondo livello, e degli isteroscopisti",
+   "Accreditamento CEG"
+  ],
+  [
+   "2018",
+   "Vincitrice del master in suture laparoscopiche",
+   "Corso del dott. Mario Malzoni"
+  ]
+ ],
+ "orari": [
+  [
+   "Lunedì",
+   "9-19"
+  ],
+  [
+   "Martedì",
+   "15-19"
+  ],
+  [
+   "Mercoledì",
+   "9-19"
+  ],
+  [
+   "Giovedì",
+   "9-19"
+  ],
+  [
+   "Venerdì",
+   "15-19"
+  ],
+  [
+   "Sabato",
+   "chiuso"
+  ],
+  [
+   "Domenica",
+   "chiuso"
+  ]
+ ],
+ "video": "gMz3i3LtFN4"
+}
