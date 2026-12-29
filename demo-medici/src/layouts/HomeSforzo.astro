@@ -1,0 +1,156 @@
+---
+// Layout "sforzo" (prima demo: Dott. Giovanni Pili, cardiologo e medico dello sport, Monserrato).
+// Dalla foto vera della prova da sforzo si entra nel display della cyclette: diventa vivo e dentro batte un cuore 3D vero (scripts/cuore3d.ts). Poi prova da sforzo da fare, ecografo con la sonda da muovere (scripts/eco.ts), certificato giusto, polso, stetoscopio.
+// Anek Latin + Overpass, blu della sua divisa, rosso del taschino. Prefisso CSS sf-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const l0 = x.sedi.luoghi[0]; const cond = x.cond as any[], eco = x.eco as any[], sport = x.sport as any[], esami = x.esami as Record<string, string[]>, punti = x.punti as any[], suoni = x.suoni as any[];
+const mail = `mailto:${x.sedi.email}?subject=${encodeURIComponent(P.oggettoMail)}&body=${encodeURIComponent('Buongiorno Dottore, vorrei prenotare una visita.')}`;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Prova da sforzo', '#prova'], ['Ecocardiogramma', '#eco'], ['Certificati', '#certificati'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'sf-h2 font-head';
+const finestre = [['quattro', 'Dalla punta'], ['lungo', 'Di lato, per il lungo'], ['corto', 'Di traverso']];
+const zone = [['Camminata svelta', 'Chiacchiera senza problemi'], ['Corsa lenta', 'Parla ancora a frasi intere'], ['Ritmo sostenuto', 'Dice poche parole alla volta'], ['Quasi al massimo', 'Non riesce a parlare']];
+const orari = [['Lunedì', '9-13 e 16-19'], ['Martedì', '9-13 e 16-19'], ['Giovedì', '9-13 e 16-19']];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="flex items-center gap-3 leading-[1.12]" aria-label="Dott. Giovanni Pili, inizio pagina">
+      <svg class="sf-logo hidden sm:block" viewBox="0 0 1200 522" fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M183 342C172 300 84 300 84 232 84 192 110 174 137 176c26 2 42 22 46 46 4-24 24-46 52-46 28 0 47 26 47 58 0 56-68 66-99 108 12 28 14 66-15 66C95 404 34 340 34 260a149 149 0 0 1 298 0H470l30-22 40 40 27-40 19 280L615 6l37 294 34-66 22 27H868a149 149 0 1 1 150 147c-60 0-118-28-115-83 2-45 47-85 97-128-25-7-55-7-68 11 18-68 88-38 128-5 25 12 55 15 74-3-9 40-54 45-90 24l-30 32c4 6 12 12 16 24 10 20-25 42-64 41 9 1 24-1 32-9 14-12 2-37-30-45-8 8-38 23-63 51"/><circle cx="1073" cy="168" r="29"/></svg>
+      <span><span class="block whitespace-nowrap font-head text-[21px] font-bold sm:text-[23px]">Giovanni Pili</span><span class="block whitespace-nowrap text-[13px] text-muted">Cardiologo e medico dello sport</span></span></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16.5px] font-semibold xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+    <div class="flex shrink-0 items-center gap-5"><a href={telHref(P.telefono)} class="hidden text-[17px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a><a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15.5px]">Prenoti</a></div>
+  </div></header>
+
+  <main class="sf">
+    <section class="sf-scena" data-scena id="come-lavoro">
+      <div class="sf-hero" data-hero-section>
+        <figure class="sf-hero__f"><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1298" height="1898" fetchpriority="high" /></figure>
+        <div class="sf-hero__t" data-pannello><div>
+          <h1 class="sf-h1 font-head"><span class="sf-riga"><span data-riga>Cardiologo</span></span> <span class="sf-riga"><span data-riga>e medico</span></span> <span class="sf-riga"><span data-riga>dello sport</span></span></h1>
+          <p class="mt-5 max-w-[30rem] text-[19px] leading-relaxed" data-entra>{x.hero.testo}</p>
+          <div class="sf-az mt-7" data-entra><a class="btn btn-primary" href={P.online} target="_blank" rel="noopener"><Icona nome="calendario" /> Prenoti online</a><a class="btn sf-bordo" href={telHref(P.telefono)}><Icona nome="tel" /> {P.telefonoLabel}</a></div>
+          <p class="mt-5 text-[16.5px] text-muted" data-entra>Via Villacidro 1, Monserrato, alle porte di Cagliari</p>
+        </div></div>
+      </div>
+      <div class="sf-palco" data-palco>
+        <div class="sf-foto" data-foto aria-hidden="true"><img src={foto.ritratto} alt="" width="1298" height="1898" /><img data-lato src={`${I}cyclette.webp`} alt="" width="600" height="998" /></div>
+        <div class="sf-lcd" data-lcd aria-hidden="true"><canvas data-c-scena></canvas><canvas data-c-ecg></canvas><dl class="sf-let"><div><dt>Carico</dt><dd><b data-w>0</b> W</dd></div><div><dt>Polso</dt><dd><b data-p>66</b> /min</dd></div></dl></div>
+        <ol class="sf-tappe">{(x.tappe as any[]).map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="900" height="700" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+      </div>
+    </section>
+
+    <!-- PROVA DA SFORZO -->
+    <section class="sf-pro" id="prova" aria-labelledby="t-pro"><div class="sf-largo">
+      <div class="sf-testa"><h2 id="t-pro" class={h2}>Salga sulla cyclette</h2><p>Dica quanti anni ha, scelga il cuore da provare e pedali. Ogni due minuti la salita si fa più dura. Guardi che cosa vedo io.</p></div>
+      <div class="sf-pro__g">
+        <div class="sf-pro__v"><canvas data-c-prova role="img" aria-label="Cuore in 3D che batte alla frequenza della prova: si trascina per girarlo"></canvas><img data-ris hidden src={`${I}t-carico.webp`} alt="Il cuore visto da davanti con le coronarie" width="900" height="700" loading="lazy" />
+          <dl class="sf-let sf-let--g"><div><dt>Carico</dt><dd><b data-pw>0</b> W</dd></div><div><dt>Polso</dt><dd><b data-pp>66</b> /min</dd></div><div><dt>Pressione</dt><dd><b data-pr>120/75</b></dd></div></dl></div>
+        <div class="sf-pro__c">
+          <div class="sf-tab" role="group" aria-label="Quale cuore">{cond.map((c, i) => <button type="button" data-cond={c.id} aria-pressed={i === 0 ? 'true' : 'false'}>{c.nome}</button>)}</div>
+          <label class="sf-rng"><span><b>La Sua età</b><i data-eta-n>45 anni</i></span><input type="range" min="18" max="85" step="1" value="45" data-eta /></label>
+          <canvas data-c-curva role="img" aria-label="Curva della frequenza durante la prova, con la linea dell’ottantacinque per cento"></canvas>
+          <button type="button" class="btn sf-pedala" data-pedala>Pedali</button>
+          <div class="sf-esito" aria-live="polite"><p class="font-head" data-pro-t></p><p data-pro-d></p></div>
+        </div>
+      </div>
+      <canvas class="sf-carta" data-c-carta role="img" aria-label="Elettrocardiogramma che scorre su carta millimetrata"></canvas>
+      <div class="sf-az mt-6"><a href="#prenota" class="btn btn-primary" data-motivo="Prova da sforzo">Prenoti la prova da sforzo</a><a class="sf-link" href={`/${m.slug}/articolo`}>Come si svolge davvero</a></div>
+      <p class="sf-nota">Simulazione semplificata: due minuti durano tre secondi. La frequenza massima è una stima, 220 meno l’età. Un risultato vero si legge sempre insieme alla visita.</p>
+    </div></section>
+
+    <!-- ECOCARDIOGRAMMA -->
+    <section class="sf-eco" id="eco" aria-labelledby="t-eco"><div class="sf-largo">
+      <div class="sf-testa"><h2 id="t-eco" class={h2}>Prenda in mano la sonda</h2><p>L’ecocardiogramma taglia il cuore a fette senza toccarlo. Appoggi la sonda, la ruoti e la inclini. Poi confronti un cuore normale con gli altri.</p></div>
+      <div class="sf-eco__g">
+        <div class="sf-eco__v"><canvas data-c-eco role="img" aria-label="Ecocardiogramma in movimento della sezione scelta"></canvas><img data-ris hidden src={`${I}t-eco.webp`} alt="Ecocardiogramma con le quattro camere del cuore" width="900" height="700" loading="lazy" /><div class="sf-nomi" data-nomi aria-hidden="true"></div></div>
+        <div class="sf-eco__c">
+          <div class="sf-eco__m"><canvas data-c-sonda role="img" aria-label="Il cuore in trasparenza con la sonda e il piano che sta tagliando"></canvas></div>
+          <div class="sf-interr" role="group" aria-label="Dove appoggia la sonda">{finestre.map(([k, t], i) => <button type="button" data-fin={k} aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}</div>
+          <div class="sf-due"><label class="sf-rng"><span><b>Ruoti</b></span><input type="range" min="-60" max="60" step="1" value="0" data-rot /></label><label class="sf-rng"><span><b>Inclini</b></span><input type="range" min="-25" max="25" step="1" value="0" data-inc /></label></div>
+          <div class="sf-due sf-due--b"><button type="button" class="sf-sw" data-colore aria-pressed="false"><i></i>Colore del sangue</button><button type="button" class="sf-sw" data-etic aria-pressed="true"><i></i>Nomi</button></div>
+        </div>
+      </div>
+      <div class="sf-eco__s"><div class="sf-tab" role="group" aria-label="Quale cuore">{eco.map((c, i) => <button type="button" data-eco={i} aria-pressed={i === 0 ? 'true' : 'false'}>{c.nome}</button>)}</div>
+        <p aria-live="polite" data-eco-d></p></div>
+      <div class="sf-az mt-7"><a href="#prenota" class="btn sf-bianco" data-motivo="Ecocardiogramma">Prenoti l’ecocardiogramma</a><a class="sf-link" href={`/${m.slug}/blog/soffio`}>Le hanno sentito un soffio?</a></div>
+      <p class="sf-nota">Immagine ricostruita da un modello anatomico, non è un esame. Rosso: il sangue viene verso la sonda. Blu: si allontana.</p>
+    </div></section>
+
+    <!-- CERTIFICATI -->
+    <section class="sf-cer" id="certificati" aria-labelledby="t-cer"><div class="sf-largo sf-cer__g">
+      <div><h2 id="t-cer" class={h2}>Quale certificato Le serve?</h2><p class="mt-4 text-[19px] leading-relaxed">Non dipende da quanto si allena, ma da come. Scelga la frase più vicina a Lei.</p>
+        <div class="sf-sce" role="group" aria-label="La Sua situazione">{sport.map((s, i) => <button type="button" data-sport={i} aria-pressed={i === 0 ? 'true' : 'false'}><span>{s.nome}</span></button>)}</div></div>
+      <div class="sf-ris"><div aria-live="polite"><p class="sf-h3 font-head" data-sp-t></p><p class="mt-3 text-[18.5px] leading-relaxed" data-sp-d></p></div>
+        <ul class="sf-esa">{Object.entries(esami).map(([k, [t, d]]) => <li data-esame={k}><Icona nome="check" /><span><b>{t}</b><small>{d}</small></span></li>)}</ul>
+        <p class="sf-porta"><b>Porti con sé:</b> <span data-sp-p></span></p>
+        <div class="sf-az mt-6"><a href="#prenota" class="btn btn-primary" data-sp-a data-motivo="Certificato agonistico">Prenoti questa visita</a><a class="sf-link" href={`/${m.slug}/blog/certificato`}>Tutte le differenze</a></div></div>
+    </div></section>
+
+    <!-- POLSO -->
+    <section class="sf-pol" id="polso" aria-labelledby="t-pol"><div class="sf-largo sf-pol__g">
+      <div class="sf-pol__a"><h2 id="t-pol" class={h2}>Misuri il polso adesso</h2><p class="mt-4 text-[19px] leading-relaxed">Stia seduto qualche minuto. Appoggi due dita al polso, sotto il pollice, e tocchi il pulsante a ogni battito.</p>
+        <button type="button" class="sf-batti" data-batti><svg viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90C40 76 4 56 4 28 4 12 15 3 28 3c11 0 19 7 22 17C53 10 61 3 72 3c13 0 24 9 24 25 0 28-36 48-46 62Z" /></svg><b class="font-head" data-bt-n>Tocchi</b><small data-bt-d>a ogni battito</small></button>
+        <label class="sf-rng"><span><b>Oppure lo inserisca Lei</b><i data-rip-n>66 battiti</i></span><input type="range" min="40" max="110" step="1" value="66" data-rip /></label></div>
+      <div class="sf-pol__b"><p class="sf-h3 font-head">A quanti battiti allenarsi</p><p class="mt-2 text-[17.5px] leading-relaxed" data-pol-d></p>
+        <ul class="sf-zone">{zone.map(([a, b], i) => <li data-zona={i}><div><b>{a}</b><small>{b}</small></div><span class="sf-zone__b" aria-hidden="true"><i></i></span><strong class="font-head" data-zona-n></strong></li>)}</ul>
+        <div class="sf-az mt-7"><a href="#prenota" class="btn btn-primary" data-motivo="Tornare a fare attività fisica">Mi prepari un programma</a></div>
+        <p class="sf-nota">Calcolo indicativo con la riserva cardiaca. Non vale se prende beta-bloccanti o altri farmaci che rallentano il battito, e non sostituisce una prova da sforzo.</p></div>
+    </div></section>
+
+    <!-- STETOSCOPIO -->
+    <section class="sf-asc" id="ascolto" aria-labelledby="t-asc"><div class="sf-largo sf-asc__g">
+      <div class="sf-asc__v"><canvas data-c-ste role="img" aria-label="Torace in trasparenza con il cuore e lo stetoscopio appoggiato nel punto scelto"></canvas><img data-ris hidden src={`${I}t-ste.webp`} alt="Torace in trasparenza con il cuore e lo stetoscopio" width="900" height="700" loading="lazy" /></div>
+      <div class="sf-asc__c"><h2 id="t-asc" class={h2}>Ascolti con il mio stetoscopio</h2><p class="mt-4 text-[19px] leading-relaxed">Lo appoggio sempre in quattro punti. Ogni valvola si sente meglio in uno di questi.</p>
+        <div class="sf-quattro" role="group" aria-label="Dove appoggiare lo stetoscopio">{punti.map((p, i) => <button type="button" data-punto={p.id} aria-pressed={i === 3 ? 'true' : 'false'}>{p.nome}</button>)}</div>
+        <p class="sf-asc__p" data-punto-d aria-live="polite"></p>
+        <div class="sf-tab" role="group" aria-label="Che cosa si sente">{suoni.map((s, i) => <button type="button" data-suono={s.id} aria-pressed={i === 0 ? 'true' : 'false'}>{s.nome}</button>)}</div>
+        <canvas data-c-fono role="img" aria-label="Tracciato dei suoni del cuore"></canvas>
+        <p class="sf-asc__p" data-suono-d aria-live="polite"></p>
+        <div class="sf-az mt-3"><button type="button" class="btn btn-primary" data-ascolta aria-pressed="false">Ascolti</button><a class="sf-link" href="#prenota" data-motivo="Palpitazioni">Sento il cuore strano</a></div>
+        <p class="sf-nota">Suoni riprodotti dal computer. Con le cuffie si sentono meglio.</p></div>
+    </div></section>
+
+    <!-- AREE -->
+    <section class="sf-aree" id="aree" aria-labelledby="t-aree"><div class="sf-largo"><h2 id="t-aree" class={h2} data-reveal>Che cosa può fare in studio</h2>
+      <div class="sf-aree__g" data-stagger>{(x.servizi as any[]).map((s) => <article><h3 class="font-head">{s.nome}</h3><p>{s.voci}</p><p class="sf-aree__l"><a href="#prenota" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={`/${m.slug}/${s.href}`}>Legga</a>}</p></article>)}</div></div></section>
+
+    <!-- CHI SONO -->
+    <section class="sf-chi" id="chi-sono" aria-labelledby="t-chi"><figure><img src={`${I}ecografo.webp`} alt="Il Dott. Giovanni Pili all’ecografo durante un ecocardiogramma" width="1900" height="1315" loading="lazy" /></figure>
+      <div class="sf-largo sf-chi__g"><div><h2 id="t-chi" class={h2} data-reveal>Trent’anni di cardiologia in ospedale</h2>
+          <p class="mt-6 text-[21px] leading-relaxed">Ho lavorato nel reparto di Cardiologia e Unità Coronarica dell’Ospedale SS. Trinità di Cagliari. Lì ho seguito le urgenze, la cardiopatia ischemica e lo scompenso.</p><p class="mt-4 text-[19px] leading-relaxed text-ink/85">Da oltre vent’anni mi occupo anche di medicina dello sport. Sono convinto che il movimento sia uno degli strumenti migliori per prevenire e curare le malattie del cuore. Per questo lo prescrivo, con una dose precisa, anche a chi un problema ce l’ha già.</p></div>
+        <figure class="sf-chi__r"><img src={`${I}scrivania.webp`} alt="Il Dott. Giovanni Pili alla scrivania del suo studio" width="684" height="1024" loading="lazy" /></figure>
+        <dl class="sf-cv" data-stagger><div><dt>1985</dt><dd>Laurea in Medicina e Chirurgia, Università di Cagliari, con il massimo dei voti</dd></div><div><dt>1989</dt><dd>Specializzazione in Cardiologia, con il massimo dei voti</dd></div><div><dt>1997</dt><dd>Specializzazione in Medicina dello Sport, con il massimo dei voti</dd></div><div><dt>Master</dt><dd>Ecocardiografia di base e avanzata, Università di Padova</dd></div><div><dt>Ricerca</dt><dd>Sperimentatore responsabile in studi clinici nazionali e internazionali</dd></div><div><dt>Società</dt><dd>ANMCO, cardiologi ospedalieri. FMSI, Federazione medico sportiva italiana</dd></div></dl></div></section>
+
+    <section class="sf-sedi" id="sedi" aria-labelledby="t-sedi"><div class="sf-largo sf-sedi__g">
+      <div><h2 id="t-sedi" class={h2} data-reveal>Dove ricevo</h2><p class="sf-ind font-head">{l0.indirizzo}<br />{l0.citta}</p>
+        <div class="sf-az mt-7"><a class="btn sf-bianco" href={mapsHref(l0.indirizzo, l0.citta)} target="_blank" rel="noopener"><Icona nome="pin" /> Come arrivare</a><a class="sf-link" href="https://www.facebook.com/Dottor-Giovanni-Pili-107139378104117" target="_blank" rel="noopener">Sono anche su Facebook</a></div></div>
+      <div><p class="sf-h3 font-head">Lo studio è aperto</p><dl class="sf-ore">{orari.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></div>
+      <div><p class="sf-h3 font-head">Per telefono</p><p class="sf-tel font-head"><a href={telHref(P.telefono)}>{P.telefonoLabel}</a><a href="tel:+393387771402">338 7771402</a></p><p class="mt-3 text-[17px] leading-relaxed">Il mercoledì e il venerdì lo studio è chiuso, ma rispondiamo al telefono dalle 9 alle 12 e dalle 16 alle 18.</p></div>
+    </div></section>
+
+    <section class="sf-onl"><div class="sf-largo"><p class="sf-h3 font-head">Ha già deciso? Può scegliere l’orario dalla mia agenda.</p><a class="btn btn-primary" href={P.online} target="_blank" rel="noopener"><Icona nome="calendario" /> Apra l’agenda online</a></div></section>
+    <div class="stile-sf bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="sf-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere prima della visita</h2>
+      <div class="sf-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1200" height="800" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="sf-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-lg border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="sf-ig"><div><img src={p.immagine} alt="" width="900" height="700" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="sf-ig sf-ig--n"><p class="font-head">{p.numero}</p><p>{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[15.5px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="sf-fine" data-cta-finale><div><h2 class={h2}>{P.titolo}</h2><p class="mt-5 max-w-md text-[19px] leading-relaxed">{P.testo}</p><div class="sf-az mt-8"><a href={P.online} class="btn sf-bianco" target="_blank" rel="noopener"><Icona nome="calendario" /> Prenoti online</a><a href={telHref(P.telefono)} class="btn sf-bordo sf-bordo--c"><Icona nome="tel" /> {P.telefonoLabel}</a><a href={mail} class="btn sf-bordo sf-bordo--c"><Icona nome="mail" /> Mi scriva</a></div></div></section>
+  </main>
+  <script type="application/json" id="sf-dati" set:html={JSON.stringify({ I, sport, eco, punti, suoni })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/pili.ts';</script>
+</Base>

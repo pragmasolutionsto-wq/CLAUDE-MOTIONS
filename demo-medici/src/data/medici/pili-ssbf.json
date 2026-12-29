@@ -1,0 +1,811 @@
+{
+ "slug": "pili-ssbf",
+ "layout": "sforzo",
+ "sitoOrigine": "https://giovannipili.it/",
+ "titolo": "Dott.",
+ "nome": "Giovanni Pili",
+ "specialita": "Cardiologo e medico dello sport",
+ "firma": "Cardiologo e medico dello sport",
+ "citta": "Monserrato (Cagliari)",
+ "meta": {
+  "title": "Dott. Giovanni Pili · Cardiologo e medico dello sport a Cagliari",
+  "description": "Cardiologo e medico dello sport a Monserrato, alle porte di Cagliari: visita cardiologica con elettrocardiogramma, prova da sforzo, ecocardiogramma, Holter e certificati sportivi."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott. Giovanni Pili, cardiologo e medico dello sport"
+ },
+ "foto": {
+  "ritratto": "/pili-ssbf/img/sforzo.webp",
+  "volto": "/pili-ssbf/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Giovanni Pili misura la pressione durante una prova da sforzo sulla cyclette"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Cardiologo e medico dello sport",
+  "testo": "Sono Giovanni Pili. Il cuore lo guardo a riposo e mentre lavora, perché certi problemi si vedono solo sotto sforzo.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "nome": "Visita cardiologica",
+   "frase": "un controllo del cuore"
+  },
+  {
+   "nome": "Certificato agonistico",
+   "frase": "il certificato sportivo agonistico"
+  },
+  {
+   "nome": "Certificato non agonistico",
+   "frase": "il certificato sportivo non agonistico"
+  },
+  {
+   "nome": "Mezza maratona o gran fondo",
+   "frase": "il certificato per una gara di particolare impegno"
+  },
+  {
+   "nome": "Prova da sforzo",
+   "frase": "una prova da sforzo"
+  },
+  {
+   "nome": "Ecocardiogramma",
+   "frase": "un ecocardiogramma"
+  },
+  {
+   "nome": "Holter",
+   "frase": "un Holter"
+  },
+  {
+   "nome": "Pressione alta",
+   "frase": "la pressione alta"
+  },
+  {
+   "nome": "Palpitazioni",
+   "frase": "le palpitazioni"
+  },
+  {
+   "nome": "Tornare a fare attività fisica",
+   "frase": "un programma di attività fisica"
+  }
+ ],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "instagram": {
+  "handle": "dott.giovannipili",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Così si vede un cuore dall’interno.",
+    "immagine": "/pili-ssbf/img/t-eco.webp",
+    "didascalia": "In alto la punta, in basso gli atri. Le valvole si aprono e si chiudono circa centomila volte al giorno.",
+    "hashtag": "#ecocardiogramma #cardiologia #cagliari"
+   },
+   {
+    "stile": "numero",
+    "numero": "220 meno l’età",
+    "titolo": "È la frequenza massima teorica. Una stima, non un traguardo.",
+    "didascalia": "Serve a me per capire se la prova da sforzo è stata informativa. In allenamento conviene usare la frequenza a riposo.",
+    "hashtag": "#provadasforzo #medicinadellosport"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Mezza maratona? Il certificato è un altro.",
+    "immagine": "/pili-ssbf/img/corsa.webp",
+    "didascalia": "Sopra i venti chilometri serve la visita per attività di particolare impegno, anche se non è tesserato.",
+    "hashtag": "#running #certificatosportivo #sardegna"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "studiocardiosport@gmail.com",
+  "luoghi": [
+   {
+    "tipo": "Studio medico",
+    "nome": "Monserrato, via Villacidro",
+    "breve": "Via Villacidro 1",
+    "indirizzo": "Via Villacidro 1",
+    "citta": "Monserrato (CA)",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di via Villacidro 1 a Monserrato",
+    "telefono": "+390705849388",
+    "telefonoLabel": "070 5849388"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Vediamo come lavora il Suo cuore.",
+  "testo": "Per la visita cardiologica non serve nessuna preparazione. Porti gli esami che ha già fatto, anche vecchi.",
+  "online": "https://prenotazione.giovannipili.it",
+  "whatsapp": null,
+  "telefono": "+390705849388",
+  "telefonoLabel": "070 5849388",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di appuntamento",
+  "calendario": {
+   "titolo": "Oppure mi chieda un giorno",
+   "intro": "Ricevo il lunedì, il martedì e il giovedì in via Villacidro 1. Scelga quando Le farebbe comodo: lo studio Le risponde per confermare.",
+   "giorni": [
+    1,
+    2,
+    4
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari di apertura dello studio. L’appuntamento vale dopo la conferma.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita cardiologica",
+    "Certificato agonistico",
+    "Certificato non agonistico",
+    "Mezza maratona o gran fondo",
+    "Prova da sforzo",
+    "Ecocardiogramma",
+    "Holter",
+    "Pressione alta",
+    "Palpitazioni",
+    "Tornare a fare attività fisica"
+   ],
+   "motiviFrase": {
+    "Visita cardiologica": "un controllo del cuore",
+    "Certificato agonistico": "il certificato sportivo agonistico",
+    "Certificato non agonistico": "il certificato sportivo non agonistico",
+    "Mezza maratona o gran fondo": "il certificato per una gara di particolare impegno",
+    "Prova da sforzo": "una prova da sforzo",
+    "Ecocardiogramma": "un ecocardiogramma",
+    "Holter": "un Holter",
+    "Pressione alta": "la pressione alta",
+    "Palpitazioni": "le palpitazioni",
+    "Tornare a fare attività fisica": "un programma di attività fisica"
+   },
+   "luoghi": [
+    {
+     "nome": "Monserrato, via Villacidro 1",
+     "frase": "lo studio di via Villacidro 1 a Monserrato"
+    }
+   ],
+   "notePlaceholder": "Es. ho l’affanno quando salgo le scale",
+   "privacy": "https://www.iubenda.com/privacy-policy/79775549",
+   "privacyTesto": ""
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#EDF2F8",
+   "ink": "#0C1B33",
+   "muted": "#52617A",
+   "line": "#D3DCE8",
+   "brand": "#1249B5",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#0F3C94",
+   "deep": "#0A1730",
+   "deep-ink": "#C4D0E4",
+   "urgenza": "#C8372B"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&family=Overpass:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Anek Latin",
+  "fontTesti": "Overpass",
+  "fontUi": "Overpass",
+  "favicon": "/pili-ssbf/img/favicon.png"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. Cuore, torace ed ecografie sono illustrazioni ricavate da BodyParts3D, © The Database Center for Life Science, licenza CC BY 4.0. Non mostrano pazienti.",
+ "fonti": [
+  "https://giovannipili.it/",
+  "https://giovannipili.it/esami-del-cuore/",
+  "https://giovannipili.it/visita-medico-sportiva/",
+  "https://giovannipili.it/contatti/"
+ ],
+ "tappe": [
+  {
+   "id": "riposo",
+   "w": "0 W",
+   "titolo": "Prima di partire batte piano",
+   "testo": "A riposo il cuore si contrae sessanta o settanta volte al minuto. In questo momento quasi tutto sembra normale."
+  },
+  {
+   "id": "carico",
+   "w": "75 W",
+   "titolo": "Poi il carico sale",
+   "testo": "Lei pedala, la cyclette diventa più dura. Il cuore accelera e stringe di più. Io misuro la pressione a ogni gradino."
+  },
+  {
+   "id": "coronarie",
+   "w": "100 W",
+   "titolo": "Il cuore nutre anche se stesso",
+   "testo": "Queste sono le coronarie. Più lui lavora, più sangue deve passare di qui."
+  },
+  {
+   "id": "dentro",
+   "w": "150 W",
+   "titolo": "Dentro il sangue corre",
+   "testo": "In blu quello che va ai polmoni, in rosso quello che torna e riparte. Quattro valvole gli danno il verso giusto."
+  },
+  {
+   "id": "stretta",
+   "w": "125 W",
+   "titolo": "Se un’arteria è stretta si vede adesso",
+   "testo": "A riposo bastava, sotto sforzo non più. Una zona resta senza sangue e il tracciato cambia. In quel momento Le chiedo di fermarsi."
+  },
+  {
+   "id": "recupero",
+   "w": "0 W",
+   "titolo": "E guardo come torna indietro",
+   "testo": "Un cuore allenato rallenta in fretta. Anche questi minuti fanno parte dell’esame."
+  }
+ ],
+ "cond": [
+  {
+   "id": "sano",
+   "nome": "Cuore sano",
+   "mot": "Prova da sforzo"
+  },
+  {
+   "id": "stretta",
+   "nome": "Coronaria stretta",
+   "mot": "Prova da sforzo"
+  },
+  {
+   "id": "extra",
+   "nome": "Extrasistoli",
+   "mot": "Palpitazioni"
+  }
+ ],
+ "eco": [
+  {
+   "id": "normale",
+   "nome": "Normale",
+   "testo": "Le pareti si ispessiscono tutte insieme a ogni battito. Le valvole si aprono e si chiudono bene."
+  },
+  {
+   "id": "spesse",
+   "nome": "Pareti spesse",
+   "testo": "Capita con la pressione alta da molti anni. Il muscolo cresce, e dentro resta meno spazio per il sangue."
+  },
+  {
+   "id": "grande",
+   "nome": "Cuore dilatato",
+   "testo": "La camera si è allargata e le pareti si muovono poco. È quello che cerco in chi ha lo scompenso."
+  },
+  {
+   "id": "perde",
+   "nome": "Mitrale che perde",
+   "testo": "La valvola non chiude del tutto. A ogni battito un po’ di sangue torna indietro: con il colore si vede bene."
+  },
+  {
+   "id": "atleta",
+   "nome": "Cuore d’atleta",
+   "testo": "Un po’ più grande e un po’ più spesso, ma si contrae benissimo. Va distinto da una malattia, e serve esperienza."
+  }
+ ],
+ "sport": [
+  {
+   "id": "ago",
+   "nome": "Faccio gare con una squadra o una federazione",
+   "tit": "Le serve il certificato agonistico",
+   "testo": "Riguarda chi è tesserato per l’attività agonistica. Gli esami cambiano in base allo sport.",
+   "mot": "Certificato agonistico",
+   "esami": [
+    "storia",
+    "visita",
+    "ecg",
+    "sforzo",
+    "spiro",
+    "urine"
+   ],
+   "porta": "Il modulo della società sportiva, se previsto, e il certificato dell’anno prima."
+  },
+  {
+   "id": "non",
+   "nome": "Mi alleno in una società, senza gare. Oppure è per la scuola",
+   "tit": "Le serve il certificato non agonistico",
+   "testo": "Per chi fa attività organizzata senza essere agonista, e per gli alunni nelle attività sportive della scuola.",
+   "mot": "Certificato non agonistico",
+   "esami": [
+    "storia",
+    "visita",
+    "ecg"
+   ],
+   "porta": "La richiesta della scuola o della società."
+  },
+  {
+   "id": "mezza",
+   "nome": "Corro una mezza maratona o una gran fondo",
+   "tit": "Le serve quello per attività di particolare impegno",
+   "testo": "Vale per le corse oltre i venti chilometri e per le gran fondo di bici, nuoto e sci di fondo, anche se non è tesserato.",
+   "mot": "Mezza maratona o gran fondo",
+   "esami": [
+    "storia",
+    "visita",
+    "ecg",
+    "sforzo"
+   ],
+   "porta": "Il regolamento della gara e gli elettrocardiogrammi vecchi."
+  },
+  {
+   "id": "pal",
+   "nome": "Vado in palestra o mi muovo per conto mio",
+   "tit": "Il certificato non è obbligatorio",
+   "testo": "Dal 2013 non lo è più, ma alcune palestre lo chiedono per l’assicurazione. Se riparte dopo anni di fermo, un controllo conviene comunque.",
+   "mot": "Tornare a fare attività fisica",
+   "esami": [
+    "storia",
+    "visita",
+    "ecg"
+   ],
+   "porta": "Gli esami che ha già fatto e l’elenco dei farmaci."
+  }
+ ],
+ "esami": {
+  "storia": [
+   "La Sua storia",
+   "Malattie Sue e di famiglia, farmaci, disturbi"
+  ],
+  "visita": [
+   "Visita",
+   "Cuore, polmoni, pressione"
+  ],
+  "ecg": [
+   "Elettrocardiogramma",
+   "A riposo, sul lettino"
+  ],
+  "sforzo": [
+   "Prova da sforzo",
+   "Sulla cyclette, con il tracciato che scorre"
+  ],
+  "spiro": [
+   "Spirometria",
+   "Quanta aria muovono i polmoni. Boccaglio monouso"
+  ],
+  "urine": [
+   "Esame delle urine",
+   "Zuccheri, proteine e altro"
+  ]
+ },
+ "punti": [
+  {
+   "id": "aorta",
+   "nome": "Aortica",
+   "testo": "In alto a destra: qui sento la valvola da cui il sangue esce verso tutto il corpo."
+  },
+  {
+   "id": "polm",
+   "nome": "Polmonare",
+   "testo": "In alto a sinistra: la valvola verso i polmoni."
+  },
+  {
+   "id": "tri",
+   "nome": "Tricuspide",
+   "testo": "In basso, accanto allo sterno: la valvola tra atrio e ventricolo destro."
+  },
+  {
+   "id": "mit",
+   "nome": "Mitrale",
+   "testo": "Verso la punta del cuore: qui il primo tono è più forte."
+  }
+ ],
+ "suoni": [
+  {
+   "id": "normale",
+   "nome": "Normale",
+   "testo": "Due toni e poi silenzio. Sono le valvole che si chiudono."
+  },
+  {
+   "id": "soffio",
+   "nome": "Soffio innocente",
+   "testo": "Un fruscio breve tra il primo e il secondo tono. Frequente nei bambini e negli atleti magri, con un cuore sano."
+  },
+  {
+   "id": "extra",
+   "nome": "Extrasistole",
+   "testo": "Un battito in anticipo, poi una pausa. Il colpo forte che si sente è quello dopo."
+  },
+  {
+   "id": "fa",
+   "nome": "Fibrillazione atriale",
+   "testo": "Un ritmo senza regola. Se Le capita di sentirlo per ore, si faccia controllare presto."
+  }
+ ],
+ "servizi": [
+  {
+   "nome": "Visita cardiologica",
+   "mot": "Visita cardiologica",
+   "voci": "L’ascolto, la visita e l’elettrocardiogramma. Alla fine Le dico qual è il Suo rischio e che cosa si può correggere.",
+   "href": null
+  },
+  {
+   "nome": "Prova da sforzo",
+   "mot": "Prova da sforzo",
+   "voci": "Per dolore al petto o affanno sotto sforzo, per controllare una terapia, dopo uno stent o un bypass.",
+   "href": "articolo"
+  },
+  {
+   "nome": "Ecocardiogramma",
+   "mot": "Ecocardiogramma",
+   "voci": "Dimensioni, forza e valvole. Utile dopo un infarto, con la pressione alta, con un soffio o con l’affanno.",
+   "href": "blog/soffio"
+  },
+  {
+   "nome": "Holter",
+   "mot": "Holter",
+   "voci": "Il tracciato per 24 o 48 ore mentre Lei fa la Sua vita. Se i disturbi sono rari, si registra per una o due settimane.",
+   "href": "blog/extrasistoli"
+  },
+  {
+   "nome": "Certificati sportivi",
+   "mot": "Certificato agonistico",
+   "voci": "Agonistici e non agonistici per tutte le discipline, atleti con disabilità, professionisti.",
+   "href": "blog/certificato"
+  },
+  {
+   "nome": "Attività fisica come cura",
+   "mot": "Tornare a fare attività fisica",
+   "voci": "Un programma su misura per chi ha pressione alta, diabete, peso in eccesso, osteoporosi o un problema di cuore.",
+   "href": null
+  }
+ ],
+ "articolo": {
+  "id": "sforzo",
+  "categoria": "Esami del cuore",
+  "titolo": "Prova da sforzo: che cosa guardo mentre Lei pedala",
+  "img": "/pili-ssbf/img/sforzo-largo.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita cardiologica né le indicazioni del Suo medico. Se ha un dolore forte al petto o Le manca il respiro, chiami il 118.",
+  "intro": "Molti arrivano convinti di dover dimostrare qualcosa. Non è una gara. La prova da sforzo serve a vedere il cuore mentre lavora, perché a riposo certi problemi non si vedono.",
+  "sezioni": [
+   {
+    "titolo": "Perché l’elettrocardiogramma a riposo non basta",
+    "paragrafi": [
+     "L’elettrocardiogramma a riposo dice molto: il ritmo, la conduzione, a volte la traccia di un vecchio infarto. Ma fotografa un cuore seduto, che batte settanta volte al minuto e chiede poco sangue alle sue arterie.",
+     "Una coronaria può essere ristretta e bastare comunque per stare sul lettino. Il muscolo riceve quello che gli serve, e il tracciato è normale. Quando si sale una scala di corsa la richiesta aumenta di molto, e quella stessa arteria non ce la fa più.",
+     "Per questo un elettrocardiogramma di base normale non esclude un problema alle coronarie. È il motivo per cui, quando il racconto del paziente mi fa pensare a una cardiopatia ischemica, voglio vedere il cuore sotto carico."
+    ]
+   },
+   {
+    "titolo": "Come si svolge",
+    "paragrafi": [
+     "Le applico gli elettrodi sul petto e il bracciale della pressione. Poi sale sulla cyclette, che all’inizio è quasi senza resistenza. Ogni pochi minuti il carico aumenta di un gradino, e Lei deve solo tenere un ritmo di pedalata costante.",
+     "Io resto accanto a Lei per tutto il tempo. Guardo il tracciato che scorre, misuro la pressione a ogni gradino e Le chiedo come si sente. La pedalata dura di solito una decina di minuti. Poi si continua a registrare anche durante il recupero, perché alcune alterazioni compaiono proprio lì."
+    ]
+   },
+   {
+    "titolo": "Le quattro cose che guardo",
+    "paragrafi": [
+     "La prima è la frequenza. Il cuore deve salire in modo graduale, e poi scendere quando ci si ferma. Come riferimento si usa la frequenza massima teorica, che si calcola togliendo l’età da 220. L’esame è informativo quando si arriva almeno all’ottantacinque per cento di quel valore.",
+     "La seconda è la pressione. Durante lo sforzo la massima sale, ed è giusto così. Se sale troppo, oppure se a un certo punto scende, è un’informazione importante.",
+     "La terza è il tracciato. C’è un tratto dell’elettrocardiogramma, chiamato ST, che si trova tra il complesso grande e l’onda successiva. Se durante lo sforzo si abbassa in un certo modo, può voler dire che una parte del muscolo non riceve abbastanza sangue.",
+     "La quarta è il ritmo. Alcune extrasistoli spariscono quando il cuore accelera, e di solito è un buon segno. Altre compaiono proprio con lo sforzo, e allora vanno studiate meglio."
+    ],
+    "chiusura": "E poi c’è Lei. Un dolore al petto o un affanno sproporzionato contano quanto un’onda sul tracciato."
+   },
+   {
+    "titolo": "Quando ci si ferma",
+    "paragrafi": [
+     "Ci si può fermare quando si è raggiunta la frequenza prevista, quando le gambe non ce la fanno più, oppure perché lo decido io. Se vedo un’alterazione significativa o se compare un dolore, interrompo subito. Non c’è nessun motivo per insistere.",
+     "Fermarsi prima non è un fallimento. Capita spesso a chi non è allenato: il fiato c’è, ma le gambe cedono. In quel caso l’esame dà meno informazioni, e valutiamo insieme se serve altro."
+    ]
+   },
+   {
+    "titolo": "Come si legge il risultato",
+    "paragrafi": [
+     "Si dice negativo quando non compaiono segni di ischemia o aritmie importanti. Si dice positivo quando questi segni ci sono. Esiste anche una terza possibilità: Lei ha avuto un disturbo ma il tracciato è rimasto pulito, oppure non si è arrivati alla frequenza utile. Allora l’esame è non diagnostico, e può servire un altro test, per esempio una scintigrafia o una TAC delle coronarie.",
+     "Un risultato positivo non è una diagnosi definitiva. Il test può sbagliare in entrambe le direzioni, più spesso in alcune persone che in altre. Per questo lo leggo sempre insieme alla visita, ai fattori di rischio e a quello che mi ha raccontato."
+    ]
+   },
+   {
+    "titolo": "A chi la consiglio",
+    "paragrafi": [
+     "La prova da sforzo ha senso quando c’è una domanda precisa. Queste sono le situazioni più frequenti."
+    ],
+    "elenco": [
+     "Dolore al petto o affanno che compaiono camminando o salendo le scale",
+     "Controllo di chi ha già avuto un infarto, uno stent o un bypass",
+     "Verifica che una terapia stia funzionando",
+     "Studio di alcune aritmie",
+     "Visita per l’attività sportiva agonistica, quando il protocollo la prevede"
+    ]
+   },
+   {
+    "titolo": "Come prepararsi",
+    "paragrafi": [
+     "Venga con abiti comodi e scarpe da ginnastica. Faccia un pasto leggero qualche ora prima, e non fumi. Se prende farmaci per il cuore o per la pressione non li sospenda da solo: alcuni rallentano il battito e possono influire sull’esame, ma se toglierli o no lo decidiamo prima, insieme.",
+     "Porti gli elettrocardiogrammi vecchi, anche di molti anni fa. Confrontare due tracciati a distanza di tempo spesso dice più di un tracciato solo.",
+     "Dopo l’esame può riprendere la giornata normalmente. Beva un bicchiere d’acqua, aspetti che il respiro torni quello di prima, si riposi qualche minuto in sala d’attesa e poi parliamo insieme del risultato. Preferisco spiegarlo subito, con il tracciato davanti: così può chiedermi quello che non è chiaro, e tornare a casa sapendo che cosa fare."
+    ]
+   }
+  ],
+  "tempoLettura": "4 minuti"
+ },
+ "blog": [
+  {
+   "id": "certificato",
+   "categoria": "Medicina dello sport",
+   "titolo": "Certificato sportivo: quale Le serve davvero",
+   "img": "/pili-ssbf/img/corsa.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita cardiologica né le indicazioni del Suo medico. Se ha un dolore forte al petto o Le manca il respiro, chiami il 118.",
+   "intro": "Agonistico, non agonistico, ludico, per la mezza maratona. I nomi si confondono, e capita di fare la visita sbagliata. Ecco come orientarsi prima di prenotare.",
+   "sezioni": [
+    {
+     "titolo": "Prima domanda: è tesserato o no?",
+     "paragrafi": [
+      "È la domanda da cui parto sempre. Il tipo di certificato non dipende da quanto si allena, ma da come è inquadrata la Sua attività. C’è chi corre sessanta chilometri a settimana per conto suo e non ha obblighi, e c’è un ragazzo che gioca due volte a settimana in una squadra e deve fare la visita agonistica.",
+      "Se non è sicuro, chieda alla società sportiva. Sono loro a sapere se l’atleta è tesserato per l’attività agonistica, e per alcune discipline Le daranno un modulo da portare in visita."
+     ]
+    },
+    {
+     "titolo": "Certificato agonistico",
+     "paragrafi": [
+      "Riguarda gli atleti tesserati con una federazione del CONI, con una disciplina sportiva associata o con un ente di promozione sportiva riconosciuto, quando svolgono attività agonistica. Sono le federazioni a stabilire da che età si è agonisti in ogni sport.",
+      "Lo rilascia il medico dello sport. Il protocollo degli esami è fissato da un decreto ministeriale e cambia in base alla disciplina. Nella maggior parte dei casi comprende questi passaggi."
+     ],
+     "elenco": [
+      "Anamnesi: la Sua storia e quella della Sua famiglia",
+      "Visita medica completa",
+      "Elettrocardiogramma a riposo",
+      "Prova da sforzo con elettrocardiogramma",
+      "Spirometria, con boccaglio e filtro monouso",
+      "Esame delle urine"
+     ],
+     "chiusura": "Alcuni sport richiedono esami in più. Se durante la visita trovo qualcosa da chiarire, posso chiedere altri accertamenti prima di firmare."
+    },
+    {
+     "titolo": "Atleti con disabilità e professionisti",
+     "paragrafi": [
+      "Per gli atleti con disabilità la visita segue le linee guida del Comitato Italiano Paralimpico. Si tiene conto della disciplina, della patologia o della limitazione, e dei rischi specifici sia in gara sia in allenamento.",
+      "Per i professionisti la certificazione riguarda gli atleti, ma anche allenatori, direttori tecnici e preparatori che svolgono l’attività a pagamento. Il percorso è più ampio e i controlli più ravvicinati."
+     ]
+    },
+    {
+     "titolo": "Certificato non agonistico",
+     "paragrafi": [
+      "Serve a chi fa attività organizzata senza essere agonista. Per esempio gli alunni che partecipano alle attività sportive della scuola fuori dall’orario di lezione, chi frequenta corsi organizzati da società affiliate alle federazioni, e chi partecipa ai giochi studenteschi prima della fase nazionale.",
+      "La visita comprende la raccolta della storia, la misura della pressione e un elettrocardiogramma. È più breve di quella agonistica, ma va fatta con la stessa attenzione."
+     ]
+    },
+    {
+     "titolo": "Palestra e attività nel tempo libero",
+     "paragrafi": [
+      "Dal 2013 il certificato per l’attività ludico motoria non è più obbligatorio. Molte palestre però lo chiedono ancora, spesso per motivi assicurativi. In quel caso si può fare.",
+      "Anche quando nessuno lo chiede, un controllo ha senso se ricomincia dopo anni di fermo, se ha la pressione alta, il diabete o il colesterolo alto, se fuma, o se in famiglia qualcuno ha avuto problemi di cuore da giovane."
+     ]
+    },
+    {
+     "titolo": "Mezza maratona, gran fondo e simili",
+     "paragrafi": [
+      "Per le manifestazioni di particolare impegno cardiovascolare serve un certificato apposito, anche se non è tesserato. Rientrano qui le corse oltre i venti chilometri, le gran fondo di ciclismo, di nuoto e di sci di fondo, e le prove simili.",
+      "La visita comprende anche un elettrocardiogramma sotto sforzo. È giusto così: per qualche ora il Suo cuore lavorerà molto più del solito, ed è meglio averlo guardato in quelle condizioni.",
+      "Non aspetti l’ultima settimana. Se serve un approfondimento, ci vuole un po’ di tempo per farlo con calma, e gli organizzatori di solito chiudono le iscrizioni in anticipo."
+     ]
+    },
+    {
+     "titolo": "Che cosa portare in visita",
+     "paragrafi": [
+      "Bastano poche cose, ma fanno risparmiare tempo."
+     ],
+     "elenco": [
+      "Il modulo della società sportiva, se previsto",
+      "Il certificato dell’anno prima",
+      "Elettrocardiogrammi ed ecocardiogrammi precedenti",
+      "L’elenco dei farmaci che prende",
+      "Pantaloncini, maglietta e scarpe da ginnastica"
+     ],
+     "chiusura": "Per i minorenni deve esserci un genitore, perché sulla storia della famiglia le risposte servono precise."
+    },
+    {
+     "titolo": "Se qualcosa non va",
+     "paragrafi": [
+      "Trovare qualcosa non significa smettere. Nella maggior parte dei casi si fa un esame in più e poi si torna in campo. A volte si cambia sport o intensità. Più raramente bisogna fermarsi, e allora è un bene averlo scoperto in ambulatorio.",
+      "Il certificato viene consegnato al termine del percorso della visita. Per me, però, è la parte meno importante: quello che conta è la mezz’ora prima, in cui guardiamo insieme se il Suo cuore è pronto per quello che gli chiederà."
+     ]
+    },
+    {
+     "titolo": "E se non mi alleno da anni?",
+     "paragrafi": [
+      "È la situazione in cui un controllo serve di più. Chi si allena da sempre conosce il proprio corpo e si accorge se qualcosa cambia. Chi riparte dopo dieci anni di scrivania spesso ricomincia con l’intensità di quando ne aveva venti.",
+      "In questi casi, oltre al certificato, posso scrivere un programma. Quante volte a settimana, per quanto tempo, a quale frequenza. Si comincia piano e si aumenta un po’ alla volta. L’attività fisica fatta bene è una delle cure migliori che conosco, ma come tutte le cure ha una dose."
+     ]
+    }
+   ],
+   "tempoLettura": "4 minuti"
+  },
+  {
+   "id": "extrasistoli",
+   "categoria": "Ritmo del cuore",
+   "titolo": "Extrasistoli: quando il cuore sembra perdere un colpo",
+   "img": "/pili-ssbf/img/t-ecg.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita cardiologica né le indicazioni del Suo medico. Se ha un dolore forte al petto o Le manca il respiro, chiami il 118.",
+   "intro": "Un vuoto nel petto, un tonfo, un battito che manca. È uno dei motivi per cui più spesso mi chiamano. Nella maggior parte dei casi il cuore è sano, ma prima si guarda.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa succede in quel momento",
+     "paragrafi": [
+      "Il battito nasce in un punto preciso, in alto a destra, e da lì si propaga a tutto il cuore. Un’extrasistole è un battito che parte prima del tempo, da un altro punto. È un impulso in anticipo.",
+      "Quel battito arriva quando il cuore si è riempito poco, quindi spinge poco sangue e quasi non si sente. Dopo c’è una pausa più lunga del normale. Il battito successivo trova il cuore molto pieno e dà una spinta più forte del solito. Il tonfo che sente è quello, non l’extrasistole.",
+      "Ecco perché sembra di perdere un colpo. In realtà il colpo c’è stato, solo troppo presto."
+     ]
+    },
+    {
+     "titolo": "Sono molto comuni",
+     "paragrafi": [
+      "Se si registra il battito per ventiquattro ore a persone sane, qualche extrasistole si trova in gran parte di loro. Quasi nessuno se ne accorge. Chi le sente, spesso le sente la sera, a letto, sdraiato sul fianco sinistro, quando intorno c’è silenzio e il cuore è vicino al torace.",
+      "Sentirle fa paura, e la paura le fa sentire di più. Si comincia a controllare il polso, ad aspettare la prossima. È un circolo che conosco bene, e il modo migliore per spezzarlo è fare un controllo serio, una volta, e avere una risposta chiara."
+     ]
+    },
+    {
+     "titolo": "Che cosa le favorisce",
+     "paragrafi": [
+      "A volte un motivo si trova, e toglierlo basta."
+     ],
+     "elenco": [
+      "Troppo caffè, bevande energetiche, alcol, fumo",
+      "Poche ore di sonno e periodi di stress",
+      "Digestione difficile o reflusso",
+      "Febbre, disidratazione, potassio basso",
+      "Tiroide che lavora troppo",
+      "Alcuni farmaci, anche spray nasali decongestionanti"
+     ],
+     "chiusura": "In molti casi, invece, una causa non si trova. Succede, e di per sé non è un brutto segno."
+    },
+    {
+     "titolo": "Che cosa controllo in visita",
+     "paragrafi": [
+      "Parto dal racconto. Voglio sapere quando compaiono, quanto durano, se arrivano a riposo o durante lo sforzo, se si accompagnano a svenimenti, e se in famiglia ci sono stati problemi di cuore in persone giovani. Poi visito, ascolto il cuore e faccio un elettrocardiogramma, che fa parte della visita.",
+      "Spesso serve guardare il ritmo più a lungo. L’Holter registra il battito per ventiquattro o quarantotto ore mentre Lei fa la Sua vita. Se i disturbi sono rari c’è una variante che registra per una o due settimane.",
+      "L’ecocardiogramma mi dice se il cuore è fatto bene: pareti, valvole, forza di contrazione. È la risposta più importante, perché un’extrasistole in un cuore sano e la stessa extrasistole in un cuore malato non sono la stessa cosa."
+     ]
+    },
+    {
+     "titolo": "Perché La faccio pedalare",
+     "paragrafi": [
+      "La prova da sforzo aiuta molto. Quando il cuore accelera, le extrasistoli innocue di solito si riducono o spariscono, e tornano durante il recupero. Se invece aumentano con lo sforzo, voglio capire perché.",
+      "Vale soprattutto per chi fa sport. Un’atleta che sente dei battiti strani di sera e nessuno durante la gara ha una storia diversa da chi li sente proprio mentre corre."
+     ]
+    },
+    {
+     "titolo": "Quando non aspettare",
+     "paragrafi": [
+      "Ci sono situazioni in cui il controllo va fatto presto, senza rimandare."
+     ],
+     "elenco": [
+      "Svenimento, soprattutto durante uno sforzo",
+      "Palpitazioni con dolore al petto o mancanza di respiro",
+      "Battito molto veloce che parte all’improvviso e non passa",
+      "Battito del tutto irregolare per ore",
+      "Casi di morte improvvisa in famiglia sotto i cinquant’anni"
+     ],
+     "chiusura": "Se il dolore è forte o Le manca il respiro, non prenda appuntamento: chiami il 118."
+    },
+    {
+     "titolo": "Si curano?",
+     "paragrafi": [
+      "Se il cuore è sano e le extrasistoli sono poche, spesso non si cura niente. Sapere che cosa sono è già metà del lavoro. Dormire di più, ridurre caffè e alcol e muoversi con regolarità aiuta più di quanto si pensi.",
+      "Se sono molte o danno molto fastidio ci sono dei farmaci. In casi scelti si può valutare una procedura che agisce sul punto da cui partono, e per quella La indirizzo a un centro che la esegue. Quale strada prendere si decide con gli esami davanti.",
+      "E lo sport? Nella maggior parte dei casi si può continuare. Ma lo decidiamo dopo aver guardato, non prima."
+     ]
+    },
+    {
+     "titolo": "Che cosa può annotare prima della visita",
+     "paragrafi": [
+      "Le extrasistoli hanno un brutto vizio: quando si arriva dal medico spesso non ci sono. Qualche appunto mi aiuta molto."
+     ],
+     "elenco": [
+      "Il giorno e l’ora in cui le ha sentite",
+      "Che cosa stava facendo: riposo, cena, scale, allenamento",
+      "Quanto sono durate",
+      "Se c’erano altri disturbi",
+      "Quanto aveva dormito e quanti caffè aveva preso"
+     ],
+     "chiusura": "Se ha un orologio che registra il tracciato, porti la registrazione. Non sostituisce un elettrocardiogramma fatto in studio, però a volte coglie proprio il momento giusto. Provi anche a sentire il polso con due dita e a dirmi se è regolare con qualche inciampo, oppure se è del tutto disordinato: sono due cose diverse."
+    },
+    {
+     "titolo": "In breve",
+     "paragrafi": [
+      "Sentire il cuore inciampare è comune e nella maggior parte dei casi non è pericoloso. Un controllo completo, fatto una volta, serve a dirlo con sicurezza e a togliersi il pensiero."
+     ]
+    }
+   ],
+   "tempoLettura": "4 minuti"
+  },
+  {
+   "id": "soffio",
+   "categoria": "Valvole del cuore",
+   "titolo": "Soffio al cuore: perché spesso è innocente",
+   "img": "/pili-ssbf/img/t-eco.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita cardiologica né le indicazioni del Suo medico. Se ha un dolore forte al petto o Le manca il respiro, chiami il 118.",
+   "intro": "«Il pediatra ha sentito un soffio». È una frase che mette in allarme una famiglia intera. Eppure un soffio è un rumore, non una malattia. Vediamo da dove viene.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa si sente con lo stetoscopio",
+     "paragrafi": [
+      "Un cuore normale fa due rumori. Il primo quando si chiudono le due valvole tra atri e ventricoli, il secondo quando si chiudono quelle verso l’aorta e l’arteria polmonare. In mezzo c’è silenzio, perché il sangue scorre senza fare rumore.",
+      "Il soffio è un suono in più, che riempie quel silenzio. Assomiglia davvero a un soffio: aria che esce tra i denti, a volte leggera, a volte ruvida. Nasce quando il sangue, passando, forma dei vortici.",
+      "È quello che succede con l’acqua del rubinetto. Se scorre piano non si sente niente. Se apre di più, o se stringe il tubo con le dita, comincia a sentirsi."
+     ]
+    },
+    {
+     "titolo": "Il soffio innocente",
+     "paragrafi": [
+      "Nei bambini è molto frequente. Il torace è sottile, il cuore è vicino e batte forte, quindi si sentono anche rumori normali. Può comparire con la febbre e sparire una settimana dopo. Capita anche in gravidanza, nell’anemia, in chi ha la tiroide che corre, e negli atleti magri.",
+      "In questi casi il cuore è fatto bene. È solo il sangue che passa più in fretta. Il soffio innocente è di solito leggero, breve, e cambia con la posizione: si sente da sdraiati e si riduce in piedi."
+     ]
+    },
+    {
+     "titolo": "Quando il soffio indica una valvola",
+     "paragrafi": [
+      "Le valvole possono dare due tipi di problemi. Se si aprono male, il sangue deve passare in uno spazio stretto e accelera. Si chiama stenosi. Se si chiudono male, una parte del sangue torna indietro. Si chiama insufficienza, o più semplicemente la valvola perde.",
+      "Negli adulti, con l’età, la più colpita dalla stenosi è la valvola aortica, che diventa rigida. La mitrale più spesso perde. Una perdita minima è comune anche nelle persone sane e di solito non significa niente. Quello che conta è quanto perde, e che cosa fa al resto del cuore."
+     ]
+    },
+    {
+     "titolo": "Dove appoggio lo stetoscopio, e perché",
+     "paragrafi": [
+      "Non lo sposto a caso. Ogni valvola si sente meglio in un punto del torace, che non è dove si trova la valvola, ma dove il sangue porta il suono. L’aortica si ascolta in alto a destra, la polmonare in alto a sinistra, la tricuspide vicino allo sterno in basso, la mitrale verso la punta del cuore.",
+      "Il momento in cui cade il soffio, il punto dove è più forte e la direzione in cui si propaga mi fanno già pensare a una valvola invece che a un’altra. Poi si controlla con le immagini."
+     ]
+    },
+    {
+     "titolo": "L’ecocardiogramma toglie il dubbio",
+     "paragrafi": [
+      "È un’ecografia. Usa gli ultrasuoni, non fa male e si può ripetere quante volte serve. Vedo le quattro camere, lo spessore delle pareti, le valvole che si aprono e si chiudono. Con il colore vedo anche in che direzione va il sangue e se una parte torna indietro.",
+      "In alcune persone le immagini vengono meno bene, per esempio in chi ha l’enfisema o una conformazione particolare del torace. Quando capita lo dico, e se serve si sceglie un altro esame.",
+      "Alla fine Le dico una di queste tre cose. Il cuore è normale e il soffio è innocente. C’è un piccolo difetto da ricontrollare ogni tanto. Oppure c’è una valvola da seguire da vicino."
+     ]
+    },
+    {
+     "titolo": "Quando farlo controllare presto",
+     "paragrafi": [
+      "Un soffio trovato per caso in una persona che sta bene non è un’urgenza. Va controllato con calma. È meglio fare prima se ci sono anche questi segni."
+     ],
+     "elenco": [
+      "Affanno che prima non c’era, o che costringe a dormire con più cuscini",
+      "Svenimenti o capogiri durante lo sforzo",
+      "Dolore al petto",
+      "Gambe gonfie",
+      "In un neonato: fatica a mangiare, sudore, crescita lenta"
+     ],
+     "chiusura": "Nei neonati e nei bambini piccoli il riferimento è il cardiologo pediatra."
+    },
+    {
+     "titolo": "Si può fare sport con un soffio?",
+     "paragrafi": [
+      "Se è innocente, sì, come tutti gli altri. Se c’è un difetto di una valvola dipende da quale, da quanto è importante e da che sport è. Molte persone con una perdita lieve della mitrale fanno attività senza limiti particolari, con un controllo periodico.",
+      "Quello che sconsiglio è smettere per paura, o continuare senza sapere. Un ecocardiogramma toglie il dubbio e permette di decidere bene, con i dati davanti."
+     ]
+    },
+    {
+     "titolo": "Come si segue nel tempo",
+     "paragrafi": [
+      "Se il soffio è innocente il discorso finisce lì. Non servono controlli ogni anno, e non c’è bisogno di ripeterlo a ogni medico con preoccupazione. Basta tenere il referto.",
+      "Se invece c’è un difetto lieve di una valvola, Le indico ogni quanto rivederci. Le valvole cambiano lentamente, di solito nel corso di anni, e confrontare un’ecografia con quella precedente mi dice se tutto è fermo o se qualcosa si muove. Per questo Le chiedo sempre di portare i referti vecchi, meglio se con le immagini.",
+      "Una cosa vale per tutti: i denti. Una bocca curata riduce il rischio che i batteri arrivino al sangue e alle valvole. Chi ha una protesi valvolare ha regole precise, e le ripassiamo insieme."
+     ]
+    }
+   ],
+   "tempoLettura": "4 minuti"
+  }
+ ]
+}

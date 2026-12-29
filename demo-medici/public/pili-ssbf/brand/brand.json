@@ -1,0 +1,28 @@
+{
+ "medico": "Dott. Giovanni Pili",
+ "sito": "https://giovannipili.it/",
+ "specialita": "Cardiologia e Medicina dello sport, Monserrato (CA)",
+ "logo": "Logo-dotttor-pili-1.png (200×87, ridisegnato in SVG)",
+ "colori": {
+  "blu divisa": "#1249B5",
+  "azzurro logo": "#2E9BE0",
+  "rosso taschino": "#D8412F"
+ },
+ "foto_vere": [
+  "dottore-giovanni-pili-monserrato.jpg",
+  "esami-del-cuore-ritagliata.jpg (volto della paziente tolto)",
+  "visita-dott-giovanni-pili-cagliari.jpg"
+ ],
+ "repertorio": "stock già presenti sul suo sito, in repertorio/",
+ "contatti": {
+  "telefono": "070 5849388",
+  "cellulare": "338 7771402",
+  "email": "studiocardiosport@gmail.com",
+  "indirizzo": "Via Villacidro 1, Monserrato (CA)",
+  "prenotazione": "https://prenotazione.giovannipili.it"
+ },
+ "da_confermare": [
+  "WhatsApp sul cellulare"
+ ],
+ "modelli": "cuore, torace, volume ecografico: BodyParts3D 4.0, CC BY 4.0"
+}
