@@ -1,0 +1,906 @@
+{
+ "slug": "amore-3qcs",
+ "layout": "filo",
+ "sitoOrigine": "https://www.amorecarmela.com/",
+ "titolo": "Dott.ssa",
+ "nome": "Carmela Amore",
+ "specialita": "Medico chirurgo, specialista in ginecologia e ostetricia",
+ "firma": "Ginecologa",
+ "citta": "Bologna",
+ "meta": {
+  "title": "Dott.ssa Carmela Amore · Ginecologa e ostetrica a Bologna",
+  "description": "Ginecologa a Bologna, zona Borgo Panigale: visite, gravidanza ed ecografie, fertilità, menopausa, pavimento pelvico. Provi a muovere la sonda e calcoli le date dei Suoi controlli."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott.ssa C. Amore",
+  "marchio": "/amore-3qcs/img/marchio.png",
+  "logoChiaro": "/amore-3qcs/img/marchio.png"
+ },
+ "foto": {
+  "ritratto": "/amore-3qcs/img/ritratto.webp",
+  "volto": "/amore-3qcs/img/volto.webp",
+  "ritrattoAlt": "La Dott.ssa Carmela Amore in camice bianco"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Seguo le donne, in ogni età.",
+  "testo": "Sono Carmela Amore, ginecologa e ostetrica a Bologna. Mi occupo di prevenzione, gravidanza, fertilità, menopausa e pavimento pelvico.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "id": "visita",
+   "nome": "Visita ginecologica",
+   "frase": "un controllo ginecologico"
+  },
+  {
+   "id": "gravidanza",
+   "nome": "Gravidanza ed ecografie",
+   "frase": "seguire la gravidanza"
+  },
+  {
+   "id": "fertilita",
+   "nome": "Difficoltà ad avere un figlio",
+   "frase": "difficoltà ad avere un figlio"
+  },
+  {
+   "id": "prevenzione",
+   "nome": "Pap test, HPV, colposcopia",
+   "frase": "un controllo con pap test o HPV test"
+  },
+  {
+   "id": "ecografia",
+   "nome": "Ecografia",
+   "frase": "un’ecografia"
+  },
+  {
+   "id": "contraccezione",
+   "nome": "Contraccezione",
+   "frase": "la contraccezione"
+  },
+  {
+   "id": "menopausa",
+   "nome": "Menopausa",
+   "frase": "la menopausa"
+  },
+  {
+   "id": "pavimento",
+   "nome": "Incontinenza e pavimento pelvico",
+   "frase": "il pavimento pelvico"
+  },
+  {
+   "id": "estetica",
+   "nome": "Medicina estetica",
+   "frase": "un trattamento di medicina estetica"
+  }
+ ],
+ "aree": {
+  "titolo": "",
+  "intro": "",
+  "voci": []
+ },
+ "fiducia": [],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "metodo": {
+  "titolo": "",
+  "intro": "",
+  "punti": []
+ },
+ "banda": {
+  "img": "",
+  "titolo": "",
+  "testo": ""
+ },
+ "articolo": {
+  "id": "ecografie-gravidanza",
+  "categoria": "Gravidanza",
+  "titolo": "Le ecografie in gravidanza: quando si fanno e che cosa guardo ogni volta",
+  "img": "/amore-3qcs/img/ecografia.webp",
+  "tempoLettura": "7 min",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+  "intro": "Chi aspetta un bambino vive le ecografie come un appuntamento con lui. Per me sono anche un esame medico, con domande precise a cui rispondere. Sapere che cosa si cerca, e quando, aiuta ad arrivare più tranquille e a non spaventarsi per una parola letta nel referto.",
+  "sezioni": [
+   {
+    "titolo": "Come funziona un’ecografia",
+    "paragrafi": [
+     "La sonda manda nel corpo ultrasuoni, onde che l’orecchio non sente. Quando incontrano un tessuto, una parte torna indietro e il computer la trasforma in punti di luce. L’osso rimanda quasi tutto e appare bianco. Il liquido lascia passare le onde e appare nero. Tutto il resto è una scala di grigi.",
+     "Non ci sono radiazioni. L’immagine è una fetta sottile: per questo muovo la sonda di continuo, e per questo a volte in una fetta si riconosce un profilo e in quella accanto non si capisce più niente. È normale, serve l’occhio di chi è abituato."
+    ]
+   },
+   {
+    "titolo": "La prima ecografia",
+    "paragrafi": [
+     "Nelle prime settimane l’ecografia si fa di solito per via vaginale, perché da lì si vede meglio. Non è dolorosa. Serve a rispondere a poche domande importanti."
+    ],
+    "elenco": [
+     "La gravidanza è nell’utero?",
+     "L’embrione è uno o sono di più?",
+     "Si vede il battito?",
+     "Di quante settimane è davvero?"
+    ],
+    "chiusura": "L’ultima domanda è meno banale di quanto sembri. Chi ha cicli irregolari può sbagliare il conto anche di due settimane, e da quella data dipendono tutti gli esami successivi."
+   },
+   {
+    "titolo": "Il primo trimestre: 11-13 settimane",
+    "paragrafi": [
+     "Verso la dodicesima settimana il bambino misura circa cinque o sei centimetri, dalla testa al sedere. Si muove molto, anche se Lei ancora non lo sente. Misuro la lunghezza, controllo il battito e guardo le strutture che sono già visibili.",
+     "In questo periodo si può fare, se lo desidera, lo screening delle anomalie dei cromosomi: la misura della translucenza nucale con un prelievo di sangue, oppure il test sul DNA fetale. Sono test di probabilità, non diagnosi. Prima di farli ne parliamo: è giusto sapere in anticipo che cosa si farebbe con una risposta che non ci si aspetta."
+    ]
+   },
+   {
+    "titolo": "La morfologica: 20-23 settimane",
+    "paragrafi": [
+     "È l’ecografia più importante della gravidanza e anche la più lunga. Si fa tra la ventesima e la ventitreesima settimana, quando gli organi sono formati e il bambino ha ancora spazio attorno. Guardo un distretto alla volta."
+    ],
+    "elenco": [
+     "La testa e le strutture del cervello",
+     "Il viso e il profilo",
+     "La colonna vertebrale",
+     "Il cuore, con le sue quattro camere",
+     "Stomaco, reni, vescica, parete dell’addome",
+     "Braccia, mani, gambe e piedi",
+     "La placenta e la quantità di liquido amniotico"
+    ],
+    "chiusura": "A volte il bambino è girato male e una parte non si vede. In quel caso La faccio camminare un po’, o La rivedo dopo qualche giorno. Dover tornare non vuol dire che ci sia un problema."
+   },
+   {
+    "titolo": "L’accrescimento: intorno alla 32ª settimana",
+    "paragrafi": [
+     "Nel terzo trimestre la domanda cambia: non più «è tutto formato?» ma «sta crescendo bene?». Misuro la testa, la circonferenza dell’addome e il femore e confronto i numeri con le curve di crescita. Controllo il liquido, la posizione della placenta e come è messo il bambino.",
+     "Il peso che legge nel referto è una stima, con un margine di errore che può arrivare al dieci-quindici per cento. Un bambino stimato piccolo o grande va seguito nel tempo: conta l’andamento, non il singolo numero."
+    ]
+   },
+   {
+    "titolo": "Che cosa un’ecografia non può dire",
+    "paragrafi": [
+     "Nessuna ecografia vede tutto. Alcune malformazioni sono difficili da riconoscere, altre compaiono tardi, altre ancora non danno alcun segno. Anche con apparecchi buoni e un esame fatto con cura, una quota di anomalie sfugge. Lo dico prima, perché un esame normale è una buona notizia, ma non è una garanzia assoluta.",
+     "L’immagine dipende anche da fattori che nessuno controlla: la posizione del bambino, la quantità di liquido, lo spessore della parete addominale, cicatrici di interventi precedenti."
+    ]
+   },
+   {
+    "titolo": "E l’ecografia in 3D?",
+    "paragrafi": [
+     "La ricostruzione in tre dimensioni mette insieme tante fette e disegna una superficie. È emozionante, ed è utile in alcuni casi, per esempio per studiare meglio un viso o l’utero. Ma le misure e quasi tutte le diagnosi si fanno sulle immagini in due dimensioni. Se il bambino ha una mano davanti alla faccia, in 3D si vedrà soprattutto la mano."
+    ]
+   },
+   {
+    "titolo": "Tampone e battito",
+    "paragrafi": [
+     "Tra la trentacinquesima e la trentaseiesima settimana si fa un tampone per cercare lo streptococco di gruppo B. È un batterio comune, che di solito non dà disturbi alla madre. Se c’è, durante il travaglio si fa un antibiotico per proteggere il bambino.",
+     "Verso la fine della gravidanza si aggiunge la cardiotocografia: due fasce sulla pancia che registrano il battito del bambino e le contrazioni. Non fa male e dura circa mezz’ora."
+    ]
+   },
+   {
+    "titolo": "Come prepararsi",
+    "paragrafi": [
+     "Per le ecografie della gravidanza non serve il digiuno. Nelle prime settimane può esserLe chiesto di avere la vescica piena, o al contrario vuota: glielo diciamo quando prenota. Eviti di mettere creme sulla pancia il giorno stesso.",
+     "Porti i referti precedenti, gli esami del sangue e la data dell’ultima mestruazione. E porti anche le Sue domande, scritte: sdraiata sul lettino, con gli occhi sullo schermo, si dimenticano quasi tutte."
+    ]
+   },
+   {
+    "titolo": "Quando chiamare senza aspettare",
+    "paragrafi": [
+     "Tra un’ecografia e l’altra possono comparire disturbi che non vanno rimandati al prossimo appuntamento."
+    ],
+    "elenco": [
+     "Perdite di sangue",
+     "Dolori forti o contrazioni regolari prima del tempo",
+     "Perdita di liquido",
+     "Febbre alta",
+     "Movimenti del bambino molto ridotti rispetto al solito, nel terzo trimestre"
+    ],
+    "chiusura": "In questi casi mi chiami subito o, se non risponde nessuno, vada al pronto soccorso ostetrico."
+   }
+  ]
+ },
+ "blog": [
+  {
+   "id": "pavimento-pelvico",
+   "categoria": "Pavimento pelvico",
+   "titolo": "Pavimento pelvico: che cos’è, perché cede e quando chiedere aiuto",
+   "img": "/amore-3qcs/img/postura.webp",
+   "tempoLettura": "6 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+   "intro": "Molte donne perdono qualche goccia quando ridono o starnutiscono e pensano che sia il prezzo da pagare per aver avuto figli o per l’età. È frequente, sì. Ma non è una cosa da sopportare in silenzio: nella maggior parte dei casi si può fare molto.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è",
+     "paragrafi": [
+      "Il pavimento pelvico è un insieme di muscoli e legamenti che chiude il bacino verso il basso, dal pube al coccige. Lo immagini come un’amaca. Sopra appoggiano la vescica, l’utero e l’ultimo tratto dell’intestino. Attraverso l’amaca passano l’uretra, la vagina e il retto.",
+      "Quando funziona, sostiene gli organi, si stringe al momento giusto per trattenere e si rilascia quando serve: per urinare, per andare di corpo, nei rapporti, nel parto. Un pavimento pelvico sano non è solo forte. Sa anche lasciarsi andare."
+     ]
+    },
+    {
+     "titolo": "Perché si indebolisce",
+     "paragrafi": [
+      "Quasi mai c’è una sola causa. Di solito si sommano più cose nel tempo."
+     ],
+     "elenco": [
+      "La gravidanza e il parto, soprattutto se lungo o con bambini grandi",
+      "La menopausa: con meno estrogeni i tessuti diventano più sottili e meno elastici",
+      "La stitichezza, con anni di sforzi",
+      "La tosse cronica e il fumo",
+      "Il sovrappeso",
+      "Lavori o sport con carichi pesanti",
+      "Interventi chirurgici nella zona"
+     ]
+    },
+    {
+     "titolo": "I segnali",
+     "paragrafi": [
+      "L’incontinenza è il più conosciuto, ma non è l’unico. Ci sono donne che arrivano da me per un disturbo che non collegavano affatto a questi muscoli."
+     ],
+     "elenco": [
+      "Perdite di urina con tosse, risata, salti o corsa",
+      "Bisogno improvviso di urinare, difficile da trattenere",
+      "Senso di peso in basso, più forte la sera",
+      "La sensazione che qualcosa «scenda» in vagina",
+      "Difficoltà a trattenere aria o feci",
+      "Dolore nei rapporti"
+     ]
+    },
+    {
+     "titolo": "Troppo debole o troppo contratto",
+     "paragrafi": [
+      "C’è un equivoco comune: davanti a qualunque disturbo si comincia a fare esercizi di forza presi da internet. Ma in alcune donne quei muscoli non sono deboli, sono sempre tesi. Succede con il dolore cronico, dopo un parto traumatico, con lo stress. In quel caso stringere ancora peggiora le cose, e il lavoro da fare è l’opposto: imparare a rilasciare.",
+      "Per questo la prima cosa è una visita. Bastano pochi minuti per capire com’è il muscolo, se lo sa attivare e se c’è un prolasso."
+     ]
+    },
+    {
+     "titolo": "Gli esercizi",
+     "paragrafi": [
+      "La chinesiterapia perineale è una serie di esercizi di contrazione e rilascio. Si parte sempre dal riconoscere il muscolo giusto: è quello che userebbe per trattenere l’aria. Pancia, cosce e glutei devono restare fermi e il respiro deve continuare.",
+      "Le contrazioni sono di due tipi: brevi e veloci, che servono per la tosse e lo starnuto, e più lunghe, che danno sostegno. La pausa conta quanto la contrazione. Lo sforzo va misurato sulle Sue capacità: poche ripetizioni fatte bene valgono più di cento fatte trattenendo il fiato.",
+      "I primi risultati di solito si notano dopo sei-otto settimane di lavoro regolare. È un muscolo come gli altri: se si smette del tutto, perde quello che ha guadagnato."
+     ]
+    },
+    {
+     "titolo": "Gli altri aiuti",
+     "paragrafi": [
+      "Quando gli esercizi da soli non bastano, si possono affiancare altri strumenti: il biofeedback, che fa vedere su uno schermo la contrazione; l’elettrostimolazione, se il muscolo non si attiva; il pessario, un anello che sostiene gli organi in caso di prolasso. In menopausa una terapia locale può migliorare la qualità dei tessuti.",
+      "Il laser vaginale si propone in casi scelti, soprattutto per la secchezza e l’atrofia. Sull’incontinenza gli studi sono ancora in corso e i risultati variano: ne parlo sempre prima, con pro e contro. La chirurgia resta per le situazioni in cui il resto non è sufficiente."
+     ]
+    },
+    {
+     "titolo": "Le abitudini che aiutano",
+     "paragrafi": [
+      "Alcuni piccoli cambiamenti alleggeriscono il lavoro di questi muscoli ogni giorno."
+     ],
+     "elenco": [
+      "Curare la stitichezza: acqua, fibre, uno sgabellino sotto i piedi",
+      "Espirare quando si solleva un peso, invece di trattenere il fiato",
+      "Non andare in bagno «per sicurezza» ogni mezz’ora",
+      "Non interrompere il getto dell’urina per allenarsi: come esercizio abituale è sconsigliato",
+      "Perdere qualche chilo, se è il caso",
+      "Smettere di fumare"
+     ]
+    },
+    {
+     "titolo": "Durante la gravidanza e dopo il parto",
+     "paragrafi": [
+      "Prendersi cura del pavimento pelvico in gravidanza ha senso, se tutto procede bene e con indicazioni personali. Dopo il parto conviene aspettare la visita di controllo, circa quaranta giorni dopo, prima di riprendere corsa e addominali. Se le perdite durano oltre i tre mesi, non aspetti il prossimo figlio per parlarne."
+     ]
+    },
+    {
+     "titolo": "Riguarda anche gli uomini",
+     "paragrafi": [
+      "Lo stesso gruppo di muscoli c’è anche negli uomini. Dopo un intervento alla prostata la riabilitazione aiuta a recuperare il controllo dell’urina, e nel mio studio seguo anche questo percorso. Conviene iniziare presto: quando è possibile, si imparano gli esercizi già prima dell’operazione."
+     ]
+    },
+    {
+     "titolo": "Che cosa succede alla visita",
+     "paragrafi": [
+      "Le chiedo quando perde, quanto, che cosa beve, quanti parti ha avuto e come sono andati. Poi valuto i tessuti e la forza del muscolo. Se serve facciamo un’ecografia o un esame delle urine, per escludere un’infezione. Le propongo un piano con tempi chiari, e ci rivediamo per capire se funziona.",
+      "Se può, nei tre giorni prima tenga un piccolo diario: quante volte va in bagno e quando ha avuto perdite. Aiuta più di tanti esami."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gravidanza-non-arriva",
+   "categoria": "Fertilità",
+   "titolo": "Cerchiamo un figlio e non arriva: quando preoccuparsi e da quali esami partire",
+   "img": "/amore-3qcs/img/coppia.webp",
+   "tempoLettura": "6 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+   "intro": "Quando si decide di avere un figlio ci si aspetta che succeda presto. Poi passano i mesi, le domande dei parenti si fanno pesanti e ogni ciclo diventa una delusione. La prima cosa che dico a chi arriva in studio è che i tempi normali sono più lunghi di quanto si creda.",
+   "sezioni": [
+    {
+     "titolo": "Quanto ci vuole, di solito",
+     "paragrafi": [
+      "Anche in una coppia giovane e senza problemi la probabilità di concepire in un singolo ciclo è intorno al venti-venticinque per cento. In un anno di rapporti regolari ci riescono circa otto coppie su dieci, e buona parte delle altre nell’anno successivo.",
+      "Per questo si parla di infertilità dopo dodici mesi di tentativi. Se la donna ha più di trentacinque anni conviene muoversi dopo sei, perché il tempo conta di più. E non bisogna aspettare affatto se i cicli sono assenti o molto irregolari, se c’è un’endometriosi, se ci sono stati interventi alle ovaie o ai testicoli."
+     ]
+    },
+    {
+     "titolo": "La causa non è sempre dove la si cerca",
+     "paragrafi": [
+      "Spesso si comincia dagli esami della donna, e per molto tempo ci si ferma lì. È un errore. In circa tre casi su dieci la causa è maschile, in altri tre è femminile, in due riguarda entrambi e negli ultimi due non si trova una spiegazione.",
+      "Tradotto: lo spermiogramma si fa subito, non dopo un anno di esami di lei. È semplice, costa poco e in un colpo solo può cambiare tutto il percorso."
+     ]
+    },
+    {
+     "titolo": "Le cause più frequenti nella donna",
+     "paragrafi": [
+      "Il punto da chiarire per primo è se c’è ovulazione. Poi si guarda se la strada è libera e se l’utero può accogliere una gravidanza."
+     ],
+     "elenco": [
+      "Problemi di ovulazione, per esempio con l’ovaio policistico o la tiroide che non lavora bene",
+      "Tube chiuse o danneggiate, spesso da vecchie infezioni",
+      "Endometriosi",
+      "Polipi, fibromi o anomalie dell’utero",
+      "Riserva ovarica ridotta o menopausa precoce"
+     ]
+    },
+    {
+     "titolo": "Le cause più frequenti nell’uomo",
+     "paragrafi": [
+      "Nell’uomo contano la quantità, il movimento e la forma degli spermatozoi. Li possono alterare un varicocele, infezioni, problemi ormonali o genetici, un testicolo non disceso da bambino, alcuni farmaci. E anche cose più comuni: fumo, alcol, steroidi da palestra, calore continuo."
+     ]
+    },
+    {
+     "titolo": "Gli esami da cui parto",
+     "paragrafi": [
+      "Non serve fare tutto insieme. Si va per gradi, e molte coppie si fermano ai primi passi."
+     ],
+     "elenco": [
+      "Per lei: esami ormonali, ecografia transvaginale, tamponi",
+      "Per lui: spermiogramma, poi se serve esami ormonali, consulenza andrologica ed ecografia testicolare",
+      "Per le tube: sonosalpingografia, un’ecografia con un liquido che permette di vedere se sono aperte",
+      "In alcuni casi: esami genetici, trombofilia, celiachia, malattie autoimmuni"
+     ],
+     "chiusura": "La sonosalpingografia dura pochi minuti. Può dare un dolore simile a quello mestruale, che passa in fretta."
+    },
+    {
+     "titolo": "I giorni giusti",
+     "paragrafi": [
+      "L’ovulo vive circa un giorno, gli spermatozoi fino a cinque. I giorni utili sono quindi i cinque prima dell’ovulazione e quello dell’ovulazione stessa. In un ciclo di ventotto giorni si va più o meno dal decimo al quindicesimo.",
+      "Il consiglio pratico è semplice: rapporti ogni due o tre giorni per tutto il periodo dopo le mestruazioni, senza trasformarli in un compito con l’orologio in mano. Gli stick possono aiutare chi ha cicli irregolari, ma non sono indispensabili. La temperatura basale racconta che l’ovulazione c’è stata, quindi serve a capire, non a scegliere il giorno."
+     ]
+    },
+    {
+     "titolo": "Che cosa potete fare intanto",
+     "paragrafi": [
+      "Alcune cose migliorano davvero le probabilità, e valgono per entrambi."
+     ],
+     "elenco": [
+      "Smettere di fumare",
+      "Limitare l’alcol",
+      "Avvicinarsi a un peso sano, senza diete drastiche",
+      "Rivedere con il medico i farmaci che si prendono",
+      "Per lei: acido folico, almeno un mese prima di cominciare a provare",
+      "Per lei: controllare le vaccinazioni, rosolia e varicella"
+     ]
+    },
+    {
+     "titolo": "Se ci sono stati aborti",
+     "paragrafi": [
+      "Un aborto spontaneo nelle prime settimane capita in circa una gravidanza su sette e quasi sempre dipende da un errore casuale nei cromosomi. Non è colpa di una corsa, di un litigio o di un peso sollevato. Se però succede due o più volte, vale la pena cercare una causa con esami mirati prima di riprovare."
+     ]
+    },
+    {
+     "titolo": "E dopo gli esami?",
+     "paragrafi": [
+      "A volte basta poco: far ripartire l’ovulazione con una terapia, togliere un polipo, curare la tiroide. Altre volte, quando le tube sono chiuse o il seme è molto alterato, la strada più ragionevole è un centro di procreazione medicalmente assistita. In quel caso Vi spiego che cosa aspettarsi e Vi preparo la documentazione, così non si riparte da zero.",
+      "Nessuno può promettere una gravidanza. Quello che posso fare è evitarVi mesi persi e dirVi con chiarezza a che punto siete."
+     ]
+    },
+    {
+     "titolo": "Venite in due",
+     "paragrafi": [
+      "La prima visita funziona meglio in coppia. Portate gli esami già fatti, anche vecchi, e le date degli ultimi cicli. Se uno dei due fa fatica a parlarne, ditelo: succede spesso, ed è più facile di quanto sembri una volta iniziato.",
+      "Se è single o ha solo una domanda sulla Sua fertilità, venga lo stesso. Un’ecografia e pochi esami bastano per avere un’idea realistica dei tempi, senza allarmi e senza decidere niente quel giorno."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pap-test-hpv",
+   "categoria": "Prevenzione",
+   "titolo": "Pap test e HPV test: che differenza c’è e ogni quanto farli",
+   "img": "/amore-3qcs/img/laboratorio.webp",
+   "tempoLettura": "6 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+   "intro": "Il tumore del collo dell’utero è uno dei pochi che si possono prevenire quasi sempre, perché cresce lentamente e lascia anni di tempo per accorgersene. Gli strumenti sono due esami semplici e un vaccino. Eppure molte donne non sanno quale dei due test hanno fatto, o che cosa significhi un risultato positivo.",
+   "sezioni": [
+    {
+     "titolo": "Due test, due domande diverse",
+     "paragrafi": [
+      "Il prelievo è quasi identico: con lo speculum si vede il collo dell’utero e con una spatolina e uno spazzolino si raccolgono alcune cellule. Dura un minuto. Può dare fastidio, di rado fa male.",
+      "Cambia quello che si cerca. Il pap test guarda le cellule al microscopio e chiede: «ce ne sono di alterate?». L’HPV test cerca il virus e chiede: «c’è un tipo di papillomavirus che, con gli anni, potrebbe alterarle?». Il secondo arriva prima, quindi se è negativo si può aspettare di più prima di ripeterlo."
+     ]
+    },
+    {
+     "titolo": "Che cos’è l’HPV",
+     "paragrafi": [
+      "È un gruppo di virus molto comuni, che si trasmettono con i contatti sessuali, anche senza rapporti completi. Quasi tutti li incontrano almeno una volta nella vita. Nella grande maggioranza dei casi il corpo li elimina da solo in uno o due anni, senza alcun sintomo.",
+      "I tipi sono molti. Alcuni danno i condilomi, che sono fastidiosi ma benigni. Altri, detti ad alto rischio, se restano a lungo possono provocare lesioni che, senza cure, nel giro di anni possono diventare un tumore."
+     ]
+    },
+    {
+     "titolo": "A che età, ogni quanto",
+     "paragrafi": [
+      "I programmi di screening italiani seguono uno schema semplice."
+     ],
+     "elenco": [
+      "Dai 25 ai 29 anni: pap test ogni tre anni",
+      "Dai 30 ai 64 anni: HPV test ogni cinque anni",
+      "Chi è stata vaccinata da ragazzina può iniziare più tardi, secondo le indicazioni della Regione"
+     ],
+     "chiusura": "Sono intervalli pensati per donne senza disturbi e con esami precedenti normali. Nella singola persona posso consigliare controlli più ravvicinati, per esempio dopo una lesione curata o se le difese immunitarie sono basse."
+    },
+    {
+     "titolo": "Il test non sostituisce la visita",
+     "paragrafi": [
+      "Un errore frequente è pensare che, fatto il pap test, sia tutto a posto. Il test guarda solo il collo dell’utero. Non dice niente su ovaie, fibromi, endometriosi o seno. Per questo la visita ginecologica periodica resta utile anche negli anni in cui il test non è previsto."
+     ]
+    },
+    {
+     "titolo": "L’HPV test è positivo: e adesso?",
+     "paragrafi": [
+      "Positivo non vuol dire tumore. Vuol dire che il virus c’è in questo momento. Il laboratorio di solito esegue il pap test sullo stesso prelievo. Se le cellule sono normali, si ripete tutto dopo un anno: spesso il virus nel frattempo è sparito.",
+      "Se invece le cellule sono alterate, il passo dopo è la colposcopia. E no, un risultato positivo non dice quando è avvenuto il contagio, né con chi. Può essere passato molto tempo: non è una prova di niente nella coppia."
+     ]
+    },
+    {
+     "titolo": "La colposcopia",
+     "paragrafi": [
+      "È una visita con uno strumento che ingrandisce. Appoggio sul collo dell’utero due liquidi che mettono in evidenza le zone da guardare meglio. Dura una decina di minuti. Se vedo un’area sospetta faccio una piccola biopsia, che si sente come un pizzico, e la mando ad analizzare."
+     ]
+    },
+    {
+     "titolo": "Se c’è una lesione",
+     "paragrafi": [
+      "Le lesioni lievi spesso guariscono da sole e si tengono sotto controllo. Quelle più importanti si trattano: si toglie o si vaporizza il piccolo tratto di tessuto alterato, di solito in ambulatorio e con un’anestesia locale. Si torna a casa il giorno stesso.",
+      "Dopo una conizzazione si può avere una gravidanza. Va però detto al ginecologo che La seguirà, perché in alcuni casi si controlla la lunghezza del collo dell’utero."
+     ]
+    },
+    {
+     "titolo": "E la «piaghetta»?",
+     "paragrafi": [
+      "La parola spaventa ma indica quasi sempre una cosa normale: le cellule dell’interno del collo dell’utero che si affacciano all’esterno. Non è una ferita e non è un tumore. Si tratta solo se dà disturbi, come perdite abbondanti o sanguinamenti dopo i rapporti, e dopo aver fatto pap test e controlli."
+     ]
+    },
+    {
+     "titolo": "Il vaccino",
+     "paragrafi": [
+      "Protegge dai tipi di HPV più pericolosi e, con il vaccino attuale, anche da quelli che danno la maggior parte dei condilomi. Funziona meglio se fatto prima dei primi rapporti, ed è offerto gratuitamente a ragazze e ragazzi dagli undici anni. Può avere senso anche dopo, compreso chi ha già avuto una lesione: ne parliamo caso per caso. Chi è vaccinata fa comunque lo screening."
+     ]
+    },
+    {
+     "titolo": "Come prepararsi al prelievo",
+     "paragrafi": [
+      "Bastano poche attenzioni nei giorni prima, per avere un campione leggibile."
+     ],
+     "elenco": [
+      "Non durante le mestruazioni: meglio almeno tre giorni dopo la fine",
+      "Niente rapporti nelle 24-48 ore prima",
+      "Niente ovuli, creme o lavande vaginali nei due giorni prima"
+     ],
+     "chiusura": "Se è incinta il test si può fare. Se ha perdite di sangue fuori dal ciclo o dopo i rapporti, non aspetti la data dello screening: venga a farsi vedere."
+    },
+    {
+     "titolo": "Se è passato tanto tempo",
+     "paragrafi": [
+      "Capita che una donna rimandi per dieci anni, e poi si vergogni di dirlo. Non deve giustificarsi. Mi dica solo quando ha fatto l’ultimo esame e, se ce l’ha, porti il referto. Si riparte da lì."
+     ]
+    }
+   ]
+  }
+ ],
+ "instagram": {
+  "handle": "dott.ssa.carmela.amore",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Pap test o HPV test? Non sono la stessa cosa.",
+    "immagine": "/amore-3qcs/img/laboratorio.webp",
+    "didascalia": "Il pap test guarda le cellule, l’HPV test cerca il virus. Dai 25 ai 29 anni si fa il primo, ogni tre anni. Dai 30 il secondo, ogni cinque.",
+    "hashtag": "#paptest #hpv #ginecologa #bologna"
+   },
+   {
+    "stile": "numero",
+    "numero": "3 su 10",
+    "titolo": "Quando un figlio non arriva, la causa è maschile in tre casi su dieci.",
+    "didascalia": "In altri tre è femminile, in due riguarda entrambi, in due non si trova. Per questo gli esami si fanno in coppia, dall’inizio.",
+    "hashtag": "#fertilità #coppia #bologna"
+   },
+   {
+    "stile": "foto",
+    "titolo": "La morfologica si fa tra la 20ª e la 23ª settimana.",
+    "immagine": "/amore-3qcs/img/ecografia.webp",
+    "didascalia": "È l’ecografia più lunga: testa, viso, colonna, cuore, pancia, mani e piedi. Se il bambino è girato male, si riprova dopo una passeggiata.",
+    "hashtag": "#gravidanza #ecografiamorfologica #bologna"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "dottoressac.amore@gmail.com",
+  "luoghi": [
+   {
+    "tipo": "Studio ginecologico",
+    "nome": "Studio Dottoressa Amore",
+    "breve": "Via A. C. Ducati 8/2",
+    "indirizzo": "Via Antonio Cavalieri Ducati 8/2",
+    "citta": "40132 Bologna",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di Bologna"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Mi racconti come sta.",
+  "testo": "Scriva due righe o chiami lo studio. Scelga, se può, un giorno lontano dal ciclo e porti gli ultimi esami.",
+  "telefono": "+39051403232",
+  "telefonoLabel": "051 403232",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottoressa",
+  "oggettoMail": "Richiesta di visita ginecologica",
+  "calendario": {
+   "titolo": "Scelga giorno e orario",
+   "intro": "Ricevo su appuntamento dal lunedì al venerdì, 9-20, e il sabato, 9-14. Mi dica quando preferisce: lo studio La ricontatta per confermare.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00",
+    "13:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00",
+    "19:00"
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari indicativi, da confermare con lo studio.",
+   "tipi": [
+    "Prima visita",
+    "Controllo",
+    "Ecografia"
+   ],
+   "motivi": [
+    "Visita ginecologica",
+    "Gravidanza ed ecografie",
+    "Difficoltà ad avere un figlio",
+    "Pap test, HPV, colposcopia",
+    "Ecografia",
+    "Contraccezione",
+    "Menopausa",
+    "Incontinenza e pavimento pelvico",
+    "Medicina estetica"
+   ],
+   "motiviFrase": [
+    "un controllo ginecologico",
+    "seguire la gravidanza",
+    "difficoltà ad avere un figlio",
+    "un controllo con pap test o HPV test",
+    "un’ecografia",
+    "la contraccezione",
+    "la menopausa",
+    "il pavimento pelvico",
+    "un trattamento di medicina estetica"
+   ],
+   "luoghi": [
+    {
+     "nome": "Bologna · Via A. C. Ducati 8/2",
+     "frase": "lo studio di Bologna"
+    }
+   ],
+   "privacy": null,
+   "privacyTesto": "I dati inseriti servono solo a preparare il messaggio di richiesta: non vengono salvati da questa pagina.",
+   "notePlaceholder": "Per esempio la data dell’ultima mestruazione o gli esami già fatti"
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#F1ECF6",
+   "ink": "#241826",
+   "muted": "#665A6B",
+   "line": "#DDD3E4",
+   "brand": "#BF005F",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#B7A0CF",
+   "deep": "#1D1220",
+   "deep-ink": "#CDBFD3",
+   "urgenza": "#B3261E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Ysabeau:wght@400;500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Ysabeau",
+  "fontTesti": "Wix Madefor Text",
+  "fontUi": "Wix Madefor Text",
+  "favicon": "/amore-3qcs/img/marchio.png"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. L’ecografia, i calcoli delle date e le figure del filo sono illustrazioni: non servono a fare diagnosi.",
+ "fonti": {
+  "brand": "/amore-3qcs/brand/brand.json",
+  "pagine": [
+   "https://www.amorecarmela.com/",
+   "https://www.amorecarmela.com/ginecologia",
+   "https://www.amorecarmela.com/gravidanza",
+   "https://www.amorecarmela.com/infertilità",
+   "https://www.amorecarmela.com/medicina-estetica",
+   "https://www.amorecarmela.com/contatti"
+  ]
+ },
+ "tappe": [
+  {
+   "id": "ciclo",
+   "titolo": "Il ciclo",
+   "testo": "Dalla prima visita agli anni della contraccezione: pillola, spirale, infezioni, dolori, cicli che non tornano.",
+   "mot": "Contraccezione"
+  },
+  {
+   "id": "utero",
+   "titolo": "L’utero e le ovaie",
+   "testo": "Pap test, HPV, colposcopia ed ecografia transvaginale, anche con ricostruzione in 3D. Polipi e lesioni si trattano in ambulatorio, quando si può.",
+   "mot": "Pap test, HPV, colposcopia"
+  },
+  {
+   "id": "bacino",
+   "titolo": "Il pavimento pelvico",
+   "testo": "L’amaca di muscoli che regge tutto. Ci ho dedicato un master: prolasso, incontinenza, riabilitazione.",
+   "mot": "Incontinenza e pavimento pelvico"
+  },
+  {
+   "id": "pancia",
+   "titolo": "La gravidanza",
+   "testo": "Seguo la gravidanza dall’inizio al puerperio, anche quella a rischio: ecografie, test genetici, cardiotocografia, alimentazione.",
+   "mot": "Gravidanza ed ecografie"
+  }
+ ],
+ "viste": [
+  {
+   "id": "profilo",
+   "nome": "Il profilo",
+   "testo": "Fronte, naso, labbra, mento. Da qui si vedono anche la colonna e, in basso, la placenta."
+  },
+  {
+   "id": "testa",
+   "nome": "La testa",
+   "testo": "Un ovale bianco, il cranio, con la linea che divide i due emisferi. Il diametro dice quanto cresce."
+  },
+  {
+   "id": "cuore",
+   "nome": "Il cuore",
+   "testo": "Quattro camere scure che si aprono e si chiudono, due per lato, più di 140 volte al minuto."
+  },
+  {
+   "id": "femore",
+   "nome": "Il femore",
+   "testo": "L’osso della coscia, una lineetta bianca con la sua ombra sotto. È una delle misure della crescita."
+  },
+  {
+   "id": "pancino",
+   "nome": "Il pancino",
+   "testo": "Una sezione rotonda, con lo stomaco che appare come una bolla nera: vuol dire che il bambino deglutisce."
+  }
+ ],
+ "epoche": [
+  {
+   "s": 12,
+   "nome": "12 settimane",
+   "testo": "La prima ecografia completa. Si datano le settimane e si conta: uno, due?"
+  },
+  {
+   "s": 21,
+   "nome": "21 settimane",
+   "testo": "La morfologica, tra la 20ª e la 23ª. Si guarda un organo alla volta."
+  },
+  {
+   "s": 32,
+   "nome": "32 settimane",
+   "testo": "L’accrescimento. Si misura quanto cresce, dove sta la placenta, quanto liquido c’è."
+  }
+ ],
+ "punti": [
+  {
+   "id": "collo",
+   "nome": "Collo",
+   "voci": [
+    "Ecografia della tiroide",
+    "Ecocolordoppler dei tronchi sovraortici"
+   ]
+  },
+  {
+   "id": "seno",
+   "nome": "Seno",
+   "voci": [
+    "Visita senologica",
+    "Ecografia mammaria"
+   ]
+  },
+  {
+   "id": "addome",
+   "nome": "Addome",
+   "voci": [
+    "Ecografia dell’addome completo"
+   ]
+  },
+  {
+   "id": "pelvi",
+   "nome": "Utero e ovaie",
+   "voci": [
+    "Visita ginecologica",
+    "Pap test",
+    "HPV test",
+    "Ecografia pelvica transvaginale",
+    "Videocolposcopia",
+    "Tamponi"
+   ]
+  },
+  {
+   "id": "gambe",
+   "nome": "Gambe",
+   "voci": [
+    "Ecocolordoppler venoso delle gambe"
+   ]
+  }
+ ],
+ "pacchetto": [
+  "Ecografia dell’addome completo",
+  "Ecografia mammaria",
+  "Ecografia pelvica transvaginale",
+  "Ecografia della tiroide"
+ ],
+ "cause": [
+  {
+   "id": "lui",
+   "n": 6,
+   "nome": "Lui",
+   "pct": "30%",
+   "testo": "Alterazioni del seme, problemi dei testicoli o della prostata, dotti ostruiti, difficoltà di erezione."
+  },
+  {
+   "id": "lei",
+   "n": 6,
+   "nome": "Lei",
+   "pct": "30%",
+   "testo": "Problemi di ovulazione, endometriosi, tube alterate, anomalie dell’utero, menopausa precoce."
+  },
+  {
+   "id": "due",
+   "n": 4,
+   "nome": "Tutti e due",
+   "pct": "20%",
+   "testo": "Due cause piccole che, sommate, fanno una difficoltà grande. Per questo si guarda la coppia."
+  },
+  {
+   "id": "no",
+   "n": 4,
+   "nome": "Non si trova",
+   "pct": "20%",
+   "testo": "Gli esami sono normali. Non vuol dire che non si possa fare niente: si ragiona su età e tempi."
+  }
+ ],
+ "esami": {
+  "lei": [
+   "Esami ormonali",
+   "Temperatura basale",
+   "Ecografia transvaginale",
+   "Sonosalpingografia, per vedere se le tube sono aperte",
+   "Tamponi",
+   "Trombofilia, celiachia, reumatologia",
+   "Test genetici"
+  ],
+  "lui": [
+   "Consulenza andrologica",
+   "Esami ormonali",
+   "Ecografia testicolare con flussimetria",
+   "Test genetici"
+  ]
+ },
+ "servizi": [
+  {
+   "nome": "Ginecologia",
+   "img": "/amore-3qcs/img/modello.webp",
+   "pos": "50% 40%",
+   "voci": [
+    "Visita ginecologica e senologica",
+    "Pap test, THIN-PREP, HPV test, tamponi",
+    "Videocolposcopia e biopsie",
+    "Contraccezione: pillola e spirale",
+    "Infezioni e malattie sessualmente trasmesse",
+    "Conizzazioni e polipectomie",
+    "Laser per condilomi e piaghette"
+   ]
+  },
+  {
+   "nome": "Gravidanza",
+   "img": "/amore-3qcs/img/pancione.webp",
+   "pos": "50% 50%",
+   "voci": [
+    "Gravidanza fisiologica e a rischio",
+    "Ecografie del primo, secondo e terzo trimestre",
+    "Test genetici prenatali",
+    "Cardiotocografia",
+    "Consulenza sull’alimentazione",
+    "Visite dopo il parto e in puerperio"
+   ]
+  },
+  {
+   "nome": "Menopausa e pavimento pelvico",
+   "img": "/amore-3qcs/img/postura.webp",
+   "pos": "50% 30%",
+   "voci": [
+    "Menopausa naturale, precoce o da farmaci",
+    "Secchezza e atrofia vaginale",
+    "Laser CO₂ frazionato e MonnaLisa Touch",
+    "CaressFlow, con ossigeno e acido ialuronico",
+    "Incontinenza urinaria e fecale",
+    "Prolasso genitale",
+    "Riabilitazione perineale e prostatica"
+   ]
+  },
+  {
+   "nome": "Ecografie",
+   "img": "/amore-3qcs/img/ecografia.webp",
+   "pos": "50% 50%",
+   "voci": [
+    "Pelvica e transvaginale, anche in 3D",
+    "Seno, tiroide, addome",
+    "Cute, sottocute, muscoli e tendini",
+    "Prostata, testicoli, transrettale",
+    "Doppler delle gambe e dei tronchi sovraortici",
+    "Sonosalpingografia e sonoisterografia"
+   ]
+  },
+  {
+   "nome": "Medicina estetica",
+   "img": "/amore-3qcs/img/viso.webp",
+   "pos": "60% 40%",
+   "voci": [
+    "Radiofrequenza viso e corpo",
+    "Epilazione con laser a diodi, Nd:YAG e alessandrite",
+    "Luce pulsata per capillari e macchie",
+    "Pressoterapia"
+   ]
+  }
+ ],
+ "studi": [
+  [
+   "1980",
+   "Laurea in Medicina e Chirurgia",
+   "Università di Bologna"
+  ],
+  [
+   "1984",
+   "Specializzazione in Ginecologia e Ostetricia",
+   "Università di Bologna"
+  ],
+  [
+   "Master di II livello",
+   "Colonproctologia e patologia del pavimento pelvico",
+   "Università di Parma"
+  ],
+  [
+   "Dal 1984",
+   "Studio privato",
+   "Bologna"
+  ]
+ ]
+}

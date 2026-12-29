@@ -1,0 +1,134 @@
+---
+// Layout "filo" (prima demo: Dott.ssa Carmela Amore, ginecologa, Bologna).
+// Il suo marchio è un cuore con una A fatta con un tratto solo: quel tratto esce dal marchio, gira intorno alla sua foto e diventa ciclo, utero, pavimento pelvico, gravidanza, battito (scripts/filo.ts + filo-forme.ts). Poi un'ecografia da muovere davvero (scripts/ecografia.ts).
+// Ysabeau + Wix Madefor Text, magenta del marchio #BF005F, lilla della sua maglia. Prefisso CSS fl-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import Marchio from '../components/MarchioAmore.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { UTERO, PANCIA } from '../scripts/filo-forme';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const S = x.sedi.luoghi[0]; const mot = x.motivi as any[];
+const mail = `mailto:${x.sedi.email}?subject=${encodeURIComponent(P.oggettoMail)}&body=${encodeURIComponent(`Buongiorno Dottoressa, vorrei prenotare una visita per ${mot[0].frase}.`)}`;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['L’ecografia', '#ecografia'], ['Le date', '#date'], ['Fertilità', '#fertilita'], ['Servizi', '#aree'], ['Chi sono', '#chi-sono'], ['Dove sono', '#sedi']]; const h2 = 'fl-h2 font-head';
+const T = Math.PI * 2; const pt = (n: number, f: (t: number) => [number, number]) => 'M' + Array.from({ length: n + 1 }, (_, i) => f(i / n).map((k) => k.toFixed(1)).join(' ')).join('L');
+const DIS: Record<string, [string, string]> = {
+  ciclo: ['0 0 400 400', pt(900, (t) => { const a = t * T, r = 135 + 36 * Math.cos(t * T * 28); return [200 + Math.sin(a) * r + 14 * Math.sin(t * T * 28), 200 - Math.cos(a) * r]; })], utero: ['20 280 960 720', UTERO],
+  bacino: ['0 0 400 260', pt(700, (t) => { const a = t * T * 10, r = 0.14 + 0.86 * t; return [200 + Math.cos(a) * r * 180, 200 - 130 * r * r - Math.sin(a) * r * 52]; })], pancia: ['130 -70 560 1090', PANCIA] };
+const coppie = [0, 2, 1, 3, 0, 1, 2, 0, 1, 3, 1, 0, 2, 1, 0, 3, 1, 2, 0, 3].map((k) => (x.cause as any[])[k].id);
+const corpo = 'M150 16C126 16 114 36 114 62C114 86 124 102 138 110L138 128C130 142 92 144 78 158C62 176 60 220 54 270C50 310 40 350 34 392C30 412 36 428 44 424C52 414 52 398 58 380C70 340 78 290 88 236C94 262 102 284 102 306C100 334 84 356 82 396C80 450 94 500 98 560C98 610 108 660 108 706C104 722 98 734 106 738C118 740 128 734 128 716C132 660 138 610 138 560C142 510 146 470 150 436';
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="flex min-w-0 items-center gap-2.5" aria-label="Dott.ssa Carmela Amore, inizio pagina"><Marchio class="h-11 w-auto shrink-0" /><span class="font-head text-[21px] font-semibold leading-none sm:text-[25px]">Dott.ssa C. Amore</span></a>
+    <nav class="hidden items-center gap-7 text-[15.5px] font-medium xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+    <div class="flex shrink-0 items-center gap-5"><a href={telHref(P.telefono)} class="hidden text-[16px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a><a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15px]">Prenoti</a></div>
+  </div></header>
+
+  <main class="fl">
+    <section class="fl-scena" data-scena id="come-lavoro">
+      <div class="fl-palco" data-palco>
+        <figure class="fl-foto" data-foto><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1058" height="1060" fetchpriority="high" /></figure>
+        <canvas class="fl-tela" data-tela aria-hidden="true"></canvas>
+        <ol class="fl-tappe">{(x.tappe as any[]).map((t, i) => <li data-tappa={i}><svg viewBox={DIS[t.id][0]} aria-hidden="true"><path d={DIS[t.id][1]} vector-effect="non-scaling-stroke" /></svg><div><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p><a href="#prenota" class="fl-link" data-motivo={t.mot}>Prenoti per questo</a></div></li>)}</ol>
+        <div class="fl-battito" data-tappa={x.tappe.length}><h2 class="font-head">E poi c’è il battito.</h2><p>Scenda: può cercarlo Lei, con la sonda in mano.</p></div>
+      </div>
+      <div class="fl-hero" data-hero-section>
+        <h1 class="fl-h1 font-head"><span class="fl-riga"><span data-riga>Seguo le donne,</span></span><span class="fl-riga"><span data-riga>in ogni età.</span></span></h1>
+        <p class="mt-5 max-w-[30rem] text-[18px] leading-relaxed" data-entra>{x.hero.testo}</p>
+        <div class="fl-box mt-7" data-entra><label><span>Perché vuole venire?</span><select data-motivo-h>{mot.map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label><div><a class="btn btn-primary" data-invia href={mail}><Icona nome="mail" /> Scriva una mail</a><a class="btn fl-bordo-s" href={telHref(P.telefono)}><Icona nome="tel" /> {P.telefonoLabel}</a></div></div>
+        <p class="mt-4 text-[15.5px] text-muted" data-entra>{S.breve}, Bologna, zona Borgo Panigale. Dal lunedì al sabato, su appuntamento.</p>
+      </div>
+    </section>
+
+    <!-- ECOGRAFIA -->
+    <section class="fl-eco" id="ecografia" aria-labelledby="t-eco" data-eco>
+      <div class="fl-eco__v"><canvas data-eco-t tabindex="0" role="img" aria-label="Ecografia di un bambino in pancia, disegno interattivo. Con le frecce si muove la sonda."></canvas><canvas data-eco-s aria-hidden="true"></canvas><img data-eco-r hidden src={`${I}eco-profilo.webp`} alt="Disegno di un’ecografia" width="900" height="900" loading="lazy" /><p class="fl-eco__a" data-eco-a>Trascini per muovere la sonda</p></div>
+      <div class="fl-eco__t">
+        <h2 id="t-eco" class={h2}>Muova la sonda</h2>
+        <div class="fl-modo" role="group" aria-label="Tipo di immagine"><button type="button" data-g3="0" aria-pressed="true">In sezione</button><button type="button" data-g3="1" aria-pressed="false">In 3D</button></div>
+        <div class="fl-sett"><label for="sett"><b class="font-head" data-sett-n>21 settimane</b></label><input id="sett" type="range" min="11" max="36" step="1" value="21" data-sett /><div>{(x.epoche as any[]).map((e) => <button type="button" data-ep={e.s} style={`left:${((e.s - 11) / 25) * 100}%`} aria-label={`Vai a ${e.nome}`}>{e.s}ª</button>)}</div><p data-sett-t aria-live="polite">{x.epoche[1].testo}</p></div>
+        <div data-viste><p class="mt-6 text-[15px] text-deep-ink">Che cosa cerco</p><div class="fl-chips fl-chips--sc mt-2" role="group" aria-label="Che cosa cerco">{(x.viste as any[]).map((v, i) => <button type="button" data-vista={v.id} aria-pressed={i === 0 ? 'true' : 'false'}>{v.nome}</button>)}</div></div>
+        <p class="fl-eco__d" data-eco-d aria-live="polite">{x.viste[0].testo}</p>
+        <div class="mt-6 flex flex-wrap gap-3"><a href="#prenota" class="btn btn-primary" data-motivo="Gravidanza ed ecografie">Prenoti l’ecografia</a><button type="button" class="btn fl-bordo" data-suono aria-pressed="false">Senta il battito</button></div>
+      </div>
+    </section>
+
+    <!-- DATE -->
+    <section class="fl-date" id="date" aria-labelledby="t-date"><div class="fl-largo">
+      <div class="fl-date__s"><h2 id="t-date" class={h2} data-reveal>Le Sue date</h2>
+        <div class="fl-modo fl-modo--ch mt-7" role="group" aria-label="Che cosa vuole sapere"><button type="button" data-cal="attesa" aria-pressed="true">Aspetto un bambino</button><button type="button" data-cal="cerco" aria-pressed="false">Lo sto cercando</button></div>
+        <label class="fl-campo mt-7">Primo giorno dell’ultima mestruazione<input type="date" data-um /></label>
+        <label class="fl-campo mt-5">Il ciclo dura di solito <b><span data-ciclo-n>28</span> giorni</b><input type="range" min="21" max="35" value="28" data-ciclo aria-label="Durata del ciclo in giorni" /></label>
+        <p class="mt-6 min-h-[3rem] text-[15.5px] leading-relaxed text-muted" data-date-nota aria-live="polite"></p></div>
+      <div class="fl-date__r">
+        <div data-pan="attesa"><p class="fl-parto"><span>Data presunta del parto</span><b class="font-head" data-parto></b><span data-oggi></span></p><ol class="fl-esami" data-esami></ol><button type="button" class="btn fl-bordo-s mt-6" data-ics><Icona nome="calendario" /> Salvi tutto in agenda</button></div>
+        <div data-pan="cerco" hidden><div class="fl-anello"><svg viewBox="0 0 400 400" data-anello role="img" aria-label="I giorni del ciclo, con quelli fertili in evidenza"></svg><p><b class="font-head" data-fert></b><span>i giorni più fertili</span></p></div><ul class="fl-fin" data-fin></ul></div>
+      </div>
+    </div></section>
+
+    <!-- FERTILITA -->
+    <section class="fl-fert" id="fertilita" aria-labelledby="t-fert"><div class="fl-largo">
+      <h2 id="t-fert" class={h2} data-reveal>Venti coppie che ci provano da un anno</h2>
+      <div class="fl-fert__g"><div class="fl-cop" data-coppie role="img" aria-label="Venti coppie, colorate secondo la causa scelta">{coppie.map((c) => <svg viewBox="0 0 92 78" data-c={c}><g><circle cx="30" cy="18" r="12" /><path d="M8 72C8 48 16 38 30 38C38 38 44 42 47 49" /></g><g><circle cx="62" cy="20" r="11" /><path d="M84 72C84 50 76 40 62 40C48 40 41 52 41 72" /></g></svg>)}</div>
+        <div><p class="text-[17.5px] leading-relaxed">Perché il figlio non arriva? Scelga, e guardi quante sono.</p><div class="fl-chips mt-4" role="group" aria-label="Causa">{(x.cause as any[]).map((c, i) => <button type="button" data-causa={c.id} aria-pressed={i === 0 ? 'true' : 'false'}>{c.nome}</button>)}</div>
+          <p class="fl-pct font-head" data-pct>{x.cause[0].pct}</p><p class="min-h-[5rem] max-w-md text-[17.5px] leading-relaxed" data-causa-t aria-live="polite">{x.cause[0].testo}</p></div></div>
+      <div class="fl-esa"><h3 class="font-head">Gli esami si fanno in due</h3><div><h4>Per lei</h4><ul>{x.esami.lei.map((k: string) => <li>{k}</li>)}</ul></div><div><h4>Per lui</h4><ul>{x.esami.lui.map((k: string) => <li>{k}</li>)}</ul><p class="mt-6 flex flex-wrap gap-4"><a href="#prenota" class="btn btn-primary" data-motivo="Difficoltà ad avere un figlio">Venite in due</a></p></div></div>
+    </div></section>
+
+    <!-- CONTROLLO -->
+    <section class="fl-con" aria-labelledby="t-con" id="controllo"><div class="fl-largo">
+      <div class="fl-corpo"><svg viewBox="0 0 300 750" aria-hidden="true"><path d={corpo} pathLength="1" data-corpo /><path d={corpo} pathLength="1" data-corpo transform="translate(300 0) scale(-1 1)" /></svg>
+        {(x.punti as any[]).map((p) => <button type="button" data-punto={p.id} class={`fl-p fl-p--${p.id}`} aria-label={p.nome} aria-expanded={p.id === 'pelvi' ? 'true' : 'false'}><i></i></button>)}</div>
+      <div><h2 id="t-con" class={h2} data-reveal>Componga il Suo controllo</h2><p class="mt-5 max-w-lg text-[17.5px] leading-relaxed">Tocchi una zona e scelga gli esami. Preparo io la richiesta, poi in studio vediamo insieme che cosa serve davvero.</p>
+        <div class="fl-voci">{(x.punti as any[]).map((p) => <fieldset data-gruppo={p.id} hidden={p.id !== 'pelvi'}><legend class="font-head">{p.nome}</legend>{p.voci.map((v: string) => <label><input type="checkbox" value={v} checked={v === 'Visita ginecologica'} /><span>{v}</span></label>)}</fieldset>)}</div>
+        <div class="fl-lista"><p data-lista-t aria-live="polite"></p><div class="mt-4 flex flex-wrap gap-3"><a class="btn btn-primary" data-lista-m href={mail}><Icona nome="mail" /> Mandi la richiesta</a><button type="button" class="btn fl-bordo-s" data-pacchetto>Pacchetto ecografico completo</button></div></div></div>
+    </div></section>
+
+    <!-- PAVIMENTO -->
+    <section class="fl-pav" id="pavimento" aria-labelledby="t-pav"><canvas data-pav aria-hidden="true"></canvas><div class="fl-pav__t">
+      <h2 id="t-pav" class={h2}>Alleni i muscoli che non vede</h2><p class="mt-5 max-w-md text-[17.5px] leading-relaxed">Stringa come per trattenere l’aria. Pancia e glutei fermi, il respiro continua.</p>
+      <div class="fl-modo fl-modo--ch mt-6" role="group" aria-label="Tipo di esercizio"><button type="button" data-es="lente" aria-pressed="true">Lente</button><button type="button" data-es="rapide" aria-pressed="false">Rapide</button></div>
+      <p class="fl-fase font-head" data-fase aria-live="polite">Quando è pronta</p><p class="text-[16.5px] text-muted" data-conta>Otto ripetizioni, due minuti.</p>
+      <div class="mt-5 flex flex-wrap items-center gap-4"><button type="button" class="btn btn-primary" data-via>Cominci</button><a href={`/${m.slug}/blog/pavimento-pelvico`} class="fl-link">Quando chiedere aiuto</a></div>
+      <p class="mt-5 max-w-md text-[15px] leading-relaxed text-muted">Se sente dolore, o Le sembra di spingere invece di stringere, si fermi: prima serve una visita.</p></div></section>
+
+    <!-- SERVIZI -->
+    <section class="fl-serv" id="aree" aria-labelledby="t-serv"><div class="fl-largo"><h2 id="t-serv" class={h2} data-reveal>Di che cosa mi occupo</h2>
+      <div class="fl-righe">{(x.servizi as any[]).map((s, i) => <article data-serv><h3><button type="button" class="font-head" aria-expanded={i === 0 ? 'true' : 'false'} aria-controls={`sv-${i}`}>{s.nome}</button></h3><div id={`sv-${i}`} class="fl-righe__c"><div><ul>{s.voci.map((k: string) => <li>{k}</li>)}</ul><img src={s.img} alt="" width="1300" height="867" loading="lazy" style={`object-position:${s.pos}`} /></div></div></article>)}</div>
+    </div></section>
+
+    <!-- CHI SONO -->
+    <section class="fl-chi" id="chi-sono" aria-labelledby="t-chi"><div class="fl-largo">
+      <figure data-chi-f><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1058" height="1060" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2} data-reveal>Chi sono</h2><p class="mt-6 font-head text-[25px] font-medium leading-snug sm:text-[30px]">Mi sono laureata e specializzata a Bologna, e qui ho il mio studio dal 1984.</p><p class="mt-5 max-w-xl text-[17.5px] leading-relaxed">Seguo le mie pazienti dall’infanzia alla menopausa. Durante la visita ascolto prima i sintomi e poi guardo il resto: la salute generale, il lavoro, la famiglia. Se c’è un’urgenza cerco di riceverLa presto, anche fuori orario.</p>
+        <dl class="fl-studi" data-stagger>{(x.studi as string[][]).map(([a, t, d]) => <div><dt>{a}</dt><dd><b>{t}</b>{d}</dd></div>)}</dl></div>
+    </div></section>
+
+    <!-- SEDE -->
+    <section class="fl-sede" id="sedi" aria-labelledby="t-sede"><img src={`${I}piedini.webp`} alt="I piedi di un neonato tra le mani della madre" width="1700" height="1133" loading="lazy" data-scorre /><div class="fl-sede__c"><h2 id="t-sede" class={h2}>Via Ducati 8/2, Bologna</h2><p class="mt-4 text-[17.5px] leading-relaxed">Siamo a Borgo Panigale. Ricevo su appuntamento dal lunedì al venerdì, 9-20, e il sabato, 9-14.</p><p class="mt-5 grid gap-2 text-[17.5px] font-semibold"><a href={telHref(P.telefono)}><Icona nome="tel" class="h-5 w-5" /> {P.telefonoLabel}</a><a href="tel:+393395443060"><Icona nome="tel" class="h-5 w-5" /> 339 544 3060</a><a href={`mailto:${x.sedi.email}`}><Icona nome="mail" class="h-5 w-5" /> {x.sedi.email}</a></p><div class="mt-6 flex flex-wrap gap-3"><a href="#prenota" class="btn btn-primary">Scelga un giorno</a><a href={mapsHref(S.indirizzo, S.citta)} target="_blank" rel="noopener" class="btn fl-bordo-s"><Icona nome="pin" /> Come arrivare</a></div></div></section>
+
+    <div class="stile-filo bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section id="articoli" class="px-4 py-16 sm:px-8 sm:py-28"><div class="mx-auto max-w-[1360px]">
+      <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Da leggere</h2><a href={`/${m.slug}/blog`} class="fl-link">Tutti gli articoli</a></div>
+      <div class="fl-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1500" height="1000" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[2.4rem] font-semibold leading-none sm:text-[3.2rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-[18px] border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="flex aspect-square flex-col"><img src={p.immagine} alt="" width="1500" height="1000" loading="lazy" class="min-h-0 w-full flex-1 object-cover" /><p class="bg-brand px-5 pb-5 pt-4 font-head text-[1.85rem] font-semibold leading-[1.05] text-white">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="flex aspect-square flex-col justify-between bg-surface p-6"><p class="font-head text-[6.6rem] font-semibold leading-[.8] text-brand">{p.numero}</p><p class="font-head text-[1.95rem] font-semibold leading-[1.08]">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[14.5px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="fl-fine" data-cta-finale><canvas data-fine aria-hidden="true"></canvas><div class="fl-largo"><h2 class={h2}>{P.titolo}</h2><p class="mt-5 max-w-lg text-[18px] leading-relaxed">{P.testo}</p><div class="mt-8 flex flex-wrap gap-3"><a href="#prenota" class="btn fl-chiaro"><Icona nome="calendario" /> Scelga un giorno</a><a href={telHref(P.telefono)} class="btn fl-bordo"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div></section>
+  </main>
+  <script type="application/json" id="fl-dati" set:html={JSON.stringify({ I, mail: x.sedi.email, ogg: P.oggettoMail, viste: x.viste, epoche: x.epoche, cause: x.cause, pacchetto: x.pacchetto, slug: m.slug })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/amore.ts';</script>
+</Base>

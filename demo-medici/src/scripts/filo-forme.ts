@@ -1,0 +1,24 @@
+// Le forme del filo della dott.ssa Amore: il suo marchio, il ciclo, l'utero, il pavimento pelvico, la gravidanza, il battito.
+import { daFunzione, daTracciato, type Forma } from './filo';
+const T = Math.PI * 2, ss = (a: number, b: number, x: number) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+export const CUORE = 'M710 635C520 625 370 560 268 405C238 350 232 290 258 248C302 182 400 160 497 170C512 88 590 2 695 2C770 6 850 62 872 160C892 262 850 420 710 635';
+export const LETTERA = 'M205 520C260 570 310 592 360 590C470 580 560 440 640 335C720 225 770 165 840 165C780 185 740 330 712 625C705 500 650 408 565 408C510 408 470 440 472 466C476 495 530 502 570 501C650 498 740 490 790 475C815 465 822 442 845 440';
+export const UTERO = 'M452 960C450 880 452 800 440 730C410 640 352 560 346 452C345 420 330 398 296 388C232 370 176 336 122 352C70 368 44 420 62 470C70 440 86 452 88 486C100 452 118 466 116 498C140 470 160 480 158 520C130 560 146 612 194 616C246 618 268 566 240 528C218 500 180 500 160 524C150 470 160 430 200 424C250 418 300 440 346 440C356 352 424 316 500 316C576 316 644 352 654 440C700 440 750 418 800 424C840 430 850 470 840 524C820 500 782 500 760 528C732 566 754 618 806 616C854 612 870 560 842 520C840 480 860 470 884 498C882 466 900 452 912 486C914 452 930 440 938 470C956 420 930 368 878 352C824 336 768 370 704 388C670 398 655 420 654 452C648 560 590 640 560 730C548 800 550 880 548 960C530 900 516 820 506 740C520 640 580 560 584 470C586 420 540 404 500 404C460 404 414 420 416 470C420 560 480 640 494 740C490 820 486 880 484 930';
+export const PANCIA = 'M214 1000C176 900 170 820 206 742C236 682 262 640 250 560C240 480 206 420 214 336C222 262 276 216 300 166C312 138 306 118 296 98C250 70 252 -10 314 -34C376 -56 432 -10 424 52C420 84 404 104 384 116C372 126 372 150 384 176C404 216 470 262 500 306C520 340 500 374 462 378C446 380 440 392 452 402C560 440 660 530 652 650C646 760 540 836 420 830C330 822 286 740 296 650C304 560 350 484 428 470C456 466 480 490 470 516C420 512 376 552 388 608C392 622 392 630 384 644C348 690 346 748 392 784C432 812 492 800 520 764C544 730 566 706 578 676C584 654 558 644 544 664C526 692 520 730 536 752C550 768 572 764 580 752C560 770 520 752 498 720C484 700 476 672 484 648C500 654 512 646 510 630C516 624 514 616 512 612C528 610 528 602 516 592C520 560 504 526 470 516';
+export function forme(): Record<string, Forma> {
+  const cuore = daTracciato(`${CUORE}C660 700 300 640 205 520${LETTERA.slice(8)}`, 1110, 636, 1.5, (t) => 0.16 * Math.sin(t * 9));
+  // nella hero: due giri intorno alla foto, poi il cuore piccolo accanto
+  const cx = (i: number): number[] => { const k = Math.min(cuore.length / 3 - 1, Math.max(0, Math.round(i))) * 3; return [cuore[k] * 0.34 + 1.25, cuore[k + 1] * 0.34 + 0.6, 0.3]; };
+  const c0 = cx(0), c1 = cx(cuore.length * 0.02), dx = c0[0] - c1[0], dy = c0[1] - c1[1], dl = Math.hypot(dx, dy) || 1;
+  const N = [[-2.3, -1.34, 0.2], [-1.75, -1.34, 0.3], [-1.1, -1.06, 0.42], [-0.3, -0.72, 0.5], [0.6, -0.68, 0.42], [1.14, -0.62, 0.05], [0.8, -0.5, -0.4], [0, -0.42, -0.5], [-0.8, -0.42, -0.4], [-1.16, -0.5, 0.05], [-0.8, -0.56, 0.4], [0, -0.44, 0.5], [0.72, -0.3, 0.42], [1.1, -0.06, 0.34], [c0[0] + (dx / dl) * 0.12, c0[1] + (dy / dl) * 0.12, 0.3], c0];
+  const curva = (u: number) => { const n = N.length - 1, k = Math.min(n - 1, Math.floor(u * n)), f = u * n - k, P = (j: number) => N[Math.min(n, Math.max(0, j))]; return [0, 1, 2].map((a) => { const [p, q, r, s] = [P(k - 1)[a], P(k)[a], P(k + 1)[a], P(k + 2)[a]]; return 0.5 * (2 * q + (r - p) * f + (2 * p - 5 * q + 4 * r - s) * f * f + (3 * q - p - 3 * r + s) * f * f * f); }) as [number, number, number]; };
+  const base = daFunzione((t) => (t < 0.62 ? curva(t / 0.62) : (cx(((t - 0.62) / 0.38) * (cuore.length / 3 - 1)) as [number, number, number])));
+  return {
+    hero: base, cuore,
+    ciclo: daFunzione((t) => { const a = Math.PI / 2 - t * T * 1.0, b = t * T * 28, r = 0.72 + 0.19 * Math.cos(b); return [Math.cos(a) * r, Math.sin(a) * r, 0.19 * Math.sin(b) + 0.05 * Math.sin(a * 2)]; }),
+    utero: daTracciato(UTERO, 1000, 1240, 2.15, (t) => 0.14 * Math.sin(t * T * 2) * Math.sin(t * Math.PI)),
+    bacino: daFunzione((t) => { const a = t * T * 11, r = 0.14 + 0.86 * Math.pow(t, 0.8), o = 1 + 0.035 * Math.sin(a * 4.5); return [Math.cos(a) * r * o * 0.98, -0.42 + 0.62 * r * r + 0.10 * Math.cos(a * 2) * r, Math.sin(a) * r * o * 0.78]; }),
+    pancia: daTracciato(PANCIA, 840, 1000, 1.72, (t) => 0.12 * Math.sin(t * 8)),
+    battito: daFunzione((t) => { const x = -3.2 + t * 6.4, f = ((x + 9) * 0.92) % 1, g = (c: number, w: number, h: number) => h * Math.exp(-(((f - c) / w) ** 2)); return [x, g(0.3, 0.035, 0.09) - g(0.44, 0.016, 0.13) + g(0.49, 0.022, 0.72) - g(0.54, 0.018, 0.24) + g(0.72, 0.05, 0.14), 0]; }),
+  };
+}

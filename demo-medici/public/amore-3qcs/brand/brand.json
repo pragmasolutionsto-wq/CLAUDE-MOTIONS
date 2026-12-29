@@ -1,0 +1,25 @@
+{
+ "medico": "Dott.ssa Carmela Amore",
+ "specialita": "Ginecologia e ostetricia",
+ "sito": "https://www.amorecarmela.com/",
+ "instagram": null,
+ "facebook": "amorecarmelaginecologa",
+ "logo": "cuore magenta con A a un tratto, png 204px (ridisegnato in vettoriale)",
+ "colori": {
+  "magenta": "#BF005F",
+  "nero": "#000000",
+  "lilla_maglia": "#B7A0CF"
+ },
+ "font_demo": "Ysabeau + Wix Madefor Text",
+ "foto": "un solo ritratto vero, 529x530; il resto del sito e repertorio Depositphotos/Shutterstock",
+ "discrepanze": [
+  "orari: home 8-20 e sab 8-14, contatti 9-20 e sab 9-14, scheda Google nel codice 7:30-21",
+  "6 immagini della home portano a /terapiedentali (404)",
+  "testi segnaposto visibili: Slide title, Write your caption here, Button"
+ ],
+ "contatti": {
+  "telefono": "051 403232",
+  "mobile": "339 544 3060",
+  "email": "dottoressac.amore@gmail.com"
+ }
+}
