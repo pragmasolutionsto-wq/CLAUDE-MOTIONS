@@ -1,5 +1,5 @@
 // Calendario di richiesta prenotazione: giorno → orario → dati → invio (WhatsApp o mail già compilati).
-type Cfg = { giorni: number[]; mattina: string[]; pomeriggio: string[]; settimane: number; wa: string; email: string; oggetto: string; saluto?: string; soloPom?: number[]; soloMat?: number[]; giorniSede?: Record<string, number[]> };
+type Cfg = { giorni: number[]; mattina: string[]; pomeriggio: string[]; settimane: number; wa: string; sms?: string; email: string; oggetto: string; saluto?: string; soloPom?: number[]; soloMat?: number[]; giorniSede?: Record<string, number[]> };
 
 const sez = document.querySelector<HTMLElement>('[data-calendario]');
 if (sez) {
@@ -167,10 +167,13 @@ if (sez) {
     const oggetto = `${cfg.oggetto} – ${fmtBreve.format(giorno!)} ore ${ora}`;
     invio.href = cfg.wa
       ? `https://wa.me/${cfg.wa}?text=${encodeURIComponent(testo)}`
+      : cfg.sms ? `sms:+${cfg.sms}?&body=${encodeURIComponent(testo)}`
       : `mailto:${cfg.email}?subject=${encodeURIComponent(oggetto)}&body=${encodeURIComponent(testo)}`;
     if (cfg.wa) { invio.target = '_blank'; invio.rel = 'noopener'; }
     invio.click();
     fatto.classList.remove('hidden');
+    const tx = fatto.querySelector<HTMLElement>('[data-testo]'), co = fatto.querySelector<HTMLButtonElement>('[data-copia]');
+    if (tx && co) { tx.textContent = testo; co.textContent = 'Copi il testo'; co.onclick = () => navigator.clipboard?.writeText(testo).then(() => { co.textContent = 'Copiato'; }).catch(() => { getSelection()?.selectAllChildren(tx); }); }
     passo(2);
   });
 

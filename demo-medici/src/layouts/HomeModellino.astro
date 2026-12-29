@@ -1,0 +1,109 @@
+---
+// Layout "modellino" (prima demo: Dott. Benedetto Bianchi, oculista, Frosinone, Anagni e Ferentino).
+// Sulla sua scrivania, nella foto vera, c'è un modellino dell'occhio: allo scroll si alza dalla base, diventa 3D (scripts/modellino.ts) e si smonta fino alla retina e al laser.
+// SUSE + Asap, rosso della croce del suo marchio, verde del vetro della scrivania. Prefisso CSS md-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Com’è fatto', '#come-lavoro'], ['Il laser', '#laser'], ['Diabete', '#diabete'], ['Gocce', '#gocce'], ['Visite', '#aree'], ['Dove ricevo', '#sedi']]; const h2 = 'md-h2 font-head';
+const vai = (h: string) => (h.startsWith('#') ? h : `/${m.slug}/${h}`);
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 border-b border-line bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="block shrink-0" aria-label="Dott. Benedetto Bianchi, inizio pagina"><img src={`${I}logo.webp`} alt="Dott. Benedetto Bianchi" width="344" height="40" class="h-[23px] w-auto sm:h-[30px]" /></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[17px] font-medium xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="md">
+    <section class="md-scena" data-scena id="come-lavoro"><div class="md-palco" data-palco>
+      <div class="md-foto" data-foto><div data-camera><img data-senza-occhio src={`${I}scrivania-senza.webp`} alt="" width="1778" height="780" /><img data-con-occhio src={`${I}scrivania.webp`} alt="Il Dott. Benedetto Bianchi alla scrivania del suo studio, con un modellino dell’occhio davanti" width="1778" height="780" fetchpriority="high" /></div></div>
+      <div class="md-hero" data-hero-section data-pannello>
+        <h1 class="md-h1 font-head"><span class="md-riga"><span data-riga>L’occhio,</span></span> <span class="md-riga"><span data-riga>pezzo per pezzo</span></span></h1>
+        <p class="md-hero__p" data-entra>{x.hero.testo}</p>
+        <div class="md-az" data-entra><a class="btn btn-primary" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="md-link" href={telHref(P.telefono)}>{P.telefonoLabel}</a></div></div>
+      <canvas class="md-tela" data-c-scena role="img" aria-label="Modello dell’occhio che si apre nei suoi pezzi"></canvas>
+      <div class="md-et" data-et-box aria-hidden="true">{(x.pezzi as any[]).map((p) => <span data-et={p.z}>{p.nome}</span>)}</div>
+      <div class="md-carta" data-carta>
+        <ol class="md-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="900" height="620" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+        <div class="md-torre">{passi.map((t, i) => <button type="button" data-vai={i}><span>{t.nome}</span></button>)}</div>
+      </div>
+    </div></section>
+
+    <!-- LASER -->
+    <section class="md-las" id="laser" aria-labelledby="t-las"><div class="md-las__g">
+      <div class="md-las__v" data-las-box><canvas data-c-las role="img" aria-label="La retina vista dall’interno: tocchi per sparare il laser"></canvas><img data-ris hidden src={`${I}t-laser.webp`} alt="Raggio laser sulla retina" width="900" height="620" loading="lazy" /></div>
+      <div class="md-las__c"><h2 id="t-las" class={h2}>Il laser, colpo per colpo</h2>
+        <p class="md-las__i">Dal 1998 seguo il laser della retina all’ospedale di Frosinone. Qui può provare Lei: tocchi la retina dove serve.</p>
+        <div class="md-casi" role="group" aria-label="Che cosa si tratta">{(x.laser as any[]).map((c, i) => <button type="button" data-caso={i} aria-pressed={i === 0 ? 'true' : 'false'}>{c.nome}</button>)}</div>
+        <div class="md-esito" aria-live="polite"><p class="md-h3 font-head" data-la-t></p><p data-la-d></p></div>
+        <div class="md-conta"><p><b class="font-head" data-la-n>0</b> <span data-la-u>colpi</span></p><div class="md-prog"><i data-la-p></i></div><p data-la-m></p></div>
+        <div class="md-az"><button type="button" class="btn md-chiaro" data-la-fai>Lo completi al posto mio</button><button type="button" class="md-link" data-la-via>Ricominci</button></div></div>
+    </div></section>
+
+    <!-- DIABETE -->
+    <section class="md-dia" id="diabete" aria-labelledby="t-dia"><div class="md-largo">
+      <div class="md-testa"><h2 id="t-dia" class={h2}>Ci vede bene, e la retina è già malata</h2><p>Con il diabete succede spesso. Sposti il cursore: da una parte c’è quello che vedo io, dall’altra quello che vede Lei.</p></div>
+      <div class="md-dia__g">
+        <figure><canvas data-c-dia width="760" height="760" role="img" aria-label="Fondo dell’occhio nello stadio scelto"></canvas><figcaption>Quello che vedo io</figcaption></figure>
+        <figure><div class="md-vista" data-vista><img src={`${I}glucometro.webp`} alt="Due mani che misurano la glicemia" width="1100" height="1100" loading="lazy" /><img class="md-vista__s" src={`${I}glucometro.webp`} alt="" width="1100" height="1100" loading="lazy" /><canvas data-c-ombre width="560" height="560" aria-hidden="true"></canvas></div><figcaption>Quello che vede Lei</figcaption></figure>
+      </div>
+      <div class="md-dia__c"><label class="md-rng"><span><b data-di-n></b></span><input type="range" min="0" max="4" step="1" value="1" data-stadio aria-label="Stadio della retinopatia" /></label>
+        <div class="md-dia__t" aria-live="polite"><p data-di-t></p><p><b>Quando ci rivediamo:</b> <span data-di-c></span></p></div>
+        <div class="md-az"><a href="#prenota" class="btn btn-primary" data-motivo="Controllo per il diabete">Prenoti il controllo</a><a class="md-link" href={`/${m.slug}/articolo`}>Diabete e occhi, per esteso</a></div></div>
+      <p class="md-nota">Intervalli indicativi. Li decido con Lei dopo aver visto la retina, e cambiano in gravidanza o se la glicemia è molto instabile.</p></div></section>
+
+    <!-- CHI SONO -->
+    <section class="md-chi" id="chi-sono" aria-labelledby="t-chi">
+      <figure><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1870" height="780" loading="lazy" /></figure>
+      <div class="md-largo md-chi__g"><div><h2 id="t-chi" class={h2} data-reveal>{x.bio.titolo}</h2>{x.bio.paragrafi.map((p: string) => <p>{p}</p>)}
+          <p class="md-num"><b class="font-head" data-conta="3345">3345</b><span>interventi sugli occhi eseguiti dal 1993</span></p></div>
+        <div><dl data-stagger>{(x.anni as string[][]).map(([a, t]) => <div><dt class="font-head">{a}</dt><dd>{t}</dd></div>)}</dl>
+          <div class="md-tv" data-tv="OkxHwkQ4FLE"><button type="button"><Icona nome="freccia" /><span><b class="font-head">Guardi il servizio del TG2 Salute</b><small>Diabete e retina, meno di tre minuti</small></span></button></div></div></div></section>
+
+    <!-- GOCCE -->
+    <section class="md-goc" id="gocce" aria-labelledby="t-goc"><div class="md-largo md-goc__g">
+      <div><h2 id="t-goc" class={h2}>Le gocce, all’ora giusta</h2><p class="md-p">Nel glaucoma la cura funziona se non si salta. Copi quello che c’è scritto sulla ricetta e metta gli orari nel telefono.</p>
+        <div class="md-fla" data-flaconi>{[0, 1, 2].map((i) => <div data-fla={i} hidden={i > 0}><input type="text" maxlength="28" placeholder={`Nome del ${['primo', 'secondo', 'terzo'][i]} flacone`} aria-label={`Nome del ${['primo', 'secondo', 'terzo'][i]} flacone`} data-fnome /><div role="group" aria-label="Quante volte al giorno">{[1, 2, 3].map((n) => <button type="button" data-volte={n} aria-pressed={n === (i ? 1 : 2) ? 'true' : 'false'}>{n} {n > 1 ? 'volte' : 'volta'}</button>)}</div></div>)}
+          <div class="md-az"><button type="button" class="md-link" data-piu>Aggiunga un flacone</button><button type="button" class="md-link" data-meno hidden>Ne tolga uno</button></div></div>
+        <div class="md-due"><label class="md-rng"><span><b>Mi sveglio alle</b><i data-sv-t></i></span><input type="range" min="300" max="600" step="15" value="420" data-sveglia /></label><label class="md-rng"><span><b>Vado a letto alle</b><i data-le-t></i></span><input type="range" min="1230" max="1470" step="15" value="1380" data-letto /></label></div></div>
+      <div class="md-goc__v"><svg viewBox="0 0 400 400" data-quadrante role="img" aria-label="Orologio di 24 ore con gli orari delle gocce"><circle cx="200" cy="200" r="150" class="q-f" /><path class="q-n" data-notte />{Array.from({ length: 24 }, (_, i) => <line x1="200" y1={i % 6 ? 58 : 54} x2="200" y2="66" transform={`rotate(${i * 15 + 180} 200 200)`} />)}<text x="200" y="35">12</text><text x="200" y="384">24</text><text x="376" y="207">18</text><text x="24" y="207">6</text><g data-tacche></g></svg>
+        <div class="md-goc__o"><ol data-orari-gocce></ol></div></div>
+      <div class="md-goc__f"><button type="button" class="btn btn-primary" data-ics><Icona nome="salva" /> Metta gli orari nel telefono</button><a class="md-link" href={`/${m.slug}/blog/gocce-glaucoma`}>Come si mette una goccia</a><p class="md-nota">Scarica un file per il calendario, con un avviso ogni giorno per tre mesi. Tra un flacone e l’altro passano dieci minuti. Se la ricetta indica un’ora precisa, vale la ricetta.</p></div>
+    </div></section>
+
+    <!-- AREE -->
+    <section class="md-aree" id="aree" aria-labelledby="t-aree"><div class="md-largo md-aree__g"><h2 id="t-aree" class={h2} data-reveal>Per che cosa può venire</h2>
+      <ul>{(x.servizi as any[]).map((s) => <li><h3 class="font-head">{s.nome}</h3><p>{s.voci}</p><p class="md-aree__l"><a href="#prenota" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={vai(s.href)}>{s.link || 'Legga'}</a>}</p></li>)}</ul></div></section>
+
+    <!-- SEDI -->
+    <section class="md-sedi" id="sedi" aria-labelledby="t-sedi"><div class="md-largo"><div class="md-testa"><h2 id="t-sedi" class={h2}>Tre studi, un pomeriggio alla volta</h2><p data-prossimo aria-live="polite">Ricevo solo su appuntamento.</p></div>
+      <div class="md-sett" role="group" aria-label="Giorni di visita">{['Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì'].map((g, i) => { const s = [1, 0, 1, -1, 0][i]; return s < 0 ? <div data-gio={i + 1}><b>{g}</b><span>In studio non ricevo</span></div> : <button type="button" data-gio={i + 1} data-sede={s}><b>{g}</b><span class="font-head">{x.sedi.luoghi[s].citta}</span><small>dalle 16 alle 19</small></button>; })}</div>
+      <div class="md-luoghi">{(x.sedi.luoghi as any[]).map((l, i) => <div data-luogo={i}><h3 class="font-head">{l.citta}</h3><p>{l.indirizzo}</p><p>{l.quando}</p><p><a href={telHref(l.telefono)}>{l.telefonoLabel}</a><a href={mapsHref(l.indirizzo, `${l.citta} (FR)`)} target="_blank" rel="noopener">Come arrivare</a></p></div>)}</div></div></section>
+
+    <div class="stile-md bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="md-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere con calma</h2>
+      <div class="md-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="900" height="620" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="md-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-md border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="md-ig"><div><img src={p.immagine} alt="" width="900" height="620" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="md-ig md-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="md-fine" data-cta-finale><div class="md-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="md-az mt-7"><a href={telHref(P.telefono)} class="btn md-chiaro"><Icona nome="tel" /> {P.telefonoLabel}</a><a href="#prenota" class="md-link">Scelga il giorno</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="md-dati" set:html={JSON.stringify({ I, laser: x.laser, stadi: x.stadi, sedi: x.sedi.luoghi.map((l: any) => l.citta) })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/bianchi.ts';</script>
+</Base>

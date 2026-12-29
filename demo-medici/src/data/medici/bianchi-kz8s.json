@@ -1,0 +1,689 @@
+{
+ "slug": "bianchi-kz8s",
+ "layout": "modellino",
+ "sitoOrigine": "http://www.benedettobianchi.it/",
+ "titolo": "Dott.",
+ "nome": "Benedetto Bianchi",
+ "specialita": "Oculistica",
+ "firma": "Oculista",
+ "citta": "Frosinone",
+ "meta": {
+  "title": "Dott. Benedetto Bianchi · Oculista a Frosinone, Anagni e Ferentino",
+  "description": "Oculista in provincia di Frosinone: retina e laser, controllo degli occhi per chi ha il diabete, glaucoma, cataratta. Studi ad Anagni, Ferentino e Frosinone."
+ },
+ "brand": {
+  "header": "logo",
+  "logo": "/bianchi-kz8s/img/logo.webp",
+  "logoChiaro": "/bianchi-kz8s/img/logo-chiaro.webp",
+  "logoAlt": "Dott. Benedetto Bianchi, oculista"
+ },
+ "foto": {
+  "ritratto": "/bianchi-kz8s/img/lampada.webp",
+  "volto": "/bianchi-kz8s/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Benedetto Bianchi seduto accanto alla lampada a fessura nel suo studio"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "L’occhio, pezzo per pezzo",
+  "testo": "Sono oculista ad Anagni, Ferentino e Frosinone. Quello sulla scrivania è il modellino del mio studio: scorra e si smonta.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "pezzi": [
+  {
+   "nome": "Cornea",
+   "z": 3.7
+  },
+  {
+   "nome": "Iride",
+   "z": 2.3
+  },
+  {
+   "nome": "Cristallino",
+   "z": 1.56
+  },
+  {
+   "nome": "Vitreo",
+   "z": 0.15
+  },
+  {
+   "nome": "Retina",
+   "z": -1.7
+  }
+ ],
+ "passi": [
+  {
+   "id": "pezzi",
+   "nome": "I pezzi",
+   "titolo": "Cinque pezzi, uno dietro l’altro",
+   "testo": "La luce li attraversa tutti in quest’ordine. Se uno si ammala, l’immagine arriva male. In visita li guardo uno per uno."
+  },
+  {
+   "id": "cornea",
+   "nome": "Cornea",
+   "titolo": "La cornea e il foro dell’iride",
+   "testo": "Davanti c’è una finestra spessa mezzo millimetro. Tra lei e l’iride scorre un liquido: se non esce bene la pressione sale, e può essere glaucoma."
+  },
+  {
+   "id": "cristallino",
+   "nome": "Cristallino",
+   "titolo": "La lente che diventa gialla",
+   "testo": "Il cristallino mette a fuoco. Con gli anni si indurisce, ingiallisce e perde trasparenza: è la cataratta. Si vede bene anche qui."
+  },
+  {
+   "id": "vitreo",
+   "nome": "Vitreo",
+   "titolo": "Le mosche volanti sono qui",
+   "testo": "La gelatina che riempie l’occhio forma dei filamenti, e Lei ne vede l’ombra. Di solito sono innocui. Se arrivano tanti insieme, o con dei lampi, mi chiami subito."
+  },
+  {
+   "id": "retina",
+   "nome": "Retina",
+   "titolo": "La retina, dove lavoro di più",
+   "testo": "Il disco chiaro è il nervo ottico, la zona scura è il centro della vista. È l’unico posto del corpo in cui si vedono i vasi senza aprire nulla."
+  },
+  {
+   "id": "laser",
+   "nome": "Laser",
+   "titolo": "Il laser entra dalla pupilla",
+   "testo": "Un punto di luce salda la retina dove si è rotta, o ferma le zone che soffrono per il diabete. Più sotto può provarlo Lei."
+  }
+ ],
+ "laser": [
+  {
+   "nome": "Una rottura",
+   "titolo": "Un recinto intorno allo strappo",
+   "testo": "La retina si è aperta a ferro di cavallo. Se il liquido ci passa sotto, si stacca. Spari tutto intorno, non sopra.",
+   "via": "Servono 12 punti intorno allo strappo.",
+   "unita": "punti",
+   "fuori": "Troppo lontano dallo strappo. Provi appena fuori dal bordo.",
+   "fine": "Il recinto è chiuso",
+   "dopo": "In circa due settimane i punti diventano una cicatrice che tiene ferma la retina. In quel periodo niente sforzi intensi."
+  },
+  {
+   "nome": "Focale",
+   "titolo": "Un colpo su ogni perdita",
+   "testo": "È il trattamento delle forme iniziali. I puntini rossi sono vasi che perdono, il giallo intorno è quello che è uscito. Cerchi i centri.",
+   "via": "Ci sono 6 vasi che perdono.",
+   "unita": "vasi",
+   "fuori": "Qui non c’è niente che perde. Miri ai puntini rossi.",
+   "fine": "Le perdite sono chiuse",
+   "dopo": "Il liquido si riassorbe piano, in settimane o mesi. Poi si ricontrolla con una scansione della macula."
+  },
+  {
+   "nome": "A griglia",
+   "titolo": "Intorno al centro, mai dentro",
+   "testo": "Qui il liquido si è raccolto vicino alla macula, la zona con cui si legge. Si fa un giro di colpi leggeri tutto intorno.",
+   "via": "Servono 12 punti in cerchio.",
+   "unita": "punti",
+   "fuori": "Troppo lontano. Resti vicino alla zona gialla.",
+   "fine": "La griglia è completa",
+   "dopo": "Oggi in molti casi si usano anche farmaci iniettati nell’occhio, da soli o insieme al laser. Si decide in base alla scansione."
+  },
+  {
+   "nome": "Panretinica",
+   "titolo": "Tutta la periferia",
+   "testo": "È la forma avanzata: sono cresciuti vasi nuovi e fragili. Si tratta la retina ai lati per salvare il centro. Ogni tocco fa sedici colpi.",
+   "via": "Copra tutto il bordo, un tocco alla volta.",
+   "unita": "zone",
+   "fuori": "Zona già trattata. Si sposti lungo il bordo.",
+   "fine": "La periferia è coperta",
+   "dopo": "Nella realtà i colpi sono più di mille, divisi in più sedute. Serve a fermare la malattia, non a recuperare la vista già persa. Di lato si può vedere un po’ meno."
+  }
+ ],
+ "stadi": [
+  {
+   "nome": "Nessun segno",
+   "testo": "I vasi sono regolari e la retina è pulita. È il momento migliore per cominciare i controlli.",
+   "controllo": "tra un anno."
+  },
+  {
+   "nome": "Forma lieve",
+   "testo": "Qualche puntino rosso: sono capillari che si sono gonfiati. La vista è perfetta e senza guardare dentro nessuno lo saprebbe.",
+   "controllo": "tra 6 o 12 mesi."
+  },
+  {
+   "nome": "Forma moderata, con edema",
+   "testo": "Piccole emorragie e depositi gialli vicino al centro. Si comincia a leggere con fatica, come se gli occhiali non bastassero più.",
+   "controllo": "tra 3 o 6 mesi, prima se il liquido è al centro."
+  },
+  {
+   "nome": "Forma grave",
+   "testo": "Ci sono emorragie dappertutto e zone pallide che non ricevono più sangue. Molti ci vedono ancora abbastanza bene.",
+   "controllo": "entro 2 o 3 mesi, e si parla del trattamento."
+  },
+  {
+   "nome": "Forma proliferante",
+   "testo": "Sono cresciuti vasi nuovi, si sono rotti e il sangue galleggia nell’occhio. Lei vede macchie scure e fili.",
+   "controllo": "subito. Qui i giorni contano."
+  }
+ ],
+ "bio": {
+  "titolo": "Oculista da più di trent’anni",
+  "paragrafi": [
+   "Mi sono laureato in Medicina alla Sapienza di Roma nel 1986 e specializzato in Oftalmologia nel 1990, con lode in entrambi i casi. Dal 1993 lavoro come dirigente medico per la ASL di Frosinone, nel reparto oculistico dell’ospedale.",
+   "La retina è la parte che seguo di più. Dal 1998 sono responsabile del centro di laserterapia retinica del reparto."
+  ],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "anni": [
+  [
+   "1986",
+   "Laurea in Medicina e Chirurgia, La Sapienza di Roma, 110 e lode"
+  ],
+  [
+   "1990",
+   "Specializzazione in Oftalmologia, 70 e lode"
+  ],
+  [
+   "1993",
+   "Dirigente medico per la ASL di Frosinone"
+  ],
+  [
+   "1998",
+   "Responsabile del centro di laserterapia retinica, ospedale di Frosinone"
+  ],
+  [
+   "In TV",
+   "Ospite Rai a «Medicina 33» sul glaucoma e nei servizi del TG2 sulla retinopatia diabetica"
+  ]
+ ],
+ "servizi": [
+  {
+   "nome": "Diabete",
+   "voci": "Controllo della retina con la pupilla dilatata, fin dalla diagnosi.",
+   "mot": "Controllo per il diabete",
+   "href": "articolo",
+   "link": "Perché farlo anche se ci vede bene"
+  },
+  {
+   "nome": "Rotture della retina",
+   "voci": "Lampi, mosche volanti improvvise, ombre. Se servono, si tratta con il laser.",
+   "mot": "Mosche volanti o lampi",
+   "href": "blog/mosche-e-lampi",
+   "link": "Quando aspettare e quando correre"
+  },
+  {
+   "nome": "Glaucoma",
+   "voci": "Pressione dell’occhio, nervo ottico, scelta della cura e controlli nel tempo.",
+   "mot": "Glaucoma o pressione alta",
+   "href": "#gocce",
+   "link": "Orari delle gocce"
+  },
+  {
+   "nome": "Cataratta",
+   "voci": "Capire quanto pesa sulla vita di tutti i giorni e se è il momento di operarsi.",
+   "mot": "Cataratta",
+   "href": "blog/cataratta",
+   "link": "Come capire se è il momento"
+  },
+  {
+   "nome": "Vista e occhiali",
+   "voci": "Misura della vista da lontano e da vicino, prescrizione degli occhiali.",
+   "mot": "Occhiali e vista",
+   "href": null,
+   "link": null
+  },
+  {
+   "nome": "Controllo completo",
+   "voci": "Se non viene da qualche anno, o in famiglia c’è un glaucoma. Porti gli occhiali che usa.",
+   "mot": "Visita oculistica completa",
+   "href": null,
+   "link": null
+  }
+ ],
+ "instagram": {
+  "handle": "dott.benedettobianchi",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "L’occhio, smontato.",
+    "immagine": "/bianchi-kz8s/img/t-pezzi.webp",
+    "didascalia": "Cornea, iride, cristallino, vitreo, retina. La luce li attraversa in quest’ordine, e in visita li guardo uno per uno.",
+    "hashtag": "#oculista #frosinone #anagni"
+   },
+   {
+    "stile": "numero",
+    "numero": "0",
+    "titolo": "sintomi. È quello che dà la retinopatia diabetica all’inizio.",
+    "didascalia": "Per questo il controllo si fa anche se ci vede bene. Chi ha il diabete porti l’ultima glicata.",
+    "hashtag": "#diabete #retina #ferentino"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Tante mosche nuove, tutte insieme? Chiami subito.",
+    "immagine": "/bianchi-kz8s/img/t-vitreo.webp",
+    "didascalia": "Una o due che ha da anni non preoccupano. Una pioggia improvvisa, o dei lampi, sì.",
+    "hashtag": "#moschevolanti #oculista #frosinone"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": null,
+  "luoghi": [
+   {
+    "citta": "Anagni",
+    "indirizzo": "Via degli Arci 29",
+    "frase": "lo studio di Anagni",
+    "quando": "Martedì e venerdì, dalle 16 alle 19",
+    "telefono": "+390775728450",
+    "telefonoLabel": "0775 728450"
+   },
+   {
+    "citta": "Ferentino",
+    "indirizzo": "Via XX Settembre 70",
+    "frase": "lo studio di Ferentino",
+    "quando": "Lunedì e mercoledì, dalle 16 alle 19",
+    "telefono": "+390775245865",
+    "telefonoLabel": "0775 245865"
+   },
+   {
+    "citta": "Frosinone",
+    "indirizzo": "SS per Fiuggi 150",
+    "frase": "lo studio di Frosinone",
+    "quando": "Il giorno si concorda per telefono",
+    "telefono": "+393387770537",
+    "telefonoLabel": "338 777 0537"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Se è passato qualche anno, è ora di guardarci dentro.",
+  "testo": "Mi chiami, oppure scelga il giorno e lo studio più vicino. Con lampi improvvisi, un’ombra che avanza o un calo della vista non aspetti l’appuntamento: telefoni subito.",
+  "whatsapp": null,
+  "sms": "393387770537",
+  "telefono": "+393387770537",
+  "telefonoLabel": "338 777 0537",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita oculistica",
+  "calendario": {
+   "titolo": "Scelga il giorno",
+   "intro": "Dal telefono si apre un SMS già scritto, da inviare al mio cellulare. Riceve una risposta con l’orario libero.",
+   "giorni": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "mattina": [],
+   "pomeriggio": [
+    "16:00",
+    "16:30",
+    "17:00",
+    "17:30",
+    "18:00",
+    "18:30"
+   ],
+   "settimane": 6,
+   "notaOrari": "Sono gli orari di studio. L’appuntamento vale dopo la conferma. Per Frosinone il giorno si concorda per telefono.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita oculistica completa",
+    "Controllo per il diabete",
+    "Glaucoma o pressione alta",
+    "Mosche volanti o lampi",
+    "Cataratta",
+    "Occhiali e vista",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Visita oculistica completa": "un controllo completo degli occhi",
+    "Controllo per il diabete": "il controllo della retina per il diabete",
+    "Glaucoma o pressione alta": "un controllo del glaucoma",
+    "Mosche volanti o lampi": "mosche volanti o lampi comparsi da poco",
+    "Cataratta": "la cataratta",
+    "Occhiali e vista": "un controllo della vista e degli occhiali",
+    "Altro": "un altro problema agli occhi"
+   },
+   "luoghi": [
+    {
+     "nome": "Anagni, Via degli Arci 29",
+     "frase": "lo studio di Anagni",
+     "giorni": [
+      2,
+      5
+     ]
+    },
+    {
+     "nome": "Ferentino, Via XX Settembre 70",
+     "frase": "lo studio di Ferentino",
+     "giorni": [
+      1,
+      3
+     ]
+    }
+   ],
+   "notePlaceholder": "Es. ho il diabete da dieci anni, ultimo controllo nel 2022",
+   "privacy": null,
+   "privacyTesto": "I dati servono solo a rispondere alla Sua richiesta di appuntamento."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E9EEEC",
+   "ink": "#16211F",
+   "muted": "#51615D",
+   "line": "#CBD5D2",
+   "brand": "#A81F1B",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#2C4A45",
+   "deep": "#1B2C29",
+   "deep-ink": "#C9D8D4",
+   "urgenza": "#A81F1B"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Asap:wght@400;500;600;700&family=SUSE:wght@400;500;600&display=swap",
+  "fontTitoli": "SUSE",
+  "fontTesti": "Asap",
+  "fontUi": "Asap",
+  "favicon": "/bianchi-kz8s/img/favicon.png"
+ },
+ "repertorio": "Il modello dell’occhio e le immagini della retina sono generati al computer per questa anteprima. Alcune immagini sono foto di repertorio.",
+ "fonti": [
+  "http://www.benedettobianchi.it/",
+  "http://www.benedettobianchi.it/profilo-professionale/",
+  "http://www.benedettobianchi.it/orari-visite/"
+ ],
+ "articolo": {
+  "id": "diabete",
+  "categoria": "Retina",
+  "titolo": "Diabete e occhi: perché il controllo si fa anche se ci vede bene",
+  "img": "/bianchi-kz8s/img/t-retina.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+  "intro": "Chi ha il diabete arriva spesso alla prima visita oculistica dopo anni, quando la vista è già calata. È comprensibile: finché si legge bene, sembra che non ci sia motivo. Con la retina, però, funziona al contrario. I danni iniziali non si sentono, e sono proprio quelli che si riescono a tenere fermi meglio.",
+  "sezioni": [
+   {
+    "titolo": "Che cosa succede dentro l’occhio",
+    "paragrafi": [
+     "La retina è il tessuto che riveste il fondo dell’occhio e trasforma la luce in segnali per il cervello. Consuma molto ossigeno, e lo riceve da vasi sottilissimi. Quando la glicemia resta alta per anni, la parete di questi capillari si indebolisce.",
+     "All’inizio compaiono piccole dilatazioni, i microaneurismi, e qualche goccia di sangue. Poi i vasi lasciano passare liquido e grassi, che si depositano nella retina. Più avanti alcuni capillari si chiudono e intere zone restano senza ossigeno.",
+     "La retina che soffre manda un segnale di allarme, e l’occhio risponde facendo crescere vasi nuovi. Sembra una buona idea, ma non lo è: questi vasi sono fragili, si rompono e possono tirare la retina fino a staccarla."
+    ]
+   },
+   {
+    "titolo": "Due forme, e una complicanza che può arrivare in entrambe",
+    "paragrafi": [
+     "La forma non proliferante è quella iniziale: vasi che perdono, piccole emorragie, depositi. La forma proliferante è quella avanzata, con i vasi nuovi. Tra una e l’altra possono passare molti anni, oppure pochi mesi se la glicemia è molto instabile.",
+     "C’è poi l’edema maculare: del liquido si raccoglie proprio al centro della retina, nella macula, la zona che serve per leggere e riconoscere i volti. Può comparire in qualunque momento, anche quando il resto della retina è messo abbastanza bene. È la causa più comune di calo della vista in chi ha il diabete."
+    ]
+   },
+   {
+    "titolo": "Perché non ce ne si accorge",
+    "paragrafi": [
+     "La retina non ha terminazioni del dolore. E il cervello è bravissimo a completare le immagini: se una zona in periferia vede meno, la riempie con quello che si aspetta di trovare. Se un occhio peggiora e l’altro no, il secondo copre il primo per mesi.",
+     "Per questo aspettare un sintomo non è un buon metodo. Quando arrivano le macchie scure, le linee storte o una nebbia che non passa, la malattia ha già fatto un pezzo di strada."
+    ],
+    "elenco": [
+     "Linee dritte che sembrano ondulate",
+     "Una macchia scura o grigia che resta ferma",
+     "Una pioggia improvvisa di puntini neri o di fili",
+     "Un velo che copre una parte della vista",
+     "Vista che cambia da un giorno all’altro"
+    ],
+    "chiusura": "Con uno di questi segni non aspetti il controllo già fissato. Chiami subito."
+   },
+   {
+    "titolo": "Che cosa faccio durante il controllo",
+    "paragrafi": [
+     "Comincio dalla vista e dalla pressione dell’occhio. Poi metto un collirio che allarga la pupilla e guardo il fondo con la lampada a fessura e una lente. È questa la parte importante: bastano pochi minuti e non fa male.",
+     "Il collirio impiega circa mezz’ora ad agire e per qualche ora la vista da vicino resta sfocata e la luce dà fastidio. Conviene farsi accompagnare e portare gli occhiali da sole.",
+     "Se vedo qualcosa che va approfondito, chiedo altri esami. L’OCT è una scansione che misura lo spessore della macula e mostra il liquido. La fluorangiografia usa un colorante iniettato nel braccio per vedere quali vasi perdono e quali zone non ricevono più sangue. Sono informazioni che servono anche per decidere se e dove usare il laser."
+    ]
+   },
+   {
+    "titolo": "Ogni quanto controllarsi",
+    "paragrafi": [
+     "Con il diabete di tipo 2 il primo controllo si fa quando si scopre la malattia, perché spesso è lì da tempo senza saperlo. Con il tipo 1 di solito si comincia entro cinque anni dalla diagnosi. Poi dipende da quello che si trova.",
+     "Se la retina è pulita, in genere basta una volta l’anno. Se ci sono i primi segni, i controlli si avvicinano: ogni sei o dodici mesi, poi ogni pochi mesi. In gravidanza servono visite più ravvicinate, perché la situazione può cambiare in fretta. L’intervallo giusto si decide guardando la Sua retina, non il calendario di un altro."
+    ]
+   },
+   {
+    "titolo": "Che cosa può fare il laser, e che cosa no",
+    "paragrafi": [
+     "Il laser agisce sulle zone della retina che perdono liquido o che non ricevono più ossigeno. Nelle forme iniziali si trattano singoli punti. Se il problema è vicino al centro si lavora a griglia, attorno alla macula e mai dentro. Nella forma proliferante si tratta gran parte della retina periferica, in più sedute, per spegnere il segnale che fa crescere i vasi nuovi.",
+     "Serve a rallentare la malattia e a proteggere la vista che c’è. Di norma non restituisce quella persa, ed è il motivo per cui conta arrivare presto. Dopo un trattamento esteso si può vedere un po’ meno di lato e adattarsi più lentamente al buio.",
+     "Per l’edema della macula oggi si usano spesso anche farmaci iniettati nell’occhio, da soli o insieme al laser. La scelta dipende dalla posizione del liquido, dalla vista e dalle altre malattie."
+    ]
+   },
+   {
+    "titolo": "Quello che può fare Lei",
+    "paragrafi": [
+     "L’occhio è solo una parte del discorso. La glicemia tenuta stabile è la protezione più forte che conosciamo per i capillari della retina. Contano molto anche la pressione del sangue e il colesterolo, e il fumo peggiora tutto.",
+     "C’è un dettaglio che va detto al diabetologo e all’oculista insieme: se la glicemia è stata alta a lungo e viene abbassata molto in fretta, la retina può peggiorare per qualche mese. Non è un motivo per non curarsi, è un motivo per controllare gli occhi in quel periodo."
+    ]
+   },
+   {
+    "titolo": "Che cosa portare in visita",
+    "paragrafi": [
+     "L’ultimo valore dell’emoglobina glicata, l’elenco dei farmaci, gli occhiali che usa e gli eventuali esami degli occhi già fatti, anche vecchi. Il confronto con una fotografia di due anni prima dice spesso più di dieci minuti di domande.",
+     "Se non ha niente di tutto questo, venga lo stesso. Si comincia da oggi."
+    ]
+   }
+  ],
+  "tempoLettura": "5 minuti"
+ },
+ "blog": [
+  {
+   "id": "gocce-glaucoma",
+   "categoria": "Glaucoma",
+   "titolo": "Gocce per il glaucoma: come metterle senza sprecarle",
+   "img": "/bianchi-kz8s/img/t-cornea.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Il glaucoma si cura quasi sempre con un gesto da pochi secondi, ripetuto ogni giorno per anni. Sembra semplice, e per questo se ne parla poco. In realtà molte gocce finiscono sulla guancia, altre vengono saltate, e la pressione dell’occhio risale senza che nessuno se ne accorga.",
+   "sezioni": [
+    {
+     "titolo": "Perché una goccia ogni giorno",
+     "paragrafi": [
+      "Nel glaucoma il nervo ottico perde fibre poco alla volta, e la causa principale su cui possiamo agire è la pressione dentro l’occhio. Le gocce la abbassano in due modi: alcune riducono il liquido che l’occhio produce, altre lo aiutano a uscire.",
+      "L’effetto dura quanto dura il farmaco: dalle dodici alle ventiquattro ore, a seconda del tipo. Poi la pressione torna dov’era. È la ragione per cui una goccia messa solo quando ci si ricorda serve poco.",
+      "La parte difficile è che non si sente niente. La goccia non migliora la vista, a volte brucia, e se la salta non succede nulla di visibile. Il danno si accumula in silenzio e quello che si perde non torna."
+     ]
+    },
+    {
+     "titolo": "Il gesto, passo per passo",
+     "paragrafi": [
+      "Si lavi le mani. Si sieda, oppure si sdrai se Le trema la mano: da sdraiati è molto più facile.",
+      "Inclini la testa indietro e guardi il soffitto. Con un dito abbassi la palpebra inferiore, così si forma una piccola tasca. Tenga il flacone vicino, senza toccare l’occhio né le ciglia, e lasci cadere una goccia sola.",
+      "Chiuda gli occhi piano, senza strizzarli. Con la punta del dito prema l’angolo interno, vicino al naso, per uno o due minuti. Lì c’è il canale che porta le lacrime nel naso: tenerlo chiuso fa restare il farmaco nell’occhio e ne manda meno in circolo nel resto del corpo."
+     ],
+     "elenco": [
+      "Una goccia basta: l’occhio non ne trattiene di più",
+      "Se ha due flaconi diversi, aspetti almeno cinque minuti tra uno e l’altro, meglio dieci",
+      "Se non è sicuro che sia entrata, ne metta un’altra",
+      "Se usa anche un gel o una pomata, vanno per ultimi",
+      "Tolga le lenti a contatto prima, e aspetti un quarto d’ora per rimetterle"
+     ]
+    },
+    {
+     "titolo": "Se se ne dimentica una",
+     "paragrafi": [
+      "La metta appena se ne ricorda. Se però è quasi ora della successiva, salti quella dimenticata e riprenda con l’orario normale. Non serve mettere due gocce per recuperare.",
+      "Se succede spesso, il problema non è la Sua memoria: è l’orario sbagliato. La cosa che funziona meglio è agganciare la goccia a qualcosa che fa già tutti i giorni, come il caffè o lo spazzolino. Nella pagina principale di questo sito può creare un promemoria per il telefono.",
+      "Me lo dica in visita senza imbarazzo. Se la pressione è alta e io penso che Lei metta le gocce tutti i giorni, rischio di aggiungerne un’altra che non serve."
+     ]
+    },
+    {
+     "titolo": "Gli effetti che possono dare fastidio",
+     "paragrafi": [
+      "Un po’ di bruciore nei primi secondi è comune. Alcune gocce arrossano l’occhio nelle prime settimane e poi si attenua. Altre, con i mesi, allungano le ciglia o scuriscono la pelle delle palpebre e a volte l’iride.",
+      "I colliri che contengono un betabloccante meritano attenzione se ha asma, bronchite cronica, battito lento o certi problemi di cuore. Prima di cominciarli me lo deve dire, anche se Le sembra che un collirio non c’entri con i polmoni. Una parte del farmaco arriva nel sangue.",
+      "Se invece le palpebre prudono, si gonfiano e restano rosse, può essere un’allergia al principio attivo o al conservante. Non sospenda da solo: chiami, spesso basta cambiare prodotto o passare a uno senza conservanti."
+     ]
+    },
+    {
+     "titolo": "Quando le gocce non bastano",
+     "paragrafi": [
+      "Ci sono altre strade. Il laser sul canale di scarico dell’occhio può abbassare la pressione e in alcuni casi si propone anche come primo trattamento. Se l’angolo dell’occhio è stretto, si può fare una piccola apertura nell’iride, sempre con il laser. La chirurgia si usa quando il resto non è sufficiente.",
+      "La scelta dipende dal tipo di glaucoma, da quanto è avanzato e da quanto Le pesa la cura di tutti i giorni. Anche quest’ultima cosa conta: una terapia che non riesce a seguire non è la terapia giusta."
+     ]
+    },
+    {
+     "titolo": "Come sappiamo se funziona",
+     "paragrafi": [
+      "Non dalla vista. Lo sappiamo da tre esami: la pressione, il campo visivo e lo studio del nervo ottico. Si ripetono nel tempo e si confrontano tra loro. Un singolo valore di pressione dice poco, perché cambia durante la giornata.",
+      "Il giorno del controllo metta le gocce come al solito, a meno che non Le abbia chiesto il contrario. E porti i flaconi: a volte il nome sulla scatola non è quello che ricorda."
+     ]
+    },
+    {
+     "titolo": "Chi dovrebbe farsi controllare anche senza sintomi",
+     "paragrafi": [
+      "Il rischio cresce dopo i quarant’anni e molto dopo i sessanta. È più alto se un genitore, un fratello o una sorella hanno il glaucoma, se è molto miope, se ha usato cortisone a lungo o se ha avuto un trauma all’occhio.",
+      "In questi casi un controllo con la misura della pressione e uno sguardo al nervo ottico è il modo più semplice per scoprirlo in tempo. Dura poco e non fa male."
+     ]
+    }
+   ],
+   "tempoLettura": "4 minuti"
+  },
+  {
+   "id": "mosche-e-lampi",
+   "categoria": "Retina",
+   "titolo": "Mosche volanti e lampi: quando aspettare e quando correre",
+   "img": "/bianchi-kz8s/img/t-vitreo.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Un puntino che scappa quando lo guarda, un filo che ondeggia davanti alla pagina, un lampo al buio con la coda dell’occhio. Sono disturbi molto comuni e quasi sempre innocui. Ogni tanto, però, sono il primo segno di una retina che si sta rompendo. La differenza si capisce solo guardando dentro l’occhio.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa sono le mosche volanti",
+     "paragrafi": [
+      "L’occhio è pieno di una gelatina trasparente, il vitreo. Da giovani è compatta. Con gli anni si scioglie in alcuni punti e le fibre che contiene si raggruppano. Quei piccoli grumi galleggiano e fanno ombra sulla retina: è l’ombra che Lei vede, non il grumo.",
+      "Si notano di più su uno sfondo chiaro, come il cielo, un muro bianco o lo schermo del computer. Si muovono con lo sguardo e poi scivolano via con un attimo di ritardo. Chi è miope le vede prima, perché l’occhio è più lungo e il vitreo cambia in anticipo.",
+      "Se sono le stesse da anni, e sono sempre quelle, di norma non serve fare niente. Il cervello impara a ignorarle."
+     ]
+    },
+    {
+     "titolo": "Che cosa sono i lampi",
+     "paragrafi": [
+      "A un certo punto, spesso tra i cinquanta e i settant’anni, il vitreo si stacca dalla retina. È un passaggio naturale, capita alla maggior parte delle persone. Mentre si stacca può tirare la retina, e la retina sa fare una cosa sola: quando viene stimolata, manda un segnale di luce.",
+      "Per questo si vedono lampi veloci, di lato, più facili da notare al buio e quando si muovono gli occhi. Possono durare qualche settimana e poi finire da soli.",
+      "C’è un altro tipo di lampo, che con la retina non c’entra: una linea a zig zag luminosa che si allarga in dieci o venti minuti, spesso in entrambi gli occhi, seguita o no dal mal di testa. È l’aura dell’emicrania. Va raccontata, ma è un’altra storia."
+     ]
+    },
+    {
+     "titolo": "Quando può esserci un problema",
+     "paragrafi": [
+      "Nella maggior parte dei casi il vitreo si stacca senza lasciare danni. In una parte delle persone, invece, è attaccato troppo forte in un punto e nel tirare strappa un pezzetto di retina. Da quella rottura può passare del liquido, che scolla la retina come farebbe con una carta da parati.",
+      "La rottura non fa male e all’inizio non toglie la vista. Se si trova in questa fase, il laser può creare una cicatrice tutto intorno e ridurre molto il rischio che la retina si stacchi. Se invece la retina è già scollata, serve un intervento chirurgico, e i tempi contano."
+     ],
+     "elenco": [
+      "Tante mosche nuove tutte insieme, come una pioggia di fuliggine",
+      "Lampi comparsi da poco, soprattutto se frequenti",
+      "Un’ombra o una tenda scura che avanza da un lato",
+      "La vista che cala in poche ore o in pochi giorni",
+      "Gli stessi disturbi dopo un colpo all’occhio o alla testa"
+     ],
+     "chiusura": "Con uno di questi segni bisogna farsi vedere in giornata. Se non riesce a parlare con me, vada al pronto soccorso oculistico."
+    },
+    {
+     "titolo": "Che cosa succede in visita",
+     "paragrafi": [
+      "Metto un collirio che allarga la pupilla e guardo la retina fino al bordo, dove le rotture si nascondono più spesso. Uso una lente appoggiata davanti all’occhio e a volte una leggera pressione sulla palpebra. È un po’ fastidioso per la luce, non doloroso.",
+      "Se è tutto in ordine Le spiego che cosa tenere d’occhio e in genere ci rivediamo dopo qualche settimana: alcune rotture compaiono più tardi, quando il vitreo finisce di staccarsi. È un controllo che si tende a saltare perché intanto i lampi sono passati. Non lo salti.",
+      "Dopo la visita la vista da vicino resta sfocata per qualche ora. Si faccia accompagnare, perché guidare con le pupille dilatate non è sicuro."
+     ]
+    },
+    {
+     "titolo": "Se serve il laser",
+     "paragrafi": [
+      "Si fa in ambulatorio, da seduti, con qualche goccia di anestetico. Si vedono lampi di luce forte e qualche colpo può dare una piccola fitta. I punti si mettono tutto intorno alla rottura, in più file.",
+      "La cicatrice non è immediata: impiega circa due settimane a diventare solida. In quel periodo conviene evitare sforzi intensi e sport con salti o colpi. Le mosche volanti restano: il laser salda la retina, non pulisce il vitreo."
+     ]
+    },
+    {
+     "titolo": "Chi deve stare più attento",
+     "paragrafi": [
+      "Chi è molto miope, chi è stato operato di cataratta, chi ha avuto un distacco di retina nell’altro occhio o in famiglia, chi ha preso un colpo forte. In questi casi un controllo del fondo dell’occhio ha senso anche senza disturbi.",
+      "Esiste una prova semplice da fare a casa. Una volta al mese copra un occhio, guardi un punto fermo sul muro e controlli che ai lati non manchi niente. Poi cambi occhio. Con tutti e due aperti un’ombra può sfuggire, perché l’altro occhio la copre."
+     ]
+    },
+    {
+     "titolo": "Si possono togliere?",
+     "paragrafi": [
+      "È la domanda che mi fanno più spesso. Esistono trattamenti per le mosche volanti molto grandi e davvero invalidanti, ma hanno dei rischi e si riservano a pochi casi. Per la maggior parte delle persone la cura migliore è sapere che cosa sono, essere certi che la retina è a posto e dare al cervello qualche mese per smettere di farci caso.",
+      "Nel frattempo aiuta abbassare la luminosità dello schermo, usare gli occhiali da sole all’aperto e muovere gli occhi su e giù: la gelatina si sposta e il grumo esce dal centro."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "cataratta",
+   "categoria": "Cataratta",
+   "titolo": "Cataratta: come capire se è il momento di operarsi",
+   "img": "/bianchi-kz8s/img/t-cristallino.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "La cataratta non si opera perché c’è. Si opera quando Le toglie qualcosa: la patente, la lettura, la sicurezza sulle scale. Molti arrivano convinti che debba essere «matura», altri hanno paura che aspettando sia troppo tardi. Quasi sempre c’è il tempo di decidere con calma.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa diventa opaco",
+     "paragrafi": [
+      "Dietro l’iride c’è una lente naturale, il cristallino. Quando siamo giovani è trasparente e morbida, e cambia forma per mettere a fuoco da vicino. Con gli anni si indurisce, ed è il motivo degli occhiali da lettura dopo i quarantacinque. Poi comincia a ingiallire e a perdere trasparenza.",
+      "Non è una pellicola che cresce sopra l’occhio e non si può togliere con un collirio. È la lente stessa che cambia. Succede a quasi tutti, prima o poi, con tempi molto diversi da una persona all’altra. Il diabete, il cortisone usato a lungo, il fumo, il sole e i traumi la anticipano."
+     ]
+    },
+    {
+     "titolo": "I segnali di tutti i giorni",
+     "paragrafi": [
+      "La vista cala piano e ci si abitua. Spesso è qualcun altro ad accorgersene, oppure si capisce confrontando un occhio con l’altro. A volte il primo segno è strano: chi portava gli occhiali da lettura riesce a farne a meno. Non è un miglioramento, è il cristallino che si è gonfiato e ha cambiato la messa a fuoco."
+     ],
+     "elenco": [
+      "I fari di notte abbagliano o hanno un alone",
+      "Serve più luce per leggere",
+      "I colori sembrano spenti o giallastri",
+      "Gli occhiali nuovi non bastano mai",
+      "In controluce si vede peggio che con il cielo coperto"
+     ],
+     "chiusura": "Sono disturbi che possono avere anche altre cause. Per questo si guarda sempre tutto l’occhio, non solo il cristallino."
+    },
+    {
+     "titolo": "Le domande che contano",
+     "paragrafi": [
+      "In visita misuro la vista, ma il numero non decide da solo. Due persone con lo stesso valore possono avere bisogni opposti: chi guida di sera per lavoro sente la cataratta molto prima di chi sta quasi sempre in casa.",
+      "Le chiedo che cosa ha smesso di fare. Se ha smesso di guidare con il buio, di leggere, di cucire, di camminare tranquillo dove c’è un gradino, è il momento di parlarne. Se invece la cataratta c’è e Lei fa tutto, si può aspettare e controllare."
+     ]
+    },
+    {
+     "titolo": "Quando non conviene rimandare troppo",
+     "paragrafi": [
+      "Aspettare non è pericoloso nella maggior parte dei casi, però una cataratta molto dura rende l’intervento più lungo e il recupero più lento. E se il cristallino diventa molto grande può chiudere l’angolo dell’occhio e far salire la pressione.",
+      "C’è poi una ragione pratica, che riguarda chi ha il diabete o una malattia della macula: se la lente è troppo opaca non riesco più a vedere bene la retina. Operare serve anche a poterla controllare e curare."
+     ]
+    },
+    {
+     "titolo": "Come si svolge l’intervento, in breve",
+     "paragrafi": [
+      "Si fa con gocce di anestetico, da svegli. Attraverso un taglio di pochi millimetri si frantuma e si aspira il cristallino opaco, lasciando la sua membrana sottile. Lì dentro si appoggia una lente artificiale piegata, che si apre da sola. Di solito si torna a casa in giornata.",
+      "Prima servono alcune misure dell’occhio, per calcolare la lente giusta. È anche il momento in cui si decide se vedere bene da lontano o da vicino senza occhiali. Le lenti che promettono tutte le distanze esistono, ma non vanno bene per tutti: con una retina malata, per esempio, di solito le sconsiglio.",
+      "È un intervento molto diffuso e nella grande maggioranza dei casi va come previsto. Come ogni intervento ha dei rischi, tra cui infezione, infiammazione e problemi alla retina. Si spiegano prima, con il foglio davanti, e c’è tempo per le domande."
+     ]
+    },
+    {
+     "titolo": "I giorni dopo",
+     "paragrafi": [
+      "Si mettono colliri per qualche settimana e si evita di strofinare l’occhio. Niente acqua di piscina e di mare all’inizio, niente pesi importanti. Si può guardare la televisione e camminare da subito.",
+      "La vista migliora già nei primi giorni, ma gli occhiali definitivi si fanno dopo circa un mese, quando l’occhio è stabile. Se dopo l’intervento l’occhio fa male, diventa molto rosso o la vista cala, bisogna chiamare subito e non aspettare il controllo.",
+      "A distanza di mesi o anni la membrana dietro la lente può diventare opaca. Sembra che la cataratta sia tornata, in realtà non può tornare. Si risolve con un laser in ambulatorio, in pochi minuti."
+     ]
+    },
+    {
+     "titolo": "Che cosa portare alla visita",
+     "paragrafi": [
+      "Gli occhiali che usa, anche quelli vecchi, l’elenco dei farmaci e gli esami degli occhi già fatti. Se prende o ha preso medicine per la prostata me lo dica: alcune rendono l’iride meno stabile durante l’intervento, e basta saperlo prima per organizzarsi.",
+      "Se porta lenti a contatto, mi chieda quando toglierle: per le misure l’occhio deve riposare qualche giorno. Se può, venga con una persona di famiglia: in due si ricordano meglio le spiegazioni, e per tornare a casa con le pupille dilatate serve comunque qualcuno che guidi."
+     ]
+    }
+   ],
+   "tempoLettura": "4 minuti"
+  }
+ ]
+}

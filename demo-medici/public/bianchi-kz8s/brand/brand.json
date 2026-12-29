@@ -1,0 +1,30 @@
+{
+ "medico": "Dott. Benedetto Bianchi",
+ "sito": "http://www.benedettobianchi.it/",
+ "specialita": "Oculistica (Frosinone, Anagni, Ferentino)",
+ "logo": "logo.png (418x92, dal sito)",
+ "colori": {
+  "nero del logo": "#000000",
+  "rosso della croce": "#A81F1B",
+  "azzurro del tema": "#119BE0"
+ },
+ "foto_vere": [
+  "scrivania.jpg (889x390, marchio di un farmaco sulla base del modellino: tolto nella versione web)",
+  "lampada-a-fessura.jpg (935x390)"
+ ],
+ "contatti": {
+  "cellulare": "338 777 0537",
+  "Ferentino": "0775 245865",
+  "Anagni": "0775 728450",
+  "email": null,
+  "whatsapp": null
+ },
+ "da_confermare": [
+  "giorni di Frosinone",
+  "email",
+  "WhatsApp sul cellulare?",
+  "incarico ASL ancora in corso?",
+  "quali prestazioni fa in studio e quali in ospedale"
+ ],
+ "repertorio": "Unsplash, licenza gratuita"
+}
