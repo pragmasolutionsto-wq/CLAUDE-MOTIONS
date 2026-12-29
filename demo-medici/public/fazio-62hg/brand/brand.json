@@ -1,0 +1,33 @@
+{
+ "medico": "Dott. Paolo Fazio",
+ "specialita": "Oculista",
+ "sito": "https://paolofazio.it/",
+ "logo": "occhio a tratto verde acqua, png 390x161",
+ "colori": {
+  "blu_divisa": "#1C44B0",
+  "verde_logo": "#1FAE9D",
+  "notte": "#0F1E54"
+ },
+ "font_demo": "Geologica + Assistant",
+ "foto": "vere, alta risoluzione dal sito; ritratto alla scrivania con i diplomi sfocati (dati personali leggibili nell'originale, non salvato qui)",
+ "repertorio": {
+  "etna": "https://images.unsplash.com/photo-1644716454016-2a882cea2093",
+  "strada": "https://images.unsplash.com/photo-1713816821537-7a79de0ce059",
+  "catania": "https://images.unsplash.com/photo-1709376838085-5d3d555d9b33"
+ },
+ "modello3d": "lente e occhio generati dal codice (src/scripts/iol.ts), nessun credito",
+ "contatti": {
+  "catania": "095 448210",
+  "caltanissetta": "349 0729085",
+  "email": "faziolaser@gmail.com",
+  "whatsapp": "non dichiarato sul sito"
+ },
+ "discrepanze": [
+  "pagina «Fammi qualsiasi domanda»: errore, modulo non trovato",
+  "pagina Video vuota",
+  "testo latino segnaposto in «Conosci Paolo Fazio»",
+  "link mail malformato",
+  "nessun orario sul sito",
+  "copyright 2024"
+ ]
+}

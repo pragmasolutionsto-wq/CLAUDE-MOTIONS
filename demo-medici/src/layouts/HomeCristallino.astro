@@ -1,0 +1,166 @@
+---
+// Layout "cristallino" (prima demo: Dott. Paolo Fazio, oculista, Catania e Caltanissetta).
+// La lente gigante che ha davvero sulla scrivania si alza dalla foto, diventa 3D (rifrange la foto vera) ed entra arrotolata in un occhio in sezione (scripts/iol.ts).
+// Geologica + Assistant, blu della sua divisa #1C44B0, verde acqua del logo #1FAE9D, notte #0F1E54. Prefisso CSS cr-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const mot = x.motivi as any[]; const mail = x.sedi.email; const luoghi = x.sedi.luoghi as any[]; const lenti = x.lenti as any[];
+const scrivi = (t: string) => `mailto:${mail}?subject=${encodeURIComponent(P.oggettoMail)}&body=${encodeURIComponent(t)}`; const primaRiga = 'Buongiorno Dottore, vorrei prenotare una visita';
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Le lenti', '#lenti'], ['Togliere gli occhiali', '#occhiali'], ['Cheratocono', '#cheratocono'], ['Glaucoma', '#pressione'], ['Occhio secco', '#secco'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'cr-h2 font-head';
+const menu = [['Pasta alla Norma', 'melanzane fritte, pomodoro, ricotta salata, basilico'], ['Caponata', 'con sedano, olive e capperi di Pantelleria'], ['Alici marinate', 'limone, prezzemolo, olio extravergine'], ['Pesce spada alla griglia', 'con salmoriglio all’origano'], ['Insalata di arance', 'finocchio, cipollotto, olive nere']];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="flex min-w-0 items-center gap-3" aria-label="Dott. Paolo Fazio, inizio pagina"><img src={`${I}logo.png`} alt="" width="390" height="161" class="hidden h-9 w-auto min-[420px]:block" /><span class="font-head leading-[1.12]"><span class="block whitespace-nowrap text-[17px] font-semibold text-brand sm:text-[18.5px]">Paolo Fazio</span><span class="block whitespace-nowrap font-sans text-[13.5px] text-muted">Oculista, Catania</span></span></a>
+    <nav class="hidden items-center gap-6 whitespace-nowrap text-[16px] font-semibold xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+    <div class="flex shrink-0 items-center gap-5"><a href={telHref(P.telefono)} class="hidden text-[16.5px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a><a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15px]">Prenoti</a></div>
+  </div></header>
+
+  <main class="cr">
+    <section class="cr-scena" data-scena id="come-lavoro">
+      <div class="cr-hero" data-hero-section>
+        <figure class="cr-hero__f"><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1920" height="1440" fetchpriority="high" /></figure>
+        <div class="cr-hero__t" data-pannello>
+          <h1 class="cr-h1 font-head"><span class="cr-riga"><span data-riga>Oculista a Catania</span></span><span class="cr-riga"><span data-riga>e Caltanissetta</span></span></h1>
+          <p class="mt-4 max-w-[30rem] text-[18.5px] leading-relaxed" data-entra>{x.hero.testo}</p>
+          <div class="cr-box mt-6" data-entra>
+            <div class="cr-interr" role="group" aria-label="In quale studio">{luoghi.map((l, i) => <button type="button" data-sede={i} aria-pressed={i === 0 ? 'true' : 'false'}>{l.nome}</button>)}</div>
+            <label><span>Per che cosa?</span><select data-motivo-h>{mot.map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label>
+            <div class="cr-box__b"><a class="btn cr-bianco" data-invia href={scrivi(`${primaRiga} per ${mot[0].frase} presso ${luoghi[0].frase}.`)}><Icona nome="mail" /> Mi scriva</a><a class="btn cr-bordo" data-tel-h href={telHref(P.telefono)}><Icona nome="tel" /> <span>{P.telefonoLabel}</span></a></div>
+          </div>
+        </div>
+      </div>
+      <div class="cr-palco" data-palco>
+        <div class="cr-foto" data-foto aria-hidden="true"><img src={foto.ritratto} alt="" width="1920" height="1440" /><img src={`${I}tavolo.webp`} alt="" width="400" height="180" data-tavolo /></div>
+        <div class="cr-notte" data-notte aria-hidden="true"></div>
+        <canvas data-c-scena aria-hidden="true"></canvas>
+        <p class="cr-tipo font-head" data-tipo aria-hidden="true"></p>
+        <ol class="cr-tappe">{(x.tappe as any[]).map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="800" height="600" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+      </div>
+    </section>
+
+    <!-- LE LENTI -->
+    <section class="cr-lenti" id="lenti" aria-labelledby="t-lenti"><div class="cr-largo">
+      <div class="cr-lenti__t"><h2 id="t-lenti" class={h2}>Che cosa vedrà, con quale lente</h2>
+      <p class="mt-4 max-w-2xl text-[18.5px] leading-relaxed">Scelga una lente e guardi il menù, il telefono e l’Etna. Poi salga in auto di sera: le differenze si vedono lì.</p></div>
+      <div class="cr-tab" role="group" aria-label="Quale lente">{lenti.map((l, i) => <button type="button" data-lente={l.id} aria-pressed={i === 0 ? 'true' : 'false'}>{l.nome}</button>)}</div>
+      <div class="cr-banco">
+        <div class="cr-vista" data-vista data-luogo="tavola">
+          <div class="cr-lontano"><img data-img-tavola src={`${I}etna.webp`} alt="Catania dall’alto, con l’Etna sullo sfondo" width="1700" height="956" loading="lazy" /><img data-img-auto hidden src={`${I}strada.webp`} alt="Una strada di sera vista dal posto di guida" width="1700" height="956" loading="lazy" />
+            <div class="cr-aloni" data-aloni hidden aria-hidden="true"><i style="left:42.6%;top:49%"></i><i style="left:45.6%;top:48.5%"></i><i class="r" style="left:51%;top:49%"></i></div></div>
+          <div class="cr-medio" data-medio-tavola><b>Oggi, 12:48</b><span>Siete già arrivati?</span><span class="io">Sì, tavolo in terrazza. Ordino io.</span></div>
+          <div class="cr-medio cr-medio--n" data-medio-auto hidden><b>Tra 600 m</b><span>esca a destra per Catania centro</span><em>68 km/h</em></div>
+          <div class="cr-vicino" data-vicino><p class="font-head">Il menù</p><ul>{menu.map(([a, b]) => <li><b>{a}</b><small>{b}</small></li>)}</ul></div>
+        </div>
+        <div class="cr-comandi">
+          <div class="cr-interr cr-interr--c" role="group" aria-label="Dove si trova"><button type="button" data-luogo-b="tavola" aria-pressed="true">A tavola</button><button type="button" data-luogo-b="auto" aria-pressed="false">In auto, di sera</button></div>
+          <button type="button" class="cr-spunta" data-astig aria-pressed="false"><i></i>Sono astigmatico</button>
+          <button type="button" class="cr-spunta" data-lettura aria-pressed="false"><i></i>Metto gli occhiali da lettura</button>
+        </div>
+      </div>
+      <div class="cr-scheda">
+        <div class="cr-scheda__v"><canvas data-c-lente role="img" aria-label="La lente scelta, in 3D: si gira trascinando"></canvas><img data-ris hidden src={`${I}t-tipi.webp`} alt="Una lente intraoculare" width="800" height="600" loading="lazy" /></div>
+        <div aria-live="polite"><h3 class="font-head" data-l-t></h3><p class="mt-3 max-w-xl text-[18.5px] leading-relaxed" data-l-d></p><dl class="cr-dati mt-5"><div><dt>Occhiali dopo</dt><dd data-l-o></dd></div><div data-l-pr><dt>Per chi</dt><dd data-l-p></dd></div></dl>
+          <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#prenota" class="btn btn-primary" data-motivo="Cataratta e scelta della lente">Ne parliamo in visita</a><a href={`/${m.slug}/articolo`} class="cr-link">Tutte le differenze</a></div></div>
+      </div>
+      <p class="mt-8 max-w-3xl text-[15.5px] text-muted">È una simulazione, serve a capire le differenze. Il risultato vero dipende dall’occhio e lo valutiamo insieme dopo gli esami.</p>
+    </div></section>
+
+    <!-- TOGLIERE GLI OCCHIALI -->
+    <section class="cr-occ" id="occhiali" aria-labelledby="t-occ"><div class="cr-largo">
+      <div class="cr-occ__t"><h2 id="t-occ" class={h2}>Dove va a fuoco la luce</h2><p class="text-[18.5px] leading-relaxed">Legga sulla ricetta degli occhiali il numero vicino a SF, o «sfera». Lo metta qui e provi a correggerlo.</p></div>
+      <div class="cr-occ__v"><svg viewBox="0 0 1000 420" role="img" aria-label="Occhio in sezione con i raggi di luce" data-svg-occ><g data-raggi-occ fill="none"></g><path data-bulbo fill="none"></path><path data-cornea></path><path data-iol></path><g data-occhiale></g><circle data-fuoco r="8"></circle></svg></div>
+      <div class="cr-occ__c">
+        <label class="cr-rng"><span><b data-diot-t></b><i data-diot-n></i></span><input type="range" min="-12" max="6" step="0.5" value="-5" data-diot aria-label="Diottrie" /></label>
+        <div class="cr-tab cr-tab--s" role="group" aria-label="Come correggere">{[['no', 'Senza'], ['occ', 'Occhiali'], ['laser', 'Laser'], ['icl', 'Lente interna']].map(([a, b], i) => <button type="button" data-corr={a} aria-pressed={i === 0 ? 'true' : 'false'}>{b}</button>)}</div>
+        <div class="cr-occ__e" aria-live="polite"><p class="font-head" data-occ-t></p><p data-occ-d></p></div>
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#prenota" class="btn btn-primary" data-motivo="Togliere gli occhiali">Vediamo se è possibile</a><p class="text-[15.5px] text-muted">Prima servono gli esami della cornea.</p></div>
+      </div>
+    </div></section>
+
+    <!-- CHERATOCONO -->
+    <section class="cr-cono" id="cheratocono" aria-labelledby="t-cono">
+      <div class="cr-cono__v"><canvas data-c-cono role="img" aria-label="Cornea in sezione: le fibre di collagene e i legami che si formano con la luce ultravioletta"></canvas><p class="cr-orol font-head"><span data-cono-min>0</span><small>minuti di luce</small></p></div>
+      <div class="cr-largo cr-cono__g">
+        <div><h2 id="t-cono" class={h2}>Fermare una cornea che cede</h2><p class="mt-4 max-w-xl text-[18.5px] leading-relaxed">Nel cheratocono le fibre sono legate male e la cornea sporge. Con la vitamina B2 e la luce ultravioletta si creano nuovi legami. Accenda la lampada e guardi le fibre.</p>
+          <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3"><button type="button" class="btn cr-uv" data-lampada aria-pressed="false">Accenda la lampada</button><a href={`/${m.slug}/blog/cheratocono`} class="cr-link cr-link--c">Come si svolge</a></div></div>
+        <div><label class="cr-rng cr-rng--c"><span><b>Spessore nel punto più sottile</b><i><em data-sp-n>450</em> micron</i></span><input type="range" min="350" max="540" step="5" value="450" data-sp /></label>
+          <p class="cr-cono__e font-head" data-cono-t aria-live="polite"></p>
+          <a href="#prenota" class="btn cr-bianco mt-5" data-motivo="Cheratocono">Prenoti una mappa della cornea</a></div>
+      </div>
+    </section>
+
+    <!-- GLAUCOMA -->
+    <section class="cr-pres" id="pressione" aria-labelledby="t-pres"><div class="cr-largo cr-due">
+      <div class="cr-pres__v"><svg viewBox="0 0 600 390" role="img" aria-label="Il tonometro preme sulla cornea" data-svg-pres><path data-p-occhio></path><path data-p-cornea></path><g data-p-tip><rect x="225" y="-60" width="150" height="190" rx="10"></rect><path d="M225 110 H375 L345 170 H255 Z"></path></g><g data-p-onde></g></svg>
+        <div class="cr-pres__n"><p><span data-p-letta></span><small>letta dallo strumento</small></p><p class="v"><span data-p-vera></span><small>stima corretta</small></p></div></div>
+      <div><h2 id="t-pres" class={h2}>Un 23 non è sempre un 23</h2>
+        <p class="mt-4 max-w-lg text-[18.5px] leading-relaxed">Lo strumento misura quanta forza serve per appiattire la cornea. Se la cornea è spessa resiste di più, e il numero sale. Per questo misuro anche lo spessore.</p>
+        <label class="cr-rng mt-6"><span><b>Pressione letta</b><i><em data-iop-n></em> mmHg</i></span><input type="range" min="10" max="34" step="1" value="23" data-iop /></label>
+        <label class="cr-rng mt-5"><span><b>Spessore della cornea</b><i><em data-cct-n></em> micron</i></span><input type="range" min="450" max="650" step="5" value="610" data-cct /></label>
+        <p class="cr-pres__e font-head" data-pres-t aria-live="polite"></p><p class="mt-3 max-w-lg text-[17.5px] leading-relaxed" data-pres-d></p>
+        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#prenota" class="btn btn-primary" data-motivo="Glaucoma o pressione alta">Controlliamo la pressione</a><a href={`/${m.slug}/blog/glaucoma`} class="cr-link">Che cos’è il glaucoma</a></div>
+        <p class="mt-5 max-w-lg text-[15.5px] text-muted">Stima indicativa, circa 1 mmHg ogni 25 micron rispetto a 550. Non sostituisce la visita.</p></div>
+    </div></section>
+
+    <!-- OCCHIO SECCO -->
+    <section class="cr-lago" id="secco" aria-labelledby="t-secco">
+      <div class="cr-lago__v"><canvas data-c-lago role="img" aria-label="Una montagna riflessa in un velo di lacrima che si rompe"></canvas><img data-lago-img src={`${I}etna.webp`} alt="" width="1700" height="956" loading="lazy" hidden /></div>
+      <div class="cr-lago__t"><h2 id="t-secco" class={h2}>La lacrima è come un lago</h2>
+        <p class="mt-4 text-[18px] leading-relaxed">La montagna ci si specchia solo se l’acqua è ferma. Nell’occhio secco il velo si rompe dopo pochi secondi e la vista si sfoca. Batta le palpebre per rifarlo.</p>
+        <div class="cr-interr cr-interr--c mt-5" role="group" aria-label="Quale occhio"><button type="button" data-lacrima="4" aria-pressed="true">Occhio secco</button><button type="button" data-lacrima="14" aria-pressed="false">Occhio sano</button></div>
+        <p class="cr-lago__s font-head" data-lago-s aria-live="off"></p>
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-3"><button type="button" class="btn btn-primary" data-batti>Batta le palpebre</button><a href={`/${m.slug}/blog/occhio-secco`} class="cr-link">Che cosa si può fare</a></div></div>
+    </section>
+
+    <!-- AREE -->
+    <section class="cr-aree" id="aree" aria-labelledby="t-aree"><div class="cr-largo"><h2 id="t-aree" class={h2} data-reveal>Di che cosa mi occupo</h2>
+      <div class="cr-aree__g" data-stagger>{(x.servizi as any[]).map((s) => <article><h3 class="font-head">{s.nome}</h3><ul>{s.voci.map((v: string) => <li>{v}</li>)}</ul><p><a href="#prenota" class="cr-link cr-link--c" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={`/${m.slug}/${s.href}`} class="cr-link cr-link--c">Legga</a>}</p></article>)}</div>
+      <p class="mt-10 max-w-3xl text-[17.5px] leading-relaxed">Cross-linking e chirurgia con il laser li eseguo nella clinica Hospital Seven, a Catania, dove dirigo il servizio di chirurgia refrattiva e cataratta.</p></div></section>
+
+    <!-- STRUMENTI -->
+    <section class="cr-str" aria-labelledby="t-str"><div class="cr-str__f"><img src={`${I}lampada.webp`} alt="Il Dott. Fazio alla lampada a fessura, l’occhio esaminato appare sul monitor" width="1900" height="1267" loading="lazy" /></div>
+      <div class="cr-largo"><h2 id="t-str" class={h2} data-reveal>Con che cosa guardo</h2>
+        <div class="cr-str__g"><dl class="cr-dati">{(x.strumenti as any[]).map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl><img src={`${I}strumenti.webp`} alt="Gli strumenti nello studio" width="1500" height="1125" loading="lazy" data-reveal /></div></div></section>
+
+    <!-- CHI SONO -->
+    <section class="cr-chi" id="chi-sono" aria-labelledby="t-chi"><div class="cr-largo cr-chi__g">
+      <figure><img src={`${I}seduto.webp`} alt="Il Dott. Paolo Fazio nel suo studio" width="800" height="1200" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2} data-reveal>Chi sono</h2>
+        <p class="cr-frase font-head">Il paziente non è una cataratta. È affetto da una cataratta.</p>
+        <p class="mt-5 max-w-2xl text-[18.5px] leading-relaxed">Mi sono specializzato a Catania con il massimo dei voti, poi sono andato a Philadelphia a studiare il glaucoma. Dal 1989 mi occupo di chirurgia refrattiva, dal 1994 con il laser a eccimeri. Sono stato tra i primi nel Sud Italia a eseguire il cross-linking.</p>
+        <dl class="cr-dati mt-7" data-stagger><div><dt>1986</dt><dd>Specializzazione in Oculistica a Catania, con il massimo dei voti</dd></div><div><dt>1987-1988</dt><dd>Fellowship su glaucoma e segmento anteriore allo Scheie Eye Institute, University of Pennsylvania, con il prof. Krupin</dd></div><div><dt>1988-1990</dt><dd>Co-responsabile del servizio glaucoma, Clinica Oculistica di Catania</dd></div><div><dt>1994</dt><dd>Comincio a usare il laser a eccimeri</dd></div><div><dt>2002</dt><dd>Fellowship Lasik a Creta con il prof. Pallikaris, che ha inventato la tecnica</dd></div><div><dt>Riviste</dt><dd>Revisore del Journal of Refractive Surgery, con riconoscimento d’argento. Comitato di redazione di Ophthalmology Times Europe dal primo numero</dd></div><div><dt>Strumenti</dt><dd>Alcuni strumenti chirurgici che ho ideato sono prodotti da Janach</dd></div><div><dt>Società</dt><dd>SOI, ESCRS, ISRS, AICCER</dd></div></dl></div></div>
+      <div class="cr-largo cr-team"><figure><img src={`${I}segretaria.webp`} alt="Valentina Percolla alla segreteria dello studio" width="1400" height="1050" loading="lazy" /><figcaption><b class="font-head">Valentina Percolla</b>Segretaria. È la voce che Le risponde al telefono.</figcaption></figure><figure><img src={`${I}ortottista.webp`} alt="Letizia Bruno, ortottista, nello studio" width="1400" height="1050" loading="lazy" /><figcaption><b class="font-head">Letizia Bruno</b>Ortottista. Con lei farà una parte degli esami.</figcaption></figure></div></section>
+
+    <section class="cr-rec" aria-labelledby="t-rec"><div class="cr-largo"><h2 id="t-rec" class={h2} data-reveal>Che cosa scrivono i pazienti</h2><div class="cr-rec__g" data-stagger>{(x.recensioniVere as any[]).map((r) => <blockquote><p class="font-head">{r.testo}</p><footer>{r.nome}, su Google, {r.data}</footer></blockquote>)}</div></div></section>
+
+    <section class="cr-sedi" id="sedi" aria-labelledby="t-sedi"><div class="cr-largo"><h2 id="t-sedi" class={h2} data-reveal>Dove ricevo</h2>
+      <div class="cr-sedi__g">{luoghi.map((l) => <article><h3 class="font-head">{l.nome}</h3><p>{l.indirizzo}<br />{l.citta}</p><p class="cr-tel font-head"><a href={telHref(l.telefono)}>{l.telefonoLabel}</a></p><p><a class="cr-link" href={mapsHref(`${l.indirizzo}, ${l.citta}`)} target="_blank" rel="noopener">Come arrivare</a></p></article>)}<img src={`${I}sala.webp`} alt="La sala visite dello studio" width="1500" height="1125" loading="lazy" /></div></div></section>
+
+    <div class="stile-cr bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="cr-largo">
+      <h2 id="t-art" class={h2} data-reveal>Per saperne di più</h2>
+      <div class="cr-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1200" height="800" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[2rem] font-semibold leading-none sm:text-[2.5rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="cr-ig"><div><img src={p.immagine} alt="" width="1200" height="800" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="cr-ig cr-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[15px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand2">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="cr-fine" data-cta-finale><img src={`${I}laser.webp`} alt="Il Dott. Fazio in sala, accanto al laser" width="1900" height="1425" loading="lazy" /><div><h2 class={h2}>{P.titolo}</h2><p class="mt-5 max-w-md text-[18.5px] leading-relaxed">{P.testo}</p><div class="mt-8 flex flex-wrap gap-3"><a href={scrivi(`${primaRiga}.`)} class="btn cr-bianco"><Icona nome="mail" /> Mi scriva</a><a href={telHref(P.telefono)} class="btn cr-bordo"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div></section>
+  </main>
+  <svg width="0" height="0" class="absolute" aria-hidden="true"><filter id="cr-ast-f" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur data-ast-f stdDeviation="0 0" /></filter></svg>
+  <script type="application/json" id="cr-dati" set:html={JSON.stringify({ I, slug: m.slug, mail, ogg: P.oggettoMail, lenti, luoghi })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/fazio.ts';</script>
+</Base>

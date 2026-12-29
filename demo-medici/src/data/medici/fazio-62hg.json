@@ -1,0 +1,824 @@
+{
+ "slug": "fazio-62hg",
+ "layout": "cristallino",
+ "sitoOrigine": "https://paolofazio.it/",
+ "titolo": "Dott.",
+ "nome": "Paolo Fazio",
+ "specialita": "Oculista",
+ "firma": "Oculista",
+ "citta": "Catania",
+ "meta": {
+  "title": "Dott. Paolo Fazio · Oculista a Catania e Caltanissetta",
+  "description": "Oculista a Catania, in via Riso 33, e a Caltanissetta: cataratta e lenti su misura, chirurgia refrattiva, cheratocono, glaucoma, occhio secco. Provi le lenti intraoculari in 3D e veda che cosa cambia."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott. Paolo Fazio, oculista",
+  "marchio": "/fazio-62hg/img/logo.png",
+  "logoChiaro": "/fazio-62hg/img/logo.png"
+ },
+ "foto": {
+  "ritratto": "/fazio-62hg/img/ritratto.webp",
+  "volto": "/fazio-62hg/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Paolo Fazio alla scrivania del suo studio, con un modello di occhio e una lente intraoculare gigante"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Oculista a Catania e Caltanissetta",
+  "testo": "Sono Paolo Fazio. Metà del mio lavoro è curare le malattie dell’occhio. L’altra metà è correggere i difetti di vista, con il laser o con una lente.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "nome": "Visita oculistica",
+   "frase": "un controllo completo della vista"
+  },
+  {
+   "nome": "Cataratta e scelta della lente",
+   "frase": "la cataratta e la scelta della lente"
+  },
+  {
+   "nome": "Togliere gli occhiali",
+   "frase": "capire se posso fare a meno degli occhiali"
+  },
+  {
+   "nome": "Cheratocono",
+   "frase": "un cheratocono"
+  },
+  {
+   "nome": "Glaucoma o pressione alta",
+   "frase": "controllare la pressione dell’occhio"
+  },
+  {
+   "nome": "Occhio secco o blefarite",
+   "frase": "l’occhio secco"
+  },
+  {
+   "nome": "Maculopatia o retina",
+   "frase": "un problema alla retina"
+  }
+ ],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "articolo": {
+  "id": "lenti",
+  "categoria": "Cataratta",
+  "titolo": "Che lente mettere al posto della cataratta: le differenze che contano",
+  "img": "/fazio-62hg/img/modello.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+  "intro": "Quando si opera la cataratta si toglie il cristallino opaco e al suo posto si mette una lente artificiale. Quella lente resta nell’occhio per sempre. Per questo della scelta conviene parlare bene, e prima. Qui Le spiego le differenze con le parole che uso in studio, tenendo in mano il modello che ho sulla scrivania.",
+  "sezioni": [
+   {
+    "titolo": "Che cos’è una lente intraoculare",
+    "paragrafi": [
+     "È un disco trasparente di circa sei millimetri, con due piccole anse ai lati che la tengono ferma e centrata. Si chiama IOL, dalle iniziali inglesi di lente intraoculare. Entra arrotolata da un taglio di pochi millimetri e si apre dentro il sacco che conteneva il cristallino.",
+     "Una volta a posto non si sente e non si vede. Non va tolta la sera e non va pulita. Quello che cambia, da una lente all’altra, è dove si vede a fuoco."
+    ]
+   },
+   {
+    "titolo": "La lente standard",
+    "paragrafi": [
+     "È quella che si usa di solito negli interventi in convenzione. Ha un solo fuoco, e nella maggior parte dei casi lo si regola per lontano: la strada, la televisione, le persone.",
+     "Non corregge l’astigmatismo e non corregge la presbiopia. Dopo l’intervento servirà quindi un occhiale da vicino, di circa tre diottrie, e a volte anche uno da lontano. È una buona lente, e per molte persone è la scelta giusta: chi porta gli occhiali da sempre e non ha voglia di farne a meno, per esempio, non ha motivo di cambiare strada."
+    ]
+   },
+   {
+    "titolo": "La lente torica, per chi è astigmatico",
+    "paragrafi": [
+     "Nell’astigmatismo la cornea non è rotonda come una palla ma un po’ ovale, come il dorso di un cucchiaio. Una lente normale non può compensarlo. La torica sì, perché ha due poteri diversi su due assi.",
+     "Ha dei puntini sul bordo: servono a me per orientarla. Se ruota di qualche grado perde efficacia, quindi le misure prima dell’intervento devono essere molto precise. Per vicino, però, gli occhiali restano."
+    ]
+   },
+   {
+    "titolo": "La trifocale: lontano, computer e lettura",
+    "paragrafi": [
+     "Sulla superficie ha degli anelli sottilissimi che dividono la luce su tre distanze. Lo scopo è leggere, lavorare al computer e guidare usando gli occhiali il meno possibile.",
+     "C’è un prezzo da conoscere prima. Dividendo la luce, il contrasto è un po’ più basso, e di notte intorno ai fari compaiono degli aloni. Molti pazienti si abituano nei primi mesi, qualcuno no."
+    ],
+    "elenco": [
+     "La valuto volentieri in chi ha occhi sani e desidera davvero fare a meno degli occhiali",
+     "Ne discuto con prudenza con chi guida spesso di notte",
+     "La sconsiglio di solito quando c’è una malattia della macula"
+    ]
+   },
+   {
+    "titolo": "La profondità di fuoco, detta EDOF",
+    "paragrafi": [
+     "Invece di dividere la luce in tre punti, la allunga. Lontano e distanza intermedia sono coperti con continuità: la strada, il cruscotto, il computer, i piatti sul tavolo.",
+     "Per le scritte piccole, un foglietto illustrativo o un menù con poca luce, può servire un occhialino leggero. In cambio gli aloni notturni sono in genere più contenuti rispetto a una trifocale."
+    ]
+   },
+   {
+    "titolo": "La stenopeica, con il foro al centro",
+    "paragrafi": [
+     "Ha una mascherina scura con un piccolo foro. Funziona come quando si strizzano gli occhi per vedere meglio: passano solo i raggi centrali, e l’immagine resta nitida su un intervallo più lungo.",
+     "È utile soprattutto quando la cornea è irregolare, per esempio dopo un vecchio intervento. Lascia entrare meno luce, e per questo di solito si mette in un occhio solo."
+    ]
+   },
+   {
+    "titolo": "E se c’è una maculopatia",
+    "paragrafi": [
+     "La macula è il centro della retina, quello con cui si legge. Se è malata, togliere la cataratta aiuta ma non restituisce la vista di prima. Lo dico sempre in anticipo.",
+     "Esistono lenti particolari che ingrandiscono l’immagine, o la spostano su una zona di retina più sana. Non vanno bene per tutti: si decide dopo un OCT e dopo una prova di ingrandimento."
+    ]
+   },
+   {
+    "titolo": "Come arriviamo alla scelta",
+    "paragrafi": [
+     "Prima misuro. La lunghezza dell’occhio con il biometro ottico, la forma della cornea con topografo e tomografo, la retina con l’OCT. Poi Le faccio domande che sembrano non c’entrare con la medicina."
+    ],
+    "elenco": [
+     "Che lavoro fa, e a che distanza tiene le cose",
+     "Quante ore passa al computer o al telefono",
+     "Guida di notte?",
+     "Legge molto? Cuce, dipinge, suona?",
+     "Gli occhiali Le danno fastidio, o ci è affezionato?"
+    ],
+    "chiusura": "Non esiste la lente migliore. Esiste quella che va d’accordo con le Sue giornate e con i Suoi occhi."
+   },
+   {
+    "titolo": "I tempi",
+    "paragrafi": [
+     "Le lenti torica, trifocale, a profondità di fuoco e stenopeica si ordinano su misura. Di solito arrivano in due o tre settimane. Per questo la decisione si prende con calma alla visita, non il giorno dell’intervento.",
+     "L’intervento dura poco e si fa in anestesia locale. Come ogni chirurgia ha dei rischi, rari ma reali: infezione, infiammazione, aumento della pressione, spostamento della lente. Ne parliamo prima, con il consenso davanti e il tempo per fare domande."
+    ]
+   },
+   {
+    "titolo": "Se si è già operato ad altro",
+    "paragrafi": [
+     "Se in passato ha corretto la miopia con il laser, me lo dica subito, anche se sono passati trent’anni. La forma della cornea è cambiata e il calcolo della lente va fatto con formule diverse. Se ha ancora i documenti di allora, con le diottrie di partenza, li porti.",
+     "Lo stesso vale se prende farmaci per la prostata, se ha il diabete o se porta lenti a contatto rigide. Sono informazioni che cambiano il modo in cui preparo l’intervento."
+    ]
+   }
+  ],
+  "tempoLettura": "5 min"
+ },
+ "blog": [
+  {
+   "id": "cheratocono",
+   "categoria": "Cornea",
+   "titolo": "Cheratocono: quando sospettarlo e che cosa fa il cross-linking",
+   "img": "/fazio-62hg/img/lampada.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Un ragazzo che cambia gli occhiali ogni sei mesi, e con quelli nuovi vede bene per poco. A volte è solo miopia che cresce. A volte è la cornea che sta cedendo. Distinguere le due cose è importante, perché nel secondo caso il tempo conta.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa succede alla cornea",
+     "paragrafi": [
+      "La cornea è la cupola trasparente davanti all’occhio. È la lente più potente che abbiamo. A tenerla in forma sono fibre di collagene, intrecciate e legate tra loro.",
+      "Nel cheratocono una zona della cornea è più debole. Con gli anni si assottiglia e, spinta dalla pressione interna, sporge in avanti come un piccolo cono. La superficie diventa irregolare e l’immagine si deforma. Riguarda circa una persona su mille, quasi sempre tutti e due gli occhi, uno più dell’altro."
+     ]
+    },
+    {
+     "titolo": "I segnali da non trascurare",
+     "paragrafi": [
+      "I primi disturbi compaiono di solito alla pubertà, e la situazione può peggiorare fino ai trenta o quarant’anni."
+     ],
+     "elenco": [
+      "L’astigmatismo aumenta a ogni controllo",
+      "Con gli occhiali nuovi non si vede comunque nitido",
+      "Si vedono ombre o immagini doppie anche con un occhio solo",
+      "Le luci di notte hanno delle code",
+      "Ci si strofina spesso gli occhi, magari per un’allergia"
+     ],
+     "chiusura": "Strofinarsi gli occhi con forza può peggiorare le cose. Se c’è prurito, curiamo l’allergia: è il primo passo, e lo si può fare subito."
+    },
+    {
+     "titolo": "Con quali esami si riconosce",
+     "paragrafi": [
+      "Alla lampada a fessura, all’inizio, spesso non si vede nulla. Servono strumenti che misurano la forma e lo spessore della cornea.",
+      "Il topografo disegna una mappa della superficie, con colori diversi dove è più curva. Il tomografo e l’OCT guardano anche la faccia interna e lo spessore punto per punto. Gli esami non fanno male e durano pochi minuti. Se porta lenti a contatto, però, vanno tolte alcuni giorni prima: Le dico quanti quando prenota.",
+      "Per sapere se sta peggiorando serve un confronto. Se ha delle mappe vecchie, anche di altri studi, le porti: valgono moltissimo."
+     ]
+    },
+    {
+     "titolo": "Che cos’è il cross-linking",
+     "paragrafi": [
+      "È nato negli anni Novanta a Dresda, da un’osservazione curiosa: chi aveva insieme cheratocono e diabete peggiorava meno. Lo zucchero in eccesso crea infatti dei legami tra le fibre della cornea e la rende più rigida.",
+      "Il cross-linking fa una cosa simile con la vitamina B2 e la luce ultravioletta. Le gocce di vitamina impregnano la cornea, la luce le attiva, e tra le fibre si formano nuovi legami. È come infittire le maglie di una rete."
+     ]
+    },
+    {
+     "titolo": "Come si svolge",
+     "paragrafi": [
+      "Si fa in anestesia con gocce, stando sdraiati. Tolgo la pellicola sottile che ricopre la cornea, metto la vitamina B2 finché è ben assorbita, poi accendo la luce ultravioletta. Nel protocollo classico dura trenta minuti, e le gocce si rinnovano ogni tre.",
+      "Alla fine metto una lente a contatto che protegge l’occhio per circa cinque giorni. I primi due giorni ci sono bruciore, lacrime e fastidio alla luce. La vista resta annebbiata per qualche settimana. Esiste anche una variante che non toglie la pellicola: dà meno fastidio, e si valuta caso per caso.",
+      "Lo eseguo nel centro che dirigo all’interno della clinica Hospital Seven, a Catania."
+     ]
+    },
+    {
+     "titolo": "Che cosa può fare e che cosa no",
+     "paragrafi": [
+      "Lo scopo è rallentare o fermare il peggioramento. A volte la curvatura migliora un po’, ma non è una cura per togliere gli occhiali. Funziona meglio quando la malattia è ancora all’inizio, ed è per questo che insisto sulla diagnosi precoce.",
+      "Non si può fare sempre. Se la cornea nel punto più sottile è sotto i 400 micron, se c’è stato un herpes dell’occhio o se l’occhio è molto secco, si cercano altre strade. Le complicazioni sono poco frequenti: un gonfiore della cornea, un’opacità che di solito si riduce col tempo, più raramente un’infezione."
+     ]
+    },
+    {
+     "titolo": "Le altre possibilità",
+     "paragrafi": [
+      "Il cross-linking stabilizza, poi bisogna aiutare la vista. All’inizio bastano gli occhiali. Più avanti servono lenti a contatto rigide, che danno alla cornea una superficie regolare.",
+      "In alcuni casi si inseriscono nella cornea dei sottili anelli che la rendono meno deformata. In altri si corregge la parte di miopia rimasta con una lente interna. Il trapianto si riserva alle forme avanzate, quando il resto non basta.",
+      "Se in famiglia c’è già un cheratocono, porti i ragazzi a fare una topografia anche se vedono bene. È un esame semplice, e trovarlo presto cambia le cose. Lo stesso consiglio vale per chi desidera togliersi gli occhiali con il laser: una cornea che sembra normale può nascondere una forma lieve, e in quel caso il laser non va fatto."
+     ]
+    },
+    {
+     "titolo": "Vivere con il cheratocono",
+     "paragrafi": [
+      "Dopo la diagnosi si fanno controlli regolari, con la mappa della cornea ogni sei o dodici mesi, più vicini nei ragazzi. Se le mappe restano uguali per anni, si allungano gli intervalli.",
+      "La maggior parte delle persone con cheratocono studia, lavora e guida normalmente, con gli occhiali o con le lenti giuste. Sul lavoro o nello sport può servire qualche attenzione in più, per esempio una protezione se c’è rischio di colpi. Ne parliamo in base a quello che fa."
+     ]
+    }
+   ],
+   "tempoLettura": "4 min"
+  },
+  {
+   "id": "glaucoma",
+   "categoria": "Glaucoma",
+   "titolo": "Glaucoma: perché un numero solo non basta",
+   "img": "/fazio-62hg/img/strumenti.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "«Ho la pressione dell’occhio a 23, ho il glaucoma?» È una delle domande che mi fanno più spesso. La risposta onesta è: forse no, ma va capito. Al glaucoma ho dedicato una parte importante della mia formazione, a Philadelphia, e la cosa che ho imparato è di non fermarmi mai a un numero.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è, in poche righe",
+     "paragrafi": [
+      "Dentro l’occhio circola un liquido trasparente, l’umore acqueo. Si forma di continuo dietro l’iride, passa dalla pupilla e viene riassorbito attraverso un filtro sottile, nell’angolo tra iride e cornea.",
+      "Se il filtro lavora male, il liquido esce a fatica e la pressione sale. Col tempo la pressione alta danneggia il nervo ottico, che porta le immagini al cervello. Quello che si perde non torna. La pressione dell’occhio non dipende da quella del sangue: si può avere alta una e normale l’altra."
+     ]
+    },
+    {
+     "titolo": "Perché non ci si accorge di nulla",
+     "paragrafi": [
+      "Nella forma più comune, quella ad angolo aperto, la pressione sale piano. Non fa male e non arrossa. A sparire per prime sono le zone laterali del campo visivo, e l’altro occhio copre quello che manca.",
+      "Chi se ne accorge da solo di solito è già avanti. È raro prima dei quarant’anni e diventa più frequente con l’età. Avere un genitore o un fratello con il glaucoma aumenta il rischio."
+     ]
+    },
+    {
+     "titolo": "Lo spessore della cornea inganna lo strumento",
+     "paragrafi": [
+      "Il tonometro misura quanta forza serve per appiattire un punto della cornea. Se la cornea è più spessa del normale oppone più resistenza, e la pressione sembra più alta di quella vera. Se è sottile succede il contrario, ed è la situazione più insidiosa.",
+      "Per questo misuro lo spessore con il pachimetro. Un 23 su una cornea molto spessa può essere tranquillo. Un 18 su una cornea sottile merita attenzione. Ci sono formule di correzione, ma le uso come indicazione, non come verdetto."
+     ]
+    },
+    {
+     "titolo": "Che cosa serve per dire «è glaucoma»",
+     "paragrafi": [
+      "Guardo tre cose insieme."
+     ],
+     "elenco": [
+      "La pressione, misurata più volte e a orari diversi",
+      "L’aspetto del nervo ottico, con la visita e con l’OCT",
+      "Il campo visivo, con il perimetro computerizzato"
+     ],
+     "chiusura": "Se è alterata una sola delle tre, parlo di rischio e La controllo nel tempo. L’OCT della papilla può mostrare un’alterazione prima che il campo visivo ne risenta: su questo tipo di analisi ho pubblicato già nel 1990."
+    },
+    {
+     "titolo": "L’attacco acuto: qui si corre",
+     "paragrafi": [
+      "C’è una forma diversa, ad angolo stretto. L’iride chiude il passaggio di colpo e la pressione sale in poche ore."
+     ],
+     "elenco": [
+      "Dolore forte all’occhio e alla testa",
+      "Occhio rosso e duro",
+      "Vista annebbiata, aloni colorati intorno alle luci",
+      "Nausea e vomito"
+     ],
+     "chiusura": "Vada subito al pronto soccorso. Chi ha un angolo stretto, spesso ipermetrope, si può proteggere prima con un piccolo foro laser nell’iride, che si fa in ambulatorio."
+    },
+    {
+     "titolo": "Le cure, dalla più semplice",
+     "paragrafi": [
+      "Si comincia quasi sempre con i colliri. Funzionano, ma solo se si mettono tutti i giorni. Il giorno della visita la pressione può sembrare perfetta anche a chi li ha saltati per un mese, e io non ho modo di saperlo. Me lo dica: non La rimprovero, cerchiamo insieme un orario o un farmaco più comodo.",
+      "Se i colliri non bastano o danno fastidio c’è il laser sul filtro, la trabeculoplastica. È ambulatoriale e ha pochi effetti collaterali. Non funziona in tutti, e l’effetto può ridursi con gli anni."
+     ]
+    },
+    {
+     "titolo": "Quando serve operare",
+     "paragrafi": [
+      "L’intervento classico, la trabeculectomia, crea una nuova via di uscita per il liquido. È efficace, ma richiede controlli stretti e ha più complicazioni possibili.",
+      "Prima di arrivarci valuto spesso una tecnica meno invasiva: un tubicino morbido, lo XEN, che mette in comunicazione l’interno dell’occhio con lo spazio sotto la congiuntiva. Si impianta con anestesia in gocce. Anche questo va controllato, e a volte la cicatrice va trattata. Il campo visivo perduto non si recupera con nessuna di queste cure: lo scopo è conservare quello che c’è."
+     ]
+    },
+    {
+     "titolo": "Ogni quanto controllarsi",
+     "paragrafi": [
+      "Dopo i quarant’anni, una misura all’anno è una buona abitudine. Se in famiglia c’è un glaucoma, si comincia prima.",
+      "Quando viene, porti gli esami vecchi, anche i campi visivi di dieci anni fa. Con il glaucoma il confronto dice più della singola fotografia. E porti le scatole dei colliri che usa: i nomi si somigliano, e sbagliarsi è facile. Se prende cortisone, anche in pomata o spray, me lo dica: in alcune persone fa salire la pressione dell’occhio."
+     ]
+    },
+    {
+     "titolo": "Vivere con il glaucoma",
+     "paragrafi": [
+      "Con una diagnosi precoce e una cura seguita, molte persone conservano una buona vista per tutta la vita. Si può leggere, guidare finché il campo visivo lo permette, fare sport. Camminare con regolarità fa bene anche alla pressione dell’occhio.",
+      "Prima di prendere farmaci nuovi, anche da banco, legga il foglietto: alcuni prodotti per il raffreddore o per l’intestino non vanno bene per chi ha l’angolo stretto. Nel dubbio mi telefoni. E avvisi fratelli e figli: un controllo a loro costa poco e può servire molto."
+     ]
+    }
+   ],
+   "tempoLettura": "4 min"
+  },
+  {
+   "id": "occhio-secco",
+   "categoria": "Superficie dell’occhio",
+   "titolo": "Occhio secco e blefarite: perché brucia, e perché a volte lacrima",
+   "img": "/fazio-62hg/img/visita.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Bruciore la sera, sensazione di sabbia, vista che va e viene davanti al computer. E poi, per strada, basta un filo di vento e l’occhio lacrima. Sembra una contraddizione, invece spesso è la stessa cosa: un occhio secco.",
+   "sezioni": [
+    {
+     "titolo": "La lacrima ha tre strati",
+     "paragrafi": [
+      "La lacrima non è solo acqua. Sotto c’è uno strato di muco che la fa aderire all’occhio, in mezzo c’è la parte acquosa, sopra c’è un velo di grasso che ne rallenta l’evaporazione.",
+      "Il grasso viene da piccole ghiandole nello spessore delle palpebre, le ghiandole di Meibomio. Se lavorano male, l’acqua evapora in pochi secondi. L’occhio si irrita e, per difendersi, manda una lacrima abbondante ma di cattiva qualità. Ecco perché lacrima pur essendo secco."
+     ]
+    },
+    {
+     "titolo": "Perché la vista cambia da un momento all’altro",
+     "paragrafi": [
+      "La cornea è la lente più importante dell’occhio, e per funzionare deve essere liscia. A renderla liscia è proprio la lacrima.",
+      "Pensi a un lago di montagna: le cime ci si specchiano solo se l’acqua è ferma. Basta un sasso e l’immagine sparisce. Quando il velo di lacrima si rompe succede lo stesso. Si batte le palpebre, l’immagine torna nitida, poi si sfoca di nuovo."
+     ]
+    },
+    {
+     "titolo": "Che cosa lo favorisce",
+     "paragrafi": [
+      "Le cause sono molte, e spesso ce n’è più di una."
+     ],
+     "elenco": [
+      "L’età e i cambiamenti ormonali, menopausa compresa",
+      "Anni di lenti a contatto",
+      "Il computer e il telefono: davanti allo schermo si battono le palpebre molto meno",
+      "Aria condizionata, riscaldamento, vento",
+      "Alcuni farmaci, come antistaminici e antidepressivi",
+      "Diabete e malattie reumatologiche",
+      "La blefarite, cioè l’infiammazione del bordo delle palpebre"
+     ],
+     "chiusura": "Se oltre agli occhi ha molto secca anche la bocca, o dolori alle articolazioni, me lo racconti: può servire un controllo reumatologico."
+    },
+    {
+     "titolo": "Come lo studio",
+     "paragrafi": [
+      "Comincio dalle domande, perché i sintomi dicono molto. Poi guardo la superficie alla lampada con una goccia di colorante giallo, che mostra i punti sofferenti, e conto dopo quanti secondi la lacrima si rompe.",
+      "Con una strisciolina di carta misuro quanta lacrima si produce. Osservo il bordo delle palpebre e premo leggermente le ghiandole per vedere che cosa esce. In studio ho anche uno strumento che registra come cambia la qualità dell’immagine tra un battito e l’altro. Serve a capire che tipo di secchezza ha, perché la cura cambia."
+     ]
+    },
+    {
+     "titolo": "Che cosa può fare a casa",
+     "paragrafi": [
+      "Sono gesti semplici, ma vanno fatti con costanza per qualche settimana prima di giudicarli."
+     ],
+     "elenco": [
+      "Una compressa tiepida sulle palpebre chiuse per dieci minuti, poi un massaggio leggero verso le ciglia",
+      "Pulire il bordo delle palpebre con una garza dedicata",
+      "Lacrime artificiali senza conservanti, se le mette spesso",
+      "Ogni venti minuti di schermo, guardare lontano e battere le palpebre lentamente",
+      "Spostare il getto dell’aria condizionata, anche in auto"
+     ],
+     "chiusura": "I colliri che «sbiancano» l’occhio non curano la secchezza, e a lungo andare la peggiorano."
+    },
+    {
+     "titolo": "Le cure in studio",
+     "paragrafi": [
+      "Se c’è infiammazione, per un periodo breve può servire un collirio con cortisone, sempre sotto controllo. In alcuni casi si usa la ciclosporina, che lavora più lentamente e più a lungo.",
+      "Quando il problema sono le ghiandole, si può stimolarle con la luce pulsata: un trattamento breve sulla pelle sotto l’occhio, a occhi chiusi, senza anestesia. Di solito si comincia con tre sedute, alla prima visita, dopo quindici giorni e dopo un mese, poi si valuta un richiamo. L’altra possibilità è Lipiflow, che scalda e massaggia le palpebre per liberare le ghiandole. Si torna subito alle proprie cose.",
+      "La risposta varia da persona a persona. L’occhio secco si tiene sotto controllo, raramente si elimina una volta per tutte, e preferisco dirlo all’inizio."
+     ]
+    },
+    {
+     "titolo": "Prima di un intervento agli occhi",
+     "paragrafi": [
+      "Se deve operarsi di cataratta o vuole togliersi gli occhiali con il laser, la secchezza va trattata prima. Una superficie irregolare falsa le misure della cornea, e da quelle misure dipende la lente che scegliamo. Il laser sulla cornea, inoltre, può accentuare la secchezza per alcuni mesi.",
+      "Non è un motivo per rinunciare. È un motivo per aspettare qualche settimana e rifare le misure. E se un occhio diventa rosso, fa male o vede meno all’improvviso, non pensi alla secchezza: si faccia vedere in giornata."
+     ]
+    },
+    {
+     "titolo": "Le domande che mi fanno più spesso",
+     "paragrafi": [
+      "Posso continuare con le lenti a contatto? Di solito sì, ma meno ore, con lenti diverse e con le lacrime adatte. In una fase di forte irritazione è meglio sospenderle per qualche settimana.",
+      "Bere di più aiuta? Bere bene serve a tutto il corpo, ma da solo non risolve. Gli integratori con omega 3 possono dare una mano ad alcune persone: gli studi non sono tutti d’accordo, quindi li considero un aiuto e non una cura.",
+      "Posso truccarmi? Sì, senza mettere la matita sul bordo interno della palpebra, dove sboccano le ghiandole, e struccandosi sempre la sera.",
+      "Passerà? Con le abitudini giuste i disturbi spesso si riducono. Possono tornare in inverno, in aereo, nei periodi di molto lavoro al computer. Sapere che cosa fare in quei giorni è già metà della cura."
+     ]
+    }
+   ],
+   "tempoLettura": "4 min"
+  }
+ ],
+ "instagram": {
+  "handle": "dott.paolofazio",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Questa lente è gigante. Quella vera è di 6 millimetri.",
+    "immagine": "/fazio-62hg/img/modello.webp",
+    "didascalia": "La tengo sulla scrivania per spiegare che cosa metto al posto della cataratta. Entra arrotolata da un taglio di pochi millimetri e si apre dentro l’occhio.",
+    "hashtag": "#cataratta #oculista #catania"
+   },
+   {
+    "stile": "numero",
+    "numero": "400 micron",
+    "titolo": "Sotto questo spessore il cross-linking classico non si fa.",
+    "didascalia": "Per questo il cheratocono va trovato presto, quando la cornea è ancora abbastanza spessa. Se Suo figlio cambia occhiali ogni sei mesi, gli faccia fare una topografia.",
+    "hashtag": "#cheratocono #crosslinking #catania"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Un occhio che lacrima può essere un occhio secco.",
+    "immagine": "/fazio-62hg/img/visita.webp",
+    "didascalia": "Se il velo di grasso è debole, la lacrima evapora in pochi secondi e l’occhio si difende producendone altra, di qualità peggiore. Alla lampada si vede bene.",
+    "hashtag": "#occhiosecco #blefarite #oculista"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "faziolaser@gmail.com",
+  "luoghi": [
+   {
+    "tipo": "Studio di Catania",
+    "nome": "Catania",
+    "breve": "Via Riso 33",
+    "indirizzo": "Via Riso 33",
+    "citta": "95128 Catania",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di Catania",
+    "telefono": "+39095448210",
+    "telefonoLabel": "095 448210"
+   },
+   {
+    "tipo": "Studio di Caltanissetta",
+    "nome": "Caltanissetta",
+    "breve": "Via degli Orti 72",
+    "indirizzo": "Via degli Orti 72",
+    "citta": "93100 Caltanissetta",
+    "mappa": true,
+    "principale": false,
+    "frase": "lo studio di Caltanissetta",
+    "telefono": "+393490729085",
+    "telefonoLabel": "349 072 9085"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Ne parliamo in studio.",
+  "testo": "Telefoni o mi scriva. Porti gli occhiali che usa e gli esami che ha già fatto, anche quelli vecchi.",
+  "telefono": "+39095448210",
+  "telefonoLabel": "095 448210",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita oculistica",
+  "calendario": {
+   "titolo": "Scelga giorno e orario",
+   "intro": "Ricevo a Catania, in via Riso 33, e a Caltanissetta, in via degli Orti 72. Scelga quando Le farebbe comodo: lo studio Le risponde per confermare.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:30",
+    "16:30",
+    "17:30",
+    "18:30"
+   ],
+   "settimane": 6,
+   "notaOrari": "Giorni e orari indicativi, da confermare con lo studio.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita oculistica",
+    "Cataratta e scelta della lente",
+    "Togliere gli occhiali",
+    "Cheratocono",
+    "Glaucoma o pressione alta",
+    "Occhio secco o blefarite",
+    "Maculopatia o retina"
+   ],
+   "motiviFrase": {
+    "Visita oculistica": "un controllo completo della vista",
+    "Cataratta e scelta della lente": "la cataratta e la scelta della lente",
+    "Togliere gli occhiali": "capire se posso fare a meno degli occhiali",
+    "Cheratocono": "un cheratocono",
+    "Glaucoma o pressione alta": "controllare la pressione dell’occhio",
+    "Occhio secco o blefarite": "l’occhio secco",
+    "Maculopatia o retina": "un problema alla retina"
+   },
+   "luoghi": [
+    {
+     "nome": "Catania, via Riso 33",
+     "frase": "lo studio di Catania"
+    },
+    {
+     "nome": "Caltanissetta, via degli Orti 72",
+     "frase": "lo studio di Caltanissetta"
+    }
+   ],
+   "notePlaceholder": "Es. mi hanno detto che ho la cataratta e vorrei capire quale lente",
+   "privacy": null,
+   "privacyTesto": "I dati che inserisce servono solo a comporre la richiesta di appuntamento: si apre la Sua posta con il messaggio già scritto, e parte solo se lo invia Lei."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#EDF0F7",
+   "ink": "#111A38",
+   "muted": "#535E7C",
+   "line": "#CDD5E6",
+   "brand": "#1C44B0",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#0E7C72",
+   "deep": "#0F1E54",
+   "deep-ink": "#BFCBEA",
+   "urgenza": "#B3261E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Geologica:wght@300..800&family=Assistant:wght@400..700&display=swap",
+  "fontTitoli": "Geologica",
+  "fontTesti": "Assistant",
+  "fontUi": "Assistant",
+  "favicon": "/fazio-62hg/img/favicon.png"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. I modelli 3D dell’occhio e delle lenti sono illustrazioni.",
+ "fonti": [
+  "https://paolofazio.it/"
+ ],
+ "tappe": [
+  {
+   "id": "lente",
+   "titolo": "La tengo sulla scrivania",
+   "testo": "È il modello gigante di una lente intraoculare. Quella vera misura sei millimetri, e prende il posto del cristallino quando si opera la cataratta."
+  },
+  {
+   "id": "tipi",
+   "titolo": "Non sono tutte uguali",
+   "testo": "Con un fuoco solo, per l’astigmatismo, con gli anelli per tre distanze, con il foro al centro. Cambia che cosa vedrà senza occhiali."
+  },
+  {
+   "id": "cataratta",
+   "titolo": "Dietro l’iride c’è il cristallino",
+   "testo": "È la lente con cui siamo nati. Con gli anni ingiallisce e si opacizza: la luce passa male e sulla retina arriva un’immagine velata."
+  },
+  {
+   "id": "entra",
+   "titolo": "La nuova entra arrotolata",
+   "testo": "Il cristallino opaco si frantuma e si aspira. La lente passa da un taglio di pochi millimetri, chiusa su se stessa."
+  },
+  {
+   "id": "aperta",
+   "titolo": "Poi si apre, e resta lì",
+   "testo": "Le due anse la tengono al centro. La luce torna a fuoco sulla retina. A quale distanza, dipende dalla lente che abbiamo scelto."
+  }
+ ],
+ "lenti": [
+  {
+   "id": "prima",
+   "nome": "Prima: la cataratta",
+   "titolo": "Così, di solito, ci si accorge",
+   "testo": "I colori ingialliscono, il contrasto cala, i fari di sera abbagliano. Cambiare gli occhiali non basta più.",
+   "occ": "Gli occhiali aiutano poco",
+   "per": "",
+   "v": [
+    5.2,
+    4.6,
+    5.5
+   ],
+   "gia": 0.55,
+   "alo": 1,
+   "con": 0.72,
+   "lum": 0.95,
+   "mot": "",
+   "ast": true
+  },
+  {
+   "id": "standard",
+   "nome": "Standard",
+   "titolo": "Un fuoco solo, per lontano",
+   "testo": "È la lente usata di solito negli interventi in convenzione. Lontano è nitida, da vicino no.",
+   "occ": "Per leggere: circa 3 diottrie",
+   "per": "Per chi porta volentieri gli occhiali da vicino.",
+   "v": [
+    0,
+    3.0,
+    8
+   ],
+   "gia": 0,
+   "alo": 0.12,
+   "con": 1,
+   "lum": 1,
+   "ast": true
+  },
+  {
+   "id": "torica",
+   "nome": "Torica",
+   "titolo": "Raddrizza l’astigmatismo",
+   "testo": "Ha due poteri su due assi. I puntini sul bordo mi servono per orientarla. Attivi l’astigmatismo e la confronti con la standard.",
+   "occ": "Per leggere sì, per lontano di solito no",
+   "per": "Per chi è astigmatico.",
+   "v": [
+    0,
+    3.0,
+    8
+   ],
+   "gia": 0,
+   "alo": 0.12,
+   "con": 1,
+   "lum": 1,
+   "ast": false
+  },
+  {
+   "id": "trifocale",
+   "nome": "Trifocale",
+   "titolo": "Lontano, computer e lettura",
+   "testo": "Gli anelli dividono la luce su tre distanze. In cambio il contrasto cala un po’ e di notte i fari hanno un alone.",
+   "occ": "Il meno possibile",
+   "per": "Per chi ha occhi sani e vuole fare a meno degli occhiali. Se guida molto di notte, ne parliamo bene.",
+   "v": [
+    0,
+    0.5,
+    0.45
+   ],
+   "gia": 0,
+   "alo": 0.9,
+   "con": 0.92,
+   "lum": 1,
+   "ast": true
+  },
+  {
+   "id": "edof",
+   "nome": "A profondità di fuoco",
+   "titolo": "Dalla strada al computer",
+   "testo": "Allunga il fuoco invece di dividerlo. Per le scritte piccole può servire un occhialino.",
+   "occ": "A volte, per le scritte piccole",
+   "per": "Per chi lavora al computer e guida anche di sera.",
+   "v": [
+    0,
+    0.35,
+    2.3
+   ],
+   "gia": 0,
+   "alo": 0.35,
+   "con": 0.98,
+   "lum": 1,
+   "ast": true
+  },
+  {
+   "id": "stenopeica",
+   "nome": "Stenopeica",
+   "titolo": "Un foro che mette a fuoco",
+   "testo": "Passano solo i raggi centrali, come quando si strizzano gli occhi. Entra meno luce: di solito si mette in un occhio solo.",
+   "occ": "Dipende anche dall’altro occhio",
+   "per": "Utile quando la cornea è irregolare.",
+   "v": [
+    0.3,
+    0.6,
+    1.3
+   ],
+   "gia": 0,
+   "alo": 0.15,
+   "con": 0.97,
+   "lum": 0.82,
+   "ast": true
+  }
+ ],
+ "servizi": [
+  {
+   "nome": "Cataratta",
+   "mot": "Cataratta e scelta della lente",
+   "href": "articolo",
+   "voci": [
+    "Facoemulsificazione a ultrasuoni",
+    "Femtosecondi e nanolaser",
+    "Lenti standard e su misura",
+    "Laser YAG per la cataratta secondaria"
+   ]
+  },
+  {
+   "nome": "Difetti di vista",
+   "mot": "Togliere gli occhiali",
+   "href": "",
+   "voci": [
+    "PRK e Femto-Lasik",
+    "Lente a contatto interna ICL",
+    "Sostituzione del cristallino",
+    "Miopia, ipermetropia, astigmatismo, presbiopia"
+   ]
+  },
+  {
+   "nome": "Cornea",
+   "mot": "Cheratocono",
+   "href": "blog/cheratocono",
+   "voci": [
+    "Topografia e tomografia",
+    "Cross-linking",
+    "Anelli intrastromali"
+   ]
+  },
+  {
+   "nome": "Glaucoma",
+   "mot": "Glaucoma o pressione alta",
+   "href": "blog/glaucoma",
+   "voci": [
+    "Campo visivo e OCT del nervo",
+    "Laser argon e YAG",
+    "Impianto XEN",
+    "Chirurgia classica"
+   ]
+  },
+  {
+   "nome": "Occhio secco e blefarite",
+   "mot": "Occhio secco o blefarite",
+   "href": "blog/occhio-secco",
+   "voci": [
+    "Esame della lacrima",
+    "Luce pulsata",
+    "Lipiflow"
+   ]
+  },
+  {
+   "nome": "Retina",
+   "mot": "Maculopatia o retina",
+   "href": "",
+   "voci": [
+    "OCT della macula",
+    "Maculopatia",
+    "Retinopatia diabetica",
+    "Laser per le lacerazioni"
+   ]
+  }
+ ],
+ "strumenti": [
+  [
+   "Tomografo e topografo",
+   "La forma della cornea, davanti e dietro"
+  ],
+  [
+   "OCT",
+   "Macula e nervo ottico, strato per strato"
+  ],
+  [
+   "Biometro ottico",
+   "La lunghezza dell’occhio, per calcolare la lente"
+  ],
+  [
+   "Densitometro",
+   "Quanto è trasparente il cristallino"
+  ],
+  [
+   "Microscopio endoteliale",
+   "Le cellule che tengono limpida la cornea"
+  ],
+  [
+   "Perimetro computerizzato",
+   "Il campo visivo"
+  ],
+  [
+   "Aberrometro",
+   "Gli errori ottici fini, per guidare il laser"
+  ],
+  [
+   "Pachimetro",
+   "Lo spessore della cornea"
+  ],
+  [
+   "Tonometri",
+   "La pressione, a contatto o a soffio"
+  ]
+ ],
+ "recensioniVere": [
+  {
+   "nome": "Giuseppe Santoro",
+   "data": "23 settembre 2024",
+   "testo": "Un medico di altri tempi, ormai sono come le mosche bianche, grande professionalità e gentilezza. Grazie."
+  },
+  {
+   "nome": "paolo giuseppe bonfiglio",
+   "data": "11 dicembre 2023",
+   "testo": "Competenza e professionalità quello che ci si aspetta da uno specialista. Ottimo anche lo staff"
+  },
+  {
+   "nome": "Giovanna Gemelli",
+   "data": "12 settembre 2022",
+   "testo": "Grande professionalità, disponibilità e gentilezza."
+  }
+ ]
+}
