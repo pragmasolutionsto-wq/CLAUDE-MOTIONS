@@ -1,0 +1,885 @@
+{
+ "slug": "mastropasqua-mpmc",
+ "layout": "strati",
+ "sitoOrigine": "https://www.dermatologomastropasqua.it/",
+ "titolo": "Dott.",
+ "nome": "Donato Mastropasqua",
+ "specialita": "Medico chirurgo, dermatologo e venereologo",
+ "firma": "Dermatologo",
+ "citta": "Conversano",
+ "meta": {
+  "title": "Dott. Donato Mastropasqua · Dermatologo a Conversano (Bari)",
+  "description": "Dermatologo e venereologo a Conversano: controllo dei nei, acne, psoriasi, dermatiti, capelli, laser ed estetica. Entri nella pelle in 3D e veda dove nasce ogni problema."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott. Donato Mastropasqua",
+  "marchio": "/mastropasqua-mpmc/img/marchio.png",
+  "logoChiaro": "/mastropasqua-mpmc/img/marchio-t.png"
+ },
+ "foto": {
+  "ritratto": "/mastropasqua-mpmc/img/ritratto.webp",
+  "volto": "/mastropasqua-mpmc/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Donato Mastropasqua in camice bianco nel suo studio"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Guardo la Sua pelle da vicino.",
+  "testo": "Sono dermatologo e venereologo a Conversano. Mi occupo di nei, acne, dermatiti, capelli, laser ed estetica.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "id": "nei",
+   "nome": "Controllo dei nei",
+   "frase": "un controllo dei nei"
+  },
+  {
+   "id": "acne",
+   "nome": "Acne",
+   "frase": "un problema di acne"
+  },
+  {
+   "id": "dermatite",
+   "nome": "Dermatite, psoriasi, prurito",
+   "frase": "una dermatite"
+  },
+  {
+   "id": "capelli",
+   "nome": "Caduta dei capelli",
+   "frase": "una caduta di capelli"
+  },
+  {
+   "id": "laser",
+   "nome": "Laser: tatuaggi, macchie, capillari",
+   "frase": "un trattamento laser"
+  },
+  {
+   "id": "estetica",
+   "nome": "Dermatologia estetica",
+   "frase": "un consulto di dermatologia estetica"
+  },
+  {
+   "id": "bambino",
+   "nome": "Visita di un bambino",
+   "frase": "mio figlio"
+  },
+  {
+   "id": "riservata",
+   "nome": "Preferisco parlarne in studio",
+   "frase": "un motivo di cui preferisco parlare in studio"
+  }
+ ],
+ "aree": {
+  "titolo": "",
+  "intro": "",
+  "voci": []
+ },
+ "fiducia": [],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "metodo": {
+  "titolo": "",
+  "intro": "",
+  "punti": []
+ },
+ "banda": {
+  "img": "",
+  "titolo": "",
+  "testo": ""
+ },
+ "articolo": {
+  "id": "controllo-nei",
+  "categoria": "Nei",
+  "titolo": "Il controllo dei nei: quando farlo, come si svolge e che cosa guardare a casa",
+  "img": "/mastropasqua-mpmc/img/hero.webp",
+  "tempoLettura": "7 min",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+  "intro": "Un controllo dei nei dura pochi minuti e non fa male. Eppure molti lo rimandano per anni, spesso perché non sanno bene che cosa succede in studio o perché hanno paura della risposta. Le racconto come lo faccio, quando ha senso farlo e che cosa può osservare Lei tra una visita e l’altra.",
+  "sezioni": [
+   {
+    "titolo": "Che cos’è un neo",
+    "paragrafi": [
+     "Un neo è un gruppo di melanociti, le cellule che producono il pigmento della pelle, raccolte in un punto invece che sparse. Quasi tutti compaiono tra l’infanzia e i trent’anni. Possono essere piatti o in rilievo, chiari o scuri, con o senza peli. La grande maggioranza resta innocua per tutta la vita.",
+     "Il melanoma è un tumore che nasce dalle stesse cellule. Può svilupparsi su un neo che c’era già, ma più spesso compare come una macchia nuova su pelle sana. Per questo non basta tenere d’occhio i nei vecchi: conta anche accorgersi di quelli nuovi, soprattutto dopo i trent’anni."
+    ]
+   },
+   {
+    "titolo": "Chi dovrebbe controllarsi",
+    "paragrafi": [
+     "Un controllo di base è utile a tutti gli adulti almeno una volta: serve a sapere da dove si parte e a decidere insieme ogni quanto tornare. Alcune persone hanno un rischio più alto e devono essere più regolari."
+    ],
+    "elenco": [
+     "Chi ha la pelle chiara, gli occhi chiari, i capelli biondi o rossi",
+     "Chi ha molti nei, indicativamente più di cinquanta",
+     "Chi ha avuto scottature forti, soprattutto da bambino",
+     "Chi ha un parente stretto con un melanoma",
+     "Chi ha già avuto un tumore della pelle",
+     "Chi prende farmaci che abbassano le difese immunitarie"
+    ],
+    "chiusura": "Non esiste un intervallo uguale per tutti. Per qualcuno basta una visita ogni tanto, per altri serve ogni anno o anche più spesso."
+   },
+   {
+    "titolo": "Come si svolge in studio",
+    "paragrafi": [
+     "Comincio con alcune domande: se ha notato cambiamenti, se in famiglia ci sono stati melanomi, quanto sole ha preso. Poi guardo la pelle, tutta. Anche le zone a cui nessuno pensa: cuoio capelluto, pianta dei piedi, spazi tra le dita, unghie, dietro le orecchie. È importante, perché il melanoma può comparire anche dove il sole non arriva.",
+     "I nei che meritano attenzione li guardo con il dermatoscopio, una lente con una luce particolare che permette di vedere sotto lo strato più superficiale. A occhio nudo un neo è una macchia marrone. Con il dermatoscopio si vede una struttura: reti, punti, zone senza disegno. È quella struttura, più del colore, che mi aiuta a capire."
+    ]
+   },
+   {
+    "titolo": "La mappa dei nei",
+    "paragrafi": [
+     "Se i nei sono tanti, o se qualcuno va seguito nel tempo, si fa la mappa: si fotografano i nei più significativi e se ne registra la posizione. Alla visita dopo non ci si affida alla memoria, si confrontano le immagini. Un neo stabile tranquillizza. Un neo che cambia si guarda meglio."
+    ]
+   },
+   {
+    "titolo": "Che cosa può fare a casa",
+    "paragrafi": [
+     "Una volta al mese, dopo la doccia, si guardi davanti a uno specchio grande con una buona luce. Per la schiena serve uno specchio a mano, o qualcuno di cui si fida. Bastano pochi minuti.",
+     "Il metodo più semplice si chiama «brutto anatroccolo». I nei della stessa persona di solito si assomigliano tra loro, come fratelli. Quello da farmi vedere è il diverso: più scuro, più grande, di forma strana, o semplicemente l’unico così.",
+     "Poi c’è la regola dell’ABCDE."
+    ],
+    "elenco": [
+     "Asimmetria: una metà non somiglia all’altra",
+     "Bordi irregolari o frastagliati",
+     "Colore non uniforme, con più tonalità",
+     "Dimensioni oltre i 6 millimetri",
+     "Evoluzione: cambia in settimane o mesi"
+    ],
+    "chiusura": "L’ultima lettera è la più importante. Un neo che cambia, prude o sanguina senza motivo va fatto vedere presto, anche se è piccolo."
+   },
+   {
+    "titolo": "Se un neo va tolto",
+    "paragrafi": [
+     "Togliere un neo per analizzarlo è un piccolo intervento in anestesia locale. Il pezzo asportato si manda sempre a un laboratorio per l’esame istologico: è l’unico modo per avere una diagnosi certa. Per questo i nei sospetti non si trattano con il laser e non si «bruciano»: il tessuto andrebbe perso, e con lui la risposta.",
+     "Asportare un neo non lo fa diventare cattivo. È una paura vecchia e non ha fondamento. E proporre di toglierlo non significa che io pensi a un melanoma: a volte serve solo a togliere un dubbio."
+    ]
+   },
+   {
+    "titolo": "Come prepararsi alla visita",
+    "paragrafi": [
+     "Venga senza trucco e senza smalto sulle unghie. Eviti di essere appena abbronzato: la pelle scura di sole rende la lettura più difficile, quindi i mesi migliori sono quelli lontani dall’estate. Se però un neo è cambiato, venga subito, in qualsiasi stagione.",
+     "Porti eventuali fotografie precedenti e gli esami istologici, se ha già tolto dei nei. E mi indichi quelli che La preoccupano, anche se Le sembra una domanda sciocca. Non lo è mai."
+    ]
+   },
+   {
+    "titolo": "Il sole, prima di tutto",
+    "paragrafi": [
+     "La prevenzione comincia dalla protezione. Crema con filtro alto, cappello, ombra nelle ore centrali, niente lampade abbronzanti. Con i bambini serve ancora più attenzione, perché le scottature prese da piccoli pesano negli anni. Non è una rinuncia al mare: è un modo per goderselo senza lasciare il conto alla pelle."
+    ]
+   }
+  ]
+ },
+ "blog": [
+  {
+   "id": "rimozione-tatuaggi-laser",
+   "categoria": "Laser",
+   "titolo": "Togliere un tatuaggio con il laser: quante sedute, che cosa aspettarsi",
+   "img": "/mastropasqua-mpmc/img/laser.webp",
+   "tempoLettura": "6 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+   "intro": "Chi vuole togliere un tatuaggio fa quasi sempre tre domande: fa male, quanto dura, sparisce davvero. Rispondo con ordine, senza promesse. Il risultato dipende dal tatuaggio, dalla pelle e anche dalla pazienza.",
+   "sezioni": [
+    {
+     "titolo": "Perché un tatuaggio resta",
+     "paragrafi": [
+      "L’inchiostro viene depositato nel derma, il secondo strato della pelle. Lì le particelle sono troppo grandi perché il corpo le porti via. Le cellule che fanno pulizia le inghiottono e restano ferme al loro posto: è per questo che il disegno resiste per decenni, anche se la superficie si rinnova di continuo."
+     ]
+    },
+    {
+     "titolo": "Che cosa fa il laser",
+     "paragrafi": [
+      "Il laser Q-switched manda impulsi di luce brevissimi, di pochi miliardesimi di secondo. La luce attraversa l’epidermide e viene assorbita dal pigmento, che si frantuma in frammenti più piccoli. Nelle settimane successive il corpo li elimina poco alla volta.",
+      "Questo spiega due cose. La prima: il tatuaggio non sparisce il giorno stesso, schiarisce nelle settimane dopo. La seconda: tra una seduta e l’altra bisogna aspettare. Fare prima non accelera nulla e stressa la pelle."
+     ]
+    },
+    {
+     "titolo": "Quante sedute servono",
+     "paragrafi": [
+      "Nessuno può dirlo con precisione prima di cominciare. In genere ne servono diverse, spesso tra sei e dieci, a volte di più. Contano molte cose."
+     ],
+     "elenco": [
+      "Il colore: il nero risponde meglio; verde, azzurro e giallo sono più ostinati",
+      "La quantità di inchiostro: un tatuaggio professionale di solito ne ha di più",
+      "La posizione: su mani e caviglie si schiarisce più lentamente",
+      "L’età del tatuaggio: quelli vecchi sono spesso più facili",
+      "La carnagione: con la pelle scura si lavora con più cautela",
+      "Il fumo, che sembra rallentare l’eliminazione"
+     ],
+     "chiusura": "Tra una seduta e l’altra passano di solito da sei a otto settimane. Per un tatuaggio impegnativo si ragiona quindi in un anno o più."
+    },
+    {
+     "titolo": "Fa male?",
+     "paragrafi": [
+      "La sensazione viene descritta spesso come schizzi di olio caldo, o come un elastico che scatta sulla pelle. È intensa ma breve: un tatuaggio piccolo si tratta in pochi minuti. Il freddo aiuta, e quando serve si usa una crema anestetica applicata prima."
+     ]
+    },
+    {
+     "titolo": "I giorni dopo",
+     "paragrafi": [
+      "Subito dopo l’impulso la zona diventa bianca per qualche minuto. Poi compaiono rossore e gonfiore, come una scottatura. Nei giorni seguenti possono formarsi piccole bolle o crosticine: non vanno rotte né grattate."
+     ],
+     "elenco": [
+      "Tenga la zona pulita e coperta come Le indico",
+      "Metta la crema prescritta",
+      "Niente mare, piscina e palestra finché la pelle non è chiusa",
+      "Niente sole sulla zona per settimane, e protezione alta dopo",
+      "Mi chiami se compaiono pus, febbre o dolore che aumenta"
+     ]
+    },
+    {
+     "titolo": "Sparisce del tutto?",
+     "paragrafi": [
+      "A volte sì. Altre volte resta un’ombra, o la pelle in quel punto rimane un po’ più chiara o più scura di quella intorno. In genere questi cambiamenti di colore si attenuano con i mesi, ma non sempre. Le cicatrici sono poco frequenti quando il trattamento è fatto bene e la pelle viene curata, però il rischio non è zero e va detto prima.",
+      "Se il Suo obiettivo è coprire il vecchio disegno con uno nuovo, bastano di solito meno sedute: si schiarisce quanto serve al tatuatore. Me lo dica alla prima visita, cambia il programma."
+     ]
+    },
+    {
+     "titolo": "Si vede qualcosa già dopo la prima volta?",
+     "paragrafi": [
+      "Spesso sì, ma non subito. Nelle prime due settimane il tatuaggio può sembrare identico, o perfino più scuro, perché la pelle è gonfia. Lo schiarimento comincia dopo, e di solito le prime sedute sono quelle che si notano di più. Verso la fine i passi avanti diventano piccoli: è normale, l’inchiostro rimasto è il più profondo.",
+      "Per questo è utile una fotografia a ogni seduta, sempre con la stessa luce. Chi si guarda allo specchio tutti i giorni non si accorge del cambiamento; due foto a distanza di mesi, invece, dicono la verità e aiutano a decidere se continuare o fermarsi."
+     ]
+    },
+    {
+     "titolo": "Attenzione al trucco permanente",
+     "paragrafi": [
+      "Sopracciglia e contorno labbra tatuati sono un caso a parte. Alcuni pigmenti color carne, bianchi o rosati contengono sostanze che con il laser possono scurirsi all’improvviso, fino a diventare grigie o nere. Si può rimediare con altre sedute, ma è meglio saperlo prima: qui la prova su un punto piccolo non è facoltativa."
+     ]
+    },
+    {
+     "titolo": "Quando non si fa, o si aspetta",
+     "paragrafi": [
+      "Si rimanda in gravidanza e durante l’allattamento, sulla pelle abbronzata, se c’è un’infezione nella zona o se si stanno prendendo farmaci che rendono la pelle sensibile alla luce. Se tende a formare cheloidi ne parliamo prima.",
+      "E se dentro il tatuaggio c’è un neo, il neo si lascia stare: prima lo controllo con il dermatoscopio, poi si tratta l’inchiostro intorno. Il laser sul neo non si passa."
+     ]
+    },
+    {
+     "titolo": "La prima visita",
+     "paragrafi": [
+      "Guardo il tatuaggio, la pelle e i nei vicini. Le chiedo quando l’ha fatto, se ha avuto reazioni, che medicine prende. Alla fine Le dico che cosa è ragionevole aspettarsi e con quali tempi. Quando serve faccio una piccola prova su un angolo del disegno e si valuta dopo qualche settimana.",
+      "Il periodo migliore per cominciare è l’autunno: si arriva all’estate con più sedute alle spalle e con meno sole sulla zona trattata."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acne-cosa-funziona",
+   "categoria": "Acne",
+   "titolo": "Acne: da dove nasce, che cosa la peggiora e quanto tempo serve per curarla",
+   "img": "/mastropasqua-mpmc/img/lente.webp",
+   "tempoLettura": "6 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+   "intro": "L’acne non è sporco, non è colpa del cioccolato e non riguarda solo gli adolescenti. È una malattia della pelle, si cura, e curarla presto serve anche a evitare le cicatrici. Il punto difficile non è quasi mai trovare la crema: è avere la costanza di usarla.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa succede nel poro",
+     "paragrafi": [
+      "Ogni pelo ha accanto una ghiandola che produce sebo, una sostanza grassa che protegge la pelle. Nell’acne succedono quattro cose, una dopo l’altra. La ghiandola produce più sebo, spinta dagli ormoni. Le cellule all’uscita del poro si accumulano e fanno da tappo. Un batterio che vive normalmente sulla pelle si moltiplica lì sotto. E la pelle si infiamma.",
+      "Se il tappo resta aperto si vede un punto nero: il colore è dovuto al sebo e alla melanina a contatto con l’aria, non allo sporco. Se è chiuso si vede un punto bianco. Quando arriva l’infiammazione compaiono i brufoli rossi, le pustole e, nelle forme più serie, i noduli profondi e dolorosi."
+     ]
+    },
+    {
+     "titolo": "Perché proprio a me, a trent’anni?",
+     "paragrafi": [
+      "L’acne dell’adulto è frequente, soprattutto nelle donne, spesso su mento e mandibola. A volte segue il ciclo. Se insieme ci sono cicli irregolari, peli in zone insolite o caduta di capelli, vale la pena fare degli esami ormonali: ne parlo con il ginecologo o con il medico di famiglia.",
+      "Anche alcune medicine possono scatenarla, come il cortisone, e lo stesso fanno certi cosmetici troppo ricchi, i caschi e le mascherine che sfregano. Per questo alla visita Le chiedo che cosa mette in faccia e che cosa prende."
+     ]
+    },
+    {
+     "titolo": "Gli errori che vedo più spesso",
+     "paragrafi": [
+      "La maggior parte delle persone arriva da me dopo mesi di tentativi. Quasi tutti hanno fatto almeno una di queste cose."
+     ],
+     "elenco": [
+      "Lavarsi troppo e con prodotti aggressivi: la pelle si irrita",
+      "Schiacciare i brufoli: l’infiammazione va più in profondità e restano segni",
+      "Cambiare crema ogni due settimane",
+      "Smettere appena migliora",
+      "Contare sul sole: sul momento asciuga, poi l’acne torna, spesso peggio",
+      "Usare creme al cortisone senza indicazione"
+     ],
+     "chiusura": "L’ultimo punto merita attenzione: il cortisone sul viso all’inizio sembra un miracolo, poi può peggiorare la situazione e creare una dermatite difficile da togliere."
+    },
+    {
+     "titolo": "Come si cura",
+     "paragrafi": [
+      "Si sceglie in base al tipo di acne. Nelle forme lievi bastano di solito le terapie da mettere sulla pelle: retinoidi, che liberano il poro, e benzoilperossido, che riduce i batteri. Nelle forme infiammate si può aggiungere un antibiotico per bocca, per un periodo limitato e mai da solo.",
+      "Nelle forme gravi, o che lasciano cicatrici, c’è l’isotretinoina. È un farmaco efficace e serio: richiede esami del sangue e controlli, e in gravidanza è vietato perché può causare malformazioni. Si usa seguendo regole precise, che Le spiego una per una."
+     ]
+    },
+    {
+     "titolo": "Quanto tempo ci vuole",
+     "paragrafi": [
+      "Più di quello che si vorrebbe. I primi risultati si vedono dopo sei-otto settimane, quelli pieni dopo tre-quattro mesi. Nelle prime settimane con i retinoidi la pelle può arrossarsi e seccarsi, e l’acne può anche sembrare peggiore. È previsto: si riducono le applicazioni, si aggiunge una crema idratante e si va avanti.",
+      "Quando la pelle è pulita non si smette di colpo. Si passa a un mantenimento, spesso poche applicazioni a settimana, che serve a evitare le ricadute."
+     ]
+    },
+    {
+     "titolo": "E l’alimentazione?",
+     "paragrafi": [
+      "Gli studi indicano un possibile legame con i cibi ad alto indice glicemico, cioè molto zucchero e farine raffinate, e per alcune persone con il latte e le proteine in polvere. Non è uguale per tutti. Se nota che un alimento La peggiora, lo riduca. Ma una dieta da sola, in genere, non basta a curare l’acne."
+     ]
+    },
+    {
+     "titolo": "Le cicatrici",
+     "paragrafi": [
+      "Prima si spegne l’acne, poi si trattano i segni. Le macchie rosse o scure lasciate dai brufoli di solito sbiadiscono in mesi, e la protezione solare aiuta. Le cicatrici vere, con la pelle scavata, non se ne vanno da sole: si possono attenuare con peeling, laser frazionato o altre tecniche, scelte in base alla forma della cicatrice e alla carnagione. L’obiettivo realistico è migliorare, non cancellare."
+     ]
+    },
+    {
+     "titolo": "L’acne pesa anche sull’umore",
+     "paragrafi": [
+      "Chi non l’ha avuta tende a minimizzare. Chi ce l’ha spesso evita le foto, gli specchi, a volte gli amici. Se succede a Lei o a Suo figlio, me lo dica: non è vanità, ed è un motivo valido per curarla con più decisione. Con i ragazzi conviene parlare direttamente, con i genitori presenti ma un passo indietro: la terapia la devono fare loro, ogni sera, e funziona solo se l’hanno capita e scelta."
+     ]
+    },
+    {
+     "titolo": "La routine essenziale",
+     "paragrafi": [
+      "Due lavaggi al giorno con un detergente delicato, la terapia come prescritta, una crema idratante leggera, una protezione solare non grassa. Nient’altro. Se si trucca, scelga prodotti con la scritta «non comedogenico» e si strucchi sempre.",
+      "Alla visita porti l’elenco di quello che ha già provato e per quanto tempo, anche a memoria, senza preoccuparsi dei nomi esatti. Sapere che cosa non ha funzionato fa risparmiare mesi."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sole-protezione",
+   "categoria": "Prevenzione",
+   "titolo": "Quanta crema solare serve davvero, e gli altri errori che facciamo al mare",
+   "img": "/mastropasqua-mpmc/img/spalla.webp",
+   "tempoLettura": "6 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+   "intro": "Chi vive vicino al mare prende sole da aprile a ottobre, spesso senza accorgersene. La crema la usiamo quasi tutti. Quasi tutti, però, ne mettiamo troppo poca, e una crema 50 messa male protegge molto meno di quello che c’è scritto sul flacone.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa fa il sole alla pelle",
+     "paragrafi": [
+      "Gli UVB arrivano soprattutto all’epidermide: danno la scottatura e danneggiano il DNA delle cellule. Gli UVA scendono più in profondità, nel derma, e rovinano le fibre che tengono la pelle elastica. Rughe, macchie e capillari vengono in buona parte da lì. Tutti e due aumentano il rischio di tumori della pelle.",
+      "Il danno si somma. La pelle non dimentica le estati: le mette in conto."
+     ]
+    },
+    {
+     "titolo": "Quanta ne serve",
+     "paragrafi": [
+      "I filtri vengono misurati in laboratorio con due milligrammi di crema per ogni centimetro quadrato di pelle. Per un adulto in costume sono circa 35 millilitri, cioè sette cucchiaini da tè colmi. Nella vita reale ne mettiamo spesso la metà o meno."
+     ],
+     "elenco": [
+      "Un cucchiaino per viso, collo e orecchie",
+      "Uno per ciascun braccio",
+      "Uno per petto e addome",
+      "Uno per la schiena",
+      "Uno per ciascuna gamba"
+     ],
+     "chiusura": "Fatti i conti, un flacone da 150 millilitri basta a un adulto per quattro applicazioni. Se il flacone dell’anno scorso è ancora mezzo pieno, la crema messa era poca."
+    },
+    {
+     "titolo": "Ogni quanto rimetterla",
+     "paragrafi": [
+      "Ogni due ore, e sempre dopo il bagno o se si suda molto, anche quando sulla confezione è scritto «resistente all’acqua». La prima applicazione va fatta prima di uscire di casa, sulla pelle asciutta, non quando si è già in spiaggia."
+     ]
+    },
+    {
+     "titolo": "Il numero sul flacone",
+     "paragrafi": [
+      "Il fattore di protezione, SPF, misura la difesa dagli UVB. Un SPF 30 ne blocca circa il 97 per cento, un SPF 50 circa il 98. La differenza sembra piccola, ma conta quando la crema è poca. Per gli UVA cerchi il simbolo UVA dentro un cerchio.",
+      "Nessuna crema blocca tutto. Serve a stare al sole con meno danni, non a starci il doppio del tempo."
+     ]
+    },
+    {
+     "titolo": "I punti che dimentichiamo",
+     "paragrafi": [
+      "Quando controllo la pelle, i danni del sole li trovo spesso negli stessi posti. Sono quelli in cui nessuno mette la crema."
+     ],
+     "elenco": [
+      "Le orecchie, soprattutto negli uomini",
+      "La riga dei capelli e la testa di chi ne ha pochi",
+      "Le labbra, che hanno bisogno di uno stick",
+      "Il dorso delle mani e dei piedi",
+      "La nuca",
+      "La zona intorno agli occhi"
+     ],
+     "chiusura": "Per testa e nuca il cappello a falda larga funziona meglio di qualsiasi crema."
+    },
+    {
+     "titolo": "L’ombra vale più della crema",
+     "paragrafi": [
+      "Nelle ore centrali, più o meno dalle undici alle sedici in estate, la cosa più efficace è spostarsi all’ombra. C’è una regola facile: se la Sua ombra è più corta di Lei, il sole è forte. E non si fidi delle nuvole leggere, perché una buona parte degli UV passa comunque. Sabbia, acqua e muri bianchi ne riflettono altri."
+     ]
+    },
+    {
+     "titolo": "Creme vecchie, spray e altri dubbi",
+     "paragrafi": [
+      "Lo spray è comodo ma inganna: se ne disperde una parte nell’aria e sulla pelle ne arriva meno di quanto sembra. Va spruzzato da vicino e poi steso con la mano. Lo stick va bene per labbra, naso e orecchie, con più passaggi.",
+      "Chi ha la pelle che tende all’acne scelga una formula fluida, senza oli. Chi ha macchie può preferire una crema colorata: i pigmenti fermano anche una parte della luce visibile, che in alcune persone le peggiora. Il filtro migliore, in ogni caso, è quello che Lei usa volentieri tutti i giorni, anche in città e anche sul viso soltanto, per una passeggiata o per il tragitto in macchina."
+     ]
+    },
+    {
+     "titolo": "I bambini",
+     "paragrafi": [
+      "Sotto i sei mesi non vanno esposti al sole diretto: ombra, vestiti leggeri, cappellino. Dopo, protezione molto alta, maglietta e giochi all’ombra nelle ore calde. Le scottature prese nell’infanzia sono tra i fattori che aumentano il rischio di melanoma da adulti: è il momento in cui la prevenzione rende di più."
+     ]
+    },
+    {
+     "titolo": "E la vitamina D?",
+     "paragrafi": [
+      "È una domanda giusta. Per produrla bastano in genere esposizioni brevi di viso e braccia nella bella stagione, e nella vita di tutti i giorni la crema non sembra ridurla in modo importante. Chi è a rischio di carenza può controllarla con un esame del sangue e, se serve, prendere un integratore. Non serve scottarsi."
+     ]
+    },
+    {
+     "titolo": "Se si è scottato",
+     "paragrafi": [
+      "Si tolga dal sole, faccia impacchi freschi, beva molto e usi una crema lenitiva. Le bolle non si rompono. Se la zona è estesa, se c’è febbre, o se si tratta di un bambino piccolo, chiami un medico.",
+      "A fine estate, con l’abbronzatura che se ne va, è un buon momento per programmare il controllo dei nei: la pelle più chiara si legge meglio. E il flacone aperto, se ha superato i mesi indicati sulla confezione, si butta: il filtro potrebbe non proteggere più come dovrebbe. Lo scriva sul flacone con un pennarello il giorno in cui lo apre."
+     ]
+    }
+   ]
+  }
+ ],
+ "instagram": {
+  "handle": "dott.mastropasqua",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Il neo da farmi vedere è quello diverso.",
+    "immagine": "/mastropasqua-mpmc/img/hero.webp",
+    "didascalia": "I nei della stessa persona si assomigliano. Se uno è diverso dagli altri, non aspetti la prossima estate. Non è per forza un problema: va guardato.",
+    "hashtag": "#nei #dermatologo #conversano"
+   },
+   {
+    "stile": "numero",
+    "numero": "7",
+    "titolo": "cucchiaini di crema solare. Per una persona sola, una volta sola.",
+    "didascalia": "Viso e collo, due braccia, davanti, dietro, due gambe. E si ripete ogni due ore. Se il flacone Le dura tutta l’estate, ne mette troppo poca.",
+    "hashtag": "#protezionesolare #puglia #dermatologia"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Togliere un tatuaggio: servono pazienza e autunno.",
+    "immagine": "/mastropasqua-mpmc/img/laser.webp",
+    "didascalia": "Il laser frantuma l’inchiostro, poi lavora il corpo. Tra una seduta e l’altra passano 6-8 settimane e la zona non deve prendere sole. Per questo si comincia adesso.",
+    "hashtag": "#laser #tatuaggi #bari"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "info@dermatologomastropasqua.it",
+  "luoghi": [
+   {
+    "tipo": "Studio dermatologico",
+    "nome": "Studio Mastropasqua",
+    "breve": "Via San Giacomo 20",
+    "indirizzo": "Via San Giacomo 20",
+    "citta": "Conversano (BA)",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di Conversano"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Mi faccia vedere.",
+  "testo": "Scriva due righe su che cosa La preoccupa e da quanto tempo. Per la visita venga senza trucco e, per i nei, senza smalto.",
+  "telefono": "+390804953880",
+  "telefonoLabel": "080 495 3880",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita dermatologica",
+  "calendario": {
+   "titolo": "Scelga giorno e orario",
+   "intro": "Ricevo dal lunedì al venerdì, 9:30-12:30 e 15:30-20:00. Mi dica quando preferisce: lo studio La ricontatta per confermare.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:30",
+    "10:30",
+    "11:30"
+   ],
+   "pomeriggio": [
+    "15:30",
+    "16:30",
+    "17:30",
+    "18:30",
+    "19:30"
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari indicativi, da confermare con lo studio.",
+   "tipi": [
+    "Prima visita",
+    "Controllo",
+    "Trattamento"
+   ],
+   "motivi": [
+    "Controllo dei nei",
+    "Acne",
+    "Dermatite, psoriasi, prurito",
+    "Caduta dei capelli",
+    "Laser: tatuaggi, macchie, capillari",
+    "Dermatologia estetica",
+    "Visita di un bambino",
+    "Preferisco parlarne in studio"
+   ],
+   "motiviFrase": [
+    "un controllo dei nei",
+    "un problema di acne",
+    "una dermatite",
+    "una caduta di capelli",
+    "un trattamento laser",
+    "un consulto di dermatologia estetica",
+    "mio figlio",
+    "un motivo di cui preferisco parlare in studio"
+   ],
+   "luoghi": [
+    {
+     "nome": "Conversano · Via San Giacomo 20",
+     "frase": "lo studio di Conversano"
+    }
+   ],
+   "privacy": null,
+   "privacyTesto": "I dati inseriti servono solo a preparare il messaggio di richiesta: non vengono salvati da questa pagina.",
+   "notePlaceholder": "Per esempio da quanto tempo ha il disturbo e che cosa ha già usato"
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#DFECF1",
+   "ink": "#13213D",
+   "muted": "#4C5B70",
+   "line": "#C3D6DF",
+   "brand": "#1D3F8A",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#A9D1D3",
+   "deep": "#101F40",
+   "deep-ink": "#B4C6D6",
+   "urgenza": "#C5321A"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@500;600;700;800&family=Sofia+Sans:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Sofia Sans Extra Condensed",
+  "fontTesti": "Sofia Sans",
+  "fontUi": "Sofia Sans",
+  "favicon": "/mastropasqua-mpmc/img/marchio.png"
+ },
+ "repertorio": "Il modello della pelle, i nei e il tatuaggio delle prove sono illustrazioni realizzate per questa anteprima. Non servono a fare diagnosi.",
+ "fonti": {
+  "brand": "/mastropasqua-mpmc/brand/brand.json",
+  "pagine": [
+   "https://www.dermatologomastropasqua.it/",
+   "https://www.dermatologomastropasqua.it/dime/"
+  ]
+ },
+ "quadri": [
+  {
+   "id": "nei",
+   "g": "m",
+   "nome": "Nei e melanoma",
+   "dove": "Epidermide",
+   "testo": "I nei sono nidi di cellule del pigmento. Il melanoma nasce dalle stesse cellule e, se non lo si toglie, dalla superficie scende.",
+   "cosa": "Visita con dermatoscopio, mappa dei nei, asportazione con esame istologico quando c’è un dubbio.",
+   "mot": "nei",
+   "laser": ""
+  },
+  {
+   "id": "acne",
+   "g": "m",
+   "nome": "Acne",
+   "dove": "Follicolo e ghiandola",
+   "testo": "La ghiandola del sebo lavora troppo, il poro si chiude e la pelle si infiamma.",
+   "cosa": "Terapia sulla pelle o per bocca, secondo la forma. Il laser frazionato entra in gioco dopo, sulle cicatrici.",
+   "mot": "acne",
+   "laser": "fraz"
+  },
+  {
+   "id": "psoriasi",
+   "g": "m",
+   "nome": "Psoriasi",
+   "dove": "Epidermide",
+   "testo": "La pelle si rinnova in pochi giorni invece che in circa un mese: si ispessisce, si arrossa e si copre di squame.",
+   "cosa": "Creme, farmaci, luce UVB a banda stretta. Si controllano anche articolazioni e stato generale.",
+   "mot": "dermatite",
+   "laser": "uvb"
+  },
+  {
+   "id": "dermatite",
+   "g": "m",
+   "nome": "Dermatiti",
+   "dove": "Epidermide e derma",
+   "testo": "La barriera perde acqua e lascia passare gli irritanti. Nel derma arrivano le cellule dell’infiammazione: di qui rossore e prurito.",
+   "cosa": "Capire la causa, anche con prick test e patch test. Poi curare la barriera ogni giorno.",
+   "mot": "dermatite",
+   "laser": "uvb"
+  },
+  {
+   "id": "vitiligine",
+   "g": "m",
+   "nome": "Vitiligine",
+   "dove": "Base dell’epidermide",
+   "testo": "Le cellule che producono il pigmento spariscono in alcune zone, e la pelle resta bianca.",
+   "cosa": "Creme e luce UVB a banda stretta, per molte sedute. Protezione solare sulle chiazze.",
+   "mot": "dermatite",
+   "laser": "uvb"
+  },
+  {
+   "id": "micosi",
+   "g": "m",
+   "nome": "Micosi",
+   "dove": "Strato più esterno",
+   "testo": "I funghi vivono nello strato corneo e si allargano ad anello, lasciando il centro più chiaro.",
+   "cosa": "Esame micologico colturale per sapere quale fungo è, poi l’antimicotico giusto.",
+   "mot": "dermatite",
+   "laser": ""
+  },
+  {
+   "id": "verruche",
+   "g": "m",
+   "nome": "Verruche",
+   "dove": "Epidermide",
+   "testo": "Un virus fa crescere troppo l’epidermide. I puntini scuri sono capillari chiusi.",
+   "cosa": "Si tolgono in più modi. Uno è il laser CO₂, che lavora strato per strato.",
+   "mot": "laser",
+   "laser": "co2"
+  },
+  {
+   "id": "alopecia",
+   "g": "m",
+   "nome": "Alopecia areata",
+   "dove": "Bulbo del capello",
+   "testo": "Le difese attaccano per errore il bulbo e il capello cade. Il bulbo però resta vivo.",
+   "cosa": "Esame del capello in videodermoscopia, terapia locale, controlli nel tempo.",
+   "mot": "capelli",
+   "laser": ""
+  },
+  {
+   "id": "capillari",
+   "g": "e",
+   "nome": "Capillari",
+   "dove": "Derma",
+   "testo": "Piccoli vasi dilatati che si vedono attraverso la pelle, spesso su viso e gambe.",
+   "cosa": "Laser Nd:YAG, che punta il rosso del sangue, o terapia sclerosante sulle gambe.",
+   "mot": "laser",
+   "laser": "ndyag"
+  },
+  {
+   "id": "macchie",
+   "g": "e",
+   "nome": "Macchie solari",
+   "dove": "Base dell’epidermide",
+   "testo": "Pigmento che si accumula dove la pelle ha preso più sole: viso, mani, décolleté.",
+   "cosa": "Prima il dermatoscopio, per essere certi che sia una macchia. Poi laser o luce pulsata.",
+   "mot": "laser",
+   "laser": "ipl"
+  },
+  {
+   "id": "tatuaggio",
+   "g": "e",
+   "nome": "Tatuaggi",
+   "dove": "Derma",
+   "testo": "L’inchiostro resta nel derma perché i granelli sono troppo grandi per essere portati via.",
+   "cosa": "Il laser Q-switched li frantuma, poi il corpo li elimina poco alla volta. Servono più sedute.",
+   "mot": "laser",
+   "laser": "qs"
+  },
+  {
+   "id": "rughe",
+   "g": "e",
+   "nome": "Rughe e cicatrici d’acne",
+   "dove": "Epidermide e derma",
+   "testo": "Il collagene diminuisce o si rompe, e la superficie cede.",
+   "cosa": "Laser frazionato, peeling, filler di acido ialuronico, tossina botulinica, biorivitalizzazione.",
+   "mot": "estetica",
+   "laser": "fraz"
+  },
+  {
+   "id": "cellulite",
+   "g": "e",
+   "nome": "Cellulite",
+   "dove": "Ipoderma",
+   "testo": "I lobuli di grasso premono verso l’alto e la superficie diventa irregolare.",
+   "cosa": "Mesoterapia. I cambiamenti sono graduali e dipendono anche da peso e movimento.",
+   "mot": "estetica",
+   "laser": ""
+  }
+ ],
+ "laser": {
+  "co2": [
+   "Laser CO₂",
+   "Agisce sull’acqua: vaporizza in superficie, strato per strato."
+  ],
+  "qs": [
+   "Laser Q-switched",
+   "Impulsi brevissimi che frantumano il pigmento."
+  ],
+  "ndyag": [
+   "Laser Nd:YAG",
+   "Scende più a fondo e scalda i vasi."
+  ],
+  "ipl": [
+   "Luce pulsata",
+   "Una luce larga che cerca il marrone e il rosso."
+  ],
+  "uvb": [
+   "UVB a banda stretta",
+   "Una luce che calma l’infiammazione e stimola il pigmento."
+  ],
+  "fraz": [
+   "Laser frazionato",
+   "Colonne sottili: la pelle sana intorno aiuta a riparare."
+  ]
+ },
+ "strati": [
+  [
+   "Epidermide",
+   "Sottile come un foglio di carta. Qui ci sono i nei, le verruche, le macchie."
+  ],
+  [
+   "Derma",
+   "Vasi, nervi, ghiandole e la radice dei peli. Qui restano l’inchiostro e le rughe."
+  ],
+  [
+   "Ipoderma",
+   "Il grasso che protegge e isola. Qui nasce la cellulite."
+  ]
+ ],
+ "servizi": [
+  {
+   "nome": "Dermatologia",
+   "img": "/mastropasqua-mpmc/img/esame.webp",
+   "alt": "Il Dott. Mastropasqua guarda un neo con il dermatoscopio",
+   "voci": [
+    [
+     "Malattie della pelle",
+     [
+      "Acne",
+      "Psoriasi",
+      "Dermatite seborroica",
+      "Dermatite atopica",
+      "Dermatiti allergiche e irritative",
+      "Vitiligine",
+      "Micosi",
+      "Verruche e condilomi",
+      "Macchie cutanee"
+     ]
+    ],
+    [
+     "Nei e tumori della pelle",
+     [
+      "Mappa dei nei",
+      "Diagnosi precoce del melanoma",
+      "Tumori della pelle non melanoma"
+     ]
+    ],
+    [
+     "Capelli",
+     [
+      "Videodermoscopia del capello",
+      "Alopecia areata",
+      "Telogen effluvium"
+     ]
+    ],
+    [
+     "Esami e visite dedicate",
+     [
+      "Prick test per atopia",
+      "Patch test",
+      "Esame micologico colturale",
+      "Dermatologia pediatrica",
+      "Malattie sessualmente trasmesse"
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Laser e luce",
+   "img": "/mastropasqua-mpmc/img/epilazione.webp",
+   "alt": "Il Dott. Mastropasqua con gli occhiali di protezione per il laser",
+   "voci": [
+    [
+     "Togliere",
+     [
+      "Verruche, fibromi, condilomi",
+      "Tatuaggi",
+      "Macchie della pelle",
+      "Lesioni vascolari"
+     ]
+    ],
+    [
+     "Trattare",
+     [
+      "Laser frazionato per cicatrici d’acne",
+      "Fotoringiovanimento",
+      "Epilazione laser",
+      "Luce pulsata",
+      "UVB a banda stretta"
+     ]
+    ]
+   ]
+  },
+  {
+   "nome": "Estetica",
+   "img": "/mastropasqua-mpmc/img/viso.webp",
+   "alt": "Un viso osservato attraverso la lente d’ingrandimento",
+   "voci": [
+    [
+     "Viso",
+     [
+      "Filler di acido ialuronico",
+      "Tossina botulinica",
+      "Biorivitalizzazione",
+      "Peeling chimico",
+      "Cicatrici d’acne"
+     ]
+    ],
+    [
+     "Corpo e gambe",
+     [
+      "Mesoterapia per adipe e cellulite",
+      "Terapia sclerosante",
+      "Laser per i capillari"
+     ]
+    ]
+   ]
+  }
+ ],
+ "studi": [
+  [
+   "Ottobre 2009",
+   "Specializzazione in Dermatologia e Venereologia",
+   "Università di Bari, massimo dei voti e lode"
+  ],
+  [
+   "2009",
+   "Borsa di studio Fondazione Cesare Serono",
+   "Progetto melanoma"
+  ],
+  [
+   "2010",
+   "Borsa di studio A.D.O.I.",
+   "Progetto Psocare, sulla psoriasi"
+  ],
+  [
+   "Dopo la specializzazione",
+   "Master di II livello in Dermochirurgia",
+   "Università di Siena"
+  ],
+  [
+   "2013",
+   "Diploma in Dermatologia estetica e correttiva",
+   "Università di Napoli"
+  ]
+ ]
+}

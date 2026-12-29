@@ -1,0 +1,26 @@
+{
+ "medico": "Dott. Donato Mastropasqua",
+ "specialita": "Dermatologia e venereologia",
+ "sito": "https://www.dermatologomastropasqua.it/",
+ "instagram": null,
+ "facebook": "dottdonatomastropasqua",
+ "logo": "logo orizzontale jpg 2109x277 e marchio png 2000px (tre strati)",
+ "colori": {
+  "azzurro": "#A8CDDD",
+  "acqua": "#A9D1D3",
+  "blu_divisa": "#101F40"
+ },
+ "font_sito": "Open Sans",
+ "font_demo": "Sofia Sans Extra Condensed + Sofia Sans",
+ "foto": "servizio fotografico vero dello studio",
+ "escluse": "foto prima/dopo dei pazienti (volti e corpi riconoscibili)",
+ "discrepanze": [
+  "lo studio e a Conversano, non a Bari",
+  "link mail del sito rotto: manca info@"
+ ],
+ "contatti": {
+  "telefono": "080 495 3880",
+  "mobile": "339 689 0121",
+  "email": "info@dermatologomastropasqua.it"
+ }
+}

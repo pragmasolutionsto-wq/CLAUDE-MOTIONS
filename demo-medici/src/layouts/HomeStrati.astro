@@ -1,0 +1,117 @@
+---
+// Layout "strati" (prima demo: Dott. Donato Mastropasqua, dermatologo, Conversano).
+// Il suo marchio sono tre fasce curve, come i tre strati della pelle: dalla sua foto si entra nel dermatoscopio e si arriva a un blocco di pelle in 3D che si apre nei tre strati (scripts/pelle3d.ts), fino a ritrovare il marchio.
+// Sofia Sans Extra Condensed + Sofia Sans, blu della sua divisa, acqua del marchio #A9D1D3. Prefisso CSS pl-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const S = x.sedi.luoghi[0]; const Q = x.quadri as any[]; const mot = x.motivi as any[]; const L = x.laser as Record<string, string[]>;
+const mail = `mailto:${x.sedi.email}?subject=${encodeURIComponent(P.oggettoMail)}&body=${encodeURIComponent(`Buongiorno Dottore, vorrei prenotare una visita per ${mot[0].frase}.`)}`;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))]; const nav = [['La pelle in 3D', '#aree'], ['Nei', '#nei'], ['Laser', '#laser'], ['Servizi', '#servizi'], ['Chi sono', '#chi-sono'], ['Dove sono', '#sedi']]; const h2 = 'pl-h2 font-head';
+const zone = [['viso', 'Viso, collo e orecchie'], ['bd', 'Braccio destro'], ['bs', 'Braccio sinistro'], ['dav', 'Petto e addome'], ['die', 'Schiena'], ['gd', 'Gamba destra'], ['gs', 'Gamba sinistra']];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 border-b border-line bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="flex min-w-0 items-center"><img src={`${I}logo.png`} alt="Dott. Donato Mastropasqua, dermatologo" width="900" height="118" class="h-auto w-[196px] sm:w-[250px]" /></a>
+    <nav class="hidden items-center gap-6 text-[16px] font-medium text-ink/80 xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+    <div class="flex shrink-0 items-center gap-5"><a href={telHref(P.telefono)} class="hidden text-[16px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a><a href="#prenota" class="btn btn-primary !min-h-[42px] !px-4 text-[15px] sm:!px-5">Prenoti</a></div>
+  </div></header>
+
+  <main class="pl">
+    <section class="pl-scena" data-scena id="come-lavoro">
+      <div class="pl-palco" data-palco>
+        <img class="pl-foto" data-foto src={`${I}hero.webp`} alt="Il Dott. Donato Mastropasqua controlla la pelle di una paziente con il dermatoscopio" width="2000" height="1333" fetchpriority="high" />
+        <canvas class="pl-tela" data-tela aria-hidden="true"></canvas><i class="pl-anello" data-anello aria-hidden="true"></i>
+        <div class="pl-marchio" data-marchio aria-hidden="true"><img src={`${I}marchio-t.png`} alt="" width="700" height="609" /><img src={`${I}marchio-t.png`} alt="" width="700" height="609" /><img src={`${I}marchio-t.png`} alt="" width="700" height="609" /></div>
+        <div class="pl-dida" data-dida="0"><h2 class="font-head">Così la vedo io</h2><p>Con il dermatoscopio la pelle diventa un paesaggio: solchi, pori, peli.</p></div>
+        <div class="pl-dida" data-dida="1"><h2 class="font-head">Sotto c’è molto di più</h2><p>In pochi millimetri: vasi, ghiandole, nervi, cellule del colore.</p></div>
+        <ol class="pl-nomi" data-nomi>{(x.strati as string[][]).map(([n, t]) => <li><b class="font-head">{n}</b><span>{t}</span></li>)}</ol>
+        <div class="pl-dida pl-dida--f" data-dida="3"><h2 class="font-head">Tre strati. Come nel mio marchio.</h2><p>Ora scelga un problema: Le mostro dove nasce.</p><a href="#aree" class="btn pl-chiaro">Lo trovi nel modello</a></div>
+      </div>
+      <div class="pl-hero" data-hero-section>
+        <h1 class="pl-h1 font-head"><span class="pl-riga"><span data-riga>Guardo</span></span><span class="pl-riga"><span data-riga>la Sua pelle</span></span><span class="pl-riga"><span data-riga>da vicino.</span></span></h1>
+        <p class="mt-5 max-w-[27rem] text-[18.5px] leading-relaxed" data-entra>{x.hero.testo}</p>
+        <div class="pl-box mt-6" data-entra><label><span>Per che cosa vuole venire?</span><select data-motivo-h>{mot.map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label><div><a class="btn btn-primary" data-invia href={mail}><Icona nome="mail" /> Scriva una mail</a><a class="btn pl-bordo-s" href={telHref(P.telefono)}><Icona nome="tel" /> {P.telefonoLabel}</a></div></div>
+        <p class="mt-4 text-[16px] text-muted" data-entra>{S.breve}, {S.citta}. Lunedì-venerdì 9:30-12:30 e 15:30-20:00.</p>
+      </div>
+    </section>
+
+    <!-- MODELLO -->
+    <section class="pl-mod" id="aree" aria-labelledby="t-mod" data-mod>
+      <div class="pl-mod__v"><canvas data-modello tabindex="0" role="img" aria-label="Modello della pelle in tre dimensioni. Con le frecce si gira."></canvas><img data-riserva hidden src={`${I}q-nei.webp`} alt="Sezione della pelle, illustrazione" width="1000" height="690" loading="lazy" />
+        <div class="pl-luce" data-luce hidden><button type="button" class="btn" data-accendi aria-pressed="false"><i aria-hidden="true"></i><span data-luce-n></span></button><p data-luce-t aria-live="polite"></p></div>
+        <button type="button" class="pl-apri" data-apri aria-pressed="false">Apra gli strati</button></div>
+      <div class="pl-mod__t">
+        <h2 id="t-mod" class={h2}>Dove nasce il problema</h2>
+        {[['m', 'Malattie'], ['e', 'Inestetismi']].map(([g, n]) => <div class="mt-5"><h3 class="!font-sans text-[16px] font-semibold text-muted">{n}</h3><div class="pl-chips" role="group" aria-label={n}>{Q.filter((k) => k.g === g).map((k) => <button type="button" data-q={k.id} aria-pressed={k.id === 'nei' ? 'true' : 'false'}>{k.nome}</button>)}</div></div>)}
+        <div class="pl-scheda" aria-live="polite"><p class="pl-dove"><Icona nome="pin" class="h-5 w-5" /><span data-q-dove>{Q[0].dove}</span></p><h3 class="font-head" data-q-nome>{Q[0].nome}</h3><p data-q-testo>{Q[0].testo}</p><p><b>Che cosa si fa.</b> <span data-q-cosa>{Q[0].cosa}</span></p><a href="#prenota" class="btn btn-primary" data-q-pren data-motivo={mot[0].nome}>Prenoti per questo</a></div>
+      </div>
+    </section>
+
+    <!-- NEI -->
+    <section class="pl-nei" id="nei" aria-labelledby="t-nei">
+      <canvas data-nei tabindex="0" role="img" aria-label="Un tratto di pelle con quattordici nei, uno diverso dagli altri. Con le frecce si sposta la lente, con Invio si sceglie."></canvas>
+      <div class="pl-nei__t"><h2 id="t-nei" class={h2}>Trovi quello diverso</h2><p class="mt-3 text-[17.5px] leading-relaxed">I nei della stessa persona si somigliano. Passi la lente sulla pelle e tocchi quello che, secondo Lei, dovrei vedere.</p><p class="mt-3 text-[17.5px] font-semibold leading-relaxed" data-nei-e aria-live="polite"></p><div class="mt-4 flex flex-wrap gap-3"><button type="button" class="btn btn-primary" data-nei-altro hidden>Un’altra pelle</button><a href="#prenota" class="btn pl-bordo-s" data-motivo="Controllo dei nei">Prenoti il controllo</a></div></div>
+    </section>
+
+    <!-- LASER -->
+    <section class="pl-laser" id="laser" aria-labelledby="t-laser">
+      <figure><img src={`${I}laser.webp`} alt="Il laser su un piccolo tatuaggio a forma di rondine sul polso" width="1700" height="1133" loading="lazy" data-scorre /></figure>
+      <div class="pl-laser__c"><div><h2 id="t-laser" class={h2} data-reveal>Provi a togliere questa rondine</h2><p class="mt-5 max-w-lg text-[18px] leading-relaxed text-deep-ink">Tenga premuto e passi il laser sul disegno. L’inchiostro si frantuma, poi è il corpo a portarlo via, con i suoi tempi.</p>
+        <div class="pl-chips pl-chips--sc mt-6" role="group" aria-label="Colore dell’inchiostro"><button type="button" data-ink="nero" aria-pressed="true">Nero</button><button type="button" data-ink="rosso" aria-pressed="false">Rosso</button><button type="button" data-ink="verde" aria-pressed="false">Verde</button></div>
+        <dl class="pl-conta"><div><dt>Sedute</dt><dd class="font-head" data-sed>0</dd></div><div><dt>Tempo passato</dt><dd class="font-head" data-mesi>0 mesi</dd></div></dl>
+        <p class="mt-5 min-h-[5.2rem] max-w-lg text-[17.5px] leading-relaxed" data-las-t aria-live="polite">Il nero è il colore che risponde meglio.</p><div class="mt-3 flex flex-wrap gap-3"><button type="button" class="btn pl-chiaro" data-seduta>Faccia una seduta intera</button><button type="button" class="btn pl-bordo" data-daccapo>Daccapo</button></div>
+        <p class="mt-6"><a href={`/${m.slug}/blog/rimozione-tatuaggi-laser`} class="pl-link !text-white">Quante sedute servono davvero</a></p></div>
+        <div class="pl-pelle"><canvas data-tatuo role="img" aria-label="Pelle con un tatuaggio a forma di rondine, disegno interattivo"></canvas></div></div>
+    </section>
+
+    <!-- SERVIZI -->
+    <section class="pl-serv" id="servizi" aria-labelledby="t-serv"><div class="mx-auto max-w-[1440px]"><h2 id="t-serv" class={h2} data-reveal>Tutto quello che faccio</h2>
+      <div class="pl-tre" data-tre>{(x.servizi as any[]).map((s, i) => <article data-on={i === 0 ? 'si' : 'no'}><button type="button" aria-expanded={i === 0 ? 'true' : 'false'} aria-controls={`sv-${i}`}><img src={s.img} alt={s.alt} width="900" height="900" loading="lazy" /><span class="font-head">{s.nome}</span></button><div id={`sv-${i}`}><div>{s.voci.map(([t, v]: any) => <div><h4>{t}</h4><ul>{v.map((k: string) => <li>{k}</li>)}</ul></div>)}</div></div></article>)}</div>
+    </div></section>
+
+    <!-- SOLE -->
+    <section class="pl-sole" id="sole" aria-labelledby="t-sole"><div class="mx-auto grid max-w-[1440px] gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-20">
+      <div><h2 id="t-sole" class={h2} data-reveal>Quanta crema serve davvero</h2><p class="mt-5 max-w-xl text-[18px] leading-relaxed text-ink">Un cucchiaino colmo per ogni parte del corpo. Tocchi quelle che lascia scoperte.</p>
+        <div class="pl-zone" role="group" aria-label="Parti scoperte">{zone.map(([id, n]) => <button type="button" data-zona={id} aria-pressed="true"><svg viewBox="0 0 64 24" width="64" height="24" aria-hidden="true"><path d="M2 12h34" stroke="currentColor" stroke-width="3" stroke-linecap="round" /><ellipse cx="47" cy="12" rx="13" ry="8" fill="none" stroke="currentColor" stroke-width="2.5" /><ellipse class="pl-cr" cx="47" cy="11" rx="10" ry="6.5" /></svg><span>{n}</span></button>)}</div>
+        <div class="pl-num"><label>Persone <span><button type="button" data-meno="pers" aria-label="Una persona in meno">−</button><b data-v="pers">2</b><button type="button" data-piu="pers" aria-label="Una persona in più">+</button></span></label><label>Giorni di mare <span><button type="button" data-meno="gio" aria-label="Un giorno in meno">−</button><b data-v="gio">7</b><button type="button" data-piu="gio" aria-label="Un giorno in più">+</button></span></label><label>Ore al sole al giorno <span><button type="button" data-meno="ore" aria-label="Un’ora in meno">−</button><b data-v="ore">4</b><button type="button" data-piu="ore" aria-label="Un’ora in più">+</button></span></label></div></div>
+      <div class="pl-ris"><p class="font-head"><b data-ml>35</b> ml</p><p>ogni volta che si mette la crema, a persona</p><div class="pl-flac" data-flac aria-hidden="true"></div><p class="text-[19px] leading-relaxed" data-sole-t aria-live="polite"></p><p class="mt-4"><a href={`/${m.slug}/blog/sole-protezione`} class="pl-link">Gli errori più comuni al mare</a></p></div>
+    </div></section>
+
+    <!-- CHI SONO -->
+    <section class="pl-chi" id="chi-sono" aria-labelledby="t-chi">
+      <figure><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1100" height="1650" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2} data-reveal>Chi sono</h2><p class="mt-5 text-[21px] leading-relaxed sm:text-[24px]">Sono medico chirurgo, specialista in Dermatologia e Venereologia. Il mio studio è a Conversano.</p><p class="mt-5 text-[18px] leading-relaxed text-muted">Dal 2008 ho insegnato Dermatologia e Tricologia alla scuola di estetica «P. Murro» di Conversano. Ho firmato 10 lavori scientifici su riviste nazionali e internazionali e continuo ad aggiornarmi, dal congresso di dermoscopia di Salonicco nel 2018 al congresso mondiale di Milano nel 2019.</p>
+        <ol class="pl-studi" data-stagger>{(x.studi as string[][]).map(([a, t, d]) => <li><small>{a}</small><strong>{t}</strong><span>{d}</span></li>)}</ol></div>
+    </section>
+
+    <!-- STUDIO -->
+    <section class="pl-stu" id="sedi" aria-labelledby="t-stu">
+      <div class="pl-stu__f"><img src={`${I}studio.webp`} alt="La sala dello studio con i laser e il lettino" width="1404" height="936" loading="lazy" data-scorre /></div>
+      <div class="pl-stu__c"><h2 id="t-stu" class={h2}>Via San Giacomo&nbsp;20, Conversano</h2><p class="mt-4 text-[18px] leading-relaxed">Lunedì-venerdì, 9:30-12:30 e 15:30-20:00.</p><p class="mt-5 grid gap-2 text-[18px] font-semibold"><a href={telHref(P.telefono)}><Icona nome="tel" class="h-5 w-5" /> {P.telefonoLabel}</a><a href="tel:+393396890121"><Icona nome="tel" class="h-5 w-5" /> 339 689 0121</a><a href={`mailto:${x.sedi.email}`}><Icona nome="mail" class="h-5 w-5" /> {x.sedi.email}</a></p><div class="mt-6 flex flex-wrap gap-3"><a href="#prenota" class="btn btn-primary">Scelga un giorno</a><a href={mapsHref(S.indirizzo, S.citta)} target="_blank" rel="noopener" class="btn pl-bordo-s"><Icona nome="pin" /> Come arrivare</a></div></div>
+    </section>
+
+    <div class="stile-strati bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section id="articoli" class="px-4 py-16 sm:px-8 sm:py-28"><div class="mx-auto max-w-[1440px]">
+      <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Da leggere</h2><a href={`/${m.slug}/blog`} class="pl-link">Tutti gli articoli</a></div>
+      <div class="pl-art mt-8">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1500" height="1000" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[2.8rem] font-bold leading-none sm:text-[3.8rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="relative aspect-square overflow-hidden"><img src={p.immagine} alt="" width="1500" height="1000" loading="lazy" class={`h-full w-full object-cover ${p.immagine.includes('laser') ? 'object-[82%_50%]' : 'object-[34%_50%]'}`} /><p class="absolute bottom-0 left-0 right-10 bg-white px-5 pb-1 pt-4 font-head text-[2.2rem] font-bold leading-[.95]">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="flex aspect-square flex-col justify-between bg-brand2 p-6 text-ink"><p class="font-head text-[13rem] font-extrabold leading-[.75]">{p.numero}</p><p class="font-head text-[2.2rem] font-bold leading-[.98]">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[15px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="pl-fine" data-cta-finale><img src={`${I}scrivania.webp`} alt="Il Dott. Mastropasqua sorride a una paziente alla scrivania dello studio" width="1403" height="805" loading="lazy" /><div><h2 class={h2}>{P.titolo}</h2><p class="mt-4 max-w-md text-[18.5px] leading-relaxed text-deep-ink">{P.testo}</p><div class="mt-7 flex flex-wrap gap-3"><a href="#prenota" class="btn pl-chiaro"><Icona nome="calendario" /> Scelga un giorno</a><a href={telHref(P.telefono)} class="btn pl-bordo"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div></section>
+  </main>
+  <script type="application/json" id="pl-dati" set:html={JSON.stringify({ I, mail: x.sedi.email, ogg: P.oggettoMail, q: Q, l: L, mot: Object.fromEntries(mot.map((k) => [k.id, k.nome])) })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/strati.ts';</script>
+</Base>
