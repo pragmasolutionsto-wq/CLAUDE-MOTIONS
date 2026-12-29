@@ -1,0 +1,1136 @@
+{
+ "slug": "pennetta-phdj",
+ "layout": "fessura",
+ "sitoOrigine": "https://www.studiooculisticogiuliopennetta.com/",
+ "titolo": "Dott.",
+ "nome": "Giulio Pennetta",
+ "specialita": "Medico chirurgo, specialista in Oculistica",
+ "firma": "Oculista",
+ "citta": "Lecce",
+ "meta": {
+  "title": "Dott. Giulio Pennetta · Oculista a Lecce e Ugento: visite, cataratta, glaucoma, urgenze",
+  "description": "Oculista a Lecce e a Ugento. Visite per adulti e bambini, cataratta, glaucoma, cheratocono, laser, pronto soccorso oculistico privato. Prenoti su WhatsApp."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott. Giulio Pennetta, oculista"
+ },
+ "foto": {
+  "ritratto": "/pennetta-phdj/img/ritratto.webp",
+  "volto": "/pennetta-phdj/img/volto.webp",
+  "scrivania": "/pennetta-phdj/img/scrivania.webp",
+  "sorriso": "/pennetta-phdj/img/sorriso.webp",
+  "autoref": "/pennetta-phdj/img/autoref.webp",
+  "studio": "/pennetta-phdj/img/studio.webp",
+  "attesa": "/pennetta-phdj/img/attesa.webp",
+  "occhio": "/pennetta-phdj/img/occhio.webp",
+  "forottero": "/pennetta-phdj/img/forottero.webp",
+  "occhiali": "/pennetta-phdj/img/occhiali.webp",
+  "lecce": "/pennetta-phdj/img/lecce.webp",
+  "ugento": "/pennetta-phdj/img/ugento.webp",
+  "ritrattoAlt": "Il Dott. Giulio Pennetta mentre guarda attraverso la lampada a fessura"
+ },
+ "hero": {
+  "eyebrow": "Oculista a Lecce e a Ugento",
+  "titolo": "Una lama di luce, e l’occhio si lascia leggere.",
+  "testo": "Con la lampada a fessura vedo la cornea, l’iride e il cristallino uno strato alla volta. Visito adulti e bambini, opero di cataratta e ricevo anche le urgenze.",
+  "ctaPrenota": "Prenoti su WhatsApp",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "id": "visita",
+   "nome": "Visita oculistica",
+   "frase": "un controllo della vista"
+  },
+  {
+   "id": "urgenza",
+   "nome": "Un’urgenza",
+   "frase": "un’urgenza agli occhi"
+  },
+  {
+   "id": "cataratta",
+   "nome": "Cataratta",
+   "frase": "la cataratta"
+  },
+  {
+   "id": "glaucoma",
+   "nome": "Glaucoma e pressione dell’occhio",
+   "frase": "il controllo del glaucoma"
+  },
+  {
+   "id": "laser",
+   "nome": "Laser per togliere gli occhiali",
+   "frase": "la correzione laser dei difetti di vista"
+  },
+  {
+   "id": "bambino",
+   "nome": "Visita per un bambino",
+   "frase": "mio figlio"
+  },
+  {
+   "id": "retina",
+   "nome": "Maculopatia e retina",
+   "frase": "un problema alla retina"
+  },
+  {
+   "id": "cheratocono",
+   "nome": "Cheratocono",
+   "frase": "il cheratocono"
+  },
+  {
+   "id": "secco",
+   "nome": "Occhio secco",
+   "frase": "l’occhio secco"
+  },
+  {
+   "id": "palpebre",
+   "nome": "Palpebre e calazio",
+   "frase": "un problema alle palpebre"
+  },
+  {
+   "id": "ipovisione",
+   "nome": "Ipovisione",
+   "frase": "l’ipovisione"
+  },
+  {
+   "id": "altro",
+   "nome": "Altro",
+   "frase": "un altro problema agli occhi"
+  }
+ ],
+ "aree": {
+  "titolo": "",
+  "intro": "",
+  "voci": []
+ },
+ "fiducia": [],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "recensioni": {
+  "titolo": "",
+  "nota": "",
+  "voci": [
+   {
+    "testo": "Dottore che si dedica al paziente non limitandosi al solo problema ma facendo un quadro generale fino ad arrivare alla prognosi.",
+    "nome": "Giuseppe Martina",
+    "data": "agosto 2022",
+    "dove": "Lecce"
+   },
+   {
+    "testo": "Ho avuto un’ottima esperienza con il dottor Giulio Pennetta. È un professionista molto preparato, disponibile e attento alle esigenze del paziente. Durante la visita è stato chiaro e preciso nello spiegare ogni cosa, mettendomi subito a mio agio. Grande professionalità e umanità. Lo consiglio assolutamente!",
+    "nome": "Giacomo Martino",
+    "data": "ottobre 2026",
+    "dove": "Ugento"
+   },
+   {
+    "testo": "Persona dotata di empatia e umanità . Molto scrupoloso . Sono ritornata anche il giorno successivo per un ulteriore approfondimento e confermare quanto riscontrato. Grazie",
+    "nome": "Lara Pellecchia",
+    "data": "settembre 2021",
+    "dove": "Città di Lecce Hospital"
+   },
+   {
+    "testo": "Il dott. Pennetta è cordiale e alla mano e ha reso la visita molto piacevole. Le sue spiegazioni sono state chiare e utilissime.",
+    "nome": "Ottavia",
+    "data": "novembre 2021",
+    "dove": "Città di Lecce Hospital"
+   },
+   {
+    "testo": "Dottore cortese, preparato e disponibile. Ha effettuato una visita accurata, dato delucidazioni e dissipato ogni dubbio. Lo consiglio vivamente.",
+    "nome": "G. Longo",
+    "data": "agosto 2021",
+    "dove": "Lecce"
+   }
+  ]
+ },
+ "metodo": {
+  "titolo": "",
+  "intro": "",
+  "punti": []
+ },
+ "banda": {
+  "img": "",
+  "titolo": "",
+  "testo": ""
+ },
+ "articolo": {
+  "id": "urgenze-occhio",
+  "categoria": "Urgenze",
+  "titolo": "Urgenza all’occhio: quando correre e che cosa fare nei primi minuti",
+  "img": "/pennetta-phdj/img/occhio-abrasione.webp",
+  "tempoLettura": "7 min",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+  "intro": "Un occhio che fa male spaventa. Ho passato 1698 ore di guardia in un pronto soccorso oculistico e so che la domanda è sempre la stessa: devo correre o posso aspettare? Le spiego come orientarsi e che cosa fare prima di arrivare dal medico.",
+  "sezioni": [
+   {
+    "titolo": "Tre livelli di urgenza",
+    "paragrafi": [
+     "Non tutte le urgenze sono uguali. Alcune si giocano in minuti, altre in ore, altre possono aspettare la prima visita disponibile. Capire in quale gruppo si trova serve a non perdere tempo quando il tempo conta, e a non passare una notte in sala d’attesa quando non serve."
+    ],
+    "elenco": [
+     "Subito in pronto soccorso: prodotto chimico, trauma forte, oggetto conficcato, perdita improvvisa della vista, vista doppia comparsa da poco.",
+     "In giornata: occhio rosso con dolore o calo della vista, lampi e mosche volanti nuovi, scheggia che non se ne va con il lavaggio.",
+     "Nei prossimi giorni: prurito, bruciore, palpebre appiccicate al mattino senza dolore e con la vista normale."
+    ]
+   },
+   {
+    "titolo": "Prodotti chimici: l’acqua viene prima di tutto",
+    "paragrafi": [
+     "Candeggina, disgorganti, ammoniaca, calce, cemento, acidi. Qui non si telefona e non si parte: si sciacqua. Ogni minuto in cui la sostanza resta a contatto con l’occhio aumenta il danno. Le sostanze basiche, come la calce e i disgorganti, sono particolarmente insidiose perché continuano a penetrare nei tessuti.",
+     "Metta l’occhio sotto acqua corrente, tiepida se possibile e senza troppa pressione. Tenga le palpebre aperte con le dita, anche se l’istinto è di stringerle, e muova l’occhio in alto, in basso e ai lati. Continui per almeno un quarto d’ora. Se porta lenti a contatto, le tolga durante il lavaggio."
+    ],
+    "chiusura": "Solo dopo vada in pronto soccorso, e porti il flacone o una foto dell’etichetta. Non cerchi di neutralizzare un acido con una base o viceversa: peggiora la situazione."
+   },
+   {
+    "titolo": "Traumi e oggetti conficcati",
+    "paragrafi": [
+     "Una pallonata, un tappo di spumante, un pugno, un ramo. Dopo un colpo forte l’occhio può sembrare quasi normale da fuori e avere un danno all’interno. Se la vista è calata, se la pupilla ha una forma strana, se vede sangue davanti all’iride o se il dolore è forte, vada in pronto soccorso.",
+     "Se c’è un oggetto conficcato non lo tolga e non prema. Copra l’occhio con qualcosa di rigido che non lo tocchi, come il fondo di un bicchiere di carta fermato con un cerotto. Non sciacqui, non metta colliri e non mangi: potrebbe servire un intervento."
+    ]
+   },
+   {
+    "titolo": "La scheggia mentre lavora",
+    "paragrafi": [
+     "È uno dei motivi più comuni. Si taglia il ferro con il flex, si usa il trapano sopra la testa, e un frammento finisce sulla cornea. Spesso il fastidio comincia qualche ora dopo e la persona è convinta di avere qualcosa sotto la palpebra.",
+     "Provi a sciacquare con acqua o soluzione fisiologica e a battere le palpebre. Se il fastidio resta, si faccia vedere in giornata. Le schegge di ferro lasciano un alone di ruggine che va rimosso. In studio si mette una goccia di anestetico, si guarda alla lampada a fessura e si toglie il frammento. Non provi a farlo da solo con un fazzoletto o una pinzetta."
+    ],
+    "chiusura": "Se stava battendo metallo contro metallo con un martello, lo dica subito al medico. Un frammento veloce può entrare dentro l’occhio e lasciare fuori un segno piccolissimo."
+   },
+   {
+    "titolo": "Occhio rosso: quando preoccuparsi",
+    "paragrafi": [
+     "La maggior parte degli occhi rossi è una congiuntivite e si risolve. Tre segni cambiano le cose: il dolore vero, non il semplice bruciore, il calo della vista e il fastidio forte alla luce. In questi casi può trattarsi di una cheratite, di un’uveite o di un attacco di glaucoma.",
+     "Chi porta le lenti a contatto deve essere ancora più attento. Un’infezione della cornea può peggiorare in poche ore. Tolga le lenti, le conservi nel loro contenitore e le porti alla visita: a volte servono per capire quale germe è coinvolto."
+    ],
+    "elenco": [
+     "Occhio rosso, vista annebbiata, aloni attorno alle luci e nausea: pronto soccorso, può essere glaucoma acuto.",
+     "Occhio rosso e lente a contatto: visita in giornata.",
+     "Macchia rossa vivace senza dolore, vista normale: di solito è un piccolo capillare rotto. Si riassorbe da sola in una o due settimane."
+    ]
+   },
+   {
+    "titolo": "Lampi, mosche volanti, una tenda scura",
+    "paragrafi": [
+     "Le mosche volanti che ha da anni sono quasi sempre innocue. Diverso è quando ne compaiono molte all’improvviso, magari insieme a lampi di luce ai lati. Può essere il vitreo che si stacca, un fatto frequente con l’età, ma in alcuni casi tira la retina e la strappa.",
+     "Una rottura della retina vista in tempo spesso si tratta con il laser, in ambulatorio. Se invece vede una tenda scura che avanza da un lato, la retina potrebbe essersi già sollevata e l’urgenza è maggiore. In entrambi i casi serve guardare il fondo dell’occhio con la pupilla dilatata. Si faccia accompagnare, perché dopo le gocce non potrà guidare per qualche ora."
+    ]
+   },
+   {
+    "titolo": "Che cosa non fare",
+    "paragrafi": [
+     "Gli errori più comuni sono semplici da evitare."
+    ],
+    "elenco": [
+     "Usare un collirio avanzato in casa. Quelli con cortisone possono peggiorare un’infezione, soprattutto da herpes.",
+     "Usare colliri anestetici per togliere il dolore: rallentano la guarigione e nascondono il problema.",
+     "Strofinare. Se c’è un corpo estraneo, si graffia tutta la cornea.",
+     "Aspettare il lunedì con un calo improvviso della vista."
+    ]
+   },
+   {
+    "titolo": "Che cosa dirmi al telefono",
+    "paragrafi": [
+     "Se mi chiama per un’urgenza, tre informazioni mi aiutano a decidere con Lei: quando è cominciato, se la vista è cambiata e se porta le lenti a contatto. Per controllare la vista copra un occhio alla volta e guardi la stessa scritta. Con due occhi aperti ci si accorge tardi che uno vede meno.",
+     "Se non riesce a trovarmi e i sintomi sono tra quelli del primo gruppo, non aspetti: vada al pronto soccorso più vicino."
+    ]
+   }
+  ]
+ },
+ "blog": [
+  {
+   "id": "cataratta-quale-lente",
+   "categoria": "Cataratta",
+   "titolo": "Cataratta: quale lente scegliere, tra Servizio sanitario e intervento a pagamento",
+   "img": "/pennetta-phdj/img/occhio-cataratta.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Quando dico a un paziente che ha la cataratta, le domande sono due: «c’è una cura?» e «che lente mi mette?». Alla prima rispondo in fretta. La seconda merita più tempo, perché la lente resta nell’occhio per tutta la vita.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è la cataratta",
+     "paragrafi": [
+      "Dietro l’iride c’è una lente naturale, il cristallino. Con gli anni perde trasparenza: diventa giallastro, poi opaco. La luce passa male e l’immagine arriva alla retina sfocata, come attraverso un vetro sporco.",
+      "Succede quasi a tutti, con tempi diversi. Può comparire prima in chi ha il diabete, in chi ha avuto un trauma o un’infiammazione, in chi ha usato a lungo il cortisone."
+     ],
+     "elenco": [
+      "vista annebbiata che non migliora con gli occhiali",
+      "colori spenti, tendenti al giallo",
+      "fari e sole basso che abbagliano",
+      "occhiali che cambiano spesso, a volte con una miopia che aumenta"
+     ]
+    },
+    {
+     "titolo": "Non esistono colliri che la fanno sparire",
+     "paragrafi": [
+      "Lo scrivo chiaro, perché in rete si trova di tutto. Oggi non esistono medicinali, integratori, esercizi o strumenti ottici capaci di curare o prevenire la cataratta. L’unico modo per risolverla è l’intervento: si toglie il contenuto opaco del cristallino e si mette al suo posto una lente artificiale.",
+      "Questo non significa che bisogna operarsi subito. Una cataratta iniziale si può controllare nel tempo, aggiornando gli occhiali quando serve."
+     ]
+    },
+    {
+     "titolo": "Quando è il momento",
+     "paragrafi": [
+      "Non c’è un numero di decimi uguale per tutti. Conta che cosa non riesce più a fare: guidare la sera, leggere, riconoscere le persone dall’altra parte della strada, cucire. Chi guida per lavoro sente il bisogno prima di chi passa le giornate in casa.",
+      "Aspettare troppo però non conviene. Una cataratta molto matura è più dura e l’intervento diventa più impegnativo. Alla visita guardo il cristallino con la lampada a fessura, controllo la pressione e la retina, e decidiamo insieme."
+     ]
+    },
+    {
+     "titolo": "Le lenti: che cosa cambia davvero",
+     "paragrafi": [
+      "La lente artificiale ha un potere fisso, calcolato prima dell’intervento misurando la lunghezza dell’occhio e la curvatura della cornea. La scelta del tipo dipende dall’occhio, dal lavoro, dalle abitudini."
+     ],
+     "elenco": [
+      "Monofocale: mette a fuoco a una sola distanza. Di solito si sceglie il lontano e si usano gli occhiali per leggere. Si può fare anche il contrario.",
+      "Torica: è una monofocale che corregge anche l’astigmatismo. Serve quando l’astigmatismo della cornea è importante.",
+      "Multifocale: distribuisce la luce su più distanze e dà una buona visione sia da lontano sia da vicino."
+     ],
+     "chiusura": "La multifocale riduce il bisogno degli occhiali, ma non è adatta a tutti. Può dare aloni attorno alle luci di notte e richiede una retina e una cornea in buone condizioni. Se c’è una maculopatia o un glaucoma avanzato, di solito la sconsiglio."
+    },
+    {
+     "titolo": "Servizio sanitario o a pagamento",
+     "paragrafi": [
+      "Opero in entrambi i modi, e la differenza va detta con chiarezza. Con il Servizio sanitario nazionale si impianta una lente monofocale, per lontano oppure per vicino. A pagamento si può scegliere qualsiasi tipo di lente, comprese le toriche e le multifocali.",
+      "La lente monofocale non è una soluzione di serie B. È la più usata, dà un’immagine nitida e contrastata, e per molte persone è la scelta giusta. Chi guida molto di notte, per esempio, spesso si trova meglio così. La domanda utile è un’altra: quanto Le pesa portare gli occhiali per leggere?"
+     ]
+    },
+    {
+     "titolo": "Gli esami prima dell’intervento",
+     "paragrafi": [
+      "Il calcolo della lente è una parte decisiva. Un piccolo errore di misura si traduce in un difetto residuo che poi va corretto con gli occhiali. Per questo prima dell’operazione servono alcuni esami."
+     ],
+     "elenco": [
+      "biometria, per misurare la lunghezza dell’occhio",
+      "topografia corneale, soprattutto se si pensa a una lente torica o multifocale",
+      "conta delle cellule endoteliali, che tengono trasparente la cornea",
+      "esame del fondo dell’occhio e, se serve, OCT della macula"
+     ],
+     "chiusura": "Se porta lenti a contatto dovrà sospenderle per qualche tempo prima delle misure: Le dirò quanto in base al tipo di lente. Mi porti anche l’elenco delle medicine, in particolare quelle per la prostata: alcune rendono la pupilla meno stabile durante l’intervento."
+    },
+    {
+     "titolo": "Il giorno dell’operazione e dopo",
+     "paragrafi": [
+      "Di solito si opera un occhio per volta, con anestesia in gocce, e si torna a casa in giornata. Nelle settimane dopo si mettono dei colliri secondo uno schema scritto. La vista spesso migliora presto, ma il risultato si valuta quando l’occhio si è stabilizzato: solo allora si prescrivono gli occhiali definitivi.",
+      "Come ogni intervento ha dei rischi, rari ma reali, tra cui infezioni, infiammazione e problemi alla retina. Ne parliamo prima, con calma. Se dopo l’operazione compaiono dolore, occhio molto rosso o calo della vista, mi chiami subito: sono segni da non lasciare passare."
+     ]
+    },
+    {
+     "titolo": "E se dopo qualche tempo si riappanna?",
+     "paragrafi": [
+      "Può succedere, a mesi o ad anni di distanza. Non è la cataratta che torna: è la sottile membrana che sostiene la lente a diventare opaca. Si tratta in ambulatorio con lo YAG laser, che apre un piccolo passaggio al centro. È una procedura breve e senza tagli."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pressione-occhio-glaucoma",
+   "categoria": "Glaucoma",
+   "titolo": "Pressione dell’occhio: perché una misura sola può ingannare",
+   "img": "/pennetta-phdj/img/forottero.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "«Dottore, la pressione dell’occhio me l’hanno misurata ed era normale.» Lo sento spesso. Il problema è che quella misura racconta un momento, e la pressione dell’occhio cambia durante la giornata. Le spiego perché a volte ne servono di più.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è la pressione dell’occhio",
+     "paragrafi": [
+      "Dentro l’occhio circola un liquido trasparente, l’umore acqueo. Viene prodotto di continuo e scorre via attraverso un filtro che si trova nell’angolo tra iride e cornea. Se il filtro lavora male, il liquido si accumula e la pressione sale.",
+      "Non c’entra con la pressione del sangue, anche se il nome trae in inganno. Si può avere la pressione arteriosa perfetta e quella dell’occhio alta, e viceversa. Si misura in millimetri di mercurio e come riferimento si usa spesso il valore di 20 o 21."
+     ]
+    },
+    {
+     "titolo": "Che cosa succede quando è troppo alta",
+     "paragrafi": [
+      "La pressione schiaccia lentamente le fibre del nervo ottico, il cavo che porta le immagini al cervello. Le fibre perse non ricrescono. Il danno comincia quasi sempre dai lati del campo visivo, mentre al centro si continua a vedere bene.",
+      "Per questo il glaucoma è insidioso. Chi ce l’ha legge, guida, guarda la televisione e non si accorge di nulla. L’altro occhio compensa e il cervello riempie i vuoti. Quando ci si rende conto di urtare gli stipiti o di non vedere i gradini, una parte importante del campo è già andata."
+     ]
+    },
+    {
+     "titolo": "Perché una sola misura non basta",
+     "paragrafi": [
+      "La pressione segue un ritmo. In molte persone è più alta nelle prime ore del mattino e più bassa nel pomeriggio, ma non è una regola fissa. La differenza tra il punto più alto e il più basso può essere di diversi millimetri, e in chi ha il glaucoma l’oscillazione tende a essere più ampia.",
+      "Se La visito alle undici e trovo 17, posso pensare che vada tutto bene. Magari alle sette era 25. Per scoprirlo si fa la curva tonometrica: si misura la pressione più volte, a orari diversi, e si guarda il disegno che ne esce."
+     ],
+     "elenco": [
+      "quando il nervo ottico sembra sofferente ma la pressione misurata è normale",
+      "quando il glaucoma peggiora nonostante la cura",
+      "quando bisogna capire se il collirio copre tutta la giornata",
+      "quando la pressione è al limite e non è chiaro se trattare"
+     ]
+    },
+    {
+     "titolo": "La cornea può falsare il numero",
+     "paragrafi": [
+      "Lo strumento misura la forza necessaria per appiattire un piccolo punto della cornea. Se la cornea è più spessa della media, oppone più resistenza e il valore risulta più alto del vero. Se è sottile, succede il contrario: il numero sembra buono e non lo è.",
+      "Per questo eseguo la pachimetria, cioè la misura dello spessore della cornea. È rapida e di solito si fa una volta sola. È particolarmente importante in chi ha fatto un laser per la miopia, che assottiglia la cornea e può nascondere una pressione alta."
+     ]
+    },
+    {
+     "titolo": "Gli esami che guardano il danno",
+     "paragrafi": [
+      "La pressione è un fattore di rischio, non la malattia. Il glaucoma si riconosce dal nervo ottico e dal campo visivo. Esistono persone con la pressione alta che non sviluppano mai un danno, e persone con valori normali che lo hanno."
+     ],
+     "elenco": [
+      "OCT delle fibre nervose e della papilla: misura lo spessore delle fibre e lo confronta con quello atteso per l’età",
+      "Campo visivo: un puntino luminoso compare in posizioni diverse e Lei preme un pulsante quando lo vede",
+      "Esame del fondo dell’occhio: guardo direttamente la forma del nervo ottico"
+     ],
+     "chiusura": "Nessuno di questi esami fa male. Il campo visivo richiede attenzione e la prima volta viene spesso impreciso: è normale ripeterlo."
+    },
+    {
+     "titolo": "Come si cura",
+     "paragrafi": [
+      "Ogni paziente ha una pressione obiettivo, il valore sotto il quale il danno si ferma o rallenta. Non è uguale per tutti: dipende da quanto il nervo è già sofferente, dall’età, dalla velocità con cui la malattia procede.",
+      "Si parte quasi sempre con uno o più colliri, da mettere ogni giorno agli stessi orari. Se non bastano o non sono tollerati ci sono il laser e la chirurgia. La cura non restituisce la vista persa: serve a conservare quella che c’è. È il motivo per cui conta cominciare presto."
+     ],
+     "chiusura": "Il collirio si salta facilmente, perché non si sente nessuna differenza. Se dimentica spesso le gocce o se Le bruciano, me lo dica: quasi sempre si trova un’alternativa."
+    },
+    {
+     "titolo": "Chi deve controllarsi prima degli altri",
+     "paragrafi": [
+      "Dopo i 40 anni un controllo della pressione e del nervo ottico è una buona abitudine per tutti. Conviene anticipare in alcuni casi."
+     ],
+     "elenco": [
+      "un genitore, un fratello o una sorella con il glaucoma",
+      "miopia elevata",
+      "uso prolungato di cortisone, anche in spray o in crema",
+      "diabete o un vecchio trauma all’occhio"
+     ],
+     "chiusura": "Se ha già degli esami fatti altrove, anche vecchi, li porti. Nel glaucoma il confronto nel tempo vale più di un singolo risultato: due campi visivi a distanza di anni mi dicono se la malattia si muove e quanto in fretta."
+    }
+   ]
+  },
+  {
+   "id": "prima-visita-oculistica-bambini",
+   "categoria": "Bambini",
+   "titolo": "La prima visita oculistica del bambino: quando farla e che cosa si guarda",
+   "img": "/pennetta-phdj/img/autoref.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Un bambino che vede male quasi mai lo dice. Pensa che tutti vedano come lui. Per questo la visita va fatta anche se sembra che vada tutto bene, e va fatta prima dei 6 anni. Le spiego perché quell’età conta tanto.",
+   "sezioni": [
+    {
+     "titolo": "Perché proprio prima dei 6 anni",
+     "paragrafi": [
+      "Alla nascita l’occhio funziona, ma il cervello deve imparare a usare le immagini che riceve. Lo fa nei primi anni di vita, con un allenamento continuo. Intorno ai 6 anni questo sviluppo è in gran parte completato.",
+      "Se durante quel periodo un occhio manda un’immagine sfocata o storta, il cervello lo ignora e si affida all’altro. È l’occhio pigro, o ambliopia. L’occhio in sé può essere sano, ma non ha imparato a vedere. Dopo i 6 anni recuperarlo diventa molto più difficile, e spesso non ci si riesce più del tutto."
+     ]
+    },
+    {
+     "titolo": "A che età fissare le visite",
+     "paragrafi": [
+      "I neonati prematuri fanno un controllo già alla nascita. Per tutti gli altri la prima visita completa si fa intorno ai 4-5 anni, quando il bambino collabora e riconosce le figure. In ogni caso non oltre i 6.",
+      "Io seguo i bambini dai 4 anni in poi. Se è più piccolo e Le sembra che qualcosa non vada, ne parli con il pediatra, che può indirizzarLa prima."
+     ],
+     "elenco": [
+      "un occhio che devia, anche solo ogni tanto, dopo i primi mesi di vita",
+      "un riflesso bianco nella pupilla nelle foto con il flash: va fatto vedere subito",
+      "palpebra che copre parte della pupilla",
+      "genitori o fratelli con occhio pigro, strabismo o difetti di vista importanti"
+     ]
+    },
+    {
+     "titolo": "I segnali che si vedono a casa",
+     "paragrafi": [
+      "Alcuni comportamenti possono far pensare a un difetto di vista. Presi da soli non dicono molto, insieme meritano un controllo."
+     ],
+     "elenco": [
+      "si avvicina molto al foglio o alla televisione",
+      "strizza gli occhi per guardare lontano",
+      "inclina sempre la testa dallo stesso lato",
+      "chiude un occhio quando è al sole",
+      "inciampa spesso o fatica ad afferrare una palla",
+      "si lamenta di mal di testa dopo i compiti"
+     ],
+     "chiusura": "L’assenza di segnali non basta a stare tranquilli. Quando un occhio vede bene e l’altro no, il bambino si comporta in modo del tutto normale. Provi a coprirgli un occhio per gioco: se con uno dei due protesta e con l’altro no, lo faccia vedere."
+    },
+    {
+     "titolo": "Che cosa succede durante la visita",
+     "paragrafi": [
+      "Non c’è niente che faccia male. Si comincia parlando con lui, prima ancora che con i genitori. Di solito bastano pochi minuti perché si sieda volentieri davanti agli strumenti, che per un bambino sono interessanti.",
+      "Per misurare la vista non serve saper leggere. Uso tabelle con le figure: una barca, un sole, un gatto. Lui mi dice che cosa vede, un occhio per volta. Poi controllo se gli occhi lavorano insieme, se sono dritti e se percepisce la profondità.",
+      "Con l’autorefrattometro stimo il difetto in pochi secondi. Alla lampada a fessura guardo la parte davanti dell’occhio e con un caschetto luminoso osservo il fondo."
+     ]
+    },
+    {
+     "titolo": "Perché le gocce che dilatano la pupilla",
+     "paragrafi": [
+      "I bambini hanno una capacità di mettere a fuoco enorme. Possono compensare un’ipermetropia forte senza accorgersene, e nascondere il difetto agli esami. Le gocce rilassano il muscolo che mette a fuoco e permettono una misura attendibile.",
+      "Bruciano un po’ per qualche secondo. Dopo, la vista da vicino resta annebbiata per alcune ore, a volte fino al giorno dopo, e la luce dà fastidio. Porti un cappellino o gli occhiali da sole ed eviti di fissare la visita prima di una verifica a scuola."
+     ]
+    },
+    {
+     "titolo": "Se serve l’occhiale o la benda",
+     "paragrafi": [
+      "Un occhiale prescritto a 4 anni non indebolisce gli occhi e non li rende dipendenti. Fa l’opposto: dà al cervello l’immagine nitida di cui ha bisogno per imparare. Se un occhio è pigro, si copre l’altro per alcune ore al giorno in modo da costringere quello debole a lavorare.",
+      "La benda non piace a nessuno, all’inizio. Funziona meglio se diventa un’abitudine legata a un’attività che gli piace, come disegnare o costruire. I tempi sono lunghi, si parla di mesi, e i controlli servono per regolare le ore man mano che la vista cambia."
+     ]
+    },
+    {
+     "titolo": "Schermi, compiti e aria aperta",
+     "paragrafi": [
+      "La miopia nei bambini è in aumento e il tempo passato a guardare da vicino ha un ruolo, insieme alla familiarità. Non serve vietare tutto. Serve alternare: una pausa ogni venti o trenta minuti, guardando lontano, e tempo all’aperto ogni giorno. La luce naturale sembra avere un effetto protettivo.",
+      "Se suo figlio è già miope, i controlli vanno fatti con regolarità, di solito ogni sei o dodici mesi, perché durante la crescita il difetto può aumentare in fretta."
+     ]
+    },
+    {
+     "titolo": "Che cosa portare",
+     "paragrafi": [
+      "Mi porti gli occhiali che usa, se ne ha, e le visite precedenti. Mi dica se è nato prematuro, se prende medicine e se in famiglia ci sono problemi agli occhi. E gli racconti prima che cosa farà: che guarderà delle figure e delle lucine, e che nessuno gli farà una puntura. Arriverà molto più tranquillo."
+     ]
+    }
+   ]
+  }
+ ],
+ "instagram": {
+  "handle": "dott.giuliopennetta_oculista",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "occhio",
+    "immagine": "/pennetta-phdj/img/occhio-abrasione.webp",
+    "titolo": "Questo graffio, a occhio nudo, non si vede",
+    "didascalia": "Una goccia di colorante, una luce blu, e la cornea mostra dov’è il danno. Se un ramo o un’unghia Le ha graffiato l’occhio, si faccia vedere in giornata.",
+    "hashtag": "#oculista #lecce #cornea"
+   },
+   {
+    "stile": "acqua",
+    "titolo": "Candeggina nell’occhio?",
+    "punti": [
+     [
+      "15",
+      "minuti sotto l’acqua corrente, palpebre aperte"
+     ],
+     [
+      "0",
+      "minuti persi al telefono prima di sciacquare"
+     ],
+     [
+      "1",
+      "flacone da portare in pronto soccorso"
+     ]
+    ],
+    "didascalia": "Salvi questo post. Prima l’acqua, poi l’ospedale. Vale anche per calce, ammoniaca e disgorganti.",
+    "hashtag": "#prontosoccorso #occhi #sicurezza"
+   },
+   {
+    "stile": "foto",
+    "immagine": "/pennetta-phdj/img/autoref.webp",
+    "titolo": "La prima visita, prima dei 6 anni",
+    "didascalia": "L’occhio pigro si recupera bene da piccoli, molto meno dopo. Se Suo figlio non ha ancora fatto una visita, questo è un buon mese per fissarla.",
+    "hashtag": "#bambini #occhiopigro #salento"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "oculistagiuliopennetta@gmail.com",
+  "luoghi": [
+   {
+    "tipo": "Studio",
+    "nome": "Studio di Lecce",
+    "breve": "Via Francesco Antonio Astore 2",
+    "indirizzo": "Via Francesco Antonio Astore 2",
+    "citta": "Lecce",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di Lecce, via Francesco Antonio Astore 2"
+   },
+   {
+    "tipo": "Studio",
+    "nome": "Studio di Ugento",
+    "breve": "Via Amalfi 32",
+    "indirizzo": "Via Amalfi 32",
+    "citta": "Ugento",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di Ugento, via Amalfi 32"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Me li faccia vedere.",
+  "testo": "Scriva o chiami. Alla visita porti gli occhiali che usa, le visite precedenti e l’elenco delle medicine.",
+  "telefono": "+393920616000",
+  "telefonoLabel": "392 061 6000",
+  "chiamaLabel": "lo studio",
+  "whatsapp": "393920616000",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita oculistica",
+  "calendario": {
+   "titolo": "Scelga giorno e orario",
+   "intro": "Mi dica quando preferisce venire: La ricontatto per confermare.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari indicativi. Ricevo dal lunedì al venerdì dalle 9 alle 20 e il sabato dalle 15 alle 18.30: per il sabato mi scriva.",
+   "tipi": [
+    "Prima visita",
+    "Visita di controllo",
+    "Visita per un bambino"
+   ],
+   "motivi": [
+    "Visita oculistica",
+    "Un’urgenza",
+    "Cataratta",
+    "Glaucoma e pressione dell’occhio",
+    "Laser per togliere gli occhiali",
+    "Visita per un bambino",
+    "Maculopatia e retina",
+    "Cheratocono",
+    "Occhio secco",
+    "Palpebre e calazio",
+    "Ipovisione",
+    "Altro"
+   ],
+   "motiviFrase": [
+    "un controllo della vista",
+    "un’urgenza agli occhi",
+    "la cataratta",
+    "il controllo del glaucoma",
+    "la correzione laser dei difetti di vista",
+    "mio figlio",
+    "un problema alla retina",
+    "il cheratocono",
+    "l’occhio secco",
+    "un problema alle palpebre",
+    "l’ipovisione",
+    "un altro problema agli occhi"
+   ],
+   "luoghi": [
+    {
+     "nome": "Lecce · Via Francesco Antonio Astore 2",
+     "frase": "lo studio di Lecce, via Francesco Antonio Astore 2"
+    },
+    {
+     "nome": "Ugento · Via Amalfi 32",
+     "frase": "lo studio di Ugento, via Amalfi 32"
+    }
+   ],
+   "privacy": null,
+   "privacyTesto": "I dati inseriti servono solo a preparare il messaggio di richiesta: non vengono salvati da questa pagina.",
+   "notePlaceholder": "Per esempio da quanto tempo ha il disturbo e se porta occhiali o lenti a contatto"
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#F3F0F2",
+   "ink": "#1D0D14",
+   "muted": "#6C5A62",
+   "line": "#DDD3D8",
+   "brand": "#79253D",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#E08A2E",
+   "deep": "#16090E",
+   "deep-ink": "#D3BFC7",
+   "urgenza": "#D2321E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@400;500;600;700;800&family=Sofia+Sans:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Sofia Sans Extra Condensed",
+  "fontTesti": "Sofia Sans",
+  "fontUi": "Sofia Sans",
+  "favicon": "/pennetta-phdj/img/marchio.png"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. L’occhio alla lampada è un disegno al computer, non la foto di un paziente.",
+ "fonti": {
+  "brand": "/pennetta-phdj/brand/brand.json",
+  "pagine": [
+   "https://www.studiooculisticogiuliopennetta.com/",
+   "https://www.studiooculisticogiuliopennetta.com/biografia",
+   "https://www.studiooculisticogiuliopennetta.com/trattamenti",
+   "https://www.studiooculisticogiuliopennetta.com/studio",
+   "https://www.studiooculisticogiuliopennetta.com/contact",
+   "https://www.studiooculisticogiuliopennetta.com/dove-siamo",
+   "https://www.miodottore.it/profilo/giulio-pennetta-2"
+  ]
+ },
+ "miodottore": "https://www.miodottore.it/profilo/giulio-pennetta-2",
+ "luoghi": [
+  {
+   "id": "lecce",
+   "nome": "Lecce",
+   "indirizzo": "Via Francesco Antonio Astore 2",
+   "cap": "73100",
+   "citta": "Lecce",
+   "frase": "lo studio di Lecce, via Francesco Antonio Astore 2"
+  },
+  {
+   "id": "ugento",
+   "nome": "Ugento",
+   "indirizzo": "Via Amalfi 32",
+   "cap": "73059",
+   "citta": "Ugento",
+   "frase": "lo studio di Ugento, via Amalfi 32"
+  }
+ ],
+ "casi": [
+  {
+   "id": "sano",
+   "nome": "Occhio sano",
+   "luce": "fessura",
+   "s": 0.42,
+   "vede": "L’arco chiaro è la cornea. La striscia colorata è l’iride. Lo spazio nero in mezzo è pieno di un liquido trasparente.",
+   "testo": "Sposti la luce sopra la pupilla: si stringe. È il riflesso che controllo in ogni visita.",
+   "fare": "Anche senza disturbi, un controllo ogni tanto serve. Glaucoma e maculopatia all’inizio spesso non danno segni.",
+   "motivo": "visita"
+  },
+  {
+   "id": "cataratta",
+   "nome": "Cataratta",
+   "luce": "fessura",
+   "s": 0.12,
+   "vede": "Dietro la pupilla compare il cristallino. Dovrebbe essere trasparente, qui è diventato opaco e giallastro.",
+   "testo": "La vista si appanna, i colori si spengono, la luce dei fari abbaglia. Nessun collirio, integratore o esercizio la fa tornare indietro.",
+   "fare": "Quando disturba la vita di tutti i giorni si opera: il cristallino opaco viene sostituito con una lente.",
+   "motivo": "cataratta"
+  },
+  {
+   "id": "abrasione",
+   "nome": "Graffio sulla cornea",
+   "luce": "blu",
+   "s": 0.3,
+   "vede": "La luce blu accende un colorante, la fluoresceina. Si deposita solo dove la superficie è graffiata.",
+   "testo": "Un’unghia, un ramo, una lente a contatto tenuta troppo. Fa male, lacrima e dà fastidio la luce.",
+   "fare": "Si medica e si ricontrolla. Non metta colliri rimasti in casa: alcuni rallentano la guarigione.",
+   "motivo": "urgenza"
+  },
+  {
+   "id": "secco",
+   "nome": "Occhio secco",
+   "luce": "blu",
+   "s": 0.3,
+   "vede": "Le macchie scure sono i punti in cui la lacrima si è rotta e la cornea resta scoperta. Batta le palpebre e guardi quanto dura.",
+   "testo": "È il BUT test, uno di quelli che faccio in studio. Bruciore, sabbia negli occhi, vista che va e viene.",
+   "fare": "Lacrime artificiali, colliri antinfiammatori o rigeneranti: dipende da che cosa manca alla lacrima.",
+   "motivo": "secco"
+  },
+  {
+   "id": "uveite",
+   "nome": "Uveite",
+   "luce": "fessura",
+   "s": 0.35,
+   "vede": "Lo spazio che era nero ora è velato, con puntini che galleggiano nella luce. Sono cellule dell’infiammazione.",
+   "testo": "Occhio rosso attorno all’iride, dolore, fastidio alla luce. A volte è collegata a una malattia di un’altra parte del corpo.",
+   "fare": "Di solito colliri cortisonici e gocce che dilatano la pupilla, più gli esami del sangue per cercare la causa.",
+   "motivo": "urgenza"
+  },
+  {
+   "id": "pterigio",
+   "nome": "Pterigio",
+   "luce": "diffusa",
+   "s": 0.3,
+   "vede": "Un velo di congiuntiva con i suoi vasi cresce dal lato del naso e sale sulla cornea.",
+   "testo": "Lo si vede più spesso in chi ha passato molti anni al sole, al vento e in mare.",
+   "fare": "Si tiene sotto controllo. Se avanza verso la pupilla o dà fastidio, si toglie con un piccolo intervento.",
+   "motivo": "altro"
+  },
+  {
+   "id": "corpo",
+   "nome": "Scheggia",
+   "luce": "diffusa",
+   "s": 0.3,
+   "vede": "Un frammento di metallo piantato sulla cornea, con il suo alone di ruggine.",
+   "testo": "Succede con il flex, il trapano, il vento. Sembra di avere qualcosa sotto la palpebra.",
+   "fare": "Non provi a toglierlo da solo. In studio si rimuove con una goccia di anestetico e la lampada.",
+   "motivo": "urgenza"
+  }
+ ],
+ "urgenze": [
+  {
+   "id": "chimico",
+   "nome": "Mi è entrato un prodotto chimico",
+   "livello": "118",
+   "titolo": "Prima l’acqua. Poi l’ospedale.",
+   "fare": [
+    "Apra il rubinetto adesso e tenga l’occhio sotto l’acqua corrente, tiepida e senza pressione.",
+    "Tenga le palpebre aperte con le dita e muova l’occhio in ogni direzione.",
+    "Se porta le lenti a contatto, le tolga mentre sciacqua.",
+    "Continui almeno 15 minuti, poi vada in pronto soccorso con il flacone."
+   ],
+   "no": [
+    "Non cerchi di neutralizzare il prodotto con un altro.",
+    "Non perda tempo a telefonare prima di aver sciacquato."
+   ],
+   "frase": "",
+   "timer": 15
+  },
+  {
+   "id": "colpo",
+   "nome": "Un colpo forte o un oggetto conficcato",
+   "livello": "118",
+   "titolo": "Non tocchi l’occhio. Pronto soccorso.",
+   "fare": [
+    "Copra l’occhio senza premere, per esempio con il fondo di un bicchiere di carta.",
+    "Resti con la testa sollevata e si faccia accompagnare.",
+    "Non mangi e non beva: potrebbe servire un intervento."
+   ],
+   "no": [
+    "Non tolga l’oggetto.",
+    "Non sciacqui, non strofini, non metta colliri."
+   ],
+   "frase": "",
+   "timer": 0
+  },
+  {
+   "id": "buio",
+   "nome": "Non vedo più, all’improvviso",
+   "livello": "118",
+   "titolo": "Vada subito in pronto soccorso.",
+   "fare": [
+    "Si faccia accompagnare in pronto soccorso, anche se la vista è tornata da sola.",
+    "Chiami il 118 se ci sono anche difficoltà a parlare, bocca storta o debolezza a un braccio.",
+    "Annoti l’ora in cui è cominciato."
+   ],
+   "no": [
+    "Non aspetti il giorno dopo.",
+    "Non guidi."
+   ],
+   "frase": "",
+   "timer": 0
+  },
+  {
+   "id": "lampi",
+   "nome": "Lampi, mosche nere, una tenda",
+   "livello": "oggi",
+   "titolo": "Va guardato oggi il fondo dell’occhio.",
+   "fare": [
+    "Mi chiami subito e mi dica da quando è cominciato.",
+    "Si faccia accompagnare: le gocce per dilatare la pupilla annebbiano la vista per qualche ora.",
+    "Se vede una tenda scura che avanza e non riesce a trovarmi, vada in pronto soccorso."
+   ],
+   "no": [
+    "Non aspetti che passi."
+   ],
+   "frase": "lampi e mosche volanti comparsi all’improvviso",
+   "timer": 0
+  },
+  {
+   "id": "doppio",
+   "nome": "Vedo doppio, all’improvviso",
+   "livello": "118",
+   "titolo": "È nuovo? Allora è un’urgenza.",
+   "fare": [
+    "Vada in pronto soccorso se è comparso da poco, soprattutto con mal di testa forte o una palpebra che scende.",
+    "Provi a coprire un occhio: se il doppio sparisce lo dica al medico."
+   ],
+   "no": [
+    "Non guidi."
+   ],
+   "frase": "",
+   "timer": 0
+  },
+  {
+   "id": "rosso",
+   "nome": "Occhio rosso che fa male",
+   "livello": "oggi",
+   "titolo": "Mi chiami: lo guardo alla lampada.",
+   "fare": [
+    "Se porta le lenti a contatto le tolga subito e le conservi, le porti con sé.",
+    "Mi dica se la vista è calata o se la luce dà fastidio.",
+    "Se ha anche nausea e vede aloni attorno alle luci, vada in pronto soccorso."
+   ],
+   "no": [
+    "Non usi colliri con cortisone o antibiotico avanzati in casa.",
+    "Non rimetta le lenti."
+   ],
+   "frase": "un occhio rosso che fa male",
+   "timer": 0
+  },
+  {
+   "id": "scheggia",
+   "nome": "Qualcosa mi è entrato nell’occhio",
+   "livello": "oggi",
+   "titolo": "Sciacqui. Se resta, lo togliamo in studio.",
+   "fare": [
+    "Sciacqui con acqua o soluzione fisiologica e batta le palpebre.",
+    "Se dopo il lavaggio il fastidio resta, mi chiami.",
+    "Se stava usando flex, martello o trapano, dica che poteva essere metallo."
+   ],
+   "no": [
+    "Non strofini.",
+    "Non usi pinzette o cotton fioc."
+   ],
+   "frase": "qualcosa entrato nell’occhio",
+   "timer": 0
+  },
+  {
+   "id": "appiccica",
+   "nome": "Occhio che prude o si appiccica",
+   "livello": "visita",
+   "titolo": "Di solito può aspettare qualche giorno.",
+   "fare": [
+    "Pulisca le palpebre con una garza e soluzione fisiologica.",
+    "Si lavi le mani spesso e usi un asciugamano solo Suo.",
+    "Mi scriva per fissare una visita. Mi chiami se compaiono dolore o calo della vista."
+   ],
+   "no": [
+    "Non tenga le lenti a contatto."
+   ],
+   "frase": "un occhio che prude e si appiccica",
+   "timer": 0
+  }
+ ],
+ "cure": [
+  {
+   "id": "cataratta",
+   "nome": "Cataratta",
+   "testo": "Si risolve solo con l’intervento. Al posto del cristallino opaco metto una lente: monofocale, che mette a fuoco lontano oppure vicino; torica, se c’è astigmatismo; multifocale, per lontano e vicino.",
+   "foto": "/pennetta-phdj/img/s-biometro.webp",
+   "motivo": "cataratta",
+   "punti": [
+    "Con il Servizio sanitario: lente monofocale",
+    "A pagamento: qualsiasi tipo di lente"
+   ],
+   "art": "/pennetta-phdj/blog/cataratta-quale-lente"
+  },
+  {
+   "id": "glaucoma",
+   "nome": "Glaucoma",
+   "testo": "La pressione dell’occhio danneggia piano piano il nervo ottico. Si cura con i colliri, con il laser o con la chirurgia. Lo scopo è fermare o rallentare la perdita di campo visivo.",
+   "foto": "/pennetta-phdj/img/forottero.webp",
+   "motivo": "glaucoma",
+   "punti": [
+    "OCT del nervo ottico",
+    "Pachimetria",
+    "Curva tonometrica",
+    "Campo visivo"
+   ],
+   "art": "/pennetta-phdj/blog/pressione-occhio-glaucoma"
+  },
+  {
+   "id": "laser",
+   "nome": "Miopia, ipermetropia, astigmatismo",
+   "testo": "Occhiali, lenti a contatto o laser. Il laser può essere solo a eccimeri (PRK) oppure a femtosecondi più eccimeri (FemtoLASIK). Il trattamento si personalizza sul difetto, dopo gli esami di idoneità.",
+   "foto": "/pennetta-phdj/img/s-laser.webp",
+   "motivo": "laser",
+   "punti": [
+    "PRK",
+    "FemtoLASIK"
+   ],
+   "art": null
+  },
+  {
+   "id": "bambini",
+   "nome": "Occhi dei bambini",
+   "testo": "Un controllo prima dei 6 anni è indispensabile: a quell’età lo sviluppo della vista si completa. Dopo, un occhio pigro è molto più difficile da recuperare. Li seguo dai 4 anni.",
+   "foto": "/pennetta-phdj/img/autoref.webp",
+   "motivo": "bambino",
+   "punti": null,
+   "art": "/pennetta-phdj/blog/prima-visita-oculistica-bambini"
+  },
+  {
+   "id": "cheratocono",
+   "nome": "Cheratocono",
+   "testo": "La cornea si assottiglia e si deforma. All’inizio bastano gli occhiali, poi servono lenti rigide o semirigide. Il cross-linking può rallentare o arrestare il cedimento.",
+   "foto": "/pennetta-phdj/img/s-topografo.webp",
+   "motivo": "cheratocono",
+   "punti": [
+    "Topografia corneale",
+    "Cross-linking in studio"
+   ],
+   "art": null
+  },
+  {
+   "id": "macula",
+   "nome": "Maculopatia",
+   "testo": "Le righe si storcono, al centro compare una macchia. Una diagnosi precoce conta molto: OCT e angio-OCT li eseguo io. Nella forma secca si usano integratori specifici, in quella umida iniezioni di farmaci anti-VEGF.",
+   "foto": "/pennetta-phdj/img/s-oct.webp",
+   "motivo": "retina",
+   "punti": [
+    "OCT",
+    "Angio-OCT"
+   ],
+   "art": null
+  },
+  {
+   "id": "secco",
+   "nome": "Occhio secco",
+   "testo": "È una malattia della superficie dell’occhio, spesso cronica. Misuro quanto dura la lacrima (BUT) e quanta ne produce l’occhio (test di Schirmer), poi scelgo la cura.",
+   "foto": "/pennetta-phdj/img/occhio.webp",
+   "motivo": "secco",
+   "punti": null,
+   "art": null
+  },
+  {
+   "id": "uveiti",
+   "nome": "Uveiti e infiammazioni",
+   "testo": "La lampada a fessura distingue le infezioni acute da quelle croniche. Alcune tendono a tornare: vanno seguite nel tempo, non solo spente ogni volta.",
+   "foto": "/pennetta-phdj/img/s-lampada.webp",
+   "motivo": "altro",
+   "punti": null,
+   "art": null
+  },
+  {
+   "id": "strabismo",
+   "nome": "Strabismo e vista doppia",
+   "testo": "Nei bambini va valutato presto. Nell’adulto la vista doppia improvvisa va capita subito. Quando il quadro è stabile si usano lenti prismatiche, e la chirurgia se non bastano.",
+   "foto": "/pennetta-phdj/img/sorriso.webp",
+   "motivo": "altro",
+   "punti": null,
+   "art": null
+  },
+  {
+   "id": "palpebre",
+   "nome": "Palpebre",
+   "testo": "Blefariti, calazi, orzaioli, palpebre che scendono o che non si chiudono bene, piccole lesioni da controllare. Molte si curano senza bisturi, per altre basta un piccolo intervento.",
+   "foto": "/pennetta-phdj/img/occhio.webp",
+   "motivo": "palpebre",
+   "punti": null,
+   "art": null
+  },
+  {
+   "id": "ipovisione",
+   "nome": "Ipovisione",
+   "testo": "Quando la vista scende a un decimo o meno, si lavora ingrandendo: lenti, occhiali speciali, sistemi telescopici, video-ingranditori e programmi per il computer.",
+   "foto": "/pennetta-phdj/img/occhiali.webp",
+   "motivo": "ipovisione",
+   "punti": null,
+   "art": null
+  }
+ ],
+ "strumenti": [
+  {
+   "foto": "/pennetta-phdj/img/s-lampada.webp",
+   "nome": "Lampada a fessura",
+   "testo": "Ingrandisce la parte davanti dell’occhio come un microscopio."
+  },
+  {
+   "foto": "/pennetta-phdj/img/s-oct.webp",
+   "nome": "OCT",
+   "testo": "Fotografa la retina e il nervo ottico in sezione, strato per strato."
+  },
+  {
+   "foto": "/pennetta-phdj/img/s-topografo.webp",
+   "nome": "Topografo corneale",
+   "testo": "Disegna la mappa della curvatura della cornea."
+  },
+  {
+   "foto": "/pennetta-phdj/img/s-campo.webp",
+   "nome": "Campo visivo",
+   "testo": "Controlla quanto vede ai lati. Serve per il glaucoma."
+  },
+  {
+   "foto": "/pennetta-phdj/img/s-endoteliale.webp",
+   "nome": "Microscopio endoteliale",
+   "testo": "Conta le cellule che tengono trasparente la cornea."
+  },
+  {
+   "foto": "/pennetta-phdj/img/s-biometro.webp",
+   "nome": "Biometro",
+   "testo": "Misura la lunghezza dell’occhio per calcolare la lente della cataratta."
+  },
+  {
+   "foto": "/pennetta-phdj/img/s-autoref.webp",
+   "nome": "Autorefrattometro",
+   "testo": "Stima miopia, ipermetropia e astigmatismo in pochi secondi."
+  },
+  {
+   "foto": "/pennetta-phdj/img/s-ottotipo.webp",
+   "nome": "Ottotipo digitale",
+   "testo": "La tabella delle lettere, con i decimi che cambiano sullo schermo."
+  },
+  {
+   "foto": "/pennetta-phdj/img/s-laser.webp",
+   "nome": "Laser a eccimeri",
+   "testo": "Rimodella la cornea per ridurre il difetto di vista."
+  }
+ ],
+ "viaggio": [
+  {
+   "anno": "1988",
+   "luogo": "Chieti",
+   "lat": 42.35,
+   "lon": 14.17,
+   "titolo": "La laurea",
+   "testo": "Medicina e Chirurgia all’Università Gabriele d’Annunzio, 110 e lode."
+  },
+  {
+   "anno": "1989–1993",
+   "luogo": "Parma",
+   "lat": 44.8,
+   "lon": 10.33,
+   "titolo": "La specializzazione",
+   "testo": "Oculistica, 50 e lode. Reparto, ambulatorio e le guardie al pronto soccorso dell’Ospedale Maggiore."
+  },
+  {
+   "anno": "1991",
+   "luogo": "Mosca",
+   "lat": 55.75,
+   "lon": 37.62,
+   "titolo": "L’istituto Fyodorov",
+   "testo": "Diversi mesi di attività chirurgica nel dipartimento del dottor Cheglahov, uno dei dieci dell’istituto."
+  },
+  {
+   "anno": "Corsi",
+   "luogo": "Bogotá",
+   "lat": 4.71,
+   "lon": -74.07,
+   "titolo": "La clinica Barraquer",
+   "testo": "Corsi di formazione in Colombia."
+  },
+  {
+   "anno": "Corsi",
+   "luogo": "New York",
+   "lat": 40.71,
+   "lon": -74.01,
+   "titolo": "Manhattan Eye and Ear",
+   "testo": "Corsi di formazione al Manhattan Eye, Ear and Throat Hospital."
+  },
+  {
+   "anno": "12 missioni circa",
+   "luogo": "Valona",
+   "lat": 40.47,
+   "lon": 19.49,
+   "titolo": "Chirurgo volontario in Albania",
+   "testo": "All’ospedale di Valona, con la Caritas e altre associazioni."
+  },
+  {
+   "anno": "2 missioni",
+   "luogo": "Lusaka",
+   "lat": -15.39,
+   "lon": 28.32,
+   "titolo": "Chirurgo volontario in Zambia",
+   "testo": "Allo Zambian-Italian Hospital."
+  },
+  {
+   "anno": "10 missioni circa",
+   "luogo": "Sogakofe",
+   "lat": 6.0,
+   "lon": 0.6,
+   "titolo": "Chirurgo volontario in Ghana",
+   "testo": "All’ospedale di Sogakofe, sul fiume Volta."
+  },
+  {
+   "anno": "dal 2004",
+   "luogo": "Lecce",
+   "lat": 40.35,
+   "lon": 18.17,
+   "titolo": "Sempre a casa",
+   "testo": "All’unità di oculistica di Città di Lecce Hospital, gruppo GVM. Per circa 7-8 anni responsabile dell’oculistica alla clinica Petrucciani."
+  }
+ ]
+}

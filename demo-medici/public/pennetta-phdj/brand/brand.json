@@ -1,0 +1,28 @@
+{
+ "medico": "Dott. Giulio Pennetta",
+ "specialita": "Oculistica",
+ "sito": "https://www.studiooculisticogiuliopennetta.com/",
+ "logo": "assente sul sito: logotipo di testo + marchio (iride tagliata dal fascio della lampada)",
+ "colori": {
+  "bordeaux": "#79253D (CSS del sito)",
+  "rosso": "#EA402E (CSS del sito)",
+  "arancio": "#E08A2E (parete della foto alla lampada a fessura)"
+ },
+ "font_sito": "Barlow, Avenir; demo: Sofia Sans Extra Condensed + Sofia Sans",
+ "motivo": "la lampada a fessura, lo strumento che usa nella sua foto",
+ "contatti": {
+  "telefono": "392 061 6000",
+  "whatsapp": "392 061 6000 (link wa.me sul sito)",
+  "email": "oculistagiuliopennetta@gmail.com",
+  "facebook": "https://www.facebook.com/profile.php?id=100064388604501"
+ },
+ "sedi": [
+  "Via Francesco Antonio Astore 2, 73100 Lecce",
+  "Via Amalfi 32, 73059 Ugento"
+ ],
+ "orari": "lun-ven 9-20, sab 15-18:30",
+ "ordine": "OMCeO Lecce n. 6839",
+ "note": "Il sito mostra ancora Copertino (via Verdesca 4) nella pagina Studio, nei title e nei dati strutturati; non usato.",
+ "foto": "brand/foto (originali). Escluse quelle con il volto della paziente riconoscibile o personale di sala.",
+ "recensioni": "MioDottore, 5 su 10, testuali"
+}

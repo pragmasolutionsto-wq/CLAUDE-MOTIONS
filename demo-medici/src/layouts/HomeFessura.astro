@@ -1,0 +1,250 @@
+---
+// Layout "fessura" (prima demo: Dott. Giulio Pennetta, oculista, Lecce/Ugento). Costruito sulla lampada a fessura, lo strumento che usa nella sua foto.
+// Un occhio disegnato in tempo reale (WebGL, scripts/lampada.ts) fa da apertura accanto alla foto e, scorrendo, diventa uno strumento da usare.
+// Sofia Sans Extra Condensed + Sofia Sans, bordeaux del sito #79253D + arancio della parete della foto #E08A2E, angoli vivi.
+// Interattivi: lampada (7 quadri, luce, larghezza, inclinazione, colore degli occhi, BUT test), urgenze con timer del lavaggio,
+// 1698 ore di guardia, curva della pressione, globo delle tappe e delle missioni, prenotazione WhatsApp.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, nomeCompleto, type Medico } from '../lib/medici';
+
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any;
+const foto = x.foto; const P = x.prenota; const ig = x.instagram;
+const casi = x.casi as any[]; const urg = x.urgenze as any[]; const cure = x.cure as any[]; const via = x.viaggio as any[];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const wa = (t: string) => `https://wa.me/${P.whatsapp}?text=${encodeURIComponent(t)}`;
+const waBase = wa('Buongiorno Dottore, vorrei prenotare una visita oculistica.');
+const nav = [['La lampada', '#lampada'], ['Urgenze', '#urgenze'], ['Cosa curo', '#aree'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi'], ['Articoli', '#articoli']];
+const h2 = 'font-head text-[2.9rem] font-bold leading-[.92] tracking-[-0.015em] sm:text-[4.6rem]';
+const LIV: Record<string, string> = { '118': 'Pronto soccorso', oggi: 'In giornata', visita: 'Nei prossimi giorni' };
+const orari = [['Lunedì', '9 – 20'], ['Martedì', '9 – 20'], ['Mercoledì', '9 – 20'], ['Giovedì', '9 – 20'], ['Venerdì', '9 – 20'], ['Sabato', '15 – 18.30'], ['Domenica', 'chiuso']];
+const colori = [['castano', '#7A431B'], ['verde', '#7F8A4A'], ['azzurro', '#7FA9C4'], ['grigio', '#98A2A8']];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 border-b border-line bg-white" style="top:var(--banner-h)">
+    <div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+      <a href={`/${m.slug}`} class="flex min-w-0 items-center gap-3">
+        <img src={foto.marchio ?? `/${m.slug}/img/marchio.png`} alt="" width="320" height="320" class="h-10 w-10 shrink-0" />
+        <span class="min-w-0 leading-none"><span class="block truncate font-head text-[24px] font-bold">{nomeCompleto(m)}</span><span class="mt-1 block truncate text-[12.5px] text-muted">Oculista, Lecce e Ugento</span></span>
+      </a>
+      <nav class="hidden items-center gap-6 text-[15px] font-medium text-ink/80 xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+      <div class="flex shrink-0 items-center gap-5">
+        <a href={telHref(P.telefono)} class="hidden text-[15px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a>
+        <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15px]">Prenoti</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- APERTURA + LAMPADA -->
+    <section class="fs-scena" data-scena aria-label="L’occhio alla lampada a fessura">
+      <span class="fs-ancora" id="lampada" aria-hidden="true"></span>
+      <div class="fs-palco" data-palco>
+        <div class="fs-hero" data-hero-section data-hero>
+          <div class="fs-foto" data-foto><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1079" height="1215" fetchpriority="high" /></div>
+          <div class="fs-testo" data-testo>
+            <h1 class="fs-h1 font-head">{m.hero.titolo.split(', ').map((r: string, i: number, a: string[]) => <span class="fs-riga"><span data-riga>{r}{i < a.length - 1 && ','}</span></span>)}</h1>
+            <p class="mt-3 max-w-[34rem] text-[16px] leading-relaxed text-deep-ink sm:text-[17.5px]" data-entra>{m.hero.testo}</p>
+            <div class="fs-box mt-5" data-entra data-booking data-wa={P.whatsapp} data-email={m.sedi.email} data-oggetto={P.oggettoMail} data-saluto="Dottore">
+              <label class="fs-sel"><span>Per che cosa</span><select data-motivo-select>{(x.motivi as any[]).map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label>
+              <label class="fs-sel"><span>Dove</span><select data-sede-select>{(x.luoghi as any[]).map((l) => <option value={l.frase}>{l.nome}, {l.indirizzo.replace('Francesco Antonio ', 'F. A. ')}</option>)}</select></label>
+              <a data-prenota href={waBase} target="_blank" rel="noopener" class="btn btn-primary"><Icona nome="commento" /> {m.hero.ctaPrenota}</a>
+            </div>
+          </div>
+        </div>
+
+        <h2 class={`fs-titolo ${h2} text-white`} data-pan>Ora guardi Lei.</h2>
+
+        <div class="fs-tela" data-tela>
+          <img src={`/${m.slug}/img/occhio-sano.webp`} alt="" width="1000" height="750" class="fs-poster" data-poster />
+          <canvas data-canvas aria-hidden="true"></canvas>
+          <p class="fs-but" data-but hidden><span data-but-n>0,0</span> secondi dall’ultimo battito</p>
+        </div>
+
+        <div class="fs-comandi" data-pan data-comandi>
+          <div class="fs-luci" role="group" aria-label="Tipo di luce">{[['diffusa', 'Luce diffusa'], ['fessura', 'Fessura'], ['blu', 'Luce blu']].map(([k, t]) => <button type="button" data-luce={k} aria-pressed={k === 'fessura' ? 'true' : 'false'}>{t}</button>)}</div>
+          <div class="fs-cursori">
+            <label>Posizione<input type="range" class="fs-range" min="-130" max="130" value="42" data-c="s" /></label>
+            <label>Larghezza<input type="range" class="fs-range" min="1" max="30" value="6" data-c="w" /></label>
+            <label>Inclinazione<input type="range" class="fs-range" min="20" max="130" value="75" data-c="t" /></label>
+          </div>
+          <div class="fs-occhi"><span id="col-occhi">I Suoi occhi</span><span role="group" aria-labelledby="col-occhi" class="flex gap-1.5">{colori.map(([n, c], i) => <button type="button" data-colore={n} aria-label={n} aria-pressed={i === 0 ? 'true' : 'false'} style={`background:${c}`}></button>)}</span><button type="button" class="fs-batti" data-batti>Batta le palpebre</button></div>
+        </div>
+
+        <div class="fs-pannello" data-pan>
+          <div class="fs-casi" role="group" aria-label="Che cosa guardare">{casi.map((c, i) => <button type="button" data-caso={c.id} aria-pressed={i === 0 ? 'true' : 'false'}>{c.nome}</button>)}</div>
+          <div class="fs-scheda" aria-live="polite" data-scheda>
+            <p class="font-head text-[1.75rem] font-semibold leading-[1.02] text-white sm:text-[2rem]" data-s-vede>{casi[0].vede}</p>
+            <p class="mt-3 text-[16px] leading-relaxed text-deep-ink" data-s-testo>{casi[0].testo}</p>
+            <p class="mt-3 text-[16px] leading-relaxed text-deep-ink" data-s-fare>{casi[0].fare}</p>
+          </div>
+          <a href={waBase} target="_blank" rel="noopener" class="btn fs-chiaro mt-5" data-s-wa>Prenoti la visita</a>
+        </div>
+      </div>
+      <script type="application/json" data-casi set:html={JSON.stringify(casi)} />
+    </section>
+
+    <!-- URGENZE -->
+    <section id="urgenze" class="px-4 py-16 sm:px-8 sm:py-24" data-urgenze>
+      <div class="mx-auto max-w-[1500px]">
+        <div class="grid gap-5 lg:grid-cols-12 lg:items-end">
+          <h2 class={`${h2} lg:col-span-7`} data-reveal>È successo adesso?</h2>
+          <p class="text-[17px] leading-relaxed text-ink/80 lg:col-span-5" data-reveal>Tocchi quello che Le è capitato: Le dico che cosa fare subito e che cosa evitare. <span data-stato class="font-semibold text-brand"></span></p>
+        </div>
+        <div class="mt-10 grid gap-8 lg:grid-cols-12">
+          <div class="fs-elenco lg:col-span-6" role="group" aria-label="Che cosa è successo">{urg.map((u, i) => <button type="button" data-u={i} aria-pressed={i === 0 ? 'true' : 'false'}><span>{u.nome}</span></button>)}</div>
+          <div class="fs-pronto lg:col-span-6" data-pronto data-liv="118" aria-live="polite">
+            <div class="fs-acqua" data-acqua aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0 20 Q75 0 150 20 T300 20 T450 20 T600 20 T750 20 T900 20 T1050 20 T1200 20 V40 H0 Z" fill="currentColor" /></svg></div>
+            <div class="relative flex h-full flex-col">
+              <p class="text-[15px] font-bold" data-p-liv></p>
+              <h3 class="mt-1 font-head text-[2.4rem] font-bold leading-[.95] sm:text-[3.3rem]" data-p-titolo></h3>
+              <ul class="fs-fare mt-5" data-p-fare></ul>
+              <ul class="fs-no mt-5" data-p-no></ul>
+              <div class="fs-timer mt-6" data-timer><span class="font-head text-[4.4rem] font-bold leading-none tabular-nums" data-t-n>15:00</span><button type="button" class="btn" data-t-via>Parta con il lavaggio</button></div>
+              <div class="mt-auto flex flex-wrap gap-3 pt-7"><a href={telHref(P.telefono)} class="btn" data-p-tel><Icona nome="tel" /> <span data-p-tel-t>{P.telefonoLabel}</span></a><a href={waBase} target="_blank" rel="noopener" class="btn" data-p-wa><Icona nome="commento" /> Mi scriva</a></div>
+            </div>
+          </div>
+        </div>
+        <p class="mt-6 max-w-3xl text-[14.5px] text-muted">Indicazioni generali di primo soccorso. Se ha un dubbio e non riesce a trovarmi, vada al pronto soccorso più vicino. <a href={blog[0].href} class="font-semibold text-brand hover:underline">Legga la guida completa alle urgenze</a></p>
+      </div>
+      <script type="application/json" data-urg set:html={JSON.stringify(urg)} />
+    </section>
+
+    <!-- 1698 ORE -->
+    <section class="fs-ore" data-ore aria-label="1698 ore di guardia">
+      <canvas data-ore-c aria-hidden="true"></canvas>
+      <div class="fs-ore__t">
+        <p class="font-head font-extrabold"><span class="fs-ore__n tabular-nums" data-ore-n>1698</span><span class="block text-[2.2rem] leading-[.95] sm:text-[3.6rem]"><span class="fs-ore__d">ore di guardia in pronto soccorso oculistico</span></span></p>
+        <p class="mt-5 max-w-xl text-[17px] leading-relaxed sm:text-[18.5px]">Ospedale Maggiore di Parma, da luglio 1991 a maggio 1993. Ogni tacca è un’ora: schegge, traumi, occhi rossi, notti intere. È lì che si impara a distinguere che cosa può aspettare.</p>
+      </div>
+    </section>
+
+    <!-- COSA CURO -->
+    <section id="aree" class="px-4 py-16 sm:px-8 sm:py-24" data-cure>
+      <div class="mx-auto grid max-w-[1500px] gap-8 lg:grid-cols-12 lg:gap-14">
+        <div class="lg:col-span-5"><div class="lg:sticky lg:top-32">
+          <h2 class={h2} data-reveal>Che cosa curo</h2>
+          <div class="fs-cornice mt-8 hidden lg:block">{cure.map((c, i) => <img src={c.foto} alt="" width="760" height="640" loading="lazy" data-cimg={i} class:list={[i === 0 && 'on']} />)}</div>
+        </div></div>
+        <div class="lg:col-span-7">
+          {cure.map((c, i) => (
+            <details class="fs-cura" name="cure" open={i === 0} data-cura={i}>
+              <summary><span>{c.nome}</span><i aria-hidden="true"></i></summary>
+              <div class="pb-7">
+                <p class="max-w-2xl text-[17px] leading-relaxed text-ink/80">{c.testo}</p>
+                {c.punti && <ul class="mt-4 flex flex-wrap gap-2">{c.punti.map((p: string) => <li class="bg-surface px-3 py-1.5 text-[14.5px] font-medium">{p}</li>)}</ul>}
+                <p class="mt-5 flex flex-wrap gap-x-7 gap-y-2 font-semibold"><a href={wa(`Buongiorno Dottore, vorrei prenotare una visita per ${x.motivi.find((k: any) => k.id === c.motivo).frase}.`)} target="_blank" rel="noopener" class="text-brand hover:underline">Prenoti per questo</a>{c.art && <a href={c.art} class="hover:text-brand hover:underline">Legga l’articolo</a>}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- PRESSIONE -->
+    <section class="bg-surface px-4 py-16 sm:px-8 sm:py-24" data-pressione>
+      <div class="mx-auto grid max-w-[1500px] gap-10 lg:grid-cols-12 lg:items-center">
+        <div class="lg:col-span-5">
+          <h2 class={h2} data-reveal>A che ora Le hanno misurato la pressione?</h2>
+          <p class="mt-5 text-[17px] leading-relaxed text-ink/80" data-reveal>Quella dell’occhio cambia durante il giorno. Scelga l’orario della visita e veda che cosa troverei. Poi guardi la giornata intera.</p>
+          <p class="mt-7 flex items-end gap-4"><span class="font-head text-[7rem] font-extrabold leading-[.75] tabular-nums text-brand" data-pr-n>17</span><span class="pb-1 leading-snug"><span class="block text-[15px] text-muted">mmHg alle <span data-pr-h>11</span></span><span class="block font-head text-[1.7rem] font-semibold leading-none" data-pr-e aria-live="polite">Sembra tutto a posto.</span></span></p>
+          <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3"><button type="button" class="btn btn-primary" data-pr-curva aria-pressed="false">Faccia la curva</button><a href={blog[2].href} class="font-semibold text-brand hover:underline">Perché una misura non basta</a></div>
+        </div>
+        <div class="lg:col-span-7">
+          <svg viewBox="0 0 760 400" class="w-full" role="img" aria-label="Pressione dell’occhio nelle 24 ore: il picco è al mattino presto, fuori dall’orario delle visite" data-pr-svg></svg>
+          <input type="range" min="8" max="20" step="0.5" value="11" class="fs-range fs-range--grande" data-pr-c aria-label="Orario della visita" />
+          <p class="mt-3 text-[14px] text-muted">Esempio a scopo illustrativo. Ogni occhio ha il suo andamento.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRUMENTI -->
+    <section id="come-lavoro" class="overflow-x-clip py-16 sm:py-24" data-strumenti>
+      <div class="mx-auto flex max-w-[1500px] items-end justify-between gap-6 px-4 sm:px-8"><h2 class={h2} data-reveal>Con che cosa La guardo</h2><div class="hidden gap-2 sm:flex"><button type="button" class="fs-frec" data-st="-1" aria-label="Strumento precedente"><Icona nome="sx" /></button><button type="button" class="fs-frec" data-st="1" aria-label="Strumento successivo"><Icona nome="dx" /></button></div></div>
+      <div class="fs-rotaia mt-9" data-rotaia tabindex="0" role="group" aria-label="Gli strumenti dello studio, scorra per vederli tutti">
+        {(x.strumenti as any[]).map((s) => <figure><div><img src={s.foto} alt={s.nome} width="760" height="700" loading="lazy" draggable="false" /></div><figcaption><b>{s.nome}</b><span>{s.testo}</span></figcaption></figure>)}
+      </div>
+    </section>
+
+    <!-- CHI SONO -->
+    <section id="chi-sono" class="bg-deep text-white">
+      <div class="fs-scriv" data-scriv><img src={foto.scrivania} alt="Il Dott. Pennetta alla scrivania del suo studio" width="1500" height="844" loading="lazy" /></div>
+      <div class="mx-auto grid max-w-[1500px] gap-6 px-4 pt-14 sm:px-8 sm:pt-20 lg:grid-cols-12">
+        <h2 class={`${h2} lg:col-span-6`} data-reveal>Dal 1989 mi occupo soltanto di occhi.</h2>
+        <div class="text-[17.5px] leading-relaxed text-deep-ink lg:col-span-6" data-reveal><p>Mi sono laureato a Chieti e specializzato a Parma, entrambe con lode. Poi ho cercato chi ne sapeva più di me: a Mosca, a Bogotá, a New York. Quello che ho imparato l’ho portato in Salento e, da chirurgo volontario, negli ospedali di Valona, Lusaka e Sogakofe.</p><p class="mt-4">Sono membro dell’American Academy of Ophthalmology, di ARVO e della Società Oftalmologica Italiana.</p></div>
+      </div>
+      <div class="fs-viaggio mx-auto max-w-[1500px] px-4 sm:px-8" data-viaggio data-terra={`/${m.slug}/img/terra.json`}>
+        <div class="fs-globo"><canvas data-globo aria-hidden="true"></canvas></div>
+        <ol class="fs-tappe">{via.map((t, i) => <li data-tappa={i} data-lat={t.lat} data-lon={t.lon}><button type="button"><span class="fs-tappe__a">{t.anno}</span><span class="fs-tappe__l">{t.luogo}</span><span class="fs-tappe__t">{t.titolo}</span><span class="fs-tappe__d">{t.testo}</span></button></li>)}</ol>
+      </div>
+    </section>
+
+    <!-- RECENSIONI -->
+    <section class="px-4 py-16 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-[1500px]">
+        <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Chi è già venuto</h2><a href={x.miodottore} target="_blank" rel="noopener" class="font-semibold text-brand hover:underline">Le 10 recensioni su MioDottore, 5 su 5</a></div>
+        <div class="mt-10 grid gap-x-14 gap-y-10 lg:grid-cols-2" data-stagger>
+          {(x.recensioni.voci as any[]).map((r, i) => <figure class:list={['fs-rec', i === 0 && 'fs-rec--prima lg:col-span-2']}><blockquote>{r.testo}</blockquote><figcaption>{r.nome}, {r.data}. {r.dove}</figcaption></figure>)}
+        </div>
+      </div>
+    </section>
+
+    <!-- SEDI -->
+    <section id="sedi" class="bg-surface px-4 py-16 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-[1500px]">
+        <h2 class={h2} data-reveal>Dove ricevo</h2>
+        <div class="mt-9 grid gap-5 lg:grid-cols-12">
+          {(x.luoghi as any[]).map((l) => (
+            <article class="fs-sede lg:col-span-4">
+              <div class="fs-sede__f"><img src={foto[l.id]} alt="" width="900" height="700" loading="lazy" /></div>
+              <div class="flex flex-1 flex-col p-6 sm:p-7"><h3 class="font-head text-[2.6rem] font-bold leading-none">{l.nome}</h3><p class="mt-2 text-[17px]">{l.indirizzo}<br />{l.cap} {l.citta} LE</p><p class="mt-auto flex flex-wrap gap-x-6 gap-y-2 pt-6 font-semibold"><a href={mapsHref(l.indirizzo, `${l.cap} ${l.citta} LE`)} target="_blank" rel="noopener" class="text-brand hover:underline">Apra la mappa</a><a href="#prenota" data-vai-sede={l.frase} class="hover:text-brand">Prenoti qui</a></p></div>
+            </article>
+          ))}
+          <article class="flex flex-col bg-brand p-6 text-white sm:p-7 lg:col-span-4">
+            <h3 class="font-head text-[2.6rem] font-bold leading-none">Orari</h3>
+            <ul class="fs-orari mt-4" data-orari>{orari.map(([g, o], i) => <li data-g={(i + 1) % 7}><span>{g}</span><span class="tabular-nums">{o}</span></li>)}</ul>
+            <p class="mt-auto space-y-1 pt-6 font-semibold"><a href={telHref(P.telefono)} class="block font-head text-[2.4rem] font-bold leading-none hover:underline">{P.telefonoLabel}</a><a href={`mailto:${m.sedi.email}`} class="block break-all text-[15.5px] hover:underline">{m.sedi.email}</a></p>
+          </article>
+        </div>
+        <p class="mt-6 max-w-3xl text-[16px] leading-relaxed text-ink/80">Gli interventi si fanno in strutture private. Lavoro all’unità di oculistica di Città di Lecce Hospital, gruppo GVM, dal 2004.</p>
+      </div>
+    </section>
+
+    <div class="stile-fessura"><PrenotaCalendario m={m} /></div>
+
+    <!-- ARTICOLI + INSTAGRAM -->
+    <section id="articoli" class="border-t border-line px-4 py-16 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-[1500px]">
+        <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Prima di venire, legga</h2><a href={`/${m.slug}/blog`} class="font-semibold text-brand hover:underline">Tutti gli articoli</a></div>
+        <div class="fs-art mt-9">{blog.map((b) => <a href={b.href}><img src={b.img} alt="" width="1000" height="750" loading="lazy" /><span class="fs-art__t"><span class="block font-head text-[1.9rem] font-bold leading-[.98]">{b.titolo}</span><span class="mt-2 block text-[14px] opacity-80">{b.categoria}, {b.tempoLettura} di lettura</span></span></a>)}</div>
+
+        <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[2.5rem] font-bold leading-none sm:text-[3.4rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+        <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>
+          {ig.post.map((p: any) => (
+            <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto">
+              <header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14px] font-semibold">{ig.handle}</span></header>
+              {p.stile === 'occhio' && <div class="relative aspect-square overflow-hidden bg-deep"><img src={p.immagine} alt="" width="1000" height="750" loading="lazy" class="absolute inset-0 h-full w-full object-cover" /><p class="absolute inset-x-6 bottom-6 font-head text-[2.7rem] font-bold leading-[.92] text-white">{p.titolo}</p></div>}
+              {p.stile === 'acqua' && <div class="flex aspect-square flex-col justify-between bg-brand2 p-6 text-ink"><p class="font-head text-[2.9rem] font-extrabold leading-[.9]">{p.titolo}</p><ul>{p.punti.map((k: string[]) => <li class="flex items-center gap-4 border-t border-ink/30 py-2"><span class="w-14 shrink-0 font-head text-[2.9rem] font-extrabold leading-none">{k[0]}</span><span class="text-[15px] font-medium leading-snug">{k[1]}</span></li>)}</ul></div>}
+              {p.stile === 'foto' && <div class="flex aspect-square flex-col bg-brand"><img src={p.immagine} alt="" width="1200" height="785" loading="lazy" class="min-h-0 flex-1 object-cover object-[40%_30%]" /><p class="px-6 py-5 font-head text-[2.6rem] font-bold leading-[.92] text-white">{p.titolo}</p></div>}
+              <p class="px-4 py-4 text-[14px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="fs-fine" data-cta-finale>
+      <div class="fs-fine__f"><img src={foto.sorriso} alt="Il Dott. Giulio Pennetta nel suo studio" width="1100" height="959" loading="lazy" /></div>
+      <div class="fs-fine__t"><h2 class="font-head text-[3.6rem] font-extrabold leading-[.88] sm:text-[6rem]">{P.titolo}</h2><p class="mt-5 max-w-lg text-[18px] leading-relaxed">{P.testo}</p><div class="mt-7 flex flex-wrap gap-3"><a href={waBase} target="_blank" rel="noopener" class="btn bg-ink text-white hover:bg-brand"><Icona nome="commento" /> Scriva su WhatsApp</a><a href={telHref(P.telefono)} class="btn border border-ink text-ink hover:bg-ink hover:text-white"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div>
+    </section>
+  </main>
+
+  <Footer m={m} />
+  <CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/fessura.ts';</script>
+</Base>
