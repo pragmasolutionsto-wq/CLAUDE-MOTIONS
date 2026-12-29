@@ -1,0 +1,751 @@
+{
+ "slug": "muntoni-pyc4",
+ "layout": "isometria",
+ "sitoOrigine": "https://www.gianfrancomuntoni.it/",
+ "titolo": "Dott.",
+ "nome": "Gianfranco Muntoni",
+ "specialita": "Medico chirurgo, urologo, specialista in chirurgia oncologica",
+ "firma": "Urologo e chirurgo",
+ "citta": "Quartu Sant’Elena",
+ "meta": {
+  "title": "Dott. Gianfranco Muntoni · Urologo e chirurgo a Quartu Sant’Elena",
+  "description": "Urologo e chirurgo oncologo a Quartu Sant’Elena, vicino a Cagliari: calcoli, prostata, ecografie, ernie, chirurgia laparoscopica. Segua il viaggio di un calcolo e compili il questionario della prostata."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott. Gianfranco Muntoni",
+  "marchio": "/muntoni-pyc4/img/marchio.svg",
+  "logoChiaro": "/muntoni-pyc4/img/marchio-chiaro.svg"
+ },
+ "foto": {
+  "ritratto": "/muntoni-pyc4/img/ritratto.webp",
+  "volto": "/muntoni-pyc4/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Gianfranco Muntoni con la divisa arancione e la cuffia blu da sala operatoria"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Dal rene alla prostata.",
+  "testo": "Sono Gianfranco Muntoni, urologo e chirurgo oncologo. La visito a Quartu Sant’Elena il giovedì pomeriggio, oppure a casa Sua.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Mi scriva"
+ },
+ "motivi": [
+  {
+   "id": "urologica",
+   "nome": "Visita urologica",
+   "frase": "un controllo urologico"
+  },
+  {
+   "id": "calcoli",
+   "nome": "Calcoli",
+   "frase": "calcoli renali"
+  },
+  {
+   "id": "prostata",
+   "nome": "Prostata",
+   "frase": "un controllo della prostata"
+  },
+  {
+   "id": "ecografia",
+   "nome": "Ecografia",
+   "frase": "un’ecografia urologica"
+  },
+  {
+   "id": "andrologia",
+   "nome": "Erezione o fertilità",
+   "frase": "un problema di erezione o di fertilità"
+  },
+  {
+   "id": "infezioni",
+   "nome": "Infezioni e bruciore",
+   "frase": "un’infezione urinaria"
+  },
+  {
+   "id": "incontinenza",
+   "nome": "Incontinenza",
+   "frase": "incontinenza urinaria"
+  },
+  {
+   "id": "ernia",
+   "nome": "Ernia",
+   "frase": "un’ernia"
+  },
+  {
+   "id": "chirurgica",
+   "nome": "Parere chirurgico",
+   "frase": "un parere chirurgico"
+  },
+  {
+   "id": "oncologica",
+   "nome": "Parere oncologico",
+   "frase": "un parere oncologico"
+  }
+ ],
+ "aree": {
+  "titolo": "",
+  "intro": "",
+  "voci": []
+ },
+ "fiducia": [],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "metodo": {
+  "titolo": "",
+  "intro": "",
+  "punti": []
+ },
+ "banda": {
+  "img": "",
+  "titolo": "",
+  "testo": ""
+ },
+ "articolo": {
+  "id": "calcoli-renali",
+  "categoria": "Calcoli",
+  "titolo": "Colica renale: perché fa così male e che cosa succede dopo",
+  "img": "/muntoni-pyc4/img/acqua.webp",
+  "tempoLettura": "7 min",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita urologica né le indicazioni del Suo medico.",
+  "intro": "Chi l’ha avuta se la ricorda per sempre. Il dolore parte all’improvviso dal fianco, non c’è una posizione che lo calmi e spesso arriva la nausea. Dietro c’è quasi sempre un sasso di pochi millimetri. Vediamo da dove viene, quando esce da solo e quando invece serve intervenire.",
+  "sezioni": [
+   {
+    "titolo": "Come nasce un calcolo",
+    "paragrafi": [
+     "L’urina contiene sali disciolti: calcio, ossalato, acido urico. Quando sono troppi rispetto all’acqua, formano cristalli. I cristalli si attaccano tra loro e in settimane o mesi diventano un sasso. Succede più spesso a chi beve poco, a chi suda molto, a chi mangia tanto sale e tanta carne, e a chi ha già avuto un calcolo in famiglia.",
+     "Finché il calcolo resta fermo nel rene, di solito non dà fastidio. Molte persone scoprono di averne uno per caso, durante un’ecografia fatta per altri motivi."
+    ]
+   },
+   {
+    "titolo": "Perché arriva la colica",
+    "paragrafi": [
+     "Il dolore non viene dal sasso che graffia. Viene dal tappo. L’uretere, il canale che porta l’urina dal rene alla vescica, è largo pochi millimetri. Se il calcolo si ferma lì, l’urina si accumula sopra e la pressione dilata il rene. È quella dilatazione che fa male.",
+     "Il canale poi si contrae per spingere il sasso in basso. Per questo il dolore va e viene a ondate. Man mano che il calcolo scende si sposta anche il dolore: dal fianco verso l’addome, poi verso l’inguine. Negli ultimi centimetri si sente un bisogno continuo di urinare, anche con la vescica vuota."
+    ]
+   },
+   {
+    "titolo": "Quando andare subito al pronto soccorso",
+    "paragrafi": [
+     "Una colica si può gestire a casa con i farmaci giusti, ma ci sono situazioni in cui non si aspetta:"
+    ],
+    "elenco": [
+     "Febbre o brividi insieme al dolore: l’urina ferma può essersi infettata",
+     "Non riesce più a urinare",
+     "Ha un solo rene, o un rene che funziona poco",
+     "È in gravidanza",
+     "Il dolore non passa con gli antidolorifici",
+     "Vomita e non riesce a bere né a prendere le medicine"
+    ],
+    "chiusura": "La febbre è il segnale più importante. Un rene ostruito e infetto va drenato in fretta, di solito nel giro di ore."
+   },
+   {
+    "titolo": "Gli esami che servono",
+    "paragrafi": [
+     "Comincio dall’ecografia. Mostra se il rene è dilatato e spesso fa vedere il calcolo, soprattutto quando è nel rene o vicino alla vescica. Nel tratto di mezzo l’uretere si vede male, e se serve una misura precisa si fa una TAC a bassa dose, senza mezzo di contrasto.",
+     "Servono anche un esame delle urine e un prelievo del sangue, per controllare la funzione dei reni e capire se c’è un’infezione."
+    ]
+   },
+   {
+    "titolo": "Esce da solo?",
+    "paragrafi": [
+     "Dipende soprattutto da quanto è grande e da dove si trova. Un calcolo di 3 o 4 millimetri nella parte bassa dell’uretere nella maggior parte dei casi esce da solo, in genere entro qualche settimana. Tra 5 e 10 millimetri le probabilità scendono. Sopra il centimetro è difficile.",
+     "Nell’attesa si usano antinfiammatori per il dolore e a volte un farmaco che rilassa l’uretere. Ricontrollo con l’ecografia, perché il fatto che il dolore sia passato non vuol dire per forza che il sasso sia uscito. Se riesce, urini in un colino e conservi il calcolo: analizzarlo dice perché si è formato."
+    ]
+   },
+   {
+    "titolo": "Quando non esce",
+    "paragrafi": [
+     "Le strade sono tre, e la scelta dipende da dimensione, posizione e durezza del calcolo:"
+    ],
+    "elenco": [
+     "Onde d’urto dall’esterno, che lo frantumano in pezzi piccoli da eliminare con l’urina",
+     "Ureteroscopia: una sonda sottile risale dalle vie naturali e un laser lo sbriciola sul posto",
+     "Chirurgia percutanea: un piccolo accesso dal fianco, per i calcoli grandi dentro il rene"
+    ],
+    "chiusura": "Nessuna va bene per tutti. In visita guardiamo le immagini insieme e Le spiego vantaggi e limiti di ognuna, nel Suo caso."
+   },
+   {
+    "titolo": "Bere durante la colica: sì o no?",
+    "paragrafi": [
+     "Bere litri d’acqua nel pieno del dolore non spinge fuori il sasso. Aumenta la pressione sopra il tappo e può peggiorare la colica. Meglio bere normalmente, a piccoli sorsi, e riprendere a bere molto quando il dolore è passato."
+    ]
+   },
+   {
+    "titolo": "Se il calcolo è fermo nel rene",
+    "paragrafi": [
+     "Un calcolo piccolo che sta fermo nel rene e non dà disturbi si può spesso solo controllare, con un’ecografia all’anno. Si pensa a trattarlo se cresce, se provoca infezioni, se causa dolore o se Lei fa un lavoro in cui una colica sarebbe pericolosa: un pilota, un autista, chi passa mesi in mare. Anche un viaggio lungo può cambiare la decisione, quindi me ne parli."
+    ]
+   },
+   {
+    "titolo": "Come evitare il prossimo",
+    "paragrafi": [
+     "Chi ha avuto un calcolo ha una buona probabilità di averne un altro negli anni seguenti. Alcune abitudini riducono il rischio:"
+    ],
+    "elenco": [
+     "Bere abbastanza da urinare almeno due litri al giorno: l’urina deve essere chiara",
+     "Bere anche la sera, e di più quando fa caldo",
+     "Usare poco sale",
+     "Non esagerare con carne, salumi e pesce",
+     "Non togliere latte e formaggi: poco calcio nella dieta aumenta il rischio invece di ridurlo",
+     "Tenere un peso adeguato"
+    ],
+    "chiusura": "Se i calcoli tornano, vale la pena cercare la causa con esami mirati del sangue e delle urine delle 24 ore. In qualche caso serve anche una terapia."
+   }
+  ]
+ },
+ "blog": [
+  {
+   "id": "prostata-ingrossata",
+   "categoria": "Prostata",
+   "titolo": "Prostata ingrossata: i segnali, il questionario, le cure",
+   "img": "/muntoni-pyc4/img/uomo.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita urologica né le indicazioni del Suo medico.",
+   "intro": "Alzarsi due o tre volte per notte, aspettare che il getto parta, avere la sensazione di non aver finito. Dopo i cinquant’anni capita a moltissimi uomini, e molti pensano che sia normale così. È frequente, sì. Ma spesso si può stare meglio.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è la prostata e perché cresce",
+     "paragrafi": [
+      "La prostata è una ghiandola che sta sotto la vescica. L’uretra, il canale da cui esce l’urina, le passa in mezzo. In un uomo giovane è grande più o meno come una noce. Con l’età e con gli ormoni maschili la parte centrale, quella intorno all’uretra, tende a crescere.",
+      "Si chiama ipertrofia prostatica benigna. Benigna vuol dire che non è un tumore e che non lo diventa. Le due cose però possono esserci insieme, e per questo durante la visita si controllano entrambe."
+     ]
+    },
+    {
+     "titolo": "I segnali",
+     "paragrafi": [
+      "Quando la prostata stringe l’uretra, la vescica deve spingere di più. I disturbi sono di due tipi, e spesso si mescolano:"
+     ],
+     "elenco": [
+      "Getto debole o che si interrompe",
+      "Attesa prima che l’urina parta",
+      "Sforzo per urinare",
+      "Sensazione di non aver svuotato la vescica",
+      "Bisogno di urinare spesso, anche di notte",
+      "Urgenza: quando arriva lo stimolo, bisogna correre"
+     ],
+     "chiusura": "Una cosa che sorprende molti: la grandezza non dice tutto. Ci sono prostate piccole che stringono molto e prostate grandi che non danno quasi disturbi."
+    },
+    {
+     "titolo": "Il questionario che usiamo in tutto il mondo",
+     "paragrafi": [
+      "Per misurare i disturbi si usa un questionario di sette domande che si chiama IPSS. Ogni risposta vale da 0 a 5. Fino a 7 punti i disturbi sono lievi, da 8 a 19 sono moderati, da 20 a 35 sono severi.",
+      "Non serve a fare una diagnosi. Serve a capire quanto il problema pesa sulla Sua vita e, più avanti, a vedere se la cura funziona. Lo trova anche in questo sito: può compilarlo prima della visita e portarmi il punteggio."
+     ]
+    },
+    {
+     "titolo": "Che cosa faccio in visita",
+     "paragrafi": [
+      "Le chiedo dei disturbi, delle altre malattie e dei farmaci che prende, perché alcuni antistaminici e decongestionanti peggiorano la situazione. Poi viene l’esplorazione della prostata: dura pochi secondi, dà fastidio ma non è dolorosa, e dice cose che nessuna macchina dice.",
+      "Con l’ecografia guardo i reni, la vescica e la prostata, e misuro quanta urina resta dopo aver urinato. A seconda dei casi chiedo un esame delle urine, il PSA e la flussometria, un esame che misura la forza del getto."
+     ]
+    },
+    {
+     "titolo": "Quando basta tenere d’occhio",
+     "paragrafi": [
+      "Se i disturbi sono lievi e la vescica si svuota bene, spesso non servono medicine. Aiutano alcune abitudini:"
+     ],
+     "elenco": [
+      "Bere meno nelle due ore prima di andare a letto",
+      "Ridurre caffè, alcol e bibite gassate, soprattutto la sera",
+      "Urinare con calma e, dopo qualche istante, riprovare",
+      "Non trattenere troppo a lungo",
+      "Curare la stitichezza",
+      "Muoversi ogni giorno"
+     ],
+     "chiusura": "Ci si rivede dopo alcuni mesi, per controllare che le cose non peggiorino."
+    },
+    {
+     "titolo": "Le medicine",
+     "paragrafi": [
+      "Gli alfa-bloccanti rilassano i muscoli intorno all’uretra e agiscono in pochi giorni. Possono far scendere la pressione e modificare l’eiaculazione: è giusto saperlo prima. Un secondo gruppo di farmaci riduce lentamente il volume della prostata e serve soprattutto quando è grande. Ci vogliono mesi per vedere l’effetto, e il valore del PSA si dimezza circa: chi li prende deve sempre dirlo a chi legge l’esame.",
+      "A volte le due medicine si usano insieme. Se prevalgono urgenza e frequenza si può aggiungere un farmaco per la vescica."
+     ]
+    },
+    {
+     "titolo": "Come si parla di sesso, senza imbarazzo",
+     "paragrafi": [
+      "Prostata, farmaci e interventi possono toccare la vita sessuale, in modi diversi. Alcune medicine riducono il liquido dell’eiaculazione o il desiderio, altre no. Molte operazioni lasciano intatta l’erezione ma fanno sì che il liquido vada in vescica invece di uscire: non è pericoloso, ma va saputo.",
+      "Per questo Le chiedo sempre che cosa è importante per Lei. Se nessuno Le fa la domanda, la faccia Lei: cambia la scelta della cura, e scoprirlo dopo è molto più spiacevole che parlarne prima."
+     ]
+    },
+    {
+     "titolo": "Quando si pensa all’intervento",
+     "paragrafi": [
+      "Se le medicine non bastano, se la vescica non si svuota, se tornano infezioni, calcoli in vescica o sangue nelle urine, si valuta la chirurgia. Oggi quasi sempre si passa dall’uretra, senza tagli, e si toglie o si vaporizza la parte che ostruisce. Le tecniche sono diverse e si scelgono in base al volume, all’età e a quello che per Lei conta di più."
+     ]
+    },
+    {
+     "titolo": "Non aspetti in questi casi",
+     "paragrafi": [
+      "Venga presto se vede sangue nelle urine, se ha febbre con bruciore, se i disturbi peggiorano in poche settimane. Se all’improvviso non riesce più a urinare e sente la vescica piena e dolente, vada al pronto soccorso: si chiama ritenzione acuta e si risolve mettendo un catetere.",
+      "Per tutto il resto non serve arrivare al limite. Se da mesi dorme male perché si alza di continuo, è già un buon motivo per parlarne."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "psa",
+   "categoria": "Prevenzione",
+   "titolo": "PSA: quando farlo, come prepararsi, come leggerlo",
+   "img": "/muntoni-pyc4/img/provette.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita urologica né le indicazioni del Suo medico.",
+   "intro": "È un esame del sangue semplice, ma è anche uno dei più fraintesi. C’è chi lo fa ogni sei mesi senza motivo, chi non lo ha mai fatto e chi non dorme per un asterisco. Proviamo a mettere ordine.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è",
+     "paragrafi": [
+      "Il PSA è una proteina prodotta dalla prostata. Una piccola quantità passa nel sangue e si può misurare. Quando la prostata è malata, irritata o semplicemente grande, il valore sale.",
+      "Il punto da capire è questo: il PSA parla della prostata, non del tumore. Può essere alto per un’infiammazione o per l’ingrossamento benigno, e in qualche caso può essere normale anche se un tumore c’è."
+     ]
+    },
+    {
+     "titolo": "A che età ha senso parlarne",
+     "paragrafi": [
+      "Le linee guida europee consigliano di parlarne con il medico a partire dai 50 anni. Si anticipa a 45 per chi ha avuto un padre o un fratello con un tumore della prostata, e per gli uomini di origine africana. A 40 per chi sa di avere una mutazione del gene BRCA2.",
+      "Parlarne non vuol dire farlo per forza. Si decide insieme, dopo aver capito vantaggi e limiti. In Italia non c’è ancora un programma di screening nazionale come quello per la mammella o per il colon, quindi la scelta è personale."
+     ]
+    },
+    {
+     "titolo": "I vantaggi e i limiti",
+     "paragrafi": [
+      "Il vantaggio è trovare presto un tumore che, se cresce, può diventare pericoloso. Preso in tempo, quando è ancora dentro la prostata, si cura con buone probabilità.",
+      "Il limite è trovare anche tumori piccoli e lenti, che non avrebbero mai dato problemi. Scoprirli porta ansia, controlli e a volte cure non necessarie. Oggi questo rischio si riduce in due modi: con la risonanza prima della biopsia, e con la sorveglianza attiva, cioè controllare nel tempo i tumori a basso rischio senza operarli subito."
+     ]
+    },
+    {
+     "titolo": "Come prepararsi al prelievo",
+     "paragrafi": [
+      "Alcune cose fanno salire il valore per qualche giorno. Per avere un risultato attendibile, prima del prelievo conviene:"
+     ],
+     "elenco": [
+      "Evitare rapporti ed eiaculazione nei due giorni precedenti",
+      "Evitare bicicletta e moto nei due giorni precedenti",
+      "Aspettare qualche settimana dopo un’infezione urinaria o una prostatite",
+      "Aspettare qualche settimana dopo un catetere, una cistoscopia o una biopsia",
+      "Dire al medico se prende finasteride o dutasteride: il valore va circa raddoppiato"
+     ],
+     "chiusura": "Il digiuno per il solo PSA non serve, ma spesso si fanno altri esami insieme e allora si segue l’indicazione del laboratorio."
+    },
+    {
+     "titolo": "Come si legge",
+     "paragrafi": [
+      "Il famoso limite di 4 è un riferimento, non un confine. Un valore di 3 in un uomo di 50 anni merita più attenzione dello stesso valore in un uomo di 75 con una prostata molto grande. Per questo guardo sempre l’età, il volume della prostata e la storia dei valori precedenti.",
+      "Se il PSA totale è un po’ alto si può misurare anche la quota libera. E si guarda come cambia nel tempo: una salita costante conta più di un numero isolato. Porti sempre i vecchi referti, anche quelli di anni fa."
+     ]
+    },
+    {
+     "titolo": "Se è alto",
+     "paragrafi": [
+      "Prima di tutto si ripete. Un valore alto torna spesso normale da solo dopo qualche settimana. Intanto si fanno la visita e un esame delle urine per escludere un’infezione.",
+      "Se il dubbio resta, il passo successivo è di solito la risonanza magnetica della prostata. Se mostra un’area sospetta si fa una biopsia mirata. Se non mostra niente e il rischio è basso, spesso si può solo controllare."
+     ]
+    },
+    {
+     "titolo": "Che cosa può voler dire un tumore a basso rischio",
+     "paragrafi": [
+      "Se la biopsia trova un tumore, la prima cosa da capire è quanto è aggressivo. Alcuni crescono così lentamente che in molti uomini non daranno mai problemi. In questi casi si può scegliere la sorveglianza attiva: PSA, visita, risonanza e, a distanza di tempo, una nuova biopsia. Se qualcosa cambia, si interviene.",
+      "Per i tumori più aggressivi ci sono la chirurgia e la radioterapia, a volte insieme ad altre cure. Sono decisioni che si prendono con calma, spesso con più specialisti intorno allo stesso tavolo. Nella maggior parte dei casi c’è il tempo per chiedere, capire e anche per sentire un secondo parere."
+     ]
+    },
+    {
+     "titolo": "La visita serve ancora?",
+     "paragrafi": [
+      "Sì. Una piccola parte dei tumori si sente con il dito e non fa salire il PSA. La visita permette anche di valutare l’ingrossamento benigno, che è molto più frequente. Esame e prelievo si completano a vicenda: da soli dicono meno."
+     ]
+    },
+    {
+     "titolo": "Ogni quanto ripeterlo",
+     "paragrafi": [
+      "Non per forza ogni anno. Se il valore è basso, l’intervallo può essere di due anni o anche più lungo. Lo decidiamo insieme in base all’età, al valore di partenza e alla storia familiare. Dopo i 70-75 anni, in chi sta bene e ha sempre avuto valori bassi, si valuta se ha ancora senso continuare.",
+      "Se ha un referto in mano e non sa come leggerlo, lo porti in visita insieme a quelli precedenti: di solito bastano pochi minuti per capire se c’è qualcosa da fare o no."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ernia-inguinale",
+   "categoria": "Chirurgia",
+   "titolo": "Ernia inguinale: quando si opera e quando si può aspettare",
+   "img": "/muntoni-pyc4/img/laparoscopia.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita urologica né le indicazioni del Suo medico.",
+   "intro": "Un rigonfiamento all’inguine che compare quando si tossisce o si solleva un peso, e che sparisce da sdraiati. È quasi sempre un’ernia. È uno dei motivi più comuni per cui si va dal chirurgo, e le domande sono sempre le stesse: è pericolosa? Devo operarmi? Mi fermo per quanto?",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è",
+     "paragrafi": [
+      "La parete dell’addome è fatta di muscoli e di tessuto resistente. In alcuni punti è più debole, e l’inguine è uno di questi. Se lì si apre un varco, una parte del contenuto dell’addome, di solito grasso o un tratto di intestino, spinge verso l’esterno. Da fuori si vede e si sente un bozzo.",
+      "Colpisce soprattutto gli uomini, perché il canale da cui passano i vasi del testicolo è una zona fragile fin dalla nascita. Tosse cronica, stitichezza, sforzo per urinare e lavori pesanti aumentano la pressione e favoriscono il problema."
+     ]
+    },
+    {
+     "titolo": "Che cosa si sente",
+     "paragrafi": [
+      "Molti avvertono solo un peso o un fastidio, più forte la sera o dopo essere stati a lungo in piedi. Altri sentono un bruciore che scende verso il testicolo. C’è anche chi non sente niente e nota il bozzo sotto la doccia.",
+      "L’ernia non guarisce da sola. In genere resta stabile per un po’ e poi, lentamente, aumenta."
+     ]
+    },
+    {
+     "titolo": "Come la controllo",
+     "paragrafi": [
+      "Nella maggior parte dei casi basta la visita. La guardo in piedi e da sdraiato, e Le chiedo di tossire: se la mano sente una spinta, la diagnosi è fatta. L’ecografia serve quando il bozzo non si vede bene, quando il dolore non torna con quello che trovo o quando c’è un dubbio con altre cause.",
+      "Controllo sempre anche l’altro lato, perché non è raro averne due."
+     ]
+    },
+    {
+     "titolo": "Si può aspettare?",
+     "paragrafi": [
+      "Se l’ernia è piccola e non dà disturbi, in un uomo aspettare e controllare è una scelta ragionevole. Il rischio di complicazioni in un anno è basso. Molti però finiscono per operarsi comunque nel giro di qualche anno, perché il fastidio aumenta.",
+      "Nelle donne è diverso: l’ernia della zona inguinale ha più spesso la forma chiamata crurale, che si strozza più facilmente, e di solito si consiglia di operare."
+     ]
+    },
+    {
+     "titolo": "Il segnale da non ignorare",
+     "paragrafi": [
+      "Un’ernia diventa urgente quando si strozza, cioè quando ciò che è uscito resta intrappolato e il sangue non circola più. Vada subito al pronto soccorso se:"
+     ],
+     "elenco": [
+      "Il bozzo diventa duro e non rientra più",
+      "Il dolore è forte e continuo",
+      "La pelle sopra cambia colore",
+      "Compaiono nausea e vomito",
+      "Non riesce più ad andare di corpo né a far passare aria"
+     ],
+     "chiusura": "Non provi a spingerla dentro con forza."
+    },
+    {
+     "titolo": "Come si opera",
+     "paragrafi": [
+      "Il principio è sempre lo stesso: si rimette a posto quello che è uscito e si rinforza la parete, quasi sempre con una rete sottile. Le strade sono due.",
+      "Con la tecnica aperta si fa un taglio all’inguine, spesso in anestesia locale. Con la laparoscopia si passa da tre piccole incisioni nell’addome e la rete si mette dall’interno. Questa seconda via è utile soprattutto quando le ernie sono due o quando l’ernia è tornata dopo un primo intervento, ma richiede l’anestesia generale. La scelta si fa dopo la visita, guardando anche le altre malattie e i farmaci."
+     ]
+    },
+    {
+     "titolo": "Dopo l’intervento",
+     "paragrafi": [
+      "In molti casi si torna a casa il giorno stesso o quello dopo. Si cammina subito. Per il lavoro d’ufficio di solito bastano pochi giorni, per i lavori pesanti serve qualche settimana. Un po’ di gonfiore e di fastidio all’inizio è normale.",
+      "Come ogni intervento ha dei rischi: ematoma, infezione, dolore che dura nel tempo, ernia che ritorna. Sono poco frequenti, ma ne parliamo prima, con calma."
+     ]
+    },
+    {
+     "titolo": "La rete: a che cosa serve",
+     "paragrafi": [
+      "Molti la temono, quindi vale la pena spiegarla. È una maglia sottile e morbida di materiale plastico, usata da decenni. Non tiene chiuso il buco da sola: fa da impalcatura, e nelle settimane successive il corpo ci costruisce intorno tessuto nuovo. In questo modo la parete non resta sotto tensione, e il rischio che l’ernia torni è più basso rispetto ai soli punti.",
+      "Può dare una sensazione di corpo estraneo nei primi mesi, che di solito si attenua. Le infezioni sono rare."
+     ]
+    },
+    {
+     "titolo": "Si può prevenire?",
+     "paragrafi": [
+      "Non sempre, perché la predisposizione conta molto. Si può però ridurre la pressione sull’inguine: curare la tosse, evitare la stitichezza, tenere un peso adeguato, sollevare i carichi piegando le gambe e tenendoli vicini al corpo. Smettere di fumare aiuta due volte, perché riduce la tosse e fa guarire meglio le ferite. Le fasce e i cinti non curano l’ernia: possono dare un sollievo temporaneo, ma non sostituiscono la visita."
+     ]
+    },
+    {
+     "titolo": "Che cosa portare in visita",
+     "paragrafi": [
+      "Poche cose, ma utili:"
+     ],
+     "elenco": [
+      "L’elenco dei farmaci, soprattutto quelli che fluidificano il sangue",
+      "Ecografie o altri esami già fatti",
+      "Le lettere degli interventi all’addome che ha avuto",
+      "Una nota di quando il bozzo compare e quando sparisce"
+     ],
+     "chiusura": "Se ha anche difficoltà a urinare me lo dica. Lo sforzo può peggiorare l’ernia, e conviene curare prima la causa."
+    }
+   ]
+  }
+ ],
+ "instagram": {
+  "handle": "dott.gianfranco.muntoni",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Durante la colica non serve bere litri d’acqua.",
+    "immagine": "/muntoni-pyc4/img/acqua.webp",
+    "didascalia": "L’acqua aumenta la pressione sopra il calcolo e il dolore può peggiorare. Piccoli sorsi adesso, molta acqua dopo, per evitare il prossimo.",
+    "hashtag": "#calcolirenali #urologo #cagliari"
+   },
+   {
+    "stile": "numero",
+    "numero": "3",
+    "titolo": "volte per notte in bagno. È un buon motivo per parlarne.",
+    "didascalia": "C’è un questionario di sette domande che misura i disturbi. Si compila in due minuti e aiuta a decidere se serve una cura.",
+    "hashtag": "#prostata #urologia #quartusantelena"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Bici e PSA: due giorni di pausa prima del prelievo.",
+    "immagine": "/muntoni-pyc4/img/provette.webp",
+    "didascalia": "La sella può far salire il valore. Lo stesso vale per i rapporti e per un’infezione recente. Un PSA alto si ripete, prima di preoccuparsi.",
+    "hashtag": "#psa #prevenzione #cagliari"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "gianfrancomuntoni@alice.it",
+  "luoghi": [
+   {
+    "tipo": "Ambulatorio",
+    "nome": "Quartu Sant’Elena",
+    "breve": "Viale Colombo 189",
+    "indirizzo": "Viale Colombo 189",
+    "citta": "09045 Quartu Sant’Elena (CA)",
+    "mappa": true,
+    "principale": true,
+    "frase": "l’ambulatorio di Quartu Sant’Elena"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Mi dica che cosa sente.",
+  "testo": "Mi scriva su WhatsApp o telefoni. Se ha già ecografie, referti o valori del PSA, li porti in visita: li guardiamo insieme.",
+  "telefono": "+393401527600",
+  "telefonoLabel": "340 152 7600",
+  "whatsapp": "393401527600",
+  "chiamaLabel": "il dottore",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita",
+  "calendario": {
+   "titolo": "Scelga un giovedì",
+   "intro": "In ambulatorio ricevo il giovedì dalle 13 alle 18, su appuntamento. Per una visita a casa il giorno si concorda al telefono.",
+   "giorni": [
+    4
+   ],
+   "mattina": [],
+   "pomeriggio": [
+    "13:00",
+    "13:30",
+    "14:00",
+    "14:30",
+    "15:00",
+    "15:30",
+    "16:00",
+    "16:30",
+    "17:00",
+    "17:30"
+   ],
+   "settimane": 9,
+   "notaOrari": "Orari indicativi, da confermare con il dottore.",
+   "tipi": [
+    "Prima visita",
+    "Controllo",
+    "Lettura di esami"
+   ],
+   "motivi": [
+    "Visita urologica",
+    "Calcoli",
+    "Prostata",
+    "Ecografia",
+    "Erezione o fertilità",
+    "Infezioni e bruciore",
+    "Incontinenza",
+    "Ernia",
+    "Parere chirurgico",
+    "Parere oncologico"
+   ],
+   "motiviFrase": [
+    "un controllo urologico",
+    "calcoli renali",
+    "un controllo della prostata",
+    "un’ecografia urologica",
+    "un problema di erezione o di fertilità",
+    "un’infezione urinaria",
+    "incontinenza urinaria",
+    "un’ernia",
+    "un parere chirurgico",
+    "un parere oncologico"
+   ],
+   "luoghi": [
+    {
+     "nome": "Ambulatorio · Viale Colombo 189",
+     "frase": "l’ambulatorio di Quartu Sant’Elena"
+    },
+    {
+     "nome": "A casa mia",
+     "frase": "casa mia"
+    }
+   ],
+   "privacy": null,
+   "privacyTesto": "I dati inseriti servono solo a preparare il messaggio di richiesta: non vengono salvati da questa pagina.",
+   "notePlaceholder": "Per esempio da quanto tempo ha il disturbo o gli esami già fatti"
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#EDF3FB",
+   "ink": "#0F2140",
+   "muted": "#55647F",
+   "line": "#D3DEEE",
+   "brand": "#1F57A8",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#8DB4E8",
+   "deep": "#0C1F42",
+   "deep-ink": "#BBD0EE",
+   "urgenza": "#B3261E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Epilogue:wght@500;600;700;800&family=Host+Grotesk:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Epilogue",
+  "fontTesti": "Host Grotesk",
+  "fontUi": "Host Grotesk",
+  "favicon": "/muntoni-pyc4/img/marchio.svg"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. I disegni di reni, ureteri, vescica e prostata sono illustrazioni generate al computer, non in scala: non servono a fare diagnosi.",
+ "fonti": {
+  "brand": "/muntoni-pyc4/brand/brand.json",
+  "pagine": [
+   "https://www.gianfrancomuntoni.it/",
+   "https://www.gianfrancomuntoni.it/sezione/26416_patologie-trattate.html",
+   "https://www.gianfrancomuntoni.it/dovesiamo.html"
+  ]
+ },
+ "tappe": [
+  {
+   "id": "rene",
+   "titolo": "Nasce nel rene",
+   "testo": "Sali sciolti nell’urina che diventano cristalli, poi un sasso. Finché sta fermo qui, spesso non si sente."
+  },
+  {
+   "id": "uretere",
+   "titolo": "Poi si mette in viaggio",
+   "testo": "L’uretere è largo pochi millimetri. Il sasso fa da tappo, l’urina si ferma sopra e arriva la colica."
+  },
+  {
+   "id": "ultimo",
+   "titolo": "L’ultimo tratto è il più stretto",
+   "testo": "Il dolore scende verso l’inguine e viene voglia di urinare di continuo. Poi il calcolo cade in vescica, e il dolore passa."
+  },
+  {
+   "id": "prostata",
+   "titolo": "Sotto la vescica c’è la prostata",
+   "testo": "Con gli anni cresce e stringe il canale che la attraversa. Il getto si indebolisce, di notte ci si alza."
+  },
+  {
+   "id": "tutto",
+   "titolo": "Li guardo con l’ecografo",
+   "testo": "Rene, vescica, prostata, testicolo: l’ecografia è il primo passo per capire dove sta il problema."
+  }
+ ],
+ "ipss": [
+  "Dopo aver urinato, Le resta la sensazione di non aver svuotato la vescica?",
+  "Le capita di dover urinare di nuovo prima che siano passate due ore?",
+  "Il getto si interrompe e riparte?",
+  "Fa fatica a trattenere l’urina quando arriva lo stimolo?",
+  "Il getto è debole?",
+  "Deve sforzarsi per cominciare a urinare?",
+  "Quante volte si alza di notte per urinare?"
+ ],
+ "interventi": [
+  {
+   "id": "colecisti",
+   "nome": "Calcoli della colecisti",
+   "testo": "Quattro piccoli accessi. La colecisti si stacca dal fegato e si estrae da uno di questi, dentro un sacchetto.",
+   "nota": "È una delle operazioni che si fanno più spesso in laparoscopia."
+  },
+  {
+   "id": "appendice",
+   "nome": "Appendicite",
+   "testo": "Tre accessi: uno all’ombelico per la telecamera, due in basso per gli strumenti.",
+   "nota": "Dalla telecamera si controlla anche il resto dell’addome, utile quando la diagnosi è incerta."
+  },
+  {
+   "id": "ernia",
+   "nome": "Ernia inguinale",
+   "testo": "Tre accessi. La rete si appoggia dall’interno, dietro il punto debole.",
+   "nota": "Utile soprattutto se le ernie sono due o se l’ernia è tornata. Altrimenti il taglio all’inguine resta una buona scelta."
+  },
+  {
+   "id": "colon",
+   "nome": "Colon",
+   "testo": "Quattro o cinque accessi, più una piccola incisione da cui si estrae il tratto malato.",
+   "nota": "Per un tumore conta prima di tutto operare bene: la via si sceglie dopo gli esami."
+  },
+  {
+   "id": "rene",
+   "nome": "Rene",
+   "testo": "Tre o quattro accessi sul fianco. Quando è possibile si toglie solo la parte malata.",
+   "nota": "Dipende da dove si trova la lesione e da quanto è grande."
+  }
+ ],
+ "servizi": [
+  {
+   "nome": "Reni e vie urinarie",
+   "mot": "Visita urologica",
+   "voci": [
+    "Calcoli renali",
+    "Infezioni delle vie urinarie",
+    "Incontinenza urinaria",
+    "Tumori del rene e delle vie urinarie"
+   ]
+  },
+  {
+   "nome": "Prostata",
+   "mot": "Prostata",
+   "voci": [
+    "Ipertrofia prostatica benigna",
+    "Controlli per il tumore della prostata"
+   ]
+  },
+  {
+   "nome": "Andrologia",
+   "mot": "Erezione o fertilità",
+   "voci": [
+    "Disfunzione erettile",
+    "Infertilità maschile",
+    "Varicocele",
+    "Malattie sessualmente trasmesse"
+   ]
+  },
+  {
+   "nome": "Ecografie",
+   "mot": "Ecografia",
+   "voci": [
+    "Rene",
+    "Vescica",
+    "Prostata",
+    "Testicolo"
+   ]
+  },
+  {
+   "nome": "Chirurgia generale",
+   "mot": "Parere chirurgico",
+   "voci": [
+    "Ernie inguinali e della parete, laparoceli",
+    "Calcoli della colecisti",
+    "Appendicite e diverticolite",
+    "Emorroidi e ascesso perianale"
+   ]
+  },
+  {
+   "nome": "Chirurgia oncologica",
+   "mot": "Parere oncologico",
+   "voci": [
+    "Stomaco, colon e retto",
+    "Fegato, pancreas e colecisti",
+    "Milza, tiroide e surrene",
+    "Seno"
+   ]
+  }
+ ],
+ "online": [
+  {
+   "nome": "Doctolib",
+   "url": "https://www.doctolib.it/chirurgo-generale/quartu-sant-elena/gianfranco-muntoni"
+  },
+  {
+   "nome": "MioDottore",
+   "url": "https://www.miodottore.it/gianfranco-muntoni-2/chirurgo-generale-urologo-oncologo/quartu-sant-elena"
+  }
+ ]
+}

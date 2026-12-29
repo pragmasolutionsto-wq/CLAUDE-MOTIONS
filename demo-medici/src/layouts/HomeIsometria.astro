@@ -1,0 +1,140 @@
+---
+// Layout "isometria" (prima demo: Dott. Gianfranco Muntoni, urologo e chirurgo oncologo, Quartu Sant'Elena).
+// I tre cubi isometrici del suo marchio si aprono: dentro ci sono rene, uretere e vescica con la prostata (scripts/vie.ts, WebGL2). La sua foto è la cella centrale; allo scroll si apre e parte il viaggio di un calcolo.
+// Epilogue + Host Grotesk, blu del marchio #1F57A8, arancione della divisa #F07A1C. Prefisso CSS is-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const mot = x.motivi as any[]; const L = x.sedi.luoghi[0];
+const wa = (t: string) => `https://wa.me/${P.whatsapp}?text=${encodeURIComponent(t)}`;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Calcoli', '#calcolo'], ['Prostata', '#prostata'], ['Diario', '#diario'], ['Chirurgia', '#chirurgia'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'is-h2 font-head';
+const ore = Array.from({ length: 24 }, (_, i) => i);
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="flex min-w-0 items-center gap-2.5" aria-label="Dott. Gianfranco Muntoni, inizio pagina"><img src={x.brand.marchio} alt="" width="39" height="45" class="h-11 w-auto shrink-0" /><span class="font-head text-[16.5px] font-semibold leading-[1.1] sm:whitespace-nowrap sm:text-[18.5px]">Dott. <br class="sm:hidden" />Gianfranco Muntoni</span></a>
+    <nav class="hidden items-center gap-6 whitespace-nowrap text-[15.5px] font-medium xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+    <div class="flex shrink-0 items-center gap-5"><a href={telHref(P.telefono)} class="hidden text-[16px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a><a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15px]">Prenoti</a></div>
+  </div></header>
+
+  <main class="is">
+    <section class="is-scena" data-scena id="come-lavoro">
+      <div class="is-hero" data-hero-section>
+        <figure class="is-hero__f" data-foto><img class="is-esa" src={foto.ritratto} alt={foto.ritrattoAlt} width="546" height="577" fetchpriority="high" /></figure>
+        <img class="is-esa is-vicino is-vicino--a" src={`${I}vie-rene.webp`} alt="" width="520" height="600" /><img class="is-esa is-vicino is-vicino--c" src={`${I}vie-vescica.webp`} alt="" width="520" height="600" />
+        <div class="is-hero__t">
+          <h1 class="is-h1 font-head"><span class="is-riga"><span data-riga>Dal rene</span></span><span class="is-riga"><span data-riga>alla prostata.</span></span></h1>
+          <p class="mt-5 max-w-[30rem] text-[18.5px] leading-relaxed" data-entra>{x.hero.testo}</p>
+          <div class="is-box mt-7" data-entra>
+            <label><span>Di che cosa si tratta?</span><select data-motivo-h>{mot.map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label>
+            <div class="is-dove" role="group" aria-label="Dove preferisce la visita"><button type="button" data-dove="in ambulatorio a Quartu" aria-pressed="true">In ambulatorio</button><button type="button" data-dove="a casa mia" aria-pressed="false">A casa mia</button></div>
+            <div class="is-box__b"><a class="btn btn-primary" data-invia target="_blank" rel="noopener" href={wa(`Buongiorno Dottore, vorrei prenotare una visita per ${mot[0].frase}, in ambulatorio a Quartu.`)}><Icona nome="commento" /> Mi scriva</a><a class="btn is-bordo-s" href={telHref(P.telefono)}><Icona nome="tel" /> {P.telefonoLabel}</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="is-palco" data-palco>
+        <canvas data-vie aria-hidden="true"></canvas>
+        <ol class="is-tappe">{(x.tappe as any[]).map((t, i) => <li data-tappa={i}><img src={`${I}vie-${t.id}.webp`} alt="" width="520" height="600" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+      </div>
+    </section>
+
+    <!-- IL SUO CALCOLO -->
+    <section class="is-calc" id="calcolo" aria-labelledby="t-calc"><div class="is-largo">
+      <div class="is-calc__v"><canvas data-calc role="img" aria-label="Disegno del calcolo nel punto e della misura scelti"></canvas><img data-calc-r hidden src={`${I}vie-uretere.webp`} alt="Disegno di un calcolo nell’uretere" width="520" height="600" loading="lazy" /></div>
+      <div><h2 id="t-calc" class={h2} data-reveal>Le hanno trovato un calcolo?</h2>
+        <p class="mt-5 max-w-lg text-[18px] leading-relaxed">Prenda il referto: servono due cose, dove si trova e quanti millimetri misura.</p>
+        <div class="is-interr mt-6" role="group" aria-label="Dove si trova il calcolo">{[['rene', 'Nel rene'], ['uretere', 'Nell’uretere'], ['vescica', 'In vescica']].map(([id, n], i) => <button type="button" data-posto={id} aria-pressed={i === 1 ? 'true' : 'false'}>{n}</button>)}</div>
+        <label class="is-mm"><span class="font-head"><b data-mm-n>5</b> mm</span><input type="range" min="2" max="20" value="5" data-mm aria-label="Misura del calcolo in millimetri" /></label>
+        <div class="is-calc__d" aria-live="polite"><p class="font-head" data-calc-t></p><p data-calc-d></p></div>
+        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3"><a class="btn btn-primary" data-calc-m target="_blank" rel="noopener" href={wa('Buongiorno Dottore, ho un calcolo.')}><Icona nome="commento" /> Mi mandi il referto</a><a href={`/${m.slug}/articolo`} class="is-link">Tutto sulla colica</a></div>
+        <p class="is-rosso">Febbre, brividi o non riesce più a urinare? Non aspetti: vada al pronto soccorso.</p></div>
+    </div></section>
+
+    <!-- PROSTATA -->
+    <section class="is-pro" id="prostata" aria-labelledby="t-pro"><div class="is-largo">
+      <div class="is-pro__v"><canvas data-pro role="img" aria-label="Disegno della vescica e della prostata in sezione"></canvas><img data-pro-r hidden src={`${I}vie-vescica.webp`} alt="Disegno della vescica e della prostata" width="520" height="600" loading="lazy" />
+        <label class="is-vol"><span>Prostata da <b data-vol-n>30</b> ml</span><input type="range" min="20" max="100" value="30" data-vol aria-label="Volume della prostata in millilitri" /></label><p>La grandezza non dice tutto. Conta quanto stringe, e quello lo dicono i Suoi disturbi.</p></div>
+      <div class="is-ipss" data-ipss>
+        <h2 id="t-pro" class={h2}>Sette domande sulla prostata</h2>
+        <p class="mt-5 max-w-lg text-[17.5px] leading-relaxed text-deep-ink">È l’IPSS, il questionario che gli urologi usano in tutto il mondo. Risponda pensando all’ultimo mese.</p>
+        <div class="is-ipss__p" data-barra aria-hidden="true">{(x.ipss as string[]).map(() => <i></i>)}</div>
+        <div data-domanda><p class="is-ipss__q font-head" data-q tabindex="-1">{x.ipss[0]}</p><div class="is-ipss__r" data-r></div><button type="button" class="is-link is-link--sc" data-indietro hidden>Domanda precedente</button></div>
+        <div data-esito hidden tabindex="-1"><p class="is-punti font-head"><b data-punti>0</b> su 35</p><p class="font-head text-[1.7rem] font-semibold" data-esito-t></p><p class="mt-3 max-w-lg text-[17.5px] leading-relaxed text-deep-ink" data-esito-d></p>
+          <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3"><a class="btn is-ar" data-ipss-m target="_blank" rel="noopener" href={wa('Buongiorno Dottore')}><Icona nome="commento" /> Mi mandi il punteggio</a><button type="button" class="is-link is-link--sc" data-rifai>Ricominci</button></div></div>
+      </div>
+    </div>
+      <div class="is-psa"><div class="is-largo"><h3 class="font-head">E il PSA?</h3>
+        <div><label>Ho <b data-anni-n>52</b> anni<input type="range" min="35" max="85" value="52" data-anni aria-label="La Sua età" /></label><label class="is-spunta"><input type="checkbox" data-fam /> Mio padre o mio fratello hanno avuto un tumore della prostata</label></div>
+        <div><p aria-live="polite" data-psa-t></p><a href={`/${m.slug}/blog/psa`} class="is-link is-link--sc">Come si legge il PSA</a></div></div></div>
+    </section>
+
+    <!-- DIARIO -->
+    <section class="is-dia" id="diario" aria-labelledby="t-dia"><div class="is-largo">
+      <div><h2 id="t-dia" class={h2} data-reveal>Un giorno, ora per ora</h2>
+        <p class="mt-5 max-w-lg text-[18px] leading-relaxed">Per capire una vescica mi basta spesso una giornata scritta bene. Scelga che cosa segnare e tocchi l’ora.</p>
+        <div class="is-modi" role="group" aria-label="Che cosa vuole segnare"><button type="button" data-modo="b" aria-pressed="true"><i></i>Un bicchiere</button><button type="button" data-modo="100" aria-pressed="false"><i></i>Pipì, poca</button><button type="button" data-modo="200" aria-pressed="false"><i></i>Pipì, normale</button><button type="button" data-modo="350" aria-pressed="false"><i></i>Pipì, tanta</button></div>
+        <div class="is-dia__d" aria-live="polite"><p class="font-head" data-dia-t></p><p data-dia-d></p></div>
+        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3"><button type="button" class="btn is-scuro" data-nuovo>Cominci la Sua giornata</button><button type="button" class="is-link is-link--in" data-togli hidden>Tolga l’ultimo segno</button><a class="is-link is-link--in" data-dia-m target="_blank" rel="noopener" href={wa('Buongiorno Dottore')} hidden>Me la mandi su WhatsApp</a></div></div>
+      <div class="is-ora" data-ora-g><svg viewBox="0 0 600 600" aria-hidden="true" data-raggi></svg>{ore.map((h) => <button type="button" data-ora={h} style={`--x:${(50 + 45.5 * Math.sin((h / 24) * 2 * Math.PI)).toFixed(2)}%;--y:${(50 - 45.5 * Math.cos((h / 24) * 2 * Math.PI)).toFixed(2)}%`} aria-label={`Ore ${h}`}>{h}</button>)}<p class="font-head" data-centro><b>0</b><span></span></p></div>
+    </div></section>
+
+    <!-- CHIRURGIA -->
+    <section class="is-chir" id="chirurgia" aria-labelledby="t-chir"><div class="is-largo">
+      <div><h2 id="t-chir" class={h2} data-reveal>Pochi millimetri invece di un taglio</h2>
+        <p class="mt-5 max-w-lg text-[18px] leading-relaxed">Lavoro nell’unità di chirurgia laparoscopica della Casa di Cura Polispecialistica Sant’Elena. La telecamera entra da un foro piccolo, gli strumenti da altri due o tre.</p>
+        <div class="is-chips mt-7" role="group" aria-label="Intervento">{(x.interventi as any[]).map((v, i) => <button type="button" data-int={v.id} aria-pressed={i === 0 ? 'true' : 'false'}>{v.nome}</button>)}</div>
+        <div class="is-chir__d" aria-live="polite"><p data-int-t>{x.interventi[0].testo}</p><p data-int-n>{x.interventi[0].nota}</p></div>
+        <a href="#prenota" class="btn btn-primary mt-6" data-motivo="Parere chirurgico">Chieda un parere</a></div>
+      <div class="is-torso"><div class="is-interr" role="group" aria-label="Confronto"><button type="button" data-via="lap" aria-pressed="true">Laparoscopia</button><button type="button" data-via="open" aria-pressed="false">Taglio tradizionale</button></div>
+        <svg viewBox="20 90 380 440" role="img" aria-label="Schema dell’addome con i punti di accesso" data-torso>
+          <path d="M92 90C96 150 104 190 104 236S84 330 76 392C70 440 66 486 64 530H356C354 486 350 440 344 392C336 330 316 282 316 236S324 150 328 90Z" fill="#DCE8F7" />
+          <g fill="none" stroke="#9DBCE4" stroke-width="2.5" stroke-linecap="round"><path d="M210 90V176M210 176C178 190 142 226 116 268M210 176C242 190 278 226 304 268" /><path d="M96 404C112 398 126 408 136 424M324 404C308 398 294 408 284 424M150 512C176 492 194 486 210 486S244 492 270 512" /></g>
+          <ellipse cx="210" cy="332" rx="5" ry="8" fill="#7FA6D8" /><g data-organo></g><g data-strumenti></g><g data-fori></g>
+        </svg></div>
+    </div></section>
+
+    <!-- AREE -->
+    <section class="is-aree" id="aree" aria-labelledby="t-aree"><div class="is-largo"><h2 id="t-aree" class={h2} data-reveal>Di che cosa mi occupo</h2>
+      <div class="is-aree__g">{(x.servizi as any[]).map((s) => <div data-serv><h3 class="font-head">{s.nome}</h3><ul>{s.voci.map((k: string) => <li>{k}</li>)}</ul><a href="#prenota" class="is-link" data-motivo={s.mot}>Prenoti</a></div>)}</div></div></section>
+
+    <!-- CHI SONO -->
+    <section class="is-chi" id="chi-sono" aria-labelledby="t-chi"><div class="is-largo">
+      <figure><img src={foto.ritratto} alt="Il Dott. Gianfranco Muntoni" width="546" height="577" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2} data-reveal>Chi sono</h2><p class="mt-6 font-head text-[24px] font-medium leading-snug sm:text-[30px]">Sono urologo e specialista in chirurgia oncologica. Visito in ambulatorio e opero in laparoscopia.</p>
+        <dl class="is-dati" data-stagger><div><dt>In ospedale</dt><dd>Aiuto collaboratore dell’unità operativa di Chirurgia Laparoscopica, Casa di Cura Polispecialistica Sant’Elena, Quartu Sant’Elena</dd></div><div><dt>In ambulatorio</dt><dd>Visite ed ecografie di rene, vescica, prostata e testicolo</dd></div><div><dt>A casa</dt><dd>Visita ed ecografia anche a domicilio, su appuntamento</dd></div><div><dt>Iscrizione</dt><dd>Ordine dei Medici di Cagliari, n. 6184</dd></div></dl></div>
+    </div></section>
+
+    <!-- SEDI -->
+    <section class="is-sedi" id="sedi" aria-labelledby="t-sedi"><div class="is-sedi__i"><img src={`${I}poetto.webp`} alt="Il golfo di Cagliari e la spiaggia del Poetto dall’alto" width="1900" height="1359" loading="lazy" data-scorre /></div><div class="is-largo">
+      <h2 id="t-sedi" class={h2} data-reveal>Dove ricevo</h2>
+      <div class="is-sedi__g"><div><h3 class="font-head">In ambulatorio</h3><p>{L.indirizzo}<br />{L.citta}</p><p class="is-gio font-head">Giovedì, 13-18<small data-prossimo></small></p><p class="mt-4"><a href={mapsHref(L.indirizzo, L.citta)} target="_blank" rel="noopener" class="is-link">Come arrivare</a></p></div>
+        <div><h3 class="font-head">A casa Sua</h3><p>Se spostarsi è difficile vengo io, anche per l’ecografia. Il giorno si concorda al telefono.</p><p class="mt-4"><a class="is-link" target="_blank" rel="noopener" href={wa('Buongiorno Dottore, vorrei una visita a domicilio.')}>Chieda una visita a casa</a></p></div>
+        <div><h3 class="font-head">Prenoti online</h3><p>Se preferisce scegliere da solo l’orario:</p><p class="mt-4 flex flex-col items-start gap-2">{(x.online as any[]).map((o) => <a class="is-link" href={o.url} target="_blank" rel="noopener">{o.nome}</a>)}</p></div></div>
+      <p class="is-tel"><a href={telHref(P.telefono)}>{P.telefonoLabel}</a><a href={`mailto:${x.sedi.email}`}>{x.sedi.email}</a></p>
+    </div></section>
+
+    <div class="stile-iso bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section id="articoli" class="px-4 py-16 sm:px-8 sm:py-28"><div class="mx-auto max-w-[1360px]">
+      <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Prima della visita</h2><a href={`/${m.slug}/blog`} class="is-link">Tutti gli articoli</a></div>
+      <div class="is-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1500" height="1000" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[2.2rem] font-bold leading-none sm:text-[2.9rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="is-post"><div><img src={p.immagine} alt="" width="1500" height="1000" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="is-post is-post--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[14.5px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="is-fine" data-cta-finale><svg viewBox="0 40 960 1100" aria-hidden="true" data-marchio>{['M510 52 750 190 505 365 265 230Z', 'M260 245 497 378V580L260 440Z', 'M252 455 492 595 310 725 75 585Z', 'M62 598 302 738V1040L62 905Z', 'M762 208 912 298 762 410Z', 'M320 1036 472 926V1126Z'].map((k) => <path d={k} />)}</svg><div class="is-largo"><h2 class={h2}>{P.titolo}</h2><p class="mt-5 max-w-lg text-[18.5px] leading-relaxed">{P.testo}</p><div class="mt-8 flex flex-wrap gap-3"><a href={wa('Buongiorno Dottore, vorrei prenotare una visita.')} target="_blank" rel="noopener" class="btn is-chiaro"><Icona nome="commento" /> Mi scriva</a><a href={telHref(P.telefono)} class="btn is-bordo"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div></section>
+  </main>
+  <script type="application/json" id="is-dati" set:html={JSON.stringify({ I, wa: P.whatsapp, ipss: x.ipss, interventi: x.interventi })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/muntoni.ts';</script>
+</Base>

@@ -1,0 +1,24 @@
+{
+ "medico": "Dott. Gianfranco Muntoni",
+ "specialita": "Urologia, chirurgia generale e oncologica",
+ "sito": "https://www.gianfrancomuntoni.it/",
+ "instagram": null,
+ "logo": "cubi isometrici blu, png 300x300 (GF_button.jpg), ridisegnato in svg sui contorni originali",
+ "colori": {
+  "blu": "#1F57A8",
+  "arancio_divisa": "#F07A1C"
+ },
+ "font_sito": "Helvetica condensato e Garamond corsivo nel logo",
+ "font_demo": "Epilogue + Host Grotesk",
+ "foto": "vera: foto.jpg 546x577, unica. laparoscopia-696x392 dal sito (repertorio)",
+ "discrepanze": [
+  "home: riceve il GIOVEDÌ 13-18; pagina Dove ricevo: riceve il VENERDÌ 13-18. In demo: giovedì, da confermare",
+  "civico 189 in alcune pagine, 189B in altre",
+  "testo alternativo del pulsante WhatsApp: «Dott. Giangranco Muntoni»"
+ ],
+ "contatti": {
+  "telefono": "340 1527600",
+  "whatsapp": "393401527600 (link wa.me sul sito)",
+  "email": "gianfrancomuntoni@alice.it"
+ }
+}
