@@ -3,7 +3,7 @@
 import sys, struct, json, gzip
 import numpy as np
 b = open(sys.argv[1], 'rb').read(); n = struct.unpack('<I', b[:4])[0]; h = json.loads(b[4:4 + n]); B = b[4 + n:]
-BIT = 13
+BIT = int(sys.argv[3]) if len(sys.argv) > 3 else 13  # 12 basta per modelli con molte parti piccole
 def ordina(f, nv):
     """facce vicine una dopo l'altra (riusa gli ultimi vertici), vertici in ordine di primo uso"""
     v2f = [[] for _ in range(nv)]

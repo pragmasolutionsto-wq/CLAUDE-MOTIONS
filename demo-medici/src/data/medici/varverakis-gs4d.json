@@ -1,0 +1,1216 @@
+{
+ "slug": "varverakis-gs4d",
+ "layout": "scheletro",
+ "sitoOrigine": "https://www.studioortopedico.it/",
+ "titolo": "Dott.",
+ "nome": "Andrea Varverakis",
+ "specialita": "Specialista in Ortopedia e Traumatologia",
+ "firma": "Ortopedico e traumatologo",
+ "citta": "Cagliari, Quartu Sant’Elena, Carbonia",
+ "meta": {
+  "title": "Dott. Andrea Varverakis · Ortopedico a Cagliari, Quartu e Carbonia",
+  "description": "Ortopedico e traumatologo a Cagliari, Quartu Sant’Elena, Carbonia e a domicilio: schiena, piede e caviglia, osteoporosi, traumi sportivi, infiltrazioni. Tocchi lo scheletro nel punto che Le fa male."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott. Andrea Varverakis"
+ },
+ "foto": {
+  "ritratto": "/varverakis-gs4d/img/foto.webp",
+  "volto": "/varverakis-gs4d/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Andrea Varverakis sorride con un braccio sulle spalle di uno scheletro da studio"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Mi chiami Dottor Andrea.",
+  "testo": "Varverakis è un cognome difficile, e i miei pazienti fanno così. Sono ortopedico e traumatologo. Mi occupo di schiena, piede e caviglia, osteoporosi e traumi sportivi.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Mi scriva"
+ },
+ "motivi": [
+  {
+   "id": "visita",
+   "nome": "Visita ortopedica",
+   "frase": "un problema ortopedico"
+  },
+  {
+   "id": "schiena",
+   "nome": "Mal di schiena o sciatica",
+   "frase": "mal di schiena"
+  },
+  {
+   "id": "piede",
+   "nome": "Piede o caviglia",
+   "frase": "un problema al piede o alla caviglia"
+  },
+  {
+   "id": "ossa",
+   "nome": "Osteoporosi",
+   "frase": "un controllo dell’osteoporosi"
+  },
+  {
+   "id": "sport",
+   "nome": "Trauma sportivo",
+   "frase": "un trauma sportivo"
+  },
+  {
+   "id": "infiltrazione",
+   "nome": "Infiltrazione",
+   "frase": "valutare un’infiltrazione"
+  },
+  {
+   "id": "recupero",
+   "nome": "Recupero dopo un intervento",
+   "frase": "il recupero dopo un intervento"
+  },
+  {
+   "id": "perizia",
+   "nome": "Perizia o certificato",
+   "frase": "una perizia o un certificato medico-legale"
+  }
+ ],
+ "aree": {
+  "titolo": "",
+  "intro": "",
+  "voci": []
+ },
+ "fiducia": [],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "metodo": {
+  "titolo": "",
+  "intro": "",
+  "punti": []
+ },
+ "banda": {
+  "img": "",
+  "titolo": "",
+  "testo": ""
+ },
+ "articolo": {
+  "id": "sciatica",
+  "categoria": "Schiena",
+  "titolo": "Sciatica: da dove viene il dolore che scende nella gamba",
+  "img": "/varverakis-gs4d/img/vertebre.webp",
+  "tempoLettura": "7 min",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+  "intro": "La schiena fa male, ma la gamba fa più male. Parte dal gluteo, scende dietro la coscia, a volte arriva fino al piede con una scossa o un formicolio. Si chiama sciatica, e quasi sempre il problema non è nella gamba. È più in alto, dove un nervo esce dalla colonna.",
+  "sezioni": [
+   {
+    "titolo": "Che cosa succede nella schiena",
+    "paragrafi": [
+     "Tra una vertebra e l’altra c’è un disco. È un cuscinetto con un anello resistente fuori e un nucleo morbido dentro. Con gli anni, con uno sforzo o anche senza un motivo preciso, l’anello può cedere e una parte del nucleo sporge all’indietro. È l’ernia del disco.",
+     "Dietro il disco passano le radici dei nervi che vanno alle gambe. Se l’ernia ne tocca una, la radice si infiamma. Il cervello però sente il dolore dove il nervo arriva, non dove viene toccato. Per questo Le fa male il polpaccio e il polpaccio non ha niente.",
+     "L’ernia è la causa più frequente sotto i cinquant’anni. Dopo, è più comune che lo spazio per i nervi si restringa per l’artrosi: si chiama stenosi, e di solito il dolore arriva camminando e passa sedendosi."
+    ]
+   },
+   {
+    "titolo": "La strada del dolore dice quale nervo è",
+    "paragrafi": [
+     "Ogni radice ha il suo percorso. Quando Le chiedo di indicarmi con un dito dove sente il dolore, sto già cercando il livello:"
+    ],
+    "elenco": [
+     "Davanti alla coscia, fino al ginocchio e all’interno della gamba: di solito è la radice L4",
+     "Sul fianco della gamba, poi sul dorso del piede fino all’alluce: di solito è la radice L5",
+     "Dietro la coscia e il polpaccio, fino al tallone e al bordo esterno del piede: di solito è la radice S1"
+    ],
+    "chiusura": "Poi controllo la forza, la sensibilità e i riflessi. Se non riesce a camminare sui talloni o sulle punte, quel dato conta più dell’intensità del dolore."
+   },
+   {
+    "titolo": "Quando non bisogna aspettare",
+    "paragrafi": [
+     "Sono casi rari, ma vanno riconosciuti. Vada al pronto soccorso se:"
+    ],
+    "elenco": [
+     "Non riesce più a urinare, oppure perde urina o feci senza accorgersene",
+     "Ha perso la sensibilità tra le gambe, nella zona che appoggia sulla sella",
+     "Una gamba o un piede perdono forza in poche ore o pochi giorni",
+     "Il dolore è arrivato dopo una caduta importante",
+     "Ha febbre alta insieme al mal di schiena"
+    ],
+    "chiusura": "I primi due segnali insieme fanno pensare a una compressione di tutti i nervi della coda della colonna. Si opera in urgenza."
+   },
+   {
+    "titolo": "Serve subito la risonanza?",
+    "paragrafi": [
+     "Quasi mai nelle prime settimane. Se non ci sono i segnali elencati sopra, la risonanza fatta il terzo giorno non cambia quello che si fa. Può anche confondere: molte persone che non hanno mai avuto mal di schiena hanno un’ernia o una protrusione nelle immagini.",
+     "La chiedo quando il dolore non migliora dopo circa sei settimane, quando c’è una perdita di forza, o quando si sta pensando a un’infiltrazione o a un intervento. In quel caso serve davvero, perché si deve sapere il punto esatto.",
+     "La radiografia mostra le ossa, non i dischi né i nervi. È utile dopo un trauma, o se sospetto una frattura da osteoporosi."
+    ]
+   },
+   {
+    "titolo": "Quanto dura",
+    "paragrafi": [
+     "La maggior parte delle sciatiche migliora nell’arco di alcune settimane senza operazione. L’ernia stessa può ridursi da sola: il corpo riconosce il pezzo di disco fuori posto e, un po’ alla volta, lo riassorbe. Le ernie più grandi, a sorpresa, sono spesso quelle che si riducono di più.",
+     "Non è una promessa valida per tutti. Una parte delle persone continua ad avere dolore dopo due o tre mesi, e lì si cambia strategia."
+    ]
+   },
+   {
+    "titolo": "Che cosa fare nei primi giorni",
+    "paragrafi": [
+     "Il riposo a letto prolungato non aiuta. Uno o due giorni tranquilli vanno bene, poi conviene muoversi poco e spesso."
+    ],
+    "elenco": [
+     "Cammini, anche solo dieci minuti, più volte al giorno",
+     "Cambi posizione ogni mezz’ora: stare seduti a lungo di solito peggiora il dolore",
+     "Dorma sul fianco con un cuscino tra le ginocchia, oppure supino con un cuscino sotto",
+     "Eviti per ora di piegarsi in avanti e ruotare con un peso in mano",
+     "Il calore sulla schiena può dare sollievo"
+    ],
+    "chiusura": "I farmaci vanno scelti con il medico, soprattutto se ha problemi di stomaco, reni, cuore o pressione, o se prende già altre medicine."
+   },
+   {
+    "titolo": "Se non passa",
+    "paragrafi": [
+     "Il passo successivo è la fisioterapia, con esercizi scelti in base a quello che ho trovato in visita. Non tutti gli esercizi vanno bene per tutti: alcuni che aiutano chi ha una stenosi danno fastidio a chi ha un’ernia, e viceversa.",
+     "Quando il dolore resta forte, in alcuni casi si può proporre un’infiltrazione. Serve a calmare l’infiammazione intorno alla radice e a permettere di riprendere il movimento. Non toglie l’ernia.",
+     "L’intervento si valuta quando c’è una perdita di forza che peggiora, o quando il dolore dura da mesi nonostante le cure e la risonanza corrisponde ai disturbi. Se penso che Lei abbia bisogno di un chirurgo della colonna glielo dico, e Le spiego perché."
+    ]
+   },
+   {
+    "titolo": "Come proteggere la schiena dopo",
+    "paragrafi": [
+     "Chi ha avuto una sciatica può averne un’altra. Le abitudini che contano di più sono semplici: muoversi ogni giorno, rinforzare addome e glutei, tenere un peso adeguato, non fumare. Il fumo riduce il nutrimento dei dischi.",
+     "Per sollevare un peso, lo avvicini al corpo e pieghi le ginocchia. La differenza è grande: lo stesso peso preso lontano e con la schiena curva carica il disco circa il doppio."
+    ]
+   },
+   {
+    "titolo": "Che cosa portare in visita",
+    "paragrafi": [
+     "Porti gli esami che ha già, comprese le immagini e non solo i referti, e l’elenco delle medicine che prende. Se può, annoti da quanto dura il dolore, che cosa lo peggiora e fin dove arriva. Mi bastano queste tre risposte per cominciare bene."
+    ]
+   }
+  ]
+ },
+ "blog": [
+  {
+   "id": "storta-alla-caviglia",
+   "categoria": "Piede e caviglia",
+   "titolo": "Storta alla caviglia: quando serve la lastra e quando no",
+   "img": "/varverakis-gs4d/img/passo.webp",
+   "tempoLettura": "6 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+   "intro": "Un gradino mal calcolato, un sasso, un atterraggio storto sotto rete. La caviglia si gonfia in pochi minuti e la domanda è sempre la stessa: è rotta? Per rispondere non serve per forza una radiografia. Ci sono quattro punti da toccare e quattro passi da fare.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa si fa male in una storta",
+     "paragrafi": [
+      "Nella maggior parte dei casi il piede gira verso l’interno e a cedere sono i legamenti esterni, quelli che vanno dal malleolo del perone al piede. Il primo a soffrire è quasi sempre il peroneo-astragalico anteriore. È una fettuccia lunga un paio di centimetri, davanti al malleolo.",
+      "I legamenti possono solo stirarsi, rompersi in parte o rompersi del tutto. Il gonfiore non dice con precisione quale dei tre è successo: una caviglia molto gonfia può avere una lesione parziale."
+     ]
+    },
+    {
+     "titolo": "Quattro punti e quattro passi",
+     "paragrafi": [
+      "In pronto soccorso si usano le regole di Ottawa, nate in Canada negli anni Novanta e controllate poi su molte migliaia di persone. Servono a capire chi ha bisogno della radiografia. Si preme con un dito in quattro punti:"
+     ],
+     "elenco": [
+      "Il bordo posteriore e la punta del malleolo esterno",
+      "Il bordo posteriore e la punta del malleolo interno",
+      "La base del quinto metatarso, cioè la sporgenza a metà del bordo esterno del piede",
+      "L’osso navicolare, sul lato interno, davanti alla caviglia"
+     ],
+     "chiusura": "Se preme e l’osso fa male in uno di questi punti, oppure se non riesce a fare quattro passi, anche zoppicando, la radiografia va fatta. Se non fa male in nessuno dei quattro e i passi li fa, una frattura è molto improbabile."
+    },
+    {
+     "titolo": "Quando la regola non vale",
+     "paragrafi": [
+      "È una regola pensata per adulti lucidi. Non va usata, e si va a farsi vedere, in questi casi:"
+     ],
+     "elenco": [
+      "Bambini",
+      "Gravidanza",
+      "Gambe con poca sensibilità, per esempio per il diabete",
+      "Più traumi insieme, o alcol",
+      "Trauma di più di dieci giorni prima",
+      "Piede storto, ferita aperta, dita fredde o senza sensibilità: qui si va subito al pronto soccorso"
+     ]
+    },
+    {
+     "titolo": "Le prime 48 ore",
+     "paragrafi": [
+      "L’obiettivo è controllare il gonfiore senza bloccare tutto."
+     ],
+     "elenco": [
+      "Protegga la caviglia ed eviti i movimenti che fanno male",
+      "Metta il ghiaccio avvolto in un panno, un quarto d’ora per volta, più volte al giorno",
+      "Usi una fasciatura elastica, senza stringere troppo: le dita devono restare calde e del loro colore",
+      "Tenga il piede sollevato quando è seduto o sdraiato",
+      "Se riesce, appoggi il piede: camminare un po’, senza forzare, di solito è meglio che stare fermi"
+     ],
+     "chiusura": "Eviti massaggi energici e calore nei primi giorni: aumentano il gonfiore."
+    },
+    {
+     "titolo": "La prima settimana e quelle dopo",
+     "paragrafi": [
+      "Appena il dolore lo permette si comincia a muovere. Il movimento precoce, protetto da una cavigliera, dà in genere risultati migliori dell’immobilizzazione lunga. Il gesso si riserva alle fratture e ad alcune lesioni gravi.",
+      "Una distorsione lieve permette di tornare alle attività normali in una o due settimane. Una lesione completa richiede più tempo, spesso da sei a dodici settimane prima dello sport. Sono tempi medi: decidono la forza e l’equilibrio, non il calendario."
+     ]
+    },
+    {
+     "titolo": "L’esercizio che quasi tutti saltano",
+     "paragrafi": [
+      "Dopo una storta la caviglia perde una parte del suo senso della posizione. Il muscolo arriva in ritardo, e la seconda storta è più facile della prima.",
+      "Si allena stando in equilibrio su un piede solo. Cominci a occhi aperti vicino a un muro, trenta secondi, tre volte per lato. Quando è facile, provi mentre si lava i denti, poi su un cuscino, poi a occhi chiusi. Sembra poco. È la cosa che riduce di più il rischio di rifarsi male."
+     ]
+    },
+    {
+     "titolo": "Se la caviglia continua a cedere",
+     "paragrafi": [
+      "A distanza di qualche mese alcune persone si sentono insicure sui terreni irregolari o si procurano storte continue. È un’instabilità, e va studiata: in visita controllo quanto si muove l’articolazione e, se serve, chiedo un’ecografia o una risonanza.",
+      "Anche un dolore che resta dopo due mesi va guardato. Può nascondere una lesione della cartilagine dell’astragalo o un tendine irritato, che nei primi giorni non si vedono. Nella maggior parte dei casi un buon programma di esercizi basta. La chirurgia si considera quando la riabilitazione è stata fatta bene e la caviglia cede ancora."
+     ]
+    },
+    {
+     "titolo": "Fasciatura, tutore o plantare?",
+     "paragrafi": [
+      "La fascia elastica serve nei primi giorni, contro il gonfiore. La cavigliera serve dopo: limita il movimento laterale e lascia camminare. Si tiene di solito per qualche settimana, e poi solo durante lo sport.",
+      "Il plantare non cura una storta. Può essere utile se in visita trovo un appoggio che la favorisce, per esempio un tallone che cade molto verso l’esterno. Prima però si lavora su forza ed equilibrio, che costano meno e funzionano meglio."
+     ]
+    },
+    {
+     "titolo": "Tornare allo sport",
+     "paragrafi": [
+      "Prima di riprendere mi faccia vedere tre cose: che salta su un piede solo senza dolore, che corre in linea retta e che cambia direzione senza pensarci. Se una delle tre manca, è presto. Per i primi mesi, negli sport con salti e cambi di direzione, una cavigliera o un bendaggio aiutano."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osteoporosi",
+   "categoria": "Ossa",
+   "titolo": "Osteoporosi: la malattia che si scopre con una frattura",
+   "img": "/varverakis-gs4d/img/cammino.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+   "intro": "L’osteoporosi non fa male. È questo il problema. L’osso si svuota piano per anni, senza un segnale, finché una caduta banale o un colpo di tosse lo rompono. Si può scoprire prima, con un esame semplice e poche domande.",
+   "sezioni": [
+    {
+     "titolo": "Un osso non è un sasso",
+     "paragrafi": [
+      "L’osso è vivo. Ci sono cellule che lo consumano e altre che lo ricostruiscono, tutti i giorni, per tutta la vita. Fino ai trent’anni circa vince la costruzione. Poi le due squadre sono in pari per un po’, e lentamente comincia a vincere chi consuma.",
+      "Dentro le vertebre e vicino alle articolazioni l’osso è fatto come una spugna, con tanti piccoli pilastri intrecciati. Nell’osteoporosi i pilastri si assottigliano e qualcuno si interrompe. Da fuori l’osso ha la stessa forma, ma regge molto meno."
+     ]
+    },
+    {
+     "titolo": "Perché riguarda soprattutto le donne",
+     "paragrafi": [
+      "Gli estrogeni frenano le cellule che consumano l’osso. Con la menopausa quel freno si allenta, e nei primi anni la perdita accelera. Per questo una menopausa precoce, prima dei 45 anni, conta molto.",
+      "Gli uomini partono con ossa più robuste e perdono più lentamente, ma non sono al riparo. Dopo i settant’anni una parte importante delle fratture di femore riguarda loro."
+     ]
+    },
+    {
+     "titolo": "Chi rischia di più",
+     "paragrafi": [
+      "Alcune cose non si possono cambiare, altre sì:"
+     ],
+     "elenco": [
+      "Una frattura già avuta dopo i cinquant’anni per una caduta da poco",
+      "Un genitore con la frattura del femore",
+      "Cortisone preso per mesi",
+      "Magrezza marcata",
+      "Fumo e più di due bicchieri di alcol al giorno",
+      "Vita sedentaria, poco sole, pochi latticini",
+      "Artrite reumatoide, problemi di tiroide o paratiroidi, celiachia"
+     ]
+    },
+    {
+     "titolo": "I segnali da non ignorare",
+     "paragrafi": [
+      "Il mal di schiena improvviso e forte, a metà o in basso, dopo aver alzato una borsa o aperto una finestra, può essere una vertebra che ha ceduto. Spesso non viene riconosciuto e lo si scambia per un colpo della strega.",
+      "L’altro segnale è la statura. Se rispetto a quando era giovane ha perso più di tre o quattro centimetri, o se la schiena si è incurvata, vale la pena di fare una radiografia della colonna. Circa due cedimenti vertebrali su tre passano senza una diagnosi."
+     ]
+    },
+    {
+     "titolo": "La MOC, cioè la DXA",
+     "paragrafi": [
+      "È una densitometria: dura pochi minuti, non fa male e usa pochissimi raggi. Misura quanto minerale c’è nelle vertebre lombari e nel femore. Il risultato si legge con il T-score, che confronta il Suo osso con quello di un adulto giovane:"
+     ],
+     "elenco": [
+      "Sopra -1: nella norma",
+      "Tra -1 e -2,5: osteopenia, l’osso è un po’ più povero",
+      "Da -2,5 in giù: osteoporosi"
+     ],
+     "chiusura": "Il numero da solo non basta per decidere una cura. Lo si mette insieme agli altri fattori di rischio. Per farlo esistono calcolatori validati, FRAX e DEFRA, che stimano la probabilità di una frattura nei prossimi dieci anni."
+    },
+    {
+     "titolo": "Gli esami del sangue",
+     "paragrafi": [
+      "Prima di parlare di cura si controllano calcio, vitamina D, funzione dei reni, paratormone e pochi altri valori. Servono a scoprire se dietro l’osso fragile c’è un’altra malattia. Succede più spesso di quanto si pensi, soprattutto negli uomini."
+     ]
+    },
+    {
+     "titolo": "Che cosa può fare Lei",
+     "paragrafi": [
+      "Una parte della difesa sta nelle abitudini, a qualunque età:"
+     ],
+     "elenco": [
+      "Circa un grammo di calcio al giorno, meglio dal cibo: latte, yogurt, formaggi, acque ricche di calcio, mandorle, verdure verdi",
+      "Vitamina D: il sole aiuta, ma d’inverno e con l’età spesso serve un integratore, da dosare con il medico",
+      "Camminare tutti i giorni a passo svelto",
+      "Due volte alla settimana esercizi di forza: l’osso si rinforza dove il muscolo tira",
+      "Esercizi di equilibrio, per non cadere",
+      "Tappeti fissati, luce di notte nel corridoio, scarpe chiuse in casa"
+     ],
+     "chiusura": "Metà del lavoro è evitare la frattura, e metà delle fratture si evita non cadendo."
+    },
+    {
+     "titolo": "Quando serve una terapia",
+     "paragrafi": [
+      "Se il rischio è alto, o se una frattura da fragilità c’è già stata, i farmaci riducono la probabilità delle successive. Ce ne sono di diversi tipi: compresse settimanali, iniezioni ogni sei mesi, infusioni una volta all’anno, e farmaci che stimolano la costruzione dell’osso per i casi più gravi.",
+      "Quale usare dipende dall’età, dai reni, dallo stomaco, dai denti e da quante fratture ci sono state. La Nota 79 dell’AIFA stabilisce in quali casi il Servizio Sanitario li rimborsa. Prima di iniziare si fa un controllo dal dentista. E una cosa importante: alcune di queste cure non vanno interrotte da soli, perché l’osso perde in fretta quello che aveva guadagnato."
+     ]
+    },
+    {
+     "titolo": "Dopo una frattura",
+     "paragrafi": [
+      "Chi si è già rotto un osso per una caduta da poco ha un rischio più alto di romperne un altro, e i due anni successivi sono i più delicati. È il momento in cui la cura serve di più, ed è quello in cui spesso nessuno ne parla: si aggiusta il polso e si torna a casa. Se Le è successo, porti la lettera di dimissione in visita."
+     ]
+    },
+    {
+     "titolo": "Ogni quanto controllare",
+     "paragrafi": [
+      "Di solito la DXA si ripete dopo circa due anni, meglio sullo stesso apparecchio, altrimenti i numeri non si possono confrontare bene. Se non ha ancora fatto il primo controllo e ha più di 65 anni, o è in menopausa con uno dei fattori di rischio dell’elenco, ne parliamo in visita."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dolore-al-tallone",
+   "categoria": "Tendini",
+   "titolo": "Dolore al tallone e al gomito: quando fa male il punto in cui il tendine si attacca",
+   "img": "/varverakis-gs4d/img/riva.webp",
+   "tempoLettura": "6 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+   "intro": "Il primo passo della mattina è una puntura sotto il tallone. Oppure è il gomito, e fa male anche sollevare una bottiglia. Sembrano due problemi lontani. Hanno la stessa origine: il punto in cui un tendine si aggancia all’osso si è affaticato.",
+   "sezioni": [
+    {
+     "titolo": "L’aggancio tra corda e osso",
+     "paragrafi": [
+      "Tendini e legamenti sono corde robuste. Il punto in cui si fissano all’osso si chiama entesi. Sullo scheletro che si usa per studiare sono le zone dipinte: in rosso dove il muscolo nasce, in blu dove arriva.",
+      "È un punto delicato, perché lì un tessuto elastico diventa duro in pochi millimetri. Tutta la forza del muscolo passa da una superficie piccola. Se il carico aumenta troppo in fretta, o si ripete migliaia di volte, il tessuto non riesce a ripararsi in tempo. È l’entesopatia."
+     ]
+    },
+    {
+     "titolo": "I posti più colpiti",
+     "paragrafi": [
+      "Sono quelli che lavorano di più:"
+     ],
+     "elenco": [
+      "Sotto il tallone: la fascite plantare",
+      "Dietro il tallone: l’inserzione del tendine d’Achille",
+      "La parte esterna del gomito: l’epicondilite, il gomito del tennista",
+      "La spalla: i tendini della cuffia dei rotatori",
+      "Sotto la rotula: il ginocchio di chi salta",
+      "Il fianco dell’anca: la zona del grande trocantere"
+     ],
+     "chiusura": "Non serve essere sportivi. Il gomito del tennista viene soprattutto a chi usa il mouse, il cacciavite o le forbici per ore."
+    },
+    {
+     "titolo": "Infiammazione o usura?",
+     "paragrafi": [
+      "All’inizio può esserci un’infiammazione, con dolore durante e subito dopo lo sforzo. A riposo passa. È il momento migliore per intervenire, e di solito lo si ignora.",
+      "Dopo qualche mese il quadro cambia. Il tessuto si disorganizza e si ispessisce, e gli antinfiammatori funzionano sempre meno. Il dolore arriva anche a riposo e la mattina c’è rigidità. A volte si forma una calcificazione. Lo sperone sotto il tallone è una di queste: molte persone ce l’hanno e non sentono niente, quindi non è lo sperone in sé a fare male."
+     ]
+    },
+    {
+     "titolo": "Come lo riconosco",
+     "paragrafi": [
+      "Nella maggior parte dei casi basta la visita. Premo sul punto preciso, poi metto il muscolo sotto sforzo e vedo se il dolore è quello.",
+      "L’ecografia mostra il tendine in movimento, il suo spessore, eventuali calcificazioni e piccole lesioni. La radiografia serve per le calcificazioni più grandi, la risonanza per i casi dubbi. Se i punti dolenti sono molti e tornano spesso, chiedo gli esami del sangue: alcune malattie reumatiche cominciano così."
+     ]
+    },
+    {
+     "titolo": "Primo passo: togliere un po’ di carico",
+     "paragrafi": [
+      "Non vuol dire fermarsi del tutto. Un tendine immobile si indebolisce. Vuol dire ridurre per qualche settimana quello che fa male:"
+     ],
+     "elenco": [
+      "Per il tallone: scarpe con un po’ di rialzo, niente piedi nudi sul pavimento duro, meno salite",
+      "Per il gomito: prese larghe, polso dritto, pause frequenti",
+      "Per la spalla: evitare a lungo le mani sopra la testa",
+      "Ghiaccio un quarto d’ora dopo l’attività, se dà sollievo",
+      "Ridurre la corsa, sostituirla con bici o nuoto se non danno dolore"
+     ]
+    },
+    {
+     "titolo": "Secondo passo: esercizi, con pazienza",
+     "paragrafi": [
+      "Sono la parte che conta di più. Il tendine si ricostruisce quando riceve un carico graduale, soprattutto quando il muscolo lavora mentre si allunga.",
+      "Per il tallone un esercizio utile è salire sulle punte su un gradino, con un asciugamano arrotolato sotto le dita, e scendere lentamente contando fino a tre. Un giorno sì e uno no. Un fastidio leggero durante l’esercizio è accettabile, se il giorno dopo è tornato come prima.",
+      "Servono in genere tra le otto e le dodici settimane per vedere un cambiamento stabile. Chi smette alla terza settimana, quando va un po’ meglio, di solito ricomincia da capo."
+     ]
+    },
+    {
+     "titolo": "Onde d’urto e infiltrazioni",
+     "paragrafi": [
+      "Se dopo due o tre mesi fatti bene il dolore resta, si possono aggiungere altre cure. Le onde d’urto hanno un ruolo nelle forme croniche, in particolare al tallone e nelle calcificazioni della spalla.",
+      "Le infiltrazioni si fanno in ambulatorio, con la guida dell’ecografo quando serve precisione. Il cortisone calma il dolore per qualche settimana, ma ripetuto può indebolire il tendine: per questo lo uso con misura e non vicino al tendine d’Achille. Esistono altri prodotti, con prove scientifiche diverse da caso a caso. In visita Le dico che cosa ci si può aspettare davvero.",
+      "La chirurgia resta l’ultima possibilità, dopo molti mesi di cure fatte bene."
+     ]
+    },
+    {
+     "titolo": "Gli errori più comuni",
+     "paragrafi": [
+      "Ne vedo sempre gli stessi: fermarsi del tutto per un mese e poi ripartire come prima, cambiare tre terapie in tre settimane, fare gli esercizi solo quando fa male, massaggiare con forza il punto dolente. Anche cercare la scarpa perfetta serve a poco, se il carico resta lo stesso.",
+      "Tenga un piccolo diario: quanto ha camminato o lavorato, e quanto dolore aveva la mattina dopo. Dopo due settimane si capisce quasi sempre qual è il carico giusto da cui ripartire."
+     ]
+    },
+    {
+     "titolo": "Quando farsi vedere",
+     "paragrafi": [
+      "Se il dolore dura da più di tre o quattro settimane, se La sveglia di notte, se il tallone è gonfio e caldo. E subito, se ha sentito uno schiocco dietro la caviglia, come un colpo, e non riesce ad alzarsi sulla punta: potrebbe essersi rotto il tendine d’Achille."
+     ]
+    }
+   ]
+  }
+ ],
+ "instagram": {
+  "handle": "studio_ortopedico_varverakis",
+  "nota": "esempi di post per il Suo profilo, realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Quattro passi. Se non riesce a farli, serve la lastra.",
+    "immagine": "/varverakis-gs4d/img/passo.webp",
+    "didascalia": "Dopo una storta si preme in quattro punti e si provano quattro passi. È la regola che si usa in pronto soccorso per capire chi deve fare la radiografia.",
+    "hashtag": "#caviglia #ortopedico #cagliari"
+   },
+   {
+    "stile": "numero",
+    "numero": "4 cm",
+    "titolo": "in meno rispetto a quando era giovane? Ne parli con l’ortopedico.",
+    "didascalia": "Perdere statura non è solo questione di età. A volte è una vertebra che ha ceduto senza farsi notare. Si controlla con una radiografia e una DXA.",
+    "hashtag": "#osteoporosi #prevenzione #quartusantelena"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Il polpaccio fa male. Il problema è nella schiena.",
+    "immagine": "/varverakis-gs4d/img/vertebre.webp",
+    "didascalia": "Quando un disco tocca un nervo, il dolore si sente dove il nervo arriva. Per questo in visita Le chiedo di indicarmi la strada con un dito.",
+    "hashtag": "#sciatica #maldischiena #carbonia"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "medvap@gmail.com",
+  "luoghi": [
+   {
+    "tipo": "Studio",
+    "nome": "Quartu Sant’Elena",
+    "breve": "Via Francia 36",
+    "indirizzo": "Via Francia 36",
+    "citta": "Quartu Sant’Elena (CA)",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di Quartu Sant’Elena, via Francia 36"
+   },
+   {
+    "tipo": "Centro Medico Heka",
+    "nome": "Cagliari",
+    "breve": "Via Madre Anna del Gesù 1",
+    "indirizzo": "Via Madre Anna del Gesù 1",
+    "citta": "Cagliari",
+    "mappa": true,
+    "principale": true,
+    "frase": "il Centro Medico Heka di Cagliari"
+   },
+   {
+    "tipo": "Centro Medico Otto 20",
+    "nome": "Carbonia",
+    "breve": "Via Costituente",
+    "indirizzo": "Via Costituente",
+    "citta": "Carbonia (SU)",
+    "mappa": true,
+    "principale": false,
+    "frase": "il Centro Medico Otto 20 di Carbonia"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Mi dica dove Le fa male.",
+  "testo": "Mi scriva su WhatsApp o telefoni. Se ha radiografie, risonanze o referti li porti in visita: li guardiamo insieme.",
+  "telefono": "+393936479337",
+  "telefonoLabel": "393 647 9337",
+  "whatsapp": "393936479337",
+  "chiamaLabel": "il dottore",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita",
+  "calendario": {
+   "titolo": "Scelga il giorno",
+   "intro": "Lunedì a Quartu, martedì a Cagliari, venerdì mattina a casa Sua. Per Carbonia il giorno si concorda al telefono.",
+   "giorni": [
+    1,
+    2,
+    5
+   ],
+   "soloPomeriggio": [
+    1,
+    2
+   ],
+   "soloMattina": [
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "09:30",
+    "10:00",
+    "10:30",
+    "11:00",
+    "11:30",
+    "12:00",
+    "12:30",
+    "13:00",
+    "13:30"
+   ],
+   "pomeriggio": [
+    "15:30",
+    "16:00",
+    "16:30",
+    "17:00",
+    "17:30",
+    "18:00",
+    "18:30",
+    "19:00",
+    "19:30",
+    "20:00"
+   ],
+   "settimane": 9,
+   "notaOrari": "Orari indicativi, da confermare con il dottore.",
+   "tipi": [
+    "Prima visita",
+    "Controllo",
+    "Lettura di esami"
+   ],
+   "motivi": [
+    "Visita ortopedica",
+    "Mal di schiena o sciatica",
+    "Piede o caviglia",
+    "Osteoporosi",
+    "Trauma sportivo",
+    "Infiltrazione",
+    "Recupero dopo un intervento",
+    "Perizia o certificato"
+   ],
+   "motiviFrase": [
+    "un problema ortopedico",
+    "mal di schiena",
+    "un problema al piede o alla caviglia",
+    "un controllo dell’osteoporosi",
+    "un trauma sportivo",
+    "valutare un’infiltrazione",
+    "il recupero dopo un intervento",
+    "una perizia o un certificato medico-legale"
+   ],
+   "luoghi": [
+    {
+     "nome": "Quartu Sant’Elena, lunedì",
+     "frase": "lo studio di Quartu Sant’Elena, via Francia 36",
+     "giorni": [
+      1
+     ]
+    },
+    {
+     "nome": "Cagliari, martedì",
+     "frase": "il Centro Medico Heka di Cagliari",
+     "giorni": [
+      2
+     ]
+    },
+    {
+     "nome": "A casa mia, venerdì",
+     "frase": "casa mia",
+     "giorni": [
+      5
+     ]
+    }
+   ],
+   "privacy": null,
+   "privacyTesto": "I dati inseriti servono solo a preparare il messaggio di richiesta: non vengono salvati da questa pagina.",
+   "notePlaceholder": "Per esempio da quanto tempo ha il dolore o gli esami già fatti"
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E9EEF1",
+   "ink": "#1D2A33",
+   "muted": "#566773",
+   "line": "#CFD9DF",
+   "brand": "#7A1C2E",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#2F5D8A",
+   "deep": "#1D2A33",
+   "deep-ink": "#C2D0D9",
+   "urgenza": "#B3261E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Parkinsans:wght@500;600;700;800&family=Radio+Canada:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Parkinsans",
+  "fontTesti": "Radio Canada",
+  "fontUi": "Radio Canada",
+  "favicon": "/varverakis-gs4d/img/icona.svg"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. Lo scheletro 3D è un’illustrazione: non serve a fare diagnosi. Modello anatomico: Z-Anatomy, da BodyParts3D © The Database Center for Life Science, licenza CC BY-SA 4.0, modificato (semplificato, ricolorato, animato).",
+ "fonti": {
+  "brand": "/varverakis-gs4d/brand/brand.json",
+  "pagine": [
+   "https://www.studioortopedico.it/",
+   "https://www.studioortopedico.it/index.php/patologie/traumi-sportivi",
+   "https://www.studioortopedico.it/index.php/patologie/entesopatie"
+  ]
+ },
+ "tappe": [
+  {
+   "id": "torace",
+   "titolo": "Rosso e blu",
+   "testo": "In rosso dove nasce un muscolo, in blu dove si attacca. Tallone, gomito, spalla: spesso il dolore è proprio lì, nel punto di aggancio."
+  },
+  {
+   "id": "schiena",
+   "titolo": "La schiena",
+   "testo": "Cinque vertebre portano quasi tutto il peso. Se un disco sporge e tocca un nervo, il dolore lo sente nella gamba."
+  },
+  {
+   "id": "ossa",
+   "titolo": "Le ossa",
+   "testo": "Con l’osteoporosi una vertebra può cedere davanti, senza una caduta. La schiena si incurva e si perde qualche centimetro."
+  },
+  {
+   "id": "piede",
+   "titolo": "Il piede",
+   "testo": "Ventisei ossa e più di cento legamenti. A ogni passo di corsa reggono due o tre volte il Suo peso."
+  },
+  {
+   "id": "intero",
+   "titolo": "Le fa male dove?",
+   "testo": "Lo giri con il dito e tocchi il punto. Le dico che cosa può essere e che cosa fare intanto."
+  }
+ ],
+ "zone": [
+  {
+   "id": "collo",
+   "nome": "Collo",
+   "frase": "dolore al collo",
+   "p": [
+    0,
+    14.85,
+    0.35,
+    0.75
+   ],
+   "titolo": "Collo",
+   "puo": "Di solito è una contrattura o l’artrosi delle vertebre. Se il dolore scende nel braccio e formicolano le dita, può essere toccata una radice nervosa.",
+   "fare": "Calore, movimenti lenti e un cuscino non troppo alto. Eviti il collare, se non glielo ha prescritto un medico.",
+   "subito": "Dopo un incidente, oppure se un braccio perde forza.",
+   "mot": "Visita ortopedica"
+  },
+  {
+   "id": "spalla",
+   "nome": "Spalla",
+   "frase": "dolore alla spalla",
+   "p": [
+    -1.67,
+    13.82,
+    0.27,
+    1.0
+   ],
+   "titolo": "Spalla",
+   "puo": "Spesso sono i tendini della cuffia dei rotatori. Fa male alzare il braccio, e di notte su quel fianco non si dorme. Se la spalla si blocca del tutto può essere una capsulite.",
+   "fare": "Eviti di lavorare con le mani sopra la testa, ma continui a muoverla sotto l’altezza della spalla.",
+   "subito": "Dopo una caduta, se non riesce più ad alzare il braccio o la spalla ha cambiato forma.",
+   "mot": "Visita ortopedica"
+  },
+  {
+   "id": "gomito",
+   "nome": "Gomito",
+   "frase": "dolore al gomito",
+   "p": [
+    -2.2,
+    11.02,
+    0.15,
+    0.8
+   ],
+   "titolo": "Gomito",
+   "puo": "All’esterno è di solito un’epicondilite, il gomito del tennista. All’interno, quello del golfista. Viene soprattutto con i movimenti ripetuti del polso.",
+   "fare": "Prese larghe, polso dritto, pause. Gli esercizi contano più del tutore.",
+   "subito": "Se dopo un colpo non riesce a stenderlo.",
+   "mot": "Visita ortopedica"
+  },
+  {
+   "id": "mano",
+   "nome": "Mano e polso",
+   "frase": "dolore alla mano e al polso",
+   "p": [
+    -2.75,
+    8.25,
+    0.95,
+    1.05
+   ],
+   "titolo": "Mano e polso",
+   "puo": "Il formicolio notturno alle prime tre dita fa pensare al tunnel carpale. Il dolore alla base del pollice, all’artrosi o a un tendine irritato.",
+   "fare": "Un tutore di notte, con il polso dritto, può alleviare il formicolio.",
+   "subito": "Dopo una caduta sulla mano aperta, se fa male alla base del pollice: lo scafoide si rompe anche senza gonfiarsi molto.",
+   "mot": "Visita ortopedica"
+  },
+  {
+   "id": "dorso",
+   "nome": "Dorso",
+   "frase": "dolore al dorso",
+   "p": [
+    0,
+    12.6,
+    -0.25,
+    1.15
+   ],
+   "titolo": "Dorso",
+   "puo": "Quasi sempre è muscolare. Dopo i sessant’anni, un dolore improvviso qui può venire da una vertebra che ha ceduto per l’osteoporosi.",
+   "fare": "Si muova, cambi spesso posizione, rinforzi i muscoli tra le scapole.",
+   "subito": "Se il dolore al petto o al dorso toglie il fiato o arriva con sudorazione: chiami il 118.",
+   "mot": "Mal di schiena o sciatica"
+  },
+  {
+   "id": "schiena",
+   "nome": "Schiena bassa",
+   "frase": "mal di schiena",
+   "p": [
+    0,
+    9.95,
+    0.2,
+    1.25
+   ],
+   "titolo": "Schiena bassa",
+   "puo": "Nella gran parte dei casi sono muscoli e piccole articolazioni, e passa in qualche settimana. Se scende sotto il ginocchio può essere un’ernia che tocca un nervo.",
+   "fare": "Continui a camminare. Il letto per più di due giorni peggiora le cose.",
+   "subito": "Se perde forza in una gamba, non riesce a urinare o non sente la zona tra le gambe.",
+   "mot": "Mal di schiena o sciatica"
+  },
+  {
+   "id": "anca",
+   "nome": "Anca",
+   "frase": "dolore all’anca",
+   "p": [
+    -1.0,
+    8.6,
+    0.45,
+    1.05
+   ],
+   "titolo": "Anca",
+   "puo": "Se fa male all’inguine, spesso è l’articolazione: artrosi o conflitto. Se fa male sul fianco e non riesce a dormirci sopra, di solito sono i tendini.",
+   "fare": "Bici e nuoto vanno bene. Eviti di accavallare le gambe e le sedie basse.",
+   "subito": "Dopo una caduta, se non riesce ad appoggiare il piede o la gamba sembra più corta.",
+   "mot": "Visita ortopedica"
+  },
+  {
+   "id": "ginocchio",
+   "nome": "Ginocchio",
+   "frase": "dolore al ginocchio",
+   "p": [
+    -0.74,
+    4.5,
+    0.2,
+    0.95
+   ],
+   "titolo": "Ginocchio",
+   "puo": "Dopo una torsione: menisco o legamenti. Davanti, scendendo le scale: la rotula. Dopo i cinquant’anni, con rigidità al mattino: spesso artrosi.",
+   "fare": "Ghiaccio se è gonfio. Rinforzare la coscia aiuta quasi tutte le ginocchia.",
+   "subito": "Se si blocca e non si stende, o se è caldo, gonfio e ha la febbre.",
+   "mot": "Visita ortopedica"
+  },
+  {
+   "id": "caviglia",
+   "nome": "Caviglia",
+   "frase": "dolore alla caviglia",
+   "p": [
+    -0.75,
+    0.85,
+    0.1,
+    0.62
+   ],
+   "titolo": "Caviglia",
+   "puo": "Il più delle volte è una distorsione dei legamenti esterni. Se cede spesso, è rimasta instabile.",
+   "fare": "Ghiaccio, fascia elastica, piede sollevato. Appena può, la muova.",
+   "subito": "Se non riesce a fare quattro passi. Più sotto trova la prova completa.",
+   "mot": "Piede o caviglia"
+  },
+  {
+   "id": "tallone",
+   "nome": "Tallone",
+   "frase": "dolore al tallone",
+   "p": [
+    -0.75,
+    0.3,
+    -0.2,
+    0.6
+   ],
+   "titolo": "Tallone",
+   "puo": "La puntura sotto il tallone ai primi passi del mattino è quasi sempre fascite plantare. Dietro, è il tendine d’Achille.",
+   "fare": "Scarpe con un po’ di rialzo e stretching del polpaccio due volte al giorno.",
+   "subito": "Se ha sentito uno schiocco dietro la caviglia e non riesce ad alzarsi sulla punta.",
+   "mot": "Piede o caviglia"
+  },
+  {
+   "id": "avampiede",
+   "nome": "Avampiede",
+   "frase": "dolore all’avampiede",
+   "p": [
+    -1.05,
+    0.28,
+    1.25,
+    0.95
+   ],
+   "titolo": "Avampiede",
+   "puo": "Alluce valgo, dita a martello, sovraccarico dei metatarsi. In chi corre, un dolore preciso su un osso può essere una frattura da stress.",
+   "fare": "Scarpe larghe in punta. Se corre, si fermi finché non sa che cos’è.",
+   "subito": "Se ha il diabete e c’è una ferita, anche piccola e senza dolore.",
+   "mot": "Piede o caviglia"
+  }
+ ],
+ "sport": [
+  {
+   "id": "corsa",
+   "nome": "Corsa",
+   "v": [
+    {
+     "nome": "Tallone",
+     "cosa": "fascite plantare",
+     "z": "tallone"
+    },
+    {
+     "nome": "Tibia",
+     "cosa": "periostite, fratture da stress",
+     "z": "tibia"
+    },
+    {
+     "nome": "Ginocchio",
+     "cosa": "bandelletta ileotibiale",
+     "z": "ginocchio"
+    }
+   ],
+   "nota": "Sono quasi tutti problemi di carico: troppi chilometri, troppo in fretta, o scarpe finite."
+  },
+  {
+   "id": "calcio",
+   "nome": "Calcio",
+   "v": [
+    {
+     "nome": "Ginocchio",
+     "cosa": "crociati e menischi",
+     "z": "ginocchio"
+    },
+    {
+     "nome": "Caviglia",
+     "cosa": "distorsioni",
+     "z": "caviglia"
+    },
+    {
+     "nome": "Anca",
+     "cosa": "pubalgia",
+     "z": "anca"
+    }
+   ],
+   "nota": "Il crociato si rompe spesso senza contrasto, cambiando direzione. La forza della coscia è la prima difesa."
+  },
+  {
+   "id": "pallavolo",
+   "nome": "Pallavolo e basket",
+   "v": [
+    {
+     "nome": "Ginocchio",
+     "cosa": "il ginocchio di chi salta",
+     "z": "ginocchio"
+    },
+    {
+     "nome": "Caviglia",
+     "cosa": "distorsioni all’atterraggio",
+     "z": "caviglia"
+    },
+    {
+     "nome": "Schiena",
+     "cosa": "lombalgia da iperestensione",
+     "z": "schiena"
+    }
+   ],
+   "nota": "Anche le dita: quello «insaccato» va guardato, a volte è una frattura."
+  },
+  {
+   "id": "tennis",
+   "nome": "Tennis e padel",
+   "v": [
+    {
+     "nome": "Gomito",
+     "cosa": "epicondilite",
+     "z": "gomito"
+    },
+    {
+     "nome": "Spalla",
+     "cosa": "cuffia dei rotatori",
+     "z": "spalla"
+    },
+    {
+     "nome": "Polso",
+     "cosa": "tendiniti",
+     "z": "mano"
+    }
+   ],
+   "nota": "Il gomito dipende molto dal gesto e dall’attrezzo: impugnatura, corde, peso della racchetta."
+  },
+  {
+   "id": "bici",
+   "nome": "Ciclismo",
+   "v": [
+    {
+     "nome": "Ginocchio",
+     "cosa": "tendinite rotulea",
+     "z": "ginocchio"
+    },
+    {
+     "nome": "Schiena",
+     "cosa": "lombalgia",
+     "z": "schiena"
+    },
+    {
+     "nome": "Polso",
+     "cosa": "formicolio alle mani",
+     "z": "mano"
+    }
+   ],
+   "nota": "Prima del ginocchio si guarda la bici: altezza e arretramento della sella cambiano tutto."
+  },
+  {
+   "id": "nuoto",
+   "nome": "Nuoto",
+   "v": [
+    {
+     "nome": "Spalla",
+     "cosa": "la spalla del nuotatore",
+     "z": "spalla"
+    },
+    {
+     "nome": "Schiena",
+     "cosa": "dolore con delfino e rana",
+     "z": "schiena"
+    },
+    {
+     "nome": "Ginocchio",
+     "cosa": "il ginocchio del ranista",
+     "z": "ginocchio"
+    }
+   ],
+   "nota": "È uno sport a basso impatto, ma la spalla ripete lo stesso gesto migliaia di volte a settimana."
+  },
+  {
+   "id": "sci",
+   "nome": "Sci e snowboard",
+   "v": [
+    {
+     "nome": "Ginocchio",
+     "cosa": "crociato anteriore e collaterali",
+     "z": "ginocchio"
+    },
+    {
+     "nome": "Polso",
+     "cosa": "fratture, soprattutto in snowboard",
+     "z": "mano"
+    },
+    {
+     "nome": "Spalla",
+     "cosa": "lussazioni",
+     "z": "spalla"
+    }
+   ],
+   "nota": "In più il pollice dello sciatore: il bastoncino resta in mano e il legamento cede."
+  },
+  {
+   "id": "pesi",
+   "nome": "Palestra",
+   "v": [
+    {
+     "nome": "Schiena",
+     "cosa": "ernie e contratture",
+     "z": "schiena"
+    },
+    {
+     "nome": "Spalla",
+     "cosa": "cuffia e conflitto",
+     "z": "spalla"
+    },
+    {
+     "nome": "Gomito",
+     "cosa": "tendiniti da presa",
+     "z": "gomito"
+    }
+   ],
+   "nota": "Squat e stacchi non fanno male alla schiena. Fatti male, con troppo peso, sì."
+  }
+ ],
+ "servizi": [
+  {
+   "nome": "Visita ortopedica",
+   "mot": "Visita ortopedica",
+   "voci": [
+    "Ortopedia",
+    "Traumatologia dello sport",
+    "Patologie della colonna",
+    "Patologie del piede",
+    "Osteoporosi e osteopenia",
+    "Artrosi"
+   ]
+  },
+  {
+   "nome": "In ambulatorio",
+   "mot": "Infiltrazione",
+   "voci": [
+    "Infiltrazioni articolari e vicino ai tendini, anche ecoguidate",
+    "Artrocentesi",
+    "Medicazioni semplici e avanzate",
+    "Bendaggi articolari",
+    "Stecche e apparecchi gessati"
+   ]
+  },
+  {
+   "nome": "Sport e recupero",
+   "mot": "Recupero dopo un intervento",
+   "voci": [
+    "Prevenzione degli infortuni",
+    "Recupero prima e dopo un intervento",
+    "Rieducazione per il singolo sport",
+    "Fisioterapia sportiva"
+   ]
+  },
+  {
+   "nome": "A casa Sua",
+   "mot": "Visita ortopedica",
+   "casa": true,
+   "voci": [
+    "Prima visita ortopedica",
+    "Visite di controllo",
+    "Fisioterapia a domicilio"
+   ]
+  },
+  {
+   "nome": "Medico-legale",
+   "mot": "Perizia o certificato",
+   "voci": [
+    "Perizie semplici e complesse",
+    "Perizie e certificati di invalidità",
+    "Domande di invalidità civile, L. 104 e L. 68",
+    "Certificati di guarigione"
+   ]
+  }
+ ],
+ "livelli": [
+  {
+   "id": "L3",
+   "radice": "L4",
+   "disco": "L3-L4",
+   "dove": "Davanti alla coscia, fino al ginocchio e all’interno della gamba.",
+   "forza": "Fa fatica ad alzarsi da una sedia bassa o a salire le scale."
+  },
+  {
+   "id": "L4",
+   "radice": "L5",
+   "disco": "L4-L5",
+   "dove": "Sul fianco della gamba, poi sul dorso del piede fino all’alluce.",
+   "forza": "Fa fatica a camminare sui talloni. L’alluce non si alza bene."
+  },
+  {
+   "id": "L5",
+   "radice": "S1",
+   "disco": "L5-S1",
+   "dove": "Dietro la coscia e il polpaccio, fino al tallone e al bordo esterno del piede.",
+   "forza": "Fa fatica ad alzarsi sulle punte con quella gamba."
+  }
+ ],
+ "posture": [
+  {
+   "id": "supino",
+   "nome": "Sdraiato",
+   "v": 0.1,
+   "testo": "È la posizione che scarica di più. Un cuscino sotto le ginocchia aiuta."
+  },
+  {
+   "id": "scomposto",
+   "nome": "Seduto, appoggiato allo schienale",
+   "v": 0.27,
+   "testo": "Lo schienale prende una parte del peso. Va bene, purché si alzi ogni mezz’ora."
+  },
+  {
+   "id": "seduto",
+   "nome": "Seduto senza appoggio",
+   "v": 0.46,
+   "testo": "Più o meno come stare in piedi. Per anni si è pensato che fosse molto peggio."
+  },
+  {
+   "id": "piedi",
+   "nome": "In piedi",
+   "v": 0.5,
+   "testo": "È il punto di partenza per confrontare le altre posizioni."
+  },
+  {
+   "id": "chinato",
+   "nome": "Chinato in avanti",
+   "v": 1.1,
+   "testo": "Il doppio dello stare in piedi, senza niente in mano. Succede lavandosi i denti o rifacendo il letto."
+  },
+  {
+   "id": "vicino",
+   "nome": "20 kg, vicino al corpo",
+   "v": 1.1,
+   "testo": "Con il peso contro il petto e la schiena dritta si carica come a chinarsi senza niente."
+  },
+  {
+   "id": "gambe",
+   "nome": "20 kg, piegando le ginocchia",
+   "v": 1.7,
+   "testo": "Meglio che con la schiena curva, ma conta anche tenere il peso vicino."
+  },
+  {
+   "id": "curvo",
+   "nome": "20 kg, con la schiena curva",
+   "v": 2.3,
+   "testo": "Quasi cinque volte lo stare in piedi. È il modo in cui solleviamo quasi tutti."
+  }
+ ],
+ "cibi": [
+  {
+   "n": "Latte, un bicchiere",
+   "mg": 240
+  },
+  {
+   "n": "Yogurt, un vasetto",
+   "mg": 150
+  },
+  {
+   "n": "Parmigiano, 30 g",
+   "mg": 340
+  },
+  {
+   "n": "Mozzarella, 100 g",
+   "mg": 400
+  },
+  {
+   "n": "Mandorle, 30 g",
+   "mg": 75
+  },
+  {
+   "n": "Broccoli, un piatto",
+   "mg": 90
+  },
+  {
+   "n": "Sardine, 100 g",
+   "mg": 250
+  },
+  {
+   "n": "Acqua ricca di calcio, mezzo litro",
+   "mg": 150
+  }
+ ]
+}

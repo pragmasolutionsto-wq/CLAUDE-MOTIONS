@@ -10,7 +10,8 @@ const { m } = Astro.props;
 const c = m.prenota.calendario;
 const box = m.hero.box;
 const cfg = {
-  giorni: c.giorni, mattina: c.mattina, pomeriggio: c.pomeriggio, settimane: c.settimane, soloPom: (c as any).soloPomeriggio || [],
+  giorni: c.giorni, mattina: c.mattina, pomeriggio: c.pomeriggio, settimane: c.settimane, soloPom: (c as any).soloPomeriggio || [], soloMat: (c as any).soloMattina || [],
+  ...((c as any).luoghi?.some((l: any) => l.giorni) ? { giorniSede: Object.fromEntries((c as any).luoghi.map((l: any) => [l.frase, l.giorni])) } : {}),
   wa: m.prenota.whatsapp ? String(m.prenota.whatsapp).replace(/\D/g, '') : '',
   email: emailRichieste(m), oggetto: m.prenota.oggettoMail, saluto: (m.prenota as any).saluto || 'Dottore',
 };

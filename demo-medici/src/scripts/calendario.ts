@@ -1,5 +1,5 @@
 // Calendario di richiesta prenotazione: giorno → orario → dati → invio (WhatsApp o mail già compilati).
-type Cfg = { giorni: number[]; mattina: string[]; pomeriggio: string[]; settimane: number; wa: string; email: string; oggetto: string; saluto?: string; soloPom?: number[] };
+type Cfg = { giorni: number[]; mattina: string[]; pomeriggio: string[]; settimane: number; wa: string; email: string; oggetto: string; saluto?: string; soloPom?: number[]; soloMat?: number[]; giorniSede?: Record<string, number[]> };
 
 const sez = document.querySelector<HTMLElement>('[data-calendario]');
 if (sez) {
@@ -35,7 +35,10 @@ if (sez) {
     ['01-01', '01-06', '04-25', '05-01', '06-02', '06-24', '08-15', '11-01', '12-08', '12-25', '12-26'].forEach((md) => festivi.add(`${y}-${md}`));
     const pm = pasqua(y); pm.setDate(pm.getDate() + 1); festivi.add(iso(pm)); // Pasquetta
   }
-  const prenotabile = (d: Date) => d >= primo && d <= ultimo && cfg.giorni.includes(d.getDay()) && !festivi.has(iso(d));
+  // giorni diversi per ogni sede (luoghi[].giorni nel JSON): vale la sede scelta nel form
+  const selSede = form.elements.namedItem('sede') as HTMLSelectElement | null;
+  const giorniAperti = () => cfg.giorniSede?.[selSede?.value || ''] || cfg.giorni;
+  const prenotabile = (d: Date) => d >= primo && d <= ultimo && giorniAperti().includes(d.getDay()) && !festivi.has(iso(d));
 
   const fmtMese = new Intl.DateTimeFormat('it-IT', { month: 'long', year: 'numeric' });
   const fmtLungo = new Intl.DateTimeFormat('it-IT', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
@@ -44,6 +47,10 @@ if (sez) {
   let vista = new Date(primo.getFullYear(), primo.getMonth(), 1);
   let giorno: Date | null = null;
   let ora: string | null = null;
+
+  // se nel mese non ci sono più giorni liberi si parte dal primo mese che ne ha
+  const vaiAlPrimo = () => { const fine = new Date(vista.getFullYear(), vista.getMonth() + 1, 0); for (let d = new Date(Math.max(+vista, +primo)); d <= ultimo; d = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1)) if (prenotabile(d)) { if (d > fine) vista = new Date(d.getFullYear(), d.getMonth(), 1); return; } };
+  vaiAlPrimo();
 
   const passo = (n: number) => sez.querySelectorAll<HTMLElement>('[data-passo]').forEach((li) => {
     const i = Number(li.dataset.passo); const c = li.querySelector('span')!;
@@ -65,8 +72,8 @@ if (sez) {
       const box = sez.querySelector<HTMLElement>(`[data-slot="${k}"]`);
       if (!box) return;
       box.innerHTML = '';
-      const via = k === 'mattina' && !!cfg.soloPom?.includes(giorno!.getDay()); // giorni con solo il pomeriggio
-      box.hidden = via; box.classList.toggle('hidden', via); box.previousElementSibling?.classList.toggle('hidden', via); if (via) { if (ora && cfg.mattina.includes(ora)) { ora = null; aggiornaRiep(); } return; }
+      const via = !!(k === 'mattina' ? cfg.soloPom : cfg.soloMat)?.includes(giorno!.getDay()); // giorni con solo il pomeriggio (o solo la mattina)
+      box.hidden = via; box.classList.toggle('hidden', via); box.previousElementSibling?.classList.toggle('hidden', via); if (via) { if (ora && cfg[k].includes(ora)) { ora = null; aggiornaRiep(); } return; }
       cfg[k].forEach((h) => {
         const b = document.createElement('button');
         b.type = 'button'; b.className = 'slot'; b.textContent = h; b.dataset.ora = h;
@@ -108,6 +115,8 @@ if (sez) {
 
   prec.addEventListener('click', () => { vista = new Date(vista.getFullYear(), vista.getMonth() - 1, 1); disegnaMese(); });
   succ.addEventListener('click', () => { vista = new Date(vista.getFullYear(), vista.getMonth() + 1, 1); disegnaMese(); });
+
+  if (cfg.giorniSede && selSede) selSede.addEventListener('change', () => { if (giorno && !prenotabile(giorno)) { giorno = null; ora = null; disegnaOrari(); aggiornaRiep(); } vaiAlPrimo(); disegnaMese(); });
 
   // Allinea motivo e sede con le scelte fatte nel box in alto
   document.querySelectorAll<HTMLElement>('[data-chip]').forEach((ch) => ch.addEventListener('click', () => {

@@ -1,0 +1,24 @@
+{
+ "medico": "Dott. Andrea Panajotis Varverakis",
+ "specialita": "Ortopedia e Traumatologia",
+ "sito": "https://www.studioortopedico.it/",
+ "instagram": "studio_ortopedico_varverakis",
+ "logo": "nessun logo proprio",
+ "colori": {
+  "maglione": "#7A1C2E (foto vera)",
+  "parete": "#5F717D (foto vera)",
+  "blu_inserzioni": "#2F5D8A"
+ },
+ "font_demo": "Parkinsans + Radio Canada",
+ "foto": "vera: foto-scheletro.jpg 2448x3264, unica. Le altre due foto del sito (sala operatoria, in piedi) sembrano generate con AI: non usate",
+ "discrepanze": [
+  "Quartu: via Francia 36 nella pagina sedi, via Liri 2 nel profilo. In demo via Francia, da confermare",
+  "mappa di Cagliari punta a via Crespellani 11",
+  "Carbonia: niente civico né giorni"
+ ],
+ "contatti": {
+  "telefono": "393 6479337",
+  "whatsapp": "393936479337 (link wa.me sul sito)",
+  "email": "medvap@gmail.com"
+ }
+}

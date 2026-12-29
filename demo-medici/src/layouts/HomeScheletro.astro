@@ -1,0 +1,145 @@
+---
+// Layout "scheletro" (prima demo: Dott. Andrea Varverakis, ortopedico, Cagliari/Quartu/Carbonia).
+// La sua foto vera lo ritrae abbracciato allo scheletro dello studio: allo scroll lui svanisce, lo scheletro resta e diventa 3D nello stesso punto (scripts/scheletro3d.ts).
+// Parkinsans + Radio Canada, bordeaux del suo maglione #7A1C2E, blu delle inserzioni #2F5D8A, parete dello studio #5C6F7C. Prefisso CSS sk-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const mot = x.motivi as any[]; const L = x.sedi.luoghi as any[];
+const wa = (t: string) => `https://wa.me/${P.whatsapp}?text=${encodeURIComponent(t)}`;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Dove fa male', '#dove'], ['Schiena', '#schiena'], ['Caviglia', '#caviglia'], ['Ossa', '#ossa'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'sk-h2 font-head';
+const punti = [['esterno', 'Malleolo esterno', 'il bordo dietro e la punta'], ['interno', 'Malleolo interno', 'il bordo dietro e la punta'], ['quinto', 'Bordo esterno del piede', 'la sporgenza a metà'], ['scafoide', 'Lato interno del piede', 'l’osso davanti alla caviglia']];
+const max = 2.3;
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="min-w-0 font-head leading-[1.1]" aria-label="Dott. Andrea Varverakis, inizio pagina"><span class="block whitespace-nowrap text-[17px] font-bold sm:text-[19px]">Andrea Varverakis</span><span class="block whitespace-nowrap font-sans text-[13px] text-muted">Ortopedico e traumatologo</span></a>
+    <nav class="hidden items-center gap-6 whitespace-nowrap text-[15.5px] font-medium xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+    <div class="flex shrink-0 items-center gap-5"><a href={telHref(P.telefono)} class="hidden text-[16px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a><a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15px]">Prenoti</a></div>
+  </div></header>
+
+  <main class="sk">
+    <section class="sk-scena" data-scena id="come-lavoro">
+      <div class="sk-hero" data-hero-section>
+        <div class="sk-hero__t" data-pannello>
+          <h1 class="sk-h1 font-head"><span class="sk-riga"><span data-riga>Mi chiami</span></span><span class="sk-riga"><span data-riga>Dottor Andrea.</span></span></h1>
+          <p class="mt-4 max-w-[30rem] text-[18.5px] leading-relaxed" data-entra>{x.hero.testo}</p>
+          <div class="sk-box mt-7" data-entra>
+            <label><span>Che cosa Le succede?</span><select data-motivo-h>{mot.map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label>
+            <label><span>Dove preferisce?</span><select data-dove-h><option value="a Quartu Sant’Elena">Quartu, il lunedì</option><option value="a Cagliari">Cagliari, il martedì</option><option value="a casa mia">A casa mia, il venerdì</option><option value="a Carbonia">Carbonia, su accordo</option></select></label>
+            <div class="sk-box__b"><a class="btn btn-primary" data-invia target="_blank" rel="noopener" href={wa(`Buongiorno Dottore, vorrei prenotare una visita per ${mot[0].frase}, a Quartu Sant’Elena.`)}><Icona nome="commento" /> Mi scriva</a><a class="btn sk-bordo-s" href={telHref(P.telefono)}><Icona nome="tel" /> {P.telefonoLabel}</a></div>
+          </div>
+        </div>
+        <figure class="sk-hero__f"><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1500" height="2000" fetchpriority="high" /></figure>
+      </div>
+      <div class="sk-palco" data-palco>
+        <canvas data-c-scena aria-hidden="true"></canvas>
+        <img data-foto src={foto.ritratto} alt="" width="1500" height="2000" />
+        <ol class="sk-tappe">{(x.tappe as any[]).map((t, i) => <li data-tappa={i}><img src={`${I}sk-${t.id}.webp`} alt="" width="640" height="800" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+      </div>
+    </section>
+
+    <!-- DOVE FA MALE -->
+    <section class="sk-dove" id="dove" aria-labelledby="t-dove"><div class="sk-largo">
+      <div class="sk-dove__v" data-q-dove><canvas data-c-dove role="img" aria-label="Scheletro da girare: tocchi il punto che Le fa male"></canvas><img data-ris="dove" hidden src={`${I}sk-intero.webp`} alt="Scheletro intero" width="640" height="800" loading="lazy" /><button type="button" class="sk-gira" data-gira>Lo giri di spalle</button></div>
+      <div><h2 id="t-dove" class={h2}>Dove Le fa male?</h2>
+        <p class="mt-4 max-w-lg text-[18px] leading-relaxed">Tocchi lo scheletro o scelga dall’elenco. Se si è fatto male facendo sport, parta da quello.</p>
+        <div class="sk-interr mt-6" role="group" aria-label="Come cercare"><button type="button" data-modo-d="zona" aria-pressed="true">Per punto</button><button type="button" data-modo-d="sport" aria-pressed="false">Per sport</button></div>
+        <div data-pan="zona"><div class="sk-chips mt-5" role="group" aria-label="Punto del dolore">{(x.zone as any[]).map((z) => <button type="button" data-zona={z.id} aria-pressed="false">{z.nome}</button>)}</div>
+          <div class="sk-esito" data-zona-e aria-live="polite"></div></div>
+        <div data-pan="sport" hidden><div class="sk-chips mt-5" role="group" aria-label="Sport">{(x.sport as any[]).map((z) => <button type="button" data-sport={z.id} aria-pressed="false">{z.nome}</button>)}</div>
+          <div class="sk-esito" data-sport-e aria-live="polite"></div></div>
+        <a class="btn btn-primary mt-6" data-dove-m target="_blank" rel="noopener" href={wa('Buongiorno Dottore, vorrei prenotare una visita.')}><Icona nome="commento" /> Me lo scriva</a></div>
+    </div></section>
+
+    <!-- SCHIENA -->
+    <section class="sk-sch" id="schiena" aria-labelledby="t-sch"><div class="sk-largo sk-due">
+      <div class="sk-due__v"><canvas data-c-liv role="img" aria-label="Colonna lombare vista da dietro con il disco e il percorso del dolore nella gamba"></canvas><img data-ris="liv" hidden src={`${I}sk-schiena.webp`} alt="Colonna lombare con un disco che tocca il nervo" width="640" height="800" loading="lazy" /></div>
+      <div><h2 id="t-sch" class={h2}>Il dolore scende nella gamba?</h2>
+        <p class="mt-4 max-w-lg text-[18px] leading-relaxed text-deep-ink">La strada che fa dice quale nervo è toccato. Scelga quella che somiglia alla Sua.</p>
+        <div class="sk-strade" role="group" aria-label="Percorso del dolore">{(x.livelli as any[]).map((l, i) => <button type="button" data-liv={l.id} aria-pressed={i === 2 ? 'true' : 'false'}><b class="font-head">Radice {l.radice}</b><span>{l.dove}</span></button>)}</div>
+        <p class="mt-5 max-w-lg text-[17.5px] leading-relaxed" data-liv-t aria-live="polite"></p>
+        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3"><a class="btn sk-bianco" data-liv-m target="_blank" rel="noopener" href={wa('Buongiorno Dottore, ho la sciatica.')}><Icona nome="commento" /> Me lo descriva</a><a href={`/${m.slug}/articolo`} class="sk-link sk-link--sc">Tutto sulla sciatica</a></div>
+        <p class="sk-avv">Non riesce a urinare, o non sente più la zona tra le gambe? Vada subito al pronto soccorso.</p></div>
+    </div>
+    <div class="sk-largo sk-post"><div class="sk-post__t"><h3 class="font-head">Quanto pesa ogni posizione sul disco</h3><p class="mt-4 text-[17.5px] leading-relaxed text-deep-ink">Nel 1999 un gruppo di ricercatori tedeschi ha messo un sensore dentro il disco di un volontario e lo ha lasciato vivere una giornata normale. Tocchi una riga.</p>
+        <div class="sk-barre" role="group" aria-label="Posizione">{(x.posture as any[]).map((p) => <button type="button" data-post={p.id} aria-pressed={p.id === 'piedi' ? 'true' : 'false'}><span>{p.nome}</span><i style={`--l:${(p.v / max).toFixed(3)}`}></i><b class="font-head">{p.v === 0.5 ? '1' : (p.v / 0.5).toFixed(1).replace('.', ',')}×</b></button>)}</div>
+        <p class="sk-post__d" data-post-t aria-live="polite"></p><p class="mt-3 text-[14.5px] text-deep-ink">Lo stare in piedi vale 1. Misure di Wilke e colleghi, Spine 1999, su una sola persona: servono per confrontare, non per calcolare.</p></div>
+      <div class="sk-post__v"><canvas data-c-post role="img" aria-label="Scheletro nella posizione scelta"></canvas><img data-ris="post" hidden src={`${I}sk-schiena.webp`} alt="" width="640" height="800" loading="lazy" /></div></div>
+    </section>
+
+    <!-- CAVIGLIA -->
+    <section class="sk-cav" id="caviglia" aria-labelledby="t-cav"><div class="sk-largo sk-due">
+      <div class="sk-due__v"><canvas data-c-cav role="img" aria-label="Piede destro con i quattro punti da premere"></canvas><img data-ris="cav" hidden src={`${I}sk-piede.webp`} alt="Ossa del piede e della caviglia" width="640" height="800" loading="lazy" /></div>
+      <div><h2 id="t-cav" class={h2}>Ha preso una storta. Serve la lastra?</h2>
+        <p class="mt-4 max-w-lg text-[18px] leading-relaxed">In pronto soccorso si usano le regole di Ottawa. Prema con un dito sull’osso, in quattro punti, e segni dove fa male.</p>
+        <div class="sk-punti">{punti.map(([id, n, d]) => <button type="button" data-punto={id} aria-pressed="false"><b class="font-head">{n}</b><span>{d}</span><i>non fa male</i></button>)}</div>
+        <div class="sk-passi"><p class="font-head">Riesce a fare quattro passi, anche zoppicando?</p><div class="sk-interr" role="group" aria-label="Riesce a fare quattro passi"><button type="button" data-passi="si" aria-pressed="true">Sì</button><button type="button" data-passi="no" aria-pressed="false">No</button></div></div>
+        <div class="sk-verd" data-verd aria-live="polite"><p class="font-head" data-verd-t></p><p data-verd-d></p></div>
+        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3"><a class="btn btn-primary" data-cav-m target="_blank" rel="noopener" href={wa('Buongiorno Dottore, ho preso una storta alla caviglia.')}><Icona nome="commento" /> Mi scriva l’esito</a><a href={`/${m.slug}/blog/storta-alla-caviglia`} class="sk-link">Che cosa fare nelle prime 48 ore</a></div>
+        <p class="mt-5 max-w-lg text-[15px] leading-relaxed text-muted">Vale per gli adulti. Non per bambini, gravidanza, diabete con poca sensibilità ai piedi, o traumi di più di dieci giorni fa. Con un piede storto, una ferita o dita fredde vada al pronto soccorso.</p></div>
+    </div></section>
+
+    <!-- OSSA -->
+    <section class="sk-ossa" id="ossa" aria-labelledby="t-ossa"><div class="sk-largo">
+      <h2 id="t-ossa" class={h2} data-reveal>L’osso si svuota senza farsi sentire</h2>
+      <div class="sk-ossa__g">
+        <div class="sk-ossa__a"><canvas data-c-osso role="img" aria-label="Interno dell’osso ingrandito all’età scelta"></canvas><img data-ris="osso" hidden src={`${I}osso.webp`} alt="Interno di un osso, a spugna" width="640" height="640" loading="lazy" />
+          <div class="sk-interr mt-5" role="group" aria-label="Donna o uomo"><button type="button" data-sesso="d" aria-pressed="true">Donna</button><button type="button" data-sesso="u" aria-pressed="false">Uomo</button></div>
+          <label class="sk-rng"><span class="font-head">A <b data-eta-n>35</b> anni</span><input type="range" min="25" max="90" value="35" data-eta aria-label="Età" /></label><p class="sk-ossa__p" data-eta-t aria-live="polite"></p><p class="mt-2 text-[14.5px] text-muted">Medie indicative: il Suo osso lo misura la MOC.</p></div>
+        <div class="sk-ossa__b"><canvas data-c-crollo role="img" aria-label="Colonna di profilo: con la perdita di statura una vertebra cede"></canvas><img data-ris="crollo" hidden src={`${I}sk-ossa.webp`} alt="Colonna di profilo con una vertebra ceduta" width="640" height="800" loading="lazy" />
+          <label class="sk-rng"><span class="font-head">Ho perso <b data-cm-n>0</b> cm di statura</span><input type="range" min="0" max="8" value="0" data-cm aria-label="Centimetri di statura persi" /></label><p class="sk-ossa__p" data-cm-t aria-live="polite"></p></div>
+        <div class="sk-ossa__c"><h3 class="font-head">Il Suo calcio di oggi</h3><p class="mt-2 text-[16.5px]">Tocchi quello che ha mangiato e bevuto. L’obiettivo è circa 1000 mg, 1200 dopo la menopausa e dopo i 65 anni.</p>
+          <div class="sk-calcio" aria-live="polite"><p class="font-head"><b data-mg>0</b> mg</p><div><i data-mg-b></i></div></div>
+          <div class="sk-cibi">{(x.cibi as any[]).map((c, i) => <button type="button" data-cibo={i}><span>{c.n}</span><b data-q>{c.mg}</b></button>)}</div><button type="button" class="sk-link" data-azzera hidden>Ricominci</button><p class="mt-3 text-[14.5px] text-muted">Valori medi: guardi l’etichetta.</p></div>
+      </div>
+      <div class="sk-frax"><p>Il Suo rischio di frattura nei prossimi dieci anni si calcola con due strumenti ufficiali. Provi, e mi porti il risultato con la MOC.</p><div><a class="btn sk-bordo-s" href="https://frax.shef.ac.uk/FRAX/tool.aspx?lang=it" target="_blank" rel="noopener">FRAX</a><a class="btn sk-bordo-s" href="https://defra-osteoporosi.it/" target="_blank" rel="noopener">DEFRA</a><a class="btn btn-primary" href="#prenota" data-motivo="Osteoporosi">Prenoti un controllo</a></div></div>
+    </div></section>
+
+    <!-- AREE -->
+    <section class="sk-aree" id="aree" aria-labelledby="t-aree"><div class="sk-largo"><h2 id="t-aree" class={h2} data-reveal>Che cosa faccio</h2>
+      <div class="sk-aree__g">{(x.servizi as any[]).map((s) => <div><h3 class="font-head">{s.nome}</h3><p>{s.voci.join('. ')}.</p><a href="#prenota" class="sk-link" data-motivo={s.mot} data-casa={s.casa ? 'si' : undefined}>Prenoti</a></div>)}</div></div></section>
+
+    <!-- CHI SONO -->
+    <section class="sk-chi" id="chi-sono" aria-labelledby="t-chi"><div class="sk-largo">
+      <figure><img src={foto.ritratto} alt="Il Dott. Andrea Varverakis" width="1500" height="2000" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2} data-reveal>Chi sono</h2><p class="mt-6 font-head text-[23px] font-medium leading-snug sm:text-[28px]">Andrea Panajotis Varverakis. Specialista in ortopedia e traumatologia, con un interesse particolare per piede, colonna e metabolismo dell’osso.</p>
+        <dl class="sk-dati"><div><dt>Società</dt><dd>SIOMMMS, la società italiana che studia osteoporosi e malattie dell’osso, e GIBIS</dd></div><div><dt>Iscrizione</dt><dd>Ordine dei Medici di Cagliari, n. 9707</dd></div><div><dt>Certificati</dt><dd>Relazioni e perizie medico-legali: mi scriva che cosa Le serve e Le mando il preventivo</dd></div><div><dt>Pagamenti</dt><dd>Bancomat, Visa, MasterCard, Maestro, V Pay</dd></div></dl></div>
+    </div></section>
+
+    <!-- SEDI -->
+    <section class="sk-sedi" id="sedi" aria-labelledby="t-sedi"><div class="sk-sedi__i"><img src={`${I}cagliari.webp`} alt="Il quartiere di Castello a Cagliari" width="1800" height="800" loading="lazy" data-scorre /></div><div class="sk-largo">
+      <h2 id="t-sedi" class={h2} data-reveal>La mia settimana</h2>
+      <div class="sk-sett">
+        {[['Lunedì', 1, 'Quartu Sant’Elena', 'Via Francia 36, piano terra, studio del Dott. Yousef Hmaidan', '15:30-20:30', 0], ['Martedì', 2, 'Cagliari', 'Via Madre Anna del Gesù 1, Centro Medico Heka', '15:30-20:30', 1], ['Venerdì', 5, 'A casa Sua', 'Visite a domicilio, su appuntamento', '9:00-14:00', -1]].map(([g, n, c, i, o, k]: any) => (
+          <article><p class="font-head sk-sett__g">{g}<small data-prossimo={n}></small></p><h3 class="font-head">{c}</h3><p>{i}</p><p class="sk-sett__o font-head">{o}</p><div><a href="#prenota" class="btn btn-primary" data-sede={k < 0 ? 2 : k}>Prenoti</a>{k >= 0 && <a href={mapsHref(L[k].indirizzo, L[k].citta)} target="_blank" rel="noopener" class="sk-link">Come arrivare</a>}</div></article>))}
+        <article><p class="font-head sk-sett__g">Su accordo<small>il giorno si fissa al telefono</small></p><h3 class="font-head">Carbonia</h3><p>Via Costituente, Centro Medico Otto 20</p><p class="sk-sett__o font-head"><a href="tel:078161323">0781 61323</a></p><div><a href="tel:078161323" class="btn btn-primary">Telefoni</a><a href="mailto:c.m.otto20@gmail.com" class="sk-link">Scriva al centro</a></div></article>
+      </div>
+      <p class="sk-tel"><a href={telHref(P.telefono)}>{P.telefonoLabel}</a><a href={`mailto:${x.sedi.email}`}>{x.sedi.email}</a></p>
+    </div></section>
+
+    <div class="stile-sk bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section id="articoli" class="px-4 py-16 sm:px-8 sm:py-28"><div class="mx-auto max-w-[1360px]">
+      <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Da leggere prima</h2><a href={`/${m.slug}/blog`} class="sk-link">Tutti gli articoli</a></div>
+      <div class="sk-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1200" height="800" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[2.1rem] font-bold leading-none sm:text-[2.7rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-[10px] border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="sk-ig"><div><img src={p.immagine} alt="" width="1200" height="800" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="sk-ig sk-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[14.5px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand2">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="sk-fine" data-cta-finale><canvas data-c-fine aria-hidden="true"></canvas><div class="sk-largo"><h2 class={h2}>{P.titolo}</h2><p class="mt-5 max-w-lg text-[18.5px] leading-relaxed">{P.testo}</p><div class="mt-8 flex flex-wrap gap-3"><a href={wa('Buongiorno Dottore, vorrei prenotare una visita.')} target="_blank" rel="noopener" class="btn sk-bianco"><Icona nome="commento" /> Mi scriva</a><a href={telHref(P.telefono)} class="btn sk-bordo"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div></section>
+  </main>
+  <script type="application/json" id="sk-dati" set:html={JSON.stringify({ I, wa: P.whatsapp, zone: x.zone, sport: x.sport, livelli: x.livelli, posture: x.posture, cibi: x.cibi })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/varverakis.ts';</script>
+</Base>
