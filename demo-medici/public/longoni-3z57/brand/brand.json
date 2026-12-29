@@ -1,0 +1,51 @@
+{
+ "medico": "Dott. Giovanni Longoni",
+ "sito": "https://www.ortopedicocomo.it/",
+ "specialita": "Ortopedia e Traumatologia (Como, Lecco, Brianza)",
+ "logo": "nessuno, logotipo di testo",
+ "colori": {
+  "verde della scritta e della sedia": "#0A6B63",
+  "rosso dei cerchi sulle lastre": "#D2382C"
+ },
+ "foto_vere": [
+  "longoni-chirurgo-ortopedico.jpg (tolta la scritta stampata sul muro)",
+  "dott-longoni-ortopedico.jpg",
+  "ortopedico-como-protesi-anca-ginocchio.jpg",
+  "sezione-menisco.jpg"
+ ],
+ "contatti": {
+  "email": "ortopedico@giovannilongoni.it",
+  "sedi": [
+   {
+    "centro": "Nuovo centro medico Polispecialistico e Fisioterapico",
+    "indirizzo": "Via Amendola 6",
+    "citta": "Mariano Comense (CO)",
+    "lab": "031 747156"
+   },
+   {
+    "centro": "Casa di Cura Lecco, Beato L. Talamoni",
+    "indirizzo": "Via San Nicolò 12",
+    "citta": "Lecco (LC)",
+    "lab": "0341 274111"
+   },
+   {
+    "centro": "CAB Merate",
+    "indirizzo": "Via Bergamo 60",
+    "citta": "Merate (LC)",
+    "lab": "039 9210202"
+   },
+   {
+    "centro": "The Studio",
+    "indirizzo": "Via Galilei 32",
+    "citta": "Nova Milanese (MB)",
+    "lab": "375 6291712"
+   }
+  ],
+  "facebook": "https://www.facebook.com/dr.giovannilongoni/"
+ },
+ "da_confermare": [
+  "giorni e orari per sede",
+  "WhatsApp"
+ ],
+ "modelli": "ossa: Z-Anatomy e BodyParts3D, CC BY-SA 4.0; protesi generate dal codice"
+}

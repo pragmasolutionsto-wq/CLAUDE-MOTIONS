@@ -1,0 +1,1180 @@
+{
+ "slug": "longoni-3z57",
+ "layout": "lastra",
+ "sitoOrigine": "https://www.ortopedicocomo.it/",
+ "titolo": "Dott.",
+ "nome": "Giovanni Longoni",
+ "specialita": "Chirurgo ortopedico",
+ "firma": "Chirurgo ortopedico",
+ "citta": "Como, Lecco e Brianza",
+ "meta": {
+  "title": "Dott. Giovanni Longoni · Chirurgo ortopedico a Como, Lecco e in Brianza",
+  "description": "Chirurgo ortopedico: anca, ginocchio e spalla. Protesi, artroscopia, infiltrazioni. Riceve a Mariano Comense, Lecco, Merate e Nova Milanese."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott. Giovanni Longoni, chirurgo ortopedico"
+ },
+ "foto": {
+  "ritratto": "/longoni-3z57/img/studio.webp",
+  "volto": "/longoni-3z57/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Giovanni Longoni in studio, accanto al monitor con la radiografia di una protesi d’anca"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Chirurgo ortopedico",
+  "testo": "Mi occupo di anca, ginocchio e spalla. Prima di parlare di intervento, guardiamo la lastra insieme.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "nome": "Dolore all’anca",
+   "frase": "il dolore all’anca"
+  },
+  {
+   "nome": "Dolore al ginocchio",
+   "frase": "il dolore al ginocchio"
+  },
+  {
+   "nome": "Protesi d’anca",
+   "frase": "una protesi d’anca"
+  },
+  {
+   "nome": "Protesi di ginocchio",
+   "frase": "una protesi di ginocchio"
+  },
+  {
+   "nome": "Menisco",
+   "frase": "il menisco"
+  },
+  {
+   "nome": "Legamento crociato",
+   "frase": "il legamento crociato"
+  },
+  {
+   "nome": "Dolore alla spalla",
+   "frase": "il dolore alla spalla"
+  },
+  {
+   "nome": "Infiltrazioni",
+   "frase": "un’infiltrazione"
+  },
+  {
+   "nome": "Controllo dopo un intervento",
+   "frase": "un controllo dopo un intervento"
+  },
+  {
+   "nome": "Secondo parere su una lastra",
+   "frase": "un secondo parere sui miei esami"
+  }
+ ],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "instagram": {
+  "handle": "dott.giovannilongoni",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Quello spazio scuro è la Sua cartilagine.",
+    "immagine": "/longoni-3z57/img/t-sana.webp",
+    "didascalia": "Ai raggi X non si vede. Si vede il posto che occupa. Quando la fessura si chiude, la cartilagine è finita.",
+    "hashtag": "#anca #artrosi #radiografia"
+   },
+   {
+    "stile": "numero",
+    "numero": "9 su 10",
+    "titolo": "Sono le protesi d’anca ancora al loro posto dopo vent’anni, secondo i registri internazionali.",
+    "didascalia": "È una statistica, non una garanzia. Ogni caso fa storia a sé, e i controlli contano.",
+    "hashtag": "#protesianca #ortopedia"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Totale o parziale? Dipende da tre cose.",
+    "immagine": "/longoni-3z57/img/t-mono.webp",
+    "didascalia": "Quale parte è consumata, come stanno i legamenti, com’è l’asse della gamba. Si decide insieme, con la lastra davanti.",
+    "hashtag": "#ginocchio #protesiginocchio #como"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "ortopedico@giovannilongoni.it",
+  "luoghi": [
+   {
+    "tipo": "Ambulatorio",
+    "nome": "Mariano Comense",
+    "breve": "Mariano Comense",
+    "indirizzo": "Via Amendola 6",
+    "citta": "Mariano Comense (CO)",
+    "centro": "Nuovo centro medico Polispecialistico e Fisioterapico",
+    "mappa": true,
+    "principale": true,
+    "frase": "l’ambulatorio di Mariano Comense, Via Amendola 6",
+    "telefono": "+39031747156",
+    "telefonoLabel": "031 747156",
+    "tel2": "+39031747429",
+    "lab2": "031 747429"
+   },
+   {
+    "tipo": "Ambulatorio",
+    "nome": "Lecco",
+    "breve": "Lecco",
+    "indirizzo": "Via San Nicolò 12",
+    "citta": "Lecco (LC)",
+    "centro": "Casa di Cura Lecco, Beato L. Talamoni",
+    "mappa": true,
+    "principale": false,
+    "frase": "l’ambulatorio di Lecco, Via San Nicolò 12",
+    "telefono": "+390341274111",
+    "telefonoLabel": "0341 274111",
+    "tel2": null,
+    "lab2": null
+   },
+   {
+    "tipo": "Ambulatorio",
+    "nome": "Merate",
+    "breve": "Merate",
+    "indirizzo": "Via Bergamo 60",
+    "citta": "Merate (LC)",
+    "centro": "CAB Merate",
+    "mappa": true,
+    "principale": false,
+    "frase": "l’ambulatorio di Merate, Via Bergamo 60",
+    "telefono": "+390399210202",
+    "telefonoLabel": "039 9210202",
+    "tel2": null,
+    "lab2": null
+   },
+   {
+    "tipo": "Ambulatorio",
+    "nome": "Nova Milanese",
+    "breve": "Nova Milanese",
+    "indirizzo": "Via Galilei 32",
+    "citta": "Nova Milanese (MB)",
+    "centro": "The Studio",
+    "mappa": true,
+    "principale": false,
+    "frase": "l’ambulatorio di Nova Milanese, Via Galilei 32",
+    "telefono": "+393756291712",
+    "telefonoLabel": "375 6291712",
+    "tel2": null,
+    "lab2": null
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Porti la lastra. La leggiamo insieme.",
+  "testo": "Scelga la sede più comoda e telefoni, oppure mi scriva. Se ha già radiografie o risonanze, porti le immagini e non solo il referto.",
+  "whatsapp": null,
+  "telefono": "+39031747156",
+  "telefonoLabel": "031 747156",
+  "chiamaLabel": "la sede di Mariano Comense",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita ortopedica",
+  "calendario": {
+   "titolo": "Scelga giorno e sede",
+   "intro": "Ricevo in quattro sedi, su appuntamento. Mi dica dove e quando Le farebbe comodo: riceve una risposta con il primo posto libero.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari indicativi. Cambiano da una sede all’altra e l’appuntamento vale dopo la conferma.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Dolore all’anca",
+    "Dolore al ginocchio",
+    "Protesi d’anca",
+    "Protesi di ginocchio",
+    "Menisco",
+    "Legamento crociato",
+    "Dolore alla spalla",
+    "Infiltrazioni",
+    "Controllo dopo un intervento",
+    "Secondo parere su una lastra"
+   ],
+   "motiviFrase": {
+    "Dolore all’anca": "il dolore all’anca",
+    "Dolore al ginocchio": "il dolore al ginocchio",
+    "Protesi d’anca": "una protesi d’anca",
+    "Protesi di ginocchio": "una protesi di ginocchio",
+    "Menisco": "il menisco",
+    "Legamento crociato": "il legamento crociato",
+    "Dolore alla spalla": "il dolore alla spalla",
+    "Infiltrazioni": "un’infiltrazione",
+    "Controllo dopo un intervento": "un controllo dopo un intervento",
+    "Secondo parere su una lastra": "un secondo parere sui miei esami"
+   },
+   "luoghi": [
+    {
+     "nome": "Mariano Comense, Via Amendola 6",
+     "frase": "l’ambulatorio di Mariano Comense, Via Amendola 6"
+    },
+    {
+     "nome": "Lecco, Via San Nicolò 12",
+     "frase": "l’ambulatorio di Lecco, Via San Nicolò 12"
+    },
+    {
+     "nome": "Merate, Via Bergamo 60",
+     "frase": "l’ambulatorio di Merate, Via Bergamo 60"
+    },
+    {
+     "nome": "Nova Milanese, Via Galilei 32",
+     "frase": "l’ambulatorio di Nova Milanese, Via Galilei 32"
+    }
+   ],
+   "notePlaceholder": "Es. ho già una radiografia del mese scorso",
+   "privacy": null,
+   "privacyTesto": "I dati servono solo a rispondere alla Sua richiesta di appuntamento."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E9F0EF",
+   "ink": "#0E2528",
+   "muted": "#4F6669",
+   "line": "#CBD8D7",
+   "brand": "#0A6B63",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#07544E",
+   "deep": "#0C1C22",
+   "deep-ink": "#BFD0D2",
+   "urgenza": "#D2382C"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Chivo:wght@400..800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Chivo",
+  "fontTesti": "Be Vietnam Pro",
+  "fontUi": "Be Vietnam Pro",
+  "favicon": "/longoni-3z57/img/favicon.png"
+ },
+ "repertorio": "Una immagine è una foto di repertorio inserita per questa anteprima. Radiografie, ossa e protesi in 3D sono illustrazioni generate al computer, adattate da Z-Anatomy e BodyParts3D (© The Database Center for Life Science), licenza CC BY-SA 4.0. Non mostrano pazienti.",
+ "fonti": [
+  "https://www.ortopedicocomo.it/",
+  "https://www.ortopedicocomo.it/artrosi-anca.html",
+  "https://www.ortopedicocomo.it/artrosi-ginocchio.html",
+  "https://www.ortopedicocomo.it/lesioni-meniscali.html"
+ ],
+ "tappe": [
+  {
+   "id": "protesi",
+   "titolo": "Questa è una protesi d’anca",
+   "testo": "È la lastra che ho sul monitor, qui sopra. Il metallo ferma i raggi, per questo è così bianco. L’osso intorno li lascia passare in parte."
+  },
+  {
+   "id": "sana",
+   "titolo": "Un’anca sana ha una fessura scura",
+   "testo": "La cartilagine ai raggi X non si vede. Si vede il posto che occupa. Quella riga nera tra la sfera e la coppa è lei."
+  },
+  {
+   "id": "consumata",
+   "titolo": "Qui la fessura non c’è più",
+   "testo": "Osso contro osso. Il bordo è diventato più bianco e sono cresciuti dei becchi. È l’artrosi."
+  },
+  {
+   "id": "osso",
+   "titolo": "La lastra è un’ombra",
+   "testo": "Dietro c’è una forma. Io la guardo così, girandola nella testa, prima di decidere come intervenire."
+  },
+  {
+   "id": "pezzi",
+   "titolo": "Quattro pezzi al posto di due superfici",
+   "testo": "Una coppa nel bacino, un inserto liscio, una testa che scorre, uno stelo nel femore."
+  },
+  {
+   "id": "mono",
+   "titolo": "E a volte ne basta mezza",
+   "testo": "Nel ginocchio, se è consumato un lato solo, si può cambiare solo quello. I legamenti crociati restano i Suoi."
+  }
+ ],
+ "legga": [
+  {
+   "id": "anca",
+   "nome": "Anca",
+   "mot": "Dolore all’anca",
+   "segni": [
+    {
+     "id": "spazio",
+     "nome": "Lo spazio",
+     "testo": "La fessura scura tra la testa del femore e il bacino. Se si stringe, la cartilagine si sta consumando. È la prima cosa che guardo."
+    },
+    {
+     "id": "bianco",
+     "nome": "L’osso più bianco",
+     "testo": "Senza cartilagine l’osso riceve più carico e si indurisce. Sulla lastra diventa più chiaro, proprio sotto il tetto."
+    },
+    {
+     "id": "becchi",
+     "nome": "I becchi",
+     "testo": "Si chiamano osteofiti. L’osso cresce ai bordi per allargare l’appoggio, e intanto toglie movimento: mettersi le calze diventa difficile."
+    },
+    {
+     "id": "buchi",
+     "nome": "Le piccole cavità",
+     "testo": "Macchie rotonde e scure dentro l’osso. Compaiono quando l’artrosi dura da tempo. Dette così spaventano, ma sono parte dello stesso quadro."
+    }
+   ]
+  },
+  {
+   "id": "ginocchio",
+   "nome": "Ginocchio",
+   "mot": "Dolore al ginocchio",
+   "segni": [
+    {
+     "id": "spazio",
+     "nome": "Lo spazio interno",
+     "testo": "Di solito il ginocchio si consuma prima dalla parte interna. Per vederlo la lastra va fatta in piedi, con il peso addosso. Da sdraiati lo spazio sembra ancora buono."
+    },
+    {
+     "id": "bianco",
+     "nome": "L’osso più bianco",
+     "testo": "Dove si appoggia troppo peso, l’osso si addensa. Mi dice da che parte lavora di più il Suo ginocchio."
+    },
+    {
+     "id": "becchi",
+     "nome": "I becchi",
+     "testo": "Crescono sul bordo di femore e tibia. A volte si sentono anche con le dita. Da soli non decidono niente."
+    },
+    {
+     "id": "asse",
+     "nome": "La gamba storta",
+     "testo": "Se un lato si consuma, la gamba si piega verso quel lato, e il peso ci va ancora di più. Qui sotto può provarlo."
+    }
+   ]
+  },
+  {
+   "id": "spalla",
+   "nome": "Spalla",
+   "mot": "Dolore alla spalla",
+   "segni": [
+    {
+     "id": "galleria",
+     "nome": "La galleria",
+     "testo": "Lo spazio tra la testa dell’omero e il tetto di osso. Lì passano i tendini della cuffia. Sulla lastra non si vedono, ma vedo quanto posto hanno."
+    },
+    {
+     "id": "calcio",
+     "nome": "Il calcio",
+     "testo": "Una macchia bianca dentro un tendine. Può restare lì per anni in silenzio, oppure dare un dolore molto forte per qualche giorno."
+    },
+    {
+     "id": "testa",
+     "nome": "La testa che sale",
+     "testo": "Se la cuffia è rotta da tempo, niente tiene più giù l’omero. La testa sale e la galleria si chiude."
+    },
+    {
+     "id": "clavicola",
+     "nome": "L’unione con la clavicola",
+     "testo": "Anche lì può esserci artrosi. Il tetto si ispessisce verso il basso e i tendini hanno meno spazio."
+    }
+   ]
+  }
+ ],
+ "protesi": [
+  {
+   "id": "anca",
+   "nome": "Anca",
+   "mot": "Protesi d’anca",
+   "tit": "Protesi d’anca",
+   "testo": "Si sostituiscono la sfera e la coppa. La uso quando la cartilagine è finita e la vita di tutti i giorni è limitata.",
+   "pezzi": [
+    [
+     "Coppa",
+     "Metallo ruvido: l’osso ci cresce dentro."
+    ],
+    [
+     "Inserto",
+     "Liscio, è la nuova superficie della coppa."
+    ],
+    [
+     "Testa",
+     "La sfera che scorre nell’inserto."
+    ],
+    [
+     "Stelo",
+     "Entra nel canale del femore e regge tutto."
+    ]
+   ],
+   "nota": "Ricovero di circa 20 giorni con la prima riabilitazione."
+  },
+  {
+   "id": "totale",
+   "nome": "Ginocchio, totale",
+   "mot": "Protesi di ginocchio",
+   "tit": "Protesi totale di ginocchio",
+   "testo": "Riveste tutto il femore e tutta la tibia. Corregge anche l’asse della gamba. È la scelta più frequente quando sono consumate più parti.",
+   "pezzi": [
+    [
+     "Scudo del femore",
+     "Segue la forma dei condili."
+    ],
+    [
+     "Biscotto",
+     "Polietilene molto resistente: è la nuova cartilagine."
+    ],
+    [
+     "Piatto della tibia",
+     "La base, con un perno che entra nell’osso."
+    ]
+   ],
+   "nota": "Ricovero di 22-25 giorni con la prima riabilitazione."
+  },
+  {
+   "id": "mono",
+   "nome": "Ginocchio, parziale",
+   "mot": "Protesi di ginocchio",
+   "tit": "Protesi monocompartimentale",
+   "testo": "Cambia solo il lato consumato. Restano tutti e due i crociati e si toglie poco osso, quindi il ginocchio si sente più Suo. Le indicazioni però sono precise e non vale per tutti.",
+   "pezzi": [
+    [
+     "Pattino del femore",
+     "Copre un solo condilo."
+    ],
+    [
+     "Biscotto",
+     "Più piccolo, solo da quel lato."
+    ],
+    [
+     "Mezzo piatto",
+     "Si appoggia su metà della tibia."
+    ]
+   ],
+   "nota": "Se un domani va cambiata, spesso si può passare a una totale normale."
+  }
+ ],
+ "operarmi": [
+  {
+   "id": "menisco",
+   "nome": "Ho il menisco rotto",
+   "mot": "Menisco",
+   "dom": [
+    [
+     "blocco",
+     "Il ginocchio si è bloccato e non si distende più?"
+    ],
+    [
+     "trauma",
+     "È cominciato con una torsione, facendo sport?"
+    ],
+    [
+     "giovane",
+     "Ha meno di trent’anni?"
+    ]
+   ]
+  },
+  {
+   "id": "crociato",
+   "nome": "Ho il crociato rotto",
+   "mot": "Legamento crociato",
+   "dom": [
+    [
+     "sport",
+     "Vuole tornare a calcio, basket, sci o simili?"
+    ],
+    [
+     "cede",
+     "Il ginocchio cede anche nella vita di ogni giorno?"
+    ],
+    [
+     "eta",
+     "Ha più di quarantacinque anni?"
+    ]
+   ]
+  },
+  {
+   "id": "spalla",
+   "nome": "Ho un tendine della spalla rotto",
+   "mot": "Dolore alla spalla",
+   "dom": [
+    [
+     "attivo",
+     "È giovane e attivo, o fa un lavoro manuale?"
+    ],
+    [
+     "fisio",
+     "Ha già fatto un percorso di fisioterapia?"
+    ],
+    [
+     "notte",
+     "Il dolore La sveglia di notte?"
+    ]
+   ]
+  },
+  {
+   "id": "anca",
+   "nome": "Ho l’anca consumata",
+   "mot": "Protesi d’anca",
+   "dom": [
+    [
+     "limita",
+     "Fa fatica con calze, scarpe o a salire in auto?"
+    ],
+    [
+     "farmaci",
+     "Ha già provato farmaci e fisioterapia?"
+    ],
+    [
+     "notte",
+     "Zoppica, o usa un bastone?"
+    ]
+   ]
+  },
+  {
+   "id": "ginocchio",
+   "nome": "Ho il ginocchio consumato",
+   "mot": "Protesi di ginocchio",
+   "dom": [
+    [
+     "limita",
+     "Il dolore Le cambia le giornate?"
+    ],
+    [
+     "farmaci",
+     "Ha già provato fisioterapia e infiltrazioni?"
+    ],
+    [
+     "storto",
+     "La gamba si è piegata negli ultimi anni?"
+    ]
+   ]
+  }
+ ],
+ "tempi": [
+  {
+   "id": "anca",
+   "nome": "Protesi d’anca",
+   "passi": [
+    [
+     0,
+     0,
+     "Intervento",
+     "La riabilitazione comincia nelle ore successive."
+    ],
+    [
+     20,
+     20,
+     "Torna a casa",
+     "Dopo il primo ciclo di fisioterapia, con gli esercizi da fare ogni giorno."
+    ],
+    [
+     42,
+     56,
+     "Via le stampelle",
+     "Guida, lavoro leggero, cammina da solo."
+    ],
+    [
+     60,
+     60,
+     "Prima visita da me",
+     "Con una radiografia di controllo."
+    ],
+    [
+     72,
+     86,
+     "Lavori pesanti",
+     "Di solito un mese dopo l’autonomia."
+    ]
+   ]
+  },
+  {
+   "id": "ginocchio",
+   "nome": "Protesi di ginocchio",
+   "passi": [
+    [
+     0,
+     0,
+     "Intervento",
+     "La riabilitazione comincia nelle ore successive."
+    ],
+    [
+     22,
+     25,
+     "Torna a casa",
+     "Il ginocchio chiede qualche giorno in più dell’anca."
+    ],
+    [
+     56,
+     70,
+     "Via le stampelle",
+     "Guida, lavoro leggero, sport leggero."
+    ],
+    [
+     60,
+     60,
+     "Prima visita da me",
+     "Con una radiografia di controllo."
+    ],
+    [
+     86,
+     100,
+     "Lavori pesanti",
+     "Di solito un mese dopo l’autonomia."
+    ]
+   ]
+  },
+  {
+   "id": "crociato",
+   "nome": "Crociato",
+   "passi": [
+    [
+     0,
+     0,
+     "Intervento",
+     "Dalla mattina dopo si comincia a piegare il ginocchio."
+    ],
+    [
+     2,
+     2,
+     "Torna a casa",
+     "Con le stampelle."
+    ],
+    [
+     21,
+     21,
+     "Via le stampelle",
+     "E può tornare a guidare."
+    ],
+    [
+     30,
+     35,
+     "Vita normale",
+     "È anche il momento del primo controllo."
+    ],
+    [
+     70,
+     84,
+     "Riprende a correre",
+     "In linea, senza cambi di direzione."
+    ],
+    [
+     182,
+     null,
+     "Calcio, basket, sci",
+     "Non prima di sei mesi. Contano gli obiettivi raggiunti, non solo la data."
+    ]
+   ]
+  },
+  {
+   "id": "menisco",
+   "nome": "Menisco",
+   "passi": [
+    [
+     0,
+     0,
+     "Intervento",
+     "La sera torna a casa."
+    ],
+    [
+     7,
+     7,
+     "Medicazione",
+     "La faccio io."
+    ],
+    [
+     30,
+     30,
+     "Visita di controllo",
+     "Di solito a questo punto ha già ripreso lavoro e sport."
+    ]
+   ]
+  },
+  {
+   "id": "galleria",
+   "nome": "Spalla, solo galleria",
+   "passi": [
+    [
+     0,
+     0,
+     "Intervento",
+     "Resta in ospedale almeno una notte."
+    ],
+    [
+     10,
+     10,
+     "Via il tutore",
+     "Comincia la fisioterapia."
+    ],
+    [
+     30,
+     30,
+     "Vita quotidiana",
+     "Vestirsi, guidare, cucinare."
+    ],
+    [
+     60,
+     60,
+     "Recupero completo",
+     "In media."
+    ]
+   ]
+  },
+  {
+   "id": "cuffia",
+   "nome": "Spalla, tendine ricucito",
+   "passi": [
+    [
+     0,
+     0,
+     "Intervento",
+     "Resta in ospedale almeno una notte."
+    ],
+    [
+     28,
+     28,
+     "Via il tutore",
+     "Con il cuscino sotto l’ascella. Comincia la fisioterapia."
+    ],
+    [
+     60,
+     60,
+     "Vita quotidiana",
+     "Senza sollevare pesi."
+    ],
+    [
+     120,
+     null,
+     "Recupero completo",
+     "Almeno quattro mesi: il tendine deve attaccarsi all’osso."
+    ]
+   ]
+  }
+ ],
+ "infil": [
+  [
+   "diabete",
+   "Ho il diabete"
+  ],
+  [
+   "febbre",
+   "Ho febbre o un’infezione"
+  ],
+  [
+   "cuffia",
+   "È la spalla, e ho la cuffia lesionata"
+  ],
+  [
+   "breve",
+   "Mi opero a breve lì"
+  ],
+  [
+   "coag",
+   "Prendo un anticoagulante"
+  ],
+  [
+   "allergia",
+   "Una volta mi ha gonfiato"
+  ]
+ ],
+ "servizi": [
+  {
+   "nome": "Artrosi dell’anca",
+   "mot": "Dolore all’anca",
+   "voci": "Dolore all’inguine, zoppia, fatica con scarpe e calze. Farmaci e fisioterapia, poi protesi se serve.",
+   "href": "articolo"
+  },
+  {
+   "nome": "Artrosi del ginocchio",
+   "mot": "Dolore al ginocchio",
+   "voci": "Peso, movimento in acqua o in cyclette, infiltrazioni. Protesi totale o parziale quando il resto non basta più.",
+   "href": null
+  },
+  {
+   "nome": "Menisco",
+   "mot": "Menisco",
+   "voci": "Visita prima della risonanza. Artroscopia solo se la storia e gli esami vanno d’accordo.",
+   "href": "blog/menisco"
+  },
+  {
+   "nome": "Crociato anteriore",
+   "mot": "Legamento crociato",
+   "voci": "Ricostruzione per chi vuole tornare a uno sport di contatto o ha un ginocchio che cede.",
+   "href": null
+  },
+  {
+   "nome": "Spalla",
+   "mot": "Dolore alla spalla",
+   "voci": "Cuffia dei rotatori, calcificazioni, conflitto. Quasi sempre si parte dalla fisioterapia.",
+   "href": "blog/spalla"
+  },
+  {
+   "nome": "Infiltrazioni",
+   "mot": "Infiltrazioni",
+   "voci": "Cortisone e acido ialuronico, scelti in base all’articolazione e alla Sua salute.",
+   "href": "blog/infiltrazioni"
+  }
+ ],
+ "articolo": {
+  "id": "protesi-anca",
+  "categoria": "Anca",
+  "titolo": "Protesi d’anca: quando serve, come si fa, che cosa succede dopo",
+  "img": "/longoni-3z57/img/t-pezzi.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+  "intro": "Chi arriva da me con un’anca consumata di solito ha già smesso di fare qualcosa: allacciarsi le scarpe, salire in macchina senza pensarci, camminare fino al mercato. Provo a spiegare in ordine che cosa guardo, che cosa propongo e come vanno le settimane dopo.",
+  "sezioni": [
+   {
+    "titolo": "Una sfera dentro una coppa",
+    "paragrafi": [
+     "L’anca è fatta in modo semplice. La testa del femore è una sfera, il bacino ha una coppa che la accoglie. Tra le due c’è la cartilagine, liscia, che le fa scorrere.",
+     "Nell’artrosi la cartilagine si consuma. L’osso sotto diventa più duro, ai bordi crescono dei becchi, e la sfera perde la sua forma. Di solito succede dai cinquant’anni in su. Può succedere prima, per esempio se da bambini si è avuta una displasia dell’anca, una malattia che in Brianza un tempo era molto diffusa."
+    ]
+   },
+   {
+    "titolo": "Dove fa male davvero",
+    "paragrafi": [
+     "Il dolore tipico è all’inguine. Può scendere lungo la coscia fino al ginocchio, e non è raro che il paziente sia convinto di avere un problema proprio lì. Poi si comincia a zoppicare.",
+     "I segnali che mi raccontano più spesso sono sempre gli stessi."
+    ],
+    "elenco": [
+     "Fatica ad allacciarsi le scarpe o a mettere le calze",
+     "Difficoltà a entrare e uscire dall’auto o dalla vasca",
+     "Una gamba che sembra diventata un po’ più corta",
+     "Il bisogno di un bastone, anche solo a fine giornata"
+    ]
+   },
+   {
+    "titolo": "Basta una radiografia",
+    "paragrafi": [
+     "Per la diagnosi di solito è sufficiente una radiografia del bacino e dell’anca. Quasi mai servono altri esami. La cartilagine ai raggi X non si vede, ma si vede lo spazio che occupa: se quello spazio non c’è più, non c’è più nemmeno lei.",
+     "La risonanza la chiedo io quando sospetto altro, per esempio una necrosi della testa del femore. È una sofferenza dell’osso che non riceve più abbastanza sangue, e all’inizio dà gli stessi disturbi dell’artrosi."
+    ]
+   },
+   {
+    "titolo": "Prima dell’intervento",
+    "paragrafi": [
+     "Si comincia con i farmaci per il dolore e con la fisioterapia, che aiuta a correggere le posture sbagliate prese per proteggersi. Le terapie fisiche come laser e ultrasuoni sull’anca funzionano poco, perché è un’articolazione profonda.",
+     "Va detto con onestà: nell’anca i margini sono più stretti che nel ginocchio. Quando la cartilagine è finita e la vita di tutti i giorni è limitata, la protesi diventa una scelta quasi obbligata. Quando farla, però, lo decide Lei."
+    ]
+   },
+   {
+    "titolo": "Di che cosa è fatta",
+    "paragrafi": [
+     "La protesi ha quattro pezzi. Una coppa di metallo, che si ancora al bacino. Un inserto liscio, dentro la coppa. Una testa sferica, che ci scorre dentro. Uno stelo, che entra nel canale del femore e regge la testa.",
+     "Se l’osso è di buona qualità, preferisco protesi rivestite di un materiale su cui l’osso cresce. Sono più rispettose della biologia. Con un osso fragile può essere meglio usare il cemento."
+    ]
+   },
+   {
+    "titolo": "Mininvasiva non vuol dire solo cicatrice piccola",
+    "paragrafi": [
+     "La cicatrice oggi è di solito di otto, dieci centimetri. Ma il punto non è quello. Mininvasivo per me significa rispettare i tessuti: maltrattare poco il muscolo, togliere poco osso, tenere aperta la ferita solo per il tempo che serve.",
+     "La via che uso abitualmente è la postero-laterale. È affidabile e va bene per quasi tutte le anche e tutte le corporature. Si distacca un piccolo gruppo di muscoli, che alla fine viene rifissato. La via anteriore non ne stacca nessuno, ma non è adatta a tutti: la riservo a casi selezionati."
+    ]
+   },
+   {
+    "titolo": "Le settimane dopo",
+    "paragrafi": [
+     "La riabilitazione comincia nelle ore successive all’intervento. Il ricovero dura circa venti giorni, perché comprende tutto il primo ciclo di fisioterapia: spostarsi nel letto, sedersi, camminare con le stampelle.",
+     "Per una buona autonomia servono di solito sei-otto settimane. A quel punto si lasciano le stampelle e si torna a guidare. Per i lavori pesanti conviene aggiungere un mese. La prima visita con la radiografia la faccio a circa due mesi.",
+     "Le prime settimane sono le più delicate: i muscoli sono ancora deboli e la protesi può uscire dalla sua sede. È un evento poco frequente, e il personale del reparto insegna i movimenti da evitare."
+    ]
+   },
+   {
+    "titolo": "Che cosa portare al prericovero",
+    "paragrafi": [
+     "Prima dell’intervento c’è una giornata di esami e colloqui. Serve ad arrivare in sala operatoria con meno rischi possibili, e funziona solo se abbiamo tutte le informazioni. Per questo Le chiedo di portare tutta la documentazione sulla Sua salute, anche quella che Le sembra lontana dall’anca: il cuore, il diabete, vecchi interventi, allergie."
+    ],
+    "elenco": [
+     "L’elenco dei farmaci che prende, con le dosi",
+     "Le radiografie con le immagini",
+     "Le lettere di dimissione di altri ricoveri",
+     "I referti delle visite specialistiche recenti"
+    ]
+   },
+   {
+    "titolo": "Quanto dura",
+    "paragrafi": [
+     "È la domanda che mi fanno tutti. Al singolo paziente non posso dare una risposta esatta. Posso citare i registri internazionali: a vent’anni circa nove protesi su dieci sono ancora al loro posto.",
+     "Per arrivarci servono i controlli, come il tagliando dell’auto: di solito tre nel primo anno, poi più distanziati. E una regola che vale per sempre: se un medico o un dentista Le propone un intervento, dica che ha una protesi. Serve a prevenire le infezioni."
+    ]
+   }
+  ],
+  "tempoLettura": "4 minuti"
+ },
+ "blog": [
+  {
+   "id": "menisco",
+   "categoria": "Ginocchio",
+   "titolo": "Ho il menisco rotto: mi deve operare?",
+   "img": "/longoni-3z57/img/t-ginocchio.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+   "intro": "È la domanda classica di chi entra in studio con una risonanza in mano. La risposta non sta nel referto. Sta in come è cominciato il dolore e in che cosa trovo quando visito il ginocchio.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa fa il menisco",
+     "paragrafi": [
+      "I menischi sono due, uno interno e uno esterno. Sono cuscinetti elastici a forma di mezzaluna, appoggiati sulla tibia. Distribuiscono il peso e aiutano il ginocchio a restare stabile.",
+      "Da giovani sono come una spugna piena d’acqua: morbidi, elastici, difficili da strappare. Con gli anni la spugna si asciuga. Diventa più rigida, e può sfilacciarsi anche senza un vero trauma."
+     ]
+    },
+    {
+     "titolo": "Due rotture molto diverse",
+     "paragrafi": [
+      "La prima è quella traumatica. Capita a una persona giovane, in genere durante lo sport: il piede resta fermo, il ginocchio ruota, si sente una fitta. Il menisco era sano e si è strappato.",
+      "La seconda è quella degenerativa. Il racconto tipico è questo: sono stato accovacciato un po’, e quando mi sono alzato ho sentito male. Da allora il ginocchio non è più stato lo stesso. Qui il menisco era già consumato, e con lui spesso anche il resto del ginocchio.",
+      "La distinzione è scolastica, ma cambia tutto. Nel primo caso è più probabile che proponga l’intervento. Nel secondo di solito si comincia senza operare, perché la colpa del dolore non è solo del menisco."
+     ]
+    },
+    {
+     "titolo": "Quando il ginocchio si blocca",
+     "paragrafi": [
+      "Molti pazienti mi dicono che il ginocchio si blocca. Nella maggior parte dei casi non è un blocco vero: è il corpo che irrigidisce i muscoli per evitare il dolore.",
+      "A volte però c’è davvero un ostacolo. Un pezzo di menisco si ribalta dentro l’articolazione, come il manico di un secchio, e il ginocchio non si distende più. Questo è probabilmente l’unico caso in cui l’intervento si propone subito, a qualunque età."
+     ]
+    },
+    {
+     "titolo": "Che cosa guardo in visita",
+     "paragrafi": [
+      "Un menisco che fa male dà fastidio camminando, soprattutto nei cambi di direzione e quando ci si accovaccia. A riposo di solito no, tranne nei primi giorni dopo un trauma.",
+      "Visito sempre tutte e due le ginocchia, anche quello sano. Poi confronto quello che trovo con la risonanza. Se le due cose vanno d’accordo, ha senso parlare di intervento. Se non vanno d’accordo, operare il menisco rischia di non togliere il dolore."
+     ],
+     "elenco": [
+      "Come e quando è cominciato",
+      "Se il ginocchio si è gonfiato",
+      "Se si distende del tutto",
+      "Quali movimenti provocano la fitta"
+     ],
+     "chiusura": "Porti la risonanza con le immagini, non solo il foglio del referto."
+    },
+    {
+     "titolo": "Se non si opera",
+     "paragrafi": [
+      "Si lavora per togliere il dolore e per recuperare movimento e forza. La fisioterapia qui conta più di tutto. Gli studi, e anche la mia esperienza, dicono che un buon recupero funzionale spesso porta agli stessi risultati di un intervento.",
+      "Serve un po’ di costanza, e un po’ di pazienza."
+     ]
+    },
+    {
+     "titolo": "Se si opera",
+     "paragrafi": [
+      "L’intervento si fa in artroscopia: due piccoli fori davanti al ginocchio, una telecamera e strumenti sottili. Si toglie solo la parte rotta e si lascia il resto. L’anestesia è quasi sempre spinale e la sera si torna a casa.",
+      "Fin da subito La incoraggio ad appoggiare la gamba, con le stampelle. La medicazione è a sette giorni, la visita a trenta. In quel periodo di solito si recupera una buona autonomia, anche nello sport."
+     ]
+    },
+    {
+     "titolo": "Cucirlo invece di toglierlo",
+     "paragrafi": [
+      "In alcuni casi il menisco si può salvare con una sutura. È un’indicazione ristretta: persone giovani, di solito sotto i trent’anni, e strappi vicini al bordo. Lì arriva il sangue, e il tessuto può cicatrizzare. Più al centro il sangue non arriva.",
+      "Il vantaggio è grande, perché il menisco resta. Il prezzo è un recupero molto più lungo, di mesi e non di settimane, e la possibilità che la sutura non tenga. Prima di decidere lo spiego sempre, perché l’impegno richiesto è diverso."
+     ]
+    },
+    {
+     "titolo": "E se c’è anche il crociato",
+     "paragrafi": [
+      "Menisco e legamento crociato anteriore si rompono spesso insieme, nello stesso trauma. In quel caso si ragiona su tutto il ginocchio, non su un pezzo alla volta.",
+      "Se il ginocchio cede quando cambia direzione, me lo dica: è un’informazione che vale quanto la risonanza."
+     ]
+    },
+    {
+     "titolo": "Domande che mi fanno spesso",
+     "paragrafi": [
+      "Posso camminare con il menisco rotto? Di solito sì, se il ginocchio si piega e si distende. Il dolore Le dice quando fermarsi. Eviti per un po’ di accovacciarsi e di ruotare sul piede fermo.",
+      "Se non mi opero, peggiora? Un piccolo strappo da usura spesso resta com’è, e il dolore passa con la fisioterapia. Per questo ci rivediamo dopo qualche settimana e valutiamo insieme com’è andata.",
+      "Dopo l’intervento viene l’artrosi? Togliere un pezzo di menisco toglie un po’ di protezione alla cartilagine. È il motivo per cui si toglie il meno possibile, e solo quando serve. Il menisco è un ammortizzatore, e finché si può conviene tenerselo. Se poi il ginocchio dà fastidio di nuovo dopo mesi, mi richiami: non è detto che il motivo sia lo stesso."
+     ]
+    }
+   ],
+   "tempoLettura": "4 minuti"
+  },
+  {
+   "id": "infiltrazioni",
+   "categoria": "Infiltrazioni",
+   "titolo": "Infiltrazioni: cortisone o acido ialuronico?",
+   "img": "/longoni-3z57/img/t-spalla.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+   "intro": "«Dottore, potrebbe servire un ciclo di infiltrazioni?» A volte sì. Ma dipende da che cosa si inietta, dove, e soprattutto dal resto della Sua salute. Io uso solo due prodotti, e sono molto diversi tra loro.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa vuol dire infiltrare",
+     "paragrafi": [
+      "Significa portare un farmaco direttamente dentro l’articolazione. Il vantaggio è doppio: tutto il prodotto arriva dove serve, e nel resto del corpo ne circola pochissimo.",
+      "È comunque un atto medico invasivo. Si fa in ambulatorio, con la pelle disinfettata e i guanti, e richiede il Suo consenso informato. Può farlo solo un medico."
+     ]
+    },
+    {
+     "titolo": "Il cortisone",
+     "paragrafi": [
+      "È un antinfiammatorio potente. L’effetto si sente già nei giorni successivi. Lo uso quando un’articolazione ha un dolore acuto che non passa con i farmaci e con le terapie fisiche, e che impedisce di muoversi.",
+      "Ha però un difetto serio: usato a lungo può rovinare i tessuti dentro l’articolazione. Per questo lo propongo con prudenza, solo quando c’è una vera necessità."
+     ],
+     "elenco": [
+      "Chi ha il diabete, perché la glicemia può salire molto nei giorni dopo",
+      "Chi ha la febbre o un sospetto di infezione",
+      "Una spalla con la cuffia dei rotatori lesionata",
+      "Un’articolazione che verrà operata a breve"
+     ],
+     "chiusura": "In queste situazioni preferisco non farlo e cercare un’altra strada."
+    },
+    {
+     "titolo": "L’acido ialuronico",
+     "paragrafi": [
+      "È una sostanza che il nostro corpo produce già, e che nelle articolazioni funziona da lubrificante. Io lo paragono all’olio: al supermercato ce ne sono tanti tipi, e non sono tutti uguali.",
+      "Ci sono prodotti più densi, che fanno da ammortizzatore, utili nelle artrosi importanti. E prodotti più fluidi, che stimolano l’articolazione a produrne di suo. Al maratoneta con il ginocchio sovraccarico propongo un tipo, a chi vuole camminare con meno dolore un altro."
+     ]
+    },
+    {
+     "titolo": "Dove lo uso di più",
+     "paragrafi": [
+      "Soprattutto nel ginocchio e nella spalla. Nel ginocchio per l’artrosi, nei suoi vari stadi. Nella spalla anche quando i tendini scorrono male, come aiuto alla fisioterapia. Più di rado nella caviglia o alla base del pollice.",
+      "Non rimette la cartilagine dove non c’è più. Può ridurre il dolore e migliorare il movimento, per un periodo che cambia da persona a persona."
+     ]
+    },
+    {
+     "titolo": "Che cosa mi deve dire prima",
+     "paragrafi": [
+      "La decisione la prendo mettendo sulla bilancia benefici e rischi. Per farlo ho bisogno di sapere alcune cose."
+     ],
+     "elenco": [
+      "Se ha il diabete",
+      "Se ha o ha avuto febbre nei giorni scorsi",
+      "Se prende farmaci anticoagulanti",
+      "Se in passato un’infiltrazione Le ha gonfiato l’articolazione",
+      "Se ha già in programma un intervento"
+     ],
+     "chiusura": "Gli anticoagulanti non escludono sempre l’infiltrazione, ma aumentano il rischio di sanguinamento dentro l’articolazione. Se ne parla prima, non sul lettino."
+    },
+    {
+     "titolo": "Come si svolge",
+     "paragrafi": [
+      "Disinfetto la pelle, individuo il punto e inietto. Dura poco. La maggior parte delle persone descrive un fastidio, più che un dolore.",
+      "Per il resto della giornata è prudente non sforzare l’articolazione. Un po’ di indolenzimento può capitare. Se invece compaiono gonfiore importante, calore, arrossamento o febbre, mi chiami subito e non aspetti."
+     ]
+    },
+    {
+     "titolo": "Non è una cura da sola",
+     "paragrafi": [
+      "Un’infiltrazione serve a creare una finestra con meno dolore. Quella finestra va usata: per muoversi, per fare fisioterapia, per perdere qualche chilo se serve, per riprendere la bicicletta o la piscina.",
+      "Se si inietta e poi non cambia niente, il dolore di solito torna. Se invece nel frattempo il muscolo è più forte, il risultato dura di più."
+     ]
+    },
+    {
+     "titolo": "Quando non ha più senso insistere",
+     "paragrafi": [
+      "Se la cartilagine è finita e le infiltrazioni durano sempre meno, continuare serve a poco. È il momento di parlare d’altro, e in certi casi anche di protesi.",
+      "Tenga presente un dettaglio pratico: tra l’ultima infiltrazione e un eventuale intervento deve passare un certo tempo, per ridurre il rischio di infezione. Quindi se sta già pensando di operarsi, me lo dica prima di farne un’altra."
+     ]
+    },
+    {
+     "titolo": "Domande che mi fanno spesso",
+     "paragrafi": [
+      "Quante ne servono? Dipende dal prodotto. Alcuni acidi ialuronici si fanno in un’unica volta, altri in un breve ciclo. Per il cortisone meno se ne fa e meglio è.",
+      "Fa ingrassare o alza la pressione? Il cortisone iniettato in un’articolazione resta quasi tutto lì. È diverso da quello preso per bocca per mesi. Però se ha il diabete la glicemia può salire lo stesso, e questo va detto prima.",
+      "Posso farla se devo partire? Meglio lasciare qualche giorno di margine. Se compare una reazione è comodo potermi raggiungere, e nelle prime ore l’articolazione va tenuta tranquilla.",
+      "E gli altri prodotti che si vedono in giro? Io uso cortisone e acido ialuronico. Li conosco bene, so quando funzionano e quando no. Se qualcuno Le ha proposto qualcosa di diverso, ne possiamo parlare con calma, guardando il Suo caso e i Suoi esami.",
+      "Devo venire accompagnato? Per la spalla no. Per il ginocchio è comodo, soprattutto se guida: nelle prime ore può essere un po’ indolenzito. Il giorno dopo, di solito, si riprendono le attività normali, evitando gli sforzi intensi."
+     ]
+    }
+   ],
+   "tempoLettura": "4 minuti"
+  },
+  {
+   "id": "spalla",
+   "categoria": "Spalla",
+   "titolo": "Spalla che fa male di notte: che cosa succede nella galleria",
+   "img": "/longoni-3z57/img/t-calcio.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+   "intro": "Non ha preso colpi, non è caduto. Eppure la spalla fa male, soprattutto di notte e quando alza il braccio. Nella maggior parte dei casi il problema nasce in uno spazio di pochi millimetri.",
+   "sezioni": [
+    {
+     "titolo": "Una galleria con dei cavi dentro",
+     "paragrafi": [
+      "Sopra la testa dell’omero c’è un tetto di osso, l’acromion. Tra il tetto e la testa resta uno spazio stretto. Lo immagini come una galleria.",
+      "Dentro la galleria scorrono i tendini della cuffia dei rotatori. Sono come le corde di una tapparella: tirano, e il braccio si alza. A farli scivolare aiuta una borsa, un cuscinetto che riduce l’attrito.",
+      "Finché tutto è in equilibrio non ci si accorge di niente. Con gli anni, o con un lavoro a braccia alzate, l’equilibrio può rompersi."
+     ]
+    },
+    {
+     "titolo": "Che cosa può andare storto",
+     "paragrafi": [
+      "Il tendine può infiammarsi, a volte per un deposito di calcio. Può consumarsi lentamente, fino a rompersi in parte o del tutto. La borsa può gonfiarsi. L’articolazione tra acromion e clavicola può avere l’artrosi, e il tetto si abbassa.",
+      "Raramente trovo un problema solo. Di solito si sommano e si alimentano a vicenda, e capire quale sia stato il primo spesso è impossibile."
+     ]
+    },
+    {
+     "titolo": "I segnali più comuni",
+     "paragrafi": [
+      "Il dolore è spesso sul lato della spalla, e di notte peggiora. Poi ci sono i gesti che diventano difficili."
+     ],
+     "elenco": [
+      "Allacciare il reggiseno",
+      "Girarsi per fare retromarcia",
+      "Prendere qualcosa da uno scaffale alto",
+      "Dormire su quel fianco"
+     ]
+    },
+    {
+     "titolo": "Quali esami servono",
+     "paragrafi": [
+      "La visita viene prima. Muovo la spalla in varie direzioni e provo la forza dei singoli tendini. Poi gli esami servono a confermare.",
+      "La radiografia mostra le ossa, la larghezza della galleria e le calcificazioni. L’ecografia e la risonanza mostrano i tendini. Non servono sempre tutte e tre, e se le ha già fatte le porti con le immagini."
+     ]
+    },
+    {
+     "titolo": "Prima si toglie il dolore, poi si lavora",
+     "paragrafi": [
+      "Il mio approccio è conservativo, per quanto possibile. Anche quando c’è una lesione, l’obiettivo è ridare equilibrio alla spalla.",
+      "Il cuore della cura è la fisioterapia. Non intendo solo il ciclo di sedute, ma un percorso che poi si continua a casa. Però con una spalla che fa male non si riesce a lavorare. Quindi prima si riduce il dolore, con i farmaci, con le onde d’urto se c’è del calcio, o con un’infiltrazione nei casi adatti.",
+      "Spesso mettere insieme queste cose basta."
+     ]
+    },
+    {
+     "titolo": "Quando propongo l’intervento",
+     "paragrafi": [
+      "Di solito quando il resto non ha funzionato. Ci sono però situazioni in cui ne parlo già alla prima visita: l’esempio tipico è una rottura della cuffia in una persona giovane e attiva, che fa un lavoro manuale.",
+      "Si opera in artroscopia, con piccoli tagli di circa mezzo centimetro. Si può allargare la galleria e pulire la borsa. Oppure, se il tendine è rotto, si può anche ricucirlo all’osso con delle piccole ancore."
+     ]
+    },
+    {
+     "titolo": "Quanto ci vuole a riprendersi",
+     "paragrafi": [
+      "Dipende da che cosa si è fatto. Se ho solo allargato la galleria, il braccio resta al collo circa dieci giorni. Per la vita di tutti i giorni serve più o meno un mese, per il recupero completo due.",
+      "Se ho ricucito il tendine i tempi raddoppiano. Il tutore, con un cuscino sotto l’ascella, si tiene quattro settimane. Servono circa due mesi per la vita quotidiana e almeno quattro per il recupero completo. Il tendine deve attaccarsi all’osso, e non si può avere fretta.",
+      "In entrambi i casi si resta in ospedale almeno una notte."
+     ]
+    },
+    {
+     "titolo": "Che cosa può fare intanto",
+     "paragrafi": [
+      "Non la tenga ferma. Una spalla immobile per settimane si irrigidisce, e poi recuperarla è più lungo. La muova sotto la soglia del dolore, più volte al giorno.",
+      "Di notte provi a dormire sull’altro fianco con un cuscino davanti, su cui appoggiare il braccio. E se il dolore dura da più di qualche settimana, o se una mattina non riesce più ad alzare il braccio, si faccia vedere."
+     ]
+    },
+    {
+     "titolo": "Domande che mi fanno spesso",
+     "paragrafi": [
+      "Il tendine rotto guarisce da solo? No, un tendine rotto non si ricuce da solo. Ma molte spalle con una lesione tornano a funzionare bene lo stesso, perché gli altri muscoli imparano a compensare. Per questo la risonanza da sola non basta a decidere.",
+      "E se ho una calcificazione? Può restare lì per anni senza dare fastidio. Qualche volta il corpo comincia a riassorbirla, e proprio in quei giorni il dolore può essere molto forte. Passata la fase acuta, le onde d’urto possono aiutare.",
+      "Devo smettere di lavorare? Dipende dal lavoro. Se lavora con le braccia sopra la testa conviene ridurre quei gesti per un periodo, non fermarsi del tutto.",
+      "Quanto dura la fisioterapia? Di solito parliamo di settimane, non di giorni. I primi risultati si vedono sul sonno: si ricomincia a dormire. La forza torna dopo, e per tenerla bisogna continuare gli esercizi anche quando il dolore è passato. Bastano dieci minuti al giorno, con un elastico."
+     ]
+    }
+   ],
+   "tempoLettura": "4 minuti"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+---
+// Layout "lastra" (prima demo: Dott. Giovanni Longoni, chirurgo ortopedico, Como, Lecco e Brianza).
+// Nella sua foto vera il monitor mostra una protesi d'anca: allo scroll quella lastra esce dallo schermo e diventa una radiografia 3D vera (scripts/lastra.ts), che si gira, si consuma, si apre. Il cerchio rosso è quello che fa lui sulle lastre del suo sito.
+// Chivo + Be Vietnam Pro, verde della sua scritta. Prefisso CSS la-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const legga = x.legga as any[], pro = x.protesi as any[], oper = x.operarmi as any[], tempi = x.tempi as any[], infil = x.infil as string[][];
+const mail = `mailto:${x.sedi.email}?subject=${encodeURIComponent(P.oggettoMail)}&body=${encodeURIComponent('Buongiorno Dottore, vorrei prenotare una visita.')}`;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Leggere la lastra', '#legga'], ['Protesi', '#protesi'], ['Devo operarmi?', '#operarmi'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'la-h2 font-head';
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="leading-[1.15]" aria-label="Dott. Giovanni Longoni, inizio pagina"><span class="block whitespace-nowrap font-head text-[20px] font-bold tracking-[-.01em] text-brand sm:text-[22px]">Dott. Giovanni Longoni</span><span class="block whitespace-nowrap text-[13px] text-muted">Chirurgo ortopedico</span></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16px] font-medium xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+    <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15.5px]">Prenoti</a>
+  </div></header>
+
+  <main class="la">
+    <section class="la-scena" data-scena id="come-lavoro"><div class="la-palco" data-palco>
+      <div class="la-foto" data-foto><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1600" height="844" fetchpriority="high" /></div>
+      <div class="la-hero" data-hero-section data-pannello>
+        <h1 class="la-h1 font-head"><span class="la-riga"><span data-riga>Chirurgo</span></span> <span class="la-riga"><span data-riga>ortopedico</span></span></h1>
+        <p class="la-hero__p" data-entra>{x.hero.testo}</p>
+        <div class="la-az" data-entra><a class="btn btn-primary" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="btn la-bordo" href="#sedi"><Icona nome="tel" /> Quattro sedi</a></div>
+        <p class="la-hero__c" data-entra>Mariano Comense, Lecco, Merate, Nova Milanese</p>
+      </div>
+      <div class="la-film la-film--s" data-film aria-hidden="true"><canvas data-c-scena></canvas><span class="la-dx">DX</span><svg data-segno><path /></svg></div>
+      <ol class="la-tappe">{(x.tappe as any[]).map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="1000" height="780" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+    </div></section>
+
+    <!-- LEGGA CON ME -->
+    <section class="la-leg" id="legga" aria-labelledby="t-leg"><div class="la-largo">
+      <div class="la-testa"><h2 id="t-leg" class={h2}>La legga con me</h2><p>Scelga l’articolazione e tocchi quello che vuole vedere: Le faccio il cerchio rosso, come sulle lastre dei miei pazienti. Trascini la linea per vedere l’osso che c’è dietro.</p></div>
+      <div class="la-tab" role="group" aria-label="Quale articolazione">{legga.map((l, i) => <button type="button" data-leg={l.id} aria-pressed={i === 0 ? 'true' : 'false'}>{l.nome}</button>)}</div>
+      <div class="la-film la-film--l" data-film-l><canvas data-c-legga role="img" aria-label="Radiografia in 3D: si trascina per girarla"></canvas><img data-ris hidden src={`${I}t-consumata.webp`} alt="Radiografia di un’anca con artrosi" width="1000" height="780" loading="lazy" /><span class="la-dx">DX</span><svg data-segno-l aria-hidden="true"><path /></svg>
+        <div class="la-linea" data-linea role="slider" tabindex="0" aria-label="Linea tra lastra e osso" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><i><Icona nome="sx" /><Icona nome="dx" /></i></div></div>
+      <div class="la-com"><label class="la-rng"><span><b data-us-l>Quanto è consumata</b><i data-us-n></i></span><input type="range" min="0" max="100" step="1" value="0" data-us /></label><label class="la-rng"><span><b>Giri</b></span><input type="range" min="-90" max="90" step="1" value="0" data-gi /></label></div>
+      {legga.map((l, i) => <ul class="la-segni" data-segni={l.id} hidden={i !== 0}>{l.segni.map((s: any) => <li><button type="button" data-seg={s.id} aria-pressed="false"><b class="font-head">{s.nome}</b><span>{s.testo}</span></button></li>)}</ul>)}
+      <div class="la-az mt-8"><a href="#prenota" class="btn btn-primary" data-leg-a data-motivo="Dolore all’anca">Ne parliamo in visita</a><a class="la-link" href="#prenota" data-motivo="Secondo parere su una lastra">Ho già una lastra da farLe vedere</a></div>
+      <p class="la-nota">Radiografie ricostruite al computer da un modello anatomico. Servono a capire, non a fare diagnosi.</p>
+    </div></section>
+
+    <!-- ASSE -->
+    <section class="la-ass" id="asse" aria-labelledby="t-ass"><div class="la-largo la-ass__g">
+      <div class="la-ass__t"><h2 id="t-ass" class={h2}>Dove passa il peso</h2><p>Dal centro dell’anca al centro della caviglia si può tirare una riga. In una gamba dritta attraversa il ginocchio nel mezzo. Se la gamba è storta, no.</p>
+        <label class="la-rng"><span><b>Gamba verso l’interno</b><b>a X</b></span><input type="range" min="-8" max="8" step="0.5" value="0" data-asse aria-label="Asse della gamba, da varo a valgo" /></label>
+        <div class="la-ass__r" aria-live="polite"><p class="la-h3 font-head" data-as-t></p><p data-as-d></p></div>
+        <div class="la-az mt-6"><a href="#prenota" class="btn btn-primary" data-motivo="Dolore al ginocchio">Faccia controllare il ginocchio</a></div></div>
+      <div class="la-film la-film--g"><canvas data-c-asse role="img" aria-label="Radiografia della gamba intera con la linea del carico"></canvas><img data-ris hidden src={`${I}t-gamba.webp`} alt="Radiografia della gamba intera" width="600" height="1200" loading="lazy" /><svg data-l-asse aria-hidden="true"><line /></svg></div>
+      <div class="la-film la-film--k"><canvas data-c-gin role="img" aria-label="Il ginocchio da vicino con il punto in cui passa il carico"></canvas><img data-ris hidden src={`${I}t-ginocchio.webp`} alt="Radiografia del ginocchio" width="1000" height="780" loading="lazy" /><svg data-l-gin aria-hidden="true"><line /><path /></svg></div>
+    </div></section>
+
+    <!-- PROTESI -->
+    <section class="la-pro" id="protesi" aria-labelledby="t-pro"><div class="la-largo la-pro__g">
+      <div class="la-pro__v"><canvas data-c-pro role="img" aria-label="Protesi in 3D: si trascina per girarla"></canvas><img data-ris hidden src={`${I}t-pezzi.webp`} alt="Protesi d’anca smontata nei suoi quattro pezzi" width="1000" height="780" loading="lazy" />
+        <div class="la-pro__c"><label class="la-rng"><span><b>Apra i pezzi</b></span><input type="range" min="0" max="100" step="1" value="0" data-esp /></label><button type="button" class="la-sw" data-raggi aria-pressed="false"><i></i>Come appare in lastra</button></div></div>
+      <div class="la-pro__t"><h2 id="t-pro" class={h2}>Che cosa si mette dentro</h2>
+        <div class="la-tab" role="group" aria-label="Quale protesi">{pro.map((p, i) => <button type="button" data-prot={i} aria-pressed={i === 0 ? 'true' : 'false'}>{p.nome}</button>)}</div>
+        <div aria-live="polite"><p class="la-h3 font-head" data-pr-t></p><p class="la-pro__d" data-pr-d></p><dl class="la-pezzi" data-pr-p></dl><p class="la-pro__n" data-pr-n></p></div>
+        <div class="la-az mt-7"><a href="#prenota" class="btn btn-primary" data-pr-a data-motivo="Protesi d’anca">Chieda se fa per Lei</a><a class="la-link" href={`/${m.slug}/articolo`}>La protesi d’anca, passo per passo</a></div></div>
+    </div></section>
+
+    <!-- DEVO OPERARMI -->
+    <section class="la-ope" id="operarmi" aria-labelledby="t-ope"><div class="la-largo">
+      <h2 id="t-ope" class={h2}>Dottore, mi deve operare?</h2>
+      <div class="la-ope__g"><div class="la-ope__l" role="group" aria-label="Il Suo problema">{oper.map((o, i) => <button type="button" data-ope={i} aria-pressed={i === 0 ? 'true' : 'false'}>{o.nome}</button>)}</div>
+        <div class="la-ope__q" data-domande></div>
+        <div class="la-ope__r" aria-live="polite"><p class="la-h3 font-head" data-op-t></p><p data-op-d></p><a href="#prenota" class="btn la-bianco mt-6" data-op-a data-motivo="Menisco">Ne parliamo di persona</a></div></div>
+      <p class="la-nota">Sono i criteri generali che uso di solito. La decisione si prende dopo la visita, e l’ultima parola è Sua.</p>
+    </div></section>
+
+    <!-- TEMPI -->
+    <section class="la-tem" id="tempi" aria-labelledby="t-tem"><div class="la-largo">
+      <div class="la-testa"><h2 id="t-tem" class={h2}>Quando torno a fare tutto?</h2><p>Metta la data in cui pensa di operarsi. Le dico quando, di solito, si torna a guidare, a lavorare, a correre.</p></div>
+      <div class="la-tem__c"><div class="la-tab" role="group" aria-label="Quale intervento">{tempi.map((t, i) => <button type="button" data-tem={i} aria-pressed={i === 0 ? 'true' : 'false'}>{t.nome}</button>)}</div><label class="la-data"><b>Giorno dell’intervento</b><input type="date" data-giorno /></label></div>
+      <div class="la-asse-t" data-asse-t aria-hidden="true"></div><ol class="la-passi" data-passi></ol>
+      <div class="la-az mt-8"><button type="button" class="btn btn-primary" data-ics><Icona nome="calendario" /> Salvi le date nel calendario</button><a class="la-link" href="#prenota" data-motivo="Controllo dopo un intervento">Devo fare un controllo</a></div>
+      <p class="la-nota">Tempi medi. Possono allungarsi o accorciarsi secondo l’età, il tipo di intervento e come va la fisioterapia.</p>
+    </div></section>
+
+    <!-- INFILTRAZIONI -->
+    <section class="la-inf" id="infiltrazioni" aria-labelledby="t-inf"><div class="la-largo la-inf__g">
+      <div><h2 id="t-inf" class={h2}>Posso fare un’infiltrazione?</h2><p class="mt-4 text-[18.5px] leading-relaxed">Uso cortisone e acido ialuronico. Tocchi quello che La riguarda.</p>
+        <div class="la-chip" role="group" aria-label="La Sua situazione">{infil.map(([k, t]) => <button type="button" data-inf={k} aria-pressed="false">{t}</button>)}</div></div>
+      <div class="la-inf__r" aria-live="polite">{[['cor', 'Cortisone', 'Spegne un’infiammazione acuta. Si usa poco e solo se serve.'], ['ial', 'Acido ialuronico', 'Lubrifica. Utile nell’artrosi di ginocchio e spalla.']].map(([k, t, d]) => <div data-esi={k}><p class="la-h3 font-head">{t}</p><p>{d}</p><p class="la-inf__e font-head" data-esi-t></p><p data-esi-d></p></div>)}</div>
+      <div class="la-az la-inf__a"><a href="#prenota" class="btn btn-primary" data-motivo="Infiltrazioni">Chieda un’infiltrazione</a><a class="la-link" href={`/${m.slug}/blog/infiltrazioni`}>Le differenze tra le due</a></div>
+    </div></section>
+
+    <!-- AREE -->
+    <section class="la-aree" id="aree" aria-labelledby="t-aree"><div class="la-largo la-aree__g"><h2 id="t-aree" class={h2} data-reveal>Di che cosa mi occupo</h2>
+      <ul data-stagger>{(x.servizi as any[]).map((s) => <li><h3 class="font-head">{s.nome}</h3><p>{s.voci}</p><p class="la-aree__l"><a href="#prenota" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={`/${m.slug}/${s.href}`}>Legga</a>}</p></li>)}</ul></div></section>
+
+    <!-- CHI SONO -->
+    <section class="la-chi" id="chi-sono" aria-labelledby="t-chi"><div class="la-largo la-chi__g">
+      <figure class="la-chi__a"><img src={`${I}scrivania.webp`} alt="Il Dott. Giovanni Longoni alla scrivania, con il diafanoscopio acceso alla parete" width="1600" height="966" loading="lazy" /></figure>
+      <div class="la-chi__t"><h2 id="t-chi" class={h2} data-reveal>Operare è una parte del lavoro</h2><p>Sono aiuto primario alla Casa di Cura Lecco, dove opero in convenzione con il Servizio Sanitario e in privato. Mi occupo soprattutto di protesi di anca e ginocchio, e di ginocchio e spalla in artroscopia.</p><p>Prima ho lavorato per anni agli Istituti Clinici Zucchi, a Monza e a Carate Brianza. Quando si può, comincio senza operare. Se l’intervento serve, prima spiego come si fa, quanto dura il recupero e che cosa può andare storto.</p></div>
+      <figure class="la-chi__b"><img src={`${I}sala.webp`} alt="Il Dott. Giovanni Longoni durante un intervento" width="1560" height="852" loading="lazy" /></figure>
+      <dl class="la-cv" data-stagger><div><dt>2007</dt><dd>Laurea in Medicina e Chirurgia con il massimo dei voti</dd></div><div><dt>2013</dt><dd>Specializzazione in Ortopedia e Traumatologia con il massimo dei voti, Clinica Ortopedica San Gerardo di Monza</dd></div><div><dt>Società</dt><dd>SIOT, ortopedia e traumatologia. SIAGASCOT, ginocchio, artroscopia e sport. SIOMMMS, osteoporosi e malattie dello scheletro</dd></div><div><dt>Registro</dt><dd>Iscritto al Registro della Terapia Infiltrativa</dd></div></dl>
+      <figure class="la-chi__c"><img src={`${I}artroscopia.webp`} alt="Un’artroscopia di ginocchio in sala operatoria" width="1000" height="1334" loading="lazy" /></figure>
+    </div></section>
+
+    <section class="la-sedi" id="sedi" aria-labelledby="t-sedi"><div class="la-largo"><h2 id="t-sedi" class={h2} data-reveal>Quattro posti dove trovarmi</h2>
+      <ul>{x.sedi.luoghi.map((l: any) => <li><p class="la-sedi__n font-head">{l.nome}</p><p class="la-sedi__i">{l.centro}<br />{l.indirizzo}</p><p class="la-sedi__t font-head"><a href={telHref(l.telefono)}>{l.telefonoLabel}</a>{l.tel2 && <a href={telHref(l.tel2)}>{l.lab2}</a>}</p><p class="la-sedi__a"><a href={mapsHref(l.indirizzo, l.citta)} target="_blank" rel="noopener">Come arrivare</a><a href="#prenota" data-sede={l.frase}>Prenoti qui</a></p></li>)}</ul>
+      <div class="la-porti"><p class="la-h3 font-head">Che cosa portare</p><p>Le radiografie e le risonanze con le immagini, anche su CD. L’elenco dei farmaci. Le lettere di altri interventi. Per il ginocchio, se deve ancora fare la lastra, la faccia in piedi.</p></div>
+    </div></section>
+
+    <div class="stile-la bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="la-largo">
+      <h2 id="t-art" class={h2} data-reveal>Le risposte lunghe</h2>
+      <div class="la-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1000" height="780" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="la-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-lg border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="la-ig"><div><img src={p.immagine} alt="" width="1000" height="780" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="la-ig la-ig--n"><p class="font-head">{p.numero}</p><p>{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[15.5px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="la-fine" data-cta-finale><div class="la-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="la-az mt-7"><a href={mail} class="btn la-bianco"><Icona nome="mail" /> Mi scriva</a><a href={telHref(P.telefono)} class="btn la-bordo la-bordo--c"><Icona nome="tel" /> {P.telefonoLabel}</a><a class="la-link" href="https://www.facebook.com/dr.giovannilongoni/" target="_blank" rel="noopener">Facebook</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="la-dati" set:html={JSON.stringify({ I, legga, pro, oper, tempi })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/longoni.ts';</script>
+</Base>
