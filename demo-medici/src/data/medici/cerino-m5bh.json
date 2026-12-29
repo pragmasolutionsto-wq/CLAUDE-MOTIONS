@@ -1,0 +1,1069 @@
+{
+ "slug": "cerino-m5bh",
+ "layout": "ecoguida",
+ "sitoOrigine": "https://www.alessandrocerino.com/",
+ "titolo": "Dott.",
+ "nome": "Alessandro Cerino",
+ "specialita": "Medico fisiatra",
+ "firma": "Medico fisiatra",
+ "citta": "Salerno",
+ "meta": {
+  "title": "Dott. Alessandro Cerino · Fisiatra a Salerno, infiltrazioni ecoguidate",
+  "description": "Medico fisiatra a Salerno: infiltrazioni ecoguidate di anca, ginocchio e spalla, onde d’urto, ozonoterapia, riabilitazione. Riceve al Cerino Center su appuntamento."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott. Alessandro Cerino, fisiatra"
+ },
+ "foto": {
+  "ritratto": "/cerino-m5bh/img/ritratto.webp",
+  "volto": "/cerino-m5bh/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Alessandro Cerino, seduto, in divisa blu"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Fisiatra a Salerno",
+  "testo": "Curo il dolore di articolazioni, muscoli e schiena. Quando serve un’infiltrazione guido l’ago con l’ecografo. Scorra, Le faccio vedere che cosa vedo io.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "nome": "Visita fisiatrica",
+   "frase": "un dolore articolare o muscolare"
+  },
+  {
+   "nome": "Infiltrazione all’anca",
+   "frase": "un’infiltrazione all’anca"
+  },
+  {
+   "nome": "Infiltrazione al ginocchio",
+   "frase": "un’infiltrazione al ginocchio"
+  },
+  {
+   "nome": "Calcificazione della spalla",
+   "frase": "una calcificazione della spalla"
+  },
+  {
+   "nome": "Mal di schiena o sciatica",
+   "frase": "il mal di schiena o la sciatica"
+  },
+  {
+   "nome": "Mano, polso o gomito",
+   "frase": "un dolore alla mano, al polso o al gomito"
+  },
+  {
+   "nome": "Tallone o caviglia",
+   "frase": "un dolore al tallone o alla caviglia"
+  },
+  {
+   "nome": "Lesione muscolare",
+   "frase": "una lesione muscolare"
+  },
+  {
+   "nome": "Esame dell’appoggio e della postura",
+   "frase": "l’esame dell’appoggio e della postura"
+  },
+  {
+   "nome": "Riabilitazione",
+   "frase": "un programma di riabilitazione"
+  }
+ ],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "instagram": {
+  "handle": "cerinocenter",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Quella riga bianca è l’ago.",
+    "immagine": "/cerino-m5bh/img/t-arriva.webp",
+    "didascalia": "Sotto la curva chiara c’è la testa del femore. Si scende guardando lo schermo, lontano dai vasi.",
+    "hashtag": "#fisiatra #salerno #ecografia"
+   },
+   {
+    "stile": "numero",
+    "numero": "8 su 10",
+    "titolo": "calcificazioni della spalla sono nello stesso tendine: il sovraspinato.",
+    "didascalia": "È quello che aiuta ad alzare il braccio. Per questo fa male quando si prende qualcosa da uno scaffale.",
+    "hashtag": "#spalla #calcificazione #fisiatria"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Dove cade il Suo peso?",
+    "immagine": "/cerino-m5bh/img/t-piedi.webp",
+    "didascalia": "La pedana lo misura in pochi secondi. Il rosso è il punto che lavora di più.",
+    "hashtag": "#postura #piede #salerno"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "alce73@tin.it",
+  "luoghi": [
+   {
+    "tipo": "Cerino Center",
+    "nome": "Cerino Center",
+    "breve": "Salerno",
+    "indirizzo": "Via Silvio Baratta 121",
+    "citta": "84135 Salerno",
+    "centro": "Cerino Center",
+    "mappa": true,
+    "principale": true,
+    "frase": "il Cerino Center di Salerno, Via Silvio Baratta 121",
+    "telefono": "+390897017320",
+    "telefonoLabel": "089 7017320"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Mi racconti dove fa male.",
+  "testo": "Ricevo al Cerino Center, solo su appuntamento. Può scrivere su WhatsApp o telefonare.",
+  "whatsapp": "393289194824",
+  "telefono": "+390897017320",
+  "telefonoLabel": "089 7017320",
+  "chiamaLabel": "il Cerino Center",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita fisiatrica",
+  "calendario": {
+   "titolo": "Scelga il giorno",
+   "intro": "Mi dica quando Le farebbe comodo. La richiesta parte su WhatsApp, già scritta: riceve una risposta con il primo posto libero.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "soloMattina": [
+    6
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00",
+    "13:00"
+   ],
+   "pomeriggio": [
+    "14:30",
+    "15:30",
+    "16:30",
+    "17:30",
+    "18:30",
+    "19:30"
+   ],
+   "settimane": 6,
+   "notaOrari": "Il centro è aperto dal lunedì al venerdì 9–14 e 14.30–20, il sabato 9–13. L’appuntamento vale dopo la conferma.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita fisiatrica",
+    "Infiltrazione all’anca",
+    "Infiltrazione al ginocchio",
+    "Calcificazione della spalla",
+    "Mal di schiena o sciatica",
+    "Mano, polso o gomito",
+    "Tallone o caviglia",
+    "Lesione muscolare",
+    "Esame dell’appoggio e della postura",
+    "Riabilitazione"
+   ],
+   "motiviFrase": {
+    "Visita fisiatrica": "un dolore articolare o muscolare",
+    "Infiltrazione all’anca": "un’infiltrazione all’anca",
+    "Infiltrazione al ginocchio": "un’infiltrazione al ginocchio",
+    "Calcificazione della spalla": "una calcificazione della spalla",
+    "Mal di schiena o sciatica": "il mal di schiena o la sciatica",
+    "Mano, polso o gomito": "un dolore alla mano, al polso o al gomito",
+    "Tallone o caviglia": "un dolore al tallone o alla caviglia",
+    "Lesione muscolare": "una lesione muscolare",
+    "Esame dell’appoggio e della postura": "l’esame dell’appoggio e della postura",
+    "Riabilitazione": "un programma di riabilitazione"
+   },
+   "luoghi": [
+    {
+     "nome": "Cerino Center, Via Silvio Baratta 121",
+     "frase": "il Cerino Center di Salerno, Via Silvio Baratta 121"
+    }
+   ],
+   "notePlaceholder": "Es. ho già una radiografia, prendo l’aspirina",
+   "privacy": null,
+   "privacyTesto": "I dati servono solo a rispondere alla Sua richiesta di appuntamento."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E1F0F1",
+   "ink": "#12263F",
+   "muted": "#48607A",
+   "line": "#BBD6DA",
+   "brand": "#28588A",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#1D436C",
+   "deep": "#0A1626",
+   "deep-ink": "#BFD8DE",
+   "urgenza": "#C9472A"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700;800&family=Cabin:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Urbanist",
+  "fontTesti": "Cabin",
+  "fontUi": "Cabin",
+  "favicon": "/cerino-m5bh/img/favicon.png"
+ },
+ "repertorio": "Le ecografie, l’anatomia e le impronte dei piedi sono illustrazioni generate al computer per questa anteprima: non mostrano pazienti.",
+ "fonti": [
+  "https://www.alessandrocerino.com/",
+  "https://www.cerinocenter.it/"
+ ],
+ "marchio": "<path fill=\"#7BBBC1\" opacity=\".4\" d=\"M24.38,164.61c1.75,0.69,3.39,1.61,4.92,2.78c0.04,0.03,0.08,0.06,0.12,0.09c0.16,0.12,0.32,0.25,0.47,0.38 c0.6,0.48,1.17,1,1.73,1.55c0.59,0.61,1.13,1.22,1.64,1.85c0.31,0.39,0.61,0.78,0.88,1.17c-1.06-1.7-2.06-3.43-3.02-5.19 c-0.2-0.35-0.38-0.69-0.56-1.03c-0.08-0.16-0.16-0.3-0.23-0.44c-0.92-1.7-1.77-3.42-2.55-5.16c-6.02-13.26-9.02-27.71-9.02-43.35 c0-29.29,10.49-54.29,31.46-74.99c20.97-20.72,46.28-31.08,75.93-31.08c29.66,0,54.97,10.36,75.93,31.08 c20.97,20.7,31.46,45.7,31.46,74.99c0,29.27-10.49,54.26-31.46,74.96c-20.95,20.72-46.26,31.08-75.93,31.08 c-12.04,0-23.37-1.71-33.98-5.13c-0.32,0.36-0.64,0.73-0.97,1.08c-0.27,0.33-0.54,0.67-0.82,1c-0.16,0.21-0.33,0.43-0.5,0.64 c-0.98,1.24-1.9,2.51-2.75,3.81c-0.61,0.94-1.18,1.89-1.73,2.85c12.87,4.84,26.8,7.49,41.36,7.49 c64.91,0,117.53-52.62,117.53-117.53C244.29,52.62,191.67,0,126.76,0S9.23,52.62,9.23,117.53c0,16.25,3.3,31.72,9.26,45.8 c1.09,0.08,2.15,0.23,3.17,0.45C22.59,164.01,23.5,164.28,24.38,164.61z\"/><circle fill=\"#3A6797\" cx=\"16.15\" cy=\"184.75\" r=\"16.15\"/><path fill=\"#7BBBC1\" d=\"M126.66,35.1c3.05,0,6.06,0.14,9.05,0.41c6.89,0.7,13.47,2.2,19.71,4.48c4.53,1.66,8.91,3.75,13.12,6.27 c3.57,2.15,7.02,4.62,10.34,7.41c2.09,1.74,4.12,3.59,6.09,5.57c1.02,1.02,2,2.06,2.96,3.11c0.07,0.08,0.14,0.14,0.21,0.21 c1.4,1.57,2.73,3.17,3.98,4.77c11.35,14.43,17.02,31.18,17.02,50.24c-0.02,6.39-0.66,12.51-1.93,18.37 c-2.83,13.17-8.85,25.01-18.04,35.5c-0.98,1.13-2.01,2.25-3.08,3.34c-0.36,0.38-0.74,0.76-1.11,1.14c-2.07,2.07-4.18,4-6.33,5.8 c-0.12,0.1-0.23,0.2-0.35,0.29c-0.68,0.61-1.37,1.18-2.05,1.73c-0.02-0.02-0.03-0.05-0.03-0.09c-4.77,3.65-9.77,6.7-15.03,9.14 c-3.38,1.56-6.85,2.88-10.43,3.95c-1.09,0.31-2.19,0.61-3.28,0.88c-4.06,1.02-8.25,1.72-12.57,2.11c-2.48,0.21-5.01,0.4-7.59,0.56 c-12.73,1.02-23.75,6.17-33.04,15.47c-0.78,0.78-1.53,1.57-2.26,2.37c10.62,3.42,21.94,5.13,33.98,5.13 c29.66,0,54.97-10.36,75.93-31.08c20.97-20.7,31.46-45.69,31.46-74.96c0-29.29-10.49-54.29-31.46-74.99 c-20.95-20.72-46.26-31.08-75.93-31.08c-29.65,0-54.95,10.36-75.93,31.08c-20.97,20.7-31.46,45.7-31.46,74.99 c0,15.64,3.01,30.09,9.02,43.35c0.78,1.74,1.63,3.46,2.55,5.16c0.08,0.14,0.16,0.28,0.23,0.44c0.18,0.33,0.36,0.67,0.56,1.03 c0.95,1.75,1.96,3.48,3.02,5.19c0.37,0.52,0.71,1.05,1.03,1.58c0.98,1.71,1.7,3.53,2.14,5.45c0.08,0.35,0.14,0.69,0.21,1.03 c0.21,1.26,0.32,2.56,0.32,3.9c0,0.11,0,0.21,0,0.32c-0.02,1.45-0.18,2.85-0.47,4.19c-0.37,1.86-1,3.62-1.87,5.27 c-0.02,0.06-0.05,0.12-0.09,0.18c-0.12,0.21-0.23,0.43-0.35,0.64c-0.08,0.12-0.16,0.23-0.23,0.35c-0.35,0.64-0.53,1.36-0.53,2.14 c0,1.23,0.43,2.28,1.29,3.16c0.29,0.29,0.61,0.54,0.94,0.73c0.41,0.18,0.82,0.34,1.23,0.5c2.21,0.76,4.57,1.14,7.09,1.14 c1.9,0,3.71-0.22,5.42-0.67c1.35-0.33,2.62-0.8,3.84-1.41c0.54-0.26,1.06-0.56,1.55-0.88c0.24-0.13,0.46-0.28,0.67-0.44 c0.39-0.24,0.76-0.51,1.11-0.79c0.81-0.61,1.58-1.28,2.31-2.02c0.04-0.04,0.11-0.08,0.21-0.12c1.5-1.56,2.72-3.22,3.66-4.98 c1.56-2.95,2.34-6.21,2.34-9.78c0-2.73-0.45-5.27-1.35-7.62c-0.41-1.07-0.92-2.1-1.52-3.08c-0.39-0.66-0.83-1.31-1.32-1.93 l-6.09-9.2c-7.71-12.58-11.57-26.73-11.57-42.45c0-22.77,8.06-42.21,24.17-58.32c4.06-4.06,8.35-7.59,12.86-10.58l0.29-0.09 c7.79-5.27,16.24-9,25.34-11.19C112.97,35.89,119.65,35.12,126.66,35.1\"/><path fill=\"#3A6797\" d=\"M127.2,42.59c-3.03,0-5.99,0.16-8.88,0.47C101.49,44.87,86.86,52,74.44,64.44 C59.87,79.01,52.59,96.6,52.59,117.2c0,20.58,7.28,38.17,21.85,52.76c1.21,1.21,2.45,2.37,3.72,3.49 c13.81,12.24,30.15,18.37,49.04,18.37c13.36,0,25.46-3.07,36.29-9.2c5.86-3.32,11.35-7.54,16.46-12.65 c0.26-0.26,0.51-0.52,0.76-0.79c0.95-0.95,1.86-1.93,2.72-2.93l-13.94-11.89c-0.61,0.68-1.24,1.35-1.9,1.99 c-0.01,0.03-0.02,0.05-0.03,0.06c-10.96,10.98-24.2,16.46-39.72,16.46c-15.51,0-28.75-5.49-39.72-16.46 c-10.96-10.96-16.43-24.19-16.43-39.69c0-15.53,5.48-28.77,16.43-39.72c10.98-10.96,24.22-16.43,39.72-16.43 c15.53,0,28.77,5.48,39.72,16.43c0.59,0.59,1.15,1.18,1.7,1.79l13.36-11.51c-0.85-0.95-1.74-1.89-2.67-2.81 c-2.75-2.75-5.62-5.26-8.61-7.53C158.61,47.36,143.9,42.59,127.2,42.59\"/>",
+ "passi": [
+  {
+   "id": "vede",
+   "nome": "L’anca",
+   "titolo": "Questa è un’anca",
+   "testo": "In alto la pelle, poi il grasso, poi i muscoli. La curva bianca in basso è la testa del femore. Sotto è tutto nero, perché l’osso ferma gli ultrasuoni."
+  },
+  {
+   "id": "vasi",
+   "nome": "I vasi",
+   "titolo": "Prima cerco i vasi",
+   "testo": "Giro la sonda e accendo il colore. L’arteria femorale pulsa, la vena le sta accanto, il nervo dall’altro lato. Adesso so da dove non passare."
+  },
+  {
+   "id": "ago",
+   "nome": "L’ago",
+   "titolo": "L’ago si vede tutto",
+   "testo": "Entra di lato, inclinato, e resta nel piano dell’immagine. Lo seguo mentre attraversa i muscoli. Se devia, me ne accorgo."
+  },
+  {
+   "id": "arriva",
+   "nome": "La capsula",
+   "titolo": "Fino all’osso, a quattro centimetri",
+   "testo": "La punta passa la capsula e si ferma accanto alla testa del femore. Con le dita, da fuori, questo punto non si può sentire."
+  },
+  {
+   "id": "farmaco",
+   "nome": "Il farmaco",
+   "titolo": "L’acido ialuronico è bianco",
+   "testo": "Si allarga e solleva la capsula. È la prova che è finito nell’articolazione e non nel muscolo."
+  },
+  {
+   "id": "fine",
+   "nome": "La fine",
+   "titolo": "L’ago esce, il farmaco resta",
+   "testo": "Dalla puntura sono passati pochi minuti. Resta sdraiato ancora un po’, poi torna a casa."
+  }
+ ],
+ "lito": [
+  {
+   "nome": "Anestesia",
+   "t": "Si addormenta tutto il percorso",
+   "d": "Pelle, muscolo e borsa. La macchia bianca è il deposito di calcio. Sotto c’è la sua ombra, perché il calcio ferma gli ultrasuoni come un osso."
+  },
+  {
+   "nome": "Due aghi",
+   "t": "Entrano due aghi",
+   "d": "Le punte si guardano, dentro il deposito. Uno porta soluzione fisiologica, l’altro la raccoglie."
+  },
+  {
+   "nome": "Lavaggio",
+   "t": "Adesso lavi Lei",
+   "d": "Tenga premuto il pulsante. Il liquido gira nel deposito e si porta via i cristalli. Nella siringa diventa bianco come il latte."
+  },
+  {
+   "nome": "Cortisone",
+   "t": "Si calma la borsa",
+   "d": "Un ago esce, l’altro sale di pochi millimetri. Il cortisone si distende nella borsa sopra il tendine. Poi medicazione e ghiaccio."
+  }
+ ],
+ "piedi": {
+  "normale": {
+   "t": "Appoggio regolare",
+   "d": "Il peso va su tallone e avampiede, e una striscia sul bordo esterno li collega."
+  },
+  "piatto": {
+   "t": "Piede piatto",
+   "d": "L’arco si abbassa e appoggia anche il centro. Non è una malattia: si cura se dà dolore o stanca."
+  },
+  "cavo": {
+   "t": "Piede cavo",
+   "d": "L’arco è alto e il centro non tocca. Tutto il peso va su due zone piccole, che possono far male."
+  }
+ },
+ "zone": [
+  {
+   "id": "ginocchio",
+   "nome": "Ginocchio",
+   "intro": "Gonfiore, dolore sulle scale, un ginocchio che cede.",
+   "voci": [
+    "Artrosi",
+    "Versamento",
+    "Lesioni dei menischi",
+    "Tendine rotuleo",
+    "Dopo un intervento"
+   ],
+   "cura": [
+    "Infiltrazioni ecoguidate con acido ialuronico",
+    "Aspirazione del liquido in eccesso",
+    "Onde d’urto sui tendini",
+    "Riabilitazione e rinforzo del quadricipite"
+   ],
+   "mot": "Infiltrazione al ginocchio",
+   "href": null
+  },
+  {
+   "id": "anca",
+   "nome": "Anca",
+   "intro": "Male all’inguine, fatica a infilare le calze, zoppia dopo un po’ di strada.",
+   "voci": [
+    "Artrosi dell’anca",
+    "Conflitto femoro-acetabolare",
+    "Sindrome del piriforme",
+    "Tendini dei glutei"
+   ],
+   "cura": [
+    "Infiltrazione ecoguidata nell’articolazione",
+    "Onde d’urto sul fianco",
+    "Riabilitazione dei glutei"
+   ],
+   "mot": "Infiltrazione all’anca",
+   "href": "articolo"
+  },
+  {
+   "id": "spalla",
+   "nome": "Spalla",
+   "intro": "Dolore di notte, o quando si alza il braccio di lato.",
+   "voci": [
+    "Calcificazioni",
+    "Cuffia dei rotatori",
+    "Capsulite adesiva",
+    "Borsite"
+   ],
+   "cura": [
+    "Lavaggio ecoguidato delle calcificazioni",
+    "Infiltrazioni nella borsa",
+    "Onde d’urto",
+    "Kinesiterapia"
+   ],
+   "mot": "Calcificazione della spalla",
+   "href": "blog/calcificazione-spalla"
+  },
+  {
+   "id": "schiena",
+   "nome": "Schiena e collo",
+   "intro": "Un blocco improvviso, o un dolore che scende nel braccio o nella gamba.",
+   "voci": [
+    "Lombalgia",
+    "Ernia del disco e sciatica",
+    "Cervicalgia",
+    "Contratture"
+   ],
+   "cura": [
+    "Ossigeno-ozonoterapia",
+    "Manipolazioni vertebrali, quando sono indicate",
+    "Mesoterapia",
+    "Mézières e lavoro sulla postura"
+   ],
+   "mot": "Mal di schiena o sciatica",
+   "href": "blog/sciatica-ernia"
+  },
+  {
+   "id": "mano",
+   "nome": "Mano e gomito",
+   "intro": "Formicolio di notte, un dito che scatta, dolore quando si svita un barattolo.",
+   "voci": [
+    "Tunnel carpale",
+    "Dito a scatto",
+    "Artrosi del pollice",
+    "Gomito del tennista"
+   ],
+   "cura": [
+    "Infiltrazioni ecoguidate",
+    "Onde d’urto sul gomito",
+    "Tutori ed esercizi"
+   ],
+   "mot": "Mano, polso o gomito",
+   "href": null
+  },
+  {
+   "id": "piede",
+   "nome": "Piede e caviglia",
+   "intro": "Il primo passo del mattino, una storta che non passa.",
+   "voci": [
+    "Fascite plantare",
+    "Tendine d’Achille",
+    "Distorsioni",
+    "Appoggio alterato"
+   ],
+   "cura": [
+    "Esame con pedana baropodometrica",
+    "Onde d’urto",
+    "Infiltrazioni alla caviglia",
+    "Taping"
+   ],
+   "mot": "Tallone o caviglia",
+   "href": "blog/tallonite"
+  },
+  {
+   "id": "muscoli",
+   "nome": "Muscoli",
+   "intro": "Una fitta durante lo sport, un ematoma, una contrattura che torna.",
+   "voci": [
+    "Stiramenti e strappi",
+    "Contratture",
+    "Ematomi",
+    "Ripresa dello sport"
+   ],
+   "cura": [
+    "Ecografia per vedere quanto è estesa la lesione",
+    "Tecar",
+    "Massoterapia",
+    "Ritorno in campo a passi"
+   ],
+   "mot": "Lesione muscolare",
+   "href": null
+  }
+ ],
+ "prima": [
+  {
+   "id": "coag",
+   "nome": "Prendo anticoagulanti o aspirina",
+   "nota": "Prendo anticoagulanti o aspirina"
+  },
+  {
+   "id": "emo",
+   "nome": "Ho una malattia della coagulazione",
+   "nota": "Ho una malattia della coagulazione"
+  },
+  {
+   "id": "pace",
+   "nome": "Porto un pacemaker",
+   "nota": "Porto un pacemaker"
+  },
+  {
+   "id": "grav",
+   "nome": "Sono in gravidanza",
+   "nota": "Sono in gravidanza"
+  },
+  {
+   "id": "inf",
+   "nome": "Ho febbre o un’infezione",
+   "nota": "Ho febbre o un’infezione in corso"
+  },
+  {
+   "id": "all",
+   "nome": "Ho allergie a farmaci o anestetici",
+   "nota": "Ho allergie a farmaci o anestetici"
+  },
+  {
+   "id": "diab",
+   "nome": "Ho il diabete",
+   "nota": "Ho il diabete"
+  },
+  {
+   "id": "fav",
+   "nome": "Ho il favismo",
+   "nota": "Ho il favismo"
+  }
+ ],
+ "regole": [
+  {
+   "nome": "Infiltrazione ecoguidata",
+   "r": {
+    "coag": [
+     1,
+     "si valuta il rischio di ematoma"
+    ],
+    "emo": [
+     1,
+     "serve il parere di chi La segue"
+    ],
+    "grav": [
+     1,
+     "solo se davvero necessaria"
+    ],
+    "inf": [
+     2,
+     "si rimanda alla guarigione"
+    ],
+    "all": [
+     1,
+     "si sceglie un altro prodotto"
+    ],
+    "diab": [
+     1,
+     "il cortisone può alzare la glicemia"
+    ]
+   }
+  },
+  {
+   "nome": "Lavaggio delle calcificazioni",
+   "r": {
+    "coag": [
+     1,
+     "si valuta il rischio di ematoma"
+    ],
+    "emo": [
+     2,
+     "gli aghi sono più grossi"
+    ],
+    "grav": [
+     1,
+     "di solito si aspetta"
+    ],
+    "inf": [
+     2,
+     "si rimanda alla guarigione"
+    ],
+    "all": [
+     1,
+     "serve l’anestesia locale"
+    ],
+    "diab": [
+     1,
+     "alla fine si usa cortisone"
+    ]
+   }
+  },
+  {
+   "nome": "Onde d’urto",
+   "r": {
+    "coag": [
+     1,
+     "possono dare un ematoma"
+    ],
+    "emo": [
+     2,
+     "possono dare un ematoma"
+    ],
+    "pace": [
+     2,
+     "da evitare con il dispositivo"
+    ],
+    "grav": [
+     2,
+     "non si fanno in gravidanza"
+    ],
+    "inf": [
+     2,
+     "si rimanda alla guarigione"
+    ]
+   }
+  },
+  {
+   "nome": "Ossigeno-ozonoterapia",
+   "r": {
+    "coag": [
+     1,
+     "si valuta il punto da trattare"
+    ],
+    "emo": [
+     1,
+     "serve il parere di chi La segue"
+    ],
+    "grav": [
+     2,
+     "di solito si evita"
+    ],
+    "inf": [
+     1,
+     "dipende da dove si trova"
+    ],
+    "fav": [
+     2,
+     "è una controindicazione"
+    ]
+   }
+  },
+  {
+   "nome": "Tecar",
+   "r": {
+    "emo": [
+     1,
+     "il calore può favorire un sanguinamento"
+    ],
+    "pace": [
+     2,
+     "interferisce con il dispositivo"
+    ],
+    "grav": [
+     2,
+     "non si fa in gravidanza"
+    ],
+    "inf": [
+     2,
+     "il calore può peggiorarla"
+    ],
+    "diab": [
+     1,
+     "se la pelle sente meno il calore"
+    ]
+   }
+  },
+  {
+   "nome": "Mesoterapia",
+   "r": {
+    "coag": [
+     1,
+     "possibili piccoli lividi"
+    ],
+    "emo": [
+     1,
+     "possibili piccoli lividi"
+    ],
+    "grav": [
+     1,
+     "dipende dal farmaco"
+    ],
+    "inf": [
+     2,
+     "non si punge pelle infetta"
+    ],
+    "all": [
+     2,
+     "si inietta un farmaco: prima si chiarisce"
+    ]
+   }
+  }
+ ],
+ "servizi": [
+  {
+   "nome": "Infiltrazioni ecoguidate",
+   "voci": "Anca, ginocchio, spalla, caviglia, mano. L’ago si segue sullo schermo.",
+   "mot": "Infiltrazione al ginocchio",
+   "href": "articolo"
+  },
+  {
+   "nome": "Lavaggio delle calcificazioni",
+   "voci": "Due aghi e soluzione fisiologica, in anestesia locale.",
+   "mot": "Calcificazione della spalla",
+   "href": "blog/calcificazione-spalla"
+  },
+  {
+   "nome": "Onde d’urto focali e radiali",
+   "voci": "Tendini e tallone, quando il dolore dura da mesi.",
+   "mot": "Tallone o caviglia",
+   "href": "blog/tallonite"
+  },
+  {
+   "nome": "Ossigeno-ozonoterapia",
+   "voci": "Per il dolore da ernia del disco e da artrosi, nei casi adatti.",
+   "mot": "Mal di schiena o sciatica",
+   "href": "blog/sciatica-ernia"
+  },
+  {
+   "nome": "Mesoterapia e manipolazioni",
+   "voci": "Piccole dosi di farmaco sotto la pelle. Trattamenti manuali per la colonna.",
+   "mot": "Mal di schiena o sciatica",
+   "href": null
+  },
+  {
+   "nome": "Tecar, massoterapia, taping",
+   "voci": "Per muscoli e articolazioni, insieme agli esercizi.",
+   "mot": "Lesione muscolare",
+   "href": null
+  },
+  {
+   "nome": "Riabilitazione",
+   "voci": "Dopo un intervento o un trauma. Mézières, kinesiterapia, articolazione della mandibola.",
+   "mot": "Riabilitazione",
+   "href": null
+  },
+  {
+   "nome": "Esame della postura",
+   "voci": "Pedana baropodometrica: dove cade il peso, da fermo e camminando.",
+   "mot": "Esame dell’appoggio e della postura",
+   "href": null
+  }
+ ],
+ "articolo": {
+  "id": "anca",
+  "categoria": "Infiltrazioni",
+  "titolo": "L’infiltrazione all’anca con l’ecografo, passo per passo",
+  "img": "/cerino-m5bh/img/t-farmaco.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita fisiatrica né le indicazioni del Suo medico.",
+  "intro": "L’anca è l’articolazione più profonda del corpo. Da fuori non si vede e non si tocca, e proprio lì davanti passano l’arteria e la vena femorale. Per questo la infiltro guardando lo schermo. Qui racconto come si svolge, dall’inizio alla fine.",
+  "sezioni": [
+   {
+    "titolo": "Perché l’anca è diversa dal ginocchio",
+    "paragrafi": [
+     "Nel ginocchio l’articolazione è quasi sotto la pelle. Un medico esperto trova i punti giusti con le dita. Nell’anca tra la pelle e l’osso ci sono il grasso, almeno due strati di muscolo e la capsula. In totale tre o quattro centimetri, a volte molti di più.",
+     "Senza una guida non c’è modo di sapere se la punta dell’ago è arrivata nel posto giusto o si è fermata prima. E se il farmaco finisce nel muscolo, non fa il suo lavoro."
+    ]
+   },
+   {
+    "titolo": "Che cosa vede l’ecografo",
+    "paragrafi": [
+     "La sonda manda ultrasuoni e ascolta l’eco. I tessuti che riflettono molto appaiono bianchi, i liquidi appaiono neri. L’osso riflette tutto: si vede come una linea bianca, e sotto resta l’ombra.",
+     "La testa del femore si riconosce subito, perché disegna una curva. Sopra c’è una sottile striscia scura, la cartilagine, e poi la capsula. L’ago è di metallo e brilla. Lo si segue mentre scende, in tempo reale.",
+     "Non ci sono raggi X. L’esame si può ripetere quante volte serve."
+    ]
+   },
+   {
+    "titolo": "Prima di cominciare",
+    "paragrafi": [
+     "Prima di tutto faccio la visita e guardo le radiografie o la risonanza, se ci sono. L’infiltrazione ha senso quando il dolore viene davvero dall’articolazione. Un dolore all’inguine può venire anche dalla schiena, da un tendine o da un’ernia inguinale.",
+     "Ci sono poi delle cose che devo sapere, e che a volte si dimentica di dire."
+    ],
+    "elenco": [
+     "Se prende anticoagulanti o aspirina",
+     "Se ha avuto reazioni a un farmaco o a un anestetico",
+     "Se ha una ferita o un’infezione della pelle vicino all’anca",
+     "Se ha avuto febbre negli ultimi giorni",
+     "Se ha il diabete"
+    ],
+    "chiusura": "Non sospenda nessuna medicina di Sua iniziativa. Me lo dica, e decidiamo insieme al medico che gliel’ha prescritta."
+   },
+   {
+    "titolo": "La posizione",
+    "paragrafi": [
+     "Lei è sdraiato sulla schiena, con la gamba distesa e il piede girato leggermente verso l’interno. In questa posizione il collo del femore si vede per tutta la sua lunghezza.",
+     "Appoggio la sonda sull’inguine, lungo l’asse del collo. Prima ancora di prendere l’ago cerco i vasi: l’arteria pulsa, la vena si schiaccia con la sonda. Così so da dove passare."
+    ]
+   },
+   {
+    "titolo": "L’ago",
+    "paragrafi": [
+     "Si disinfetta la pelle e si lavora in condizioni sterili. L’ago è lungo nove centimetri ma sottile. Entra dal basso verso l’alto, di lato rispetto ai vasi, e resta sempre dentro il piano dell’immagine. Vuol dire che sullo schermo lo si vede intero, dalla pelle alla punta.",
+     "Chi è sdraiato sente una puntura e poi una pressione. Se in un punto dà più fastidio, me lo dice e mi fermo."
+    ]
+   },
+   {
+    "titolo": "Il farmaco si vede arrivare",
+    "paragrafi": [
+     "Quando la punta ha passato la capsula ed è vicina alla testa del femore, inietto. Nell’anca uso soprattutto acido ialuronico. È un gel denso e nell’ecografia appare chiaro. Lo si vede allargarsi e sollevare la capsula. Se non succede, la punta non è dove deve essere e la si sposta.",
+     "È la differenza più importante rispetto a un’infiltrazione alla cieca: non si suppone che il farmaco sia arrivato, lo si guarda."
+    ]
+   },
+   {
+    "titolo": "Quanto dura e che cosa si fa dopo",
+    "paragrafi": [
+     "L’infiltrazione vera e propria richiede pochi minuti. Quasi tutto il tempo serve a preparare e a cercare l’immagine giusta. Dopo si resta sdraiati qualche minuto e si torna a casa. Meglio non guidare subito, e farsi accompagnare la prima volta.",
+     "Per un paio di giorni conviene evitare sforzi, corsa e palestra. Camminare in casa va bene. Un po’ di indolenzimento nelle prime ore è normale."
+    ]
+   },
+   {
+    "titolo": "Quando si sente la differenza",
+    "paragrafi": [
+     "Non subito. L’acido ialuronico ha bisogno di settimane e il risultato cambia da persona a persona. Di solito funziona meglio quando la cartilagine è assottigliata ma c’è ancora. Quando l’articolazione è molto consumata il beneficio è minore, e bisogna dirselo prima.",
+     "L’infiltrazione non ricostruisce la cartilagine. Può ridurre il dolore e far muovere meglio, e in alcuni casi permette di rimandare un intervento. Non in tutti."
+    ]
+   },
+   {
+    "titolo": "Da sola non basta",
+    "paragrafi": [
+     "Un’anca che fa male porta a zoppicare, e zoppicando i muscoli si indeboliscono. Se il dolore cala, quello è il momento giusto per lavorare: esercizi per i glutei, mobilità, camminate regolari, qualche chilo in meno se serve. Il programma lo preparo in base a quello che trovo in visita."
+    ]
+   },
+   {
+    "titolo": "Ogni quanto si ripete",
+    "paragrafi": [
+     "Dipende dal prodotto e da come risponde l’articolazione. Con alcuni acidi ialuronici basta una dose, con altri se ne fanno due o tre a distanza di settimane. Poi si aspetta e si valuta. Se il beneficio c’è stato e il dolore torna dopo mesi, si può ripetere.",
+     "Se invece dopo un ciclo fatto bene non è cambiato nulla, insistere non ha senso. Si rivede la diagnosi e si ragiona su altro, compreso il parere di un chirurgo ortopedico."
+    ]
+   },
+   {
+    "titolo": "Quando telefonare",
+    "paragrafi": [
+     "Un’infezione dopo un’infiltrazione è rara, ma va riconosciuta in fretta. Se nei giorni seguenti compare febbre, se il dolore aumenta invece di calare, se l’inguine diventa caldo e gonfio, mi chiami subito o vada al Pronto Soccorso. Non aspetti il controllo."
+    ]
+   }
+  ],
+  "tempoLettura": "5 minuti"
+ },
+ "blog": [
+  {
+   "id": "calcificazione-spalla",
+   "categoria": "Spalla",
+   "titolo": "Calcificazione della spalla: che cosa si può fare senza operare",
+   "img": "/cerino-m5bh/img/t-lavaggio.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita fisiatrica né le indicazioni del Suo medico.",
+   "intro": "Un dolore alla spalla che di notte sveglia, e una radiografia con una macchia bianca vicino all’osso. È la storia tipica della tendinite calcifica. Ecco che cos’è quella macchia, e quando si può lavare via con due aghi.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è il deposito",
+     "paragrafi": [
+      "Dentro un tendine della spalla si raccolgono cristalli di calcio. Nella maggior parte dei casi, circa otto su dieci, succede nel tendine del sovraspinato, quello che aiuta ad alzare il braccio. Capita più spesso tra i trenta e i sessant’anni e un po’ di più nelle donne.",
+      "Il calcio che si mangia non c’entra. Togliere latte e formaggi non serve. E non è un segno di vecchiaia: spesso il tendine intorno è sano."
+     ]
+    },
+    {
+     "titolo": "Perché a un certo punto fa così male",
+     "paragrafi": [
+      "Il deposito può restare lì per anni senza dare fastidio. Molti lo scoprono per caso. Il dolore forte arriva quando il corpo comincia a riassorbirlo: la zona si infiamma, il deposito si ammorbidisce e preme dall’interno.",
+      "In quella fase il dolore può essere violento, anche a riposo, e non si trova una posizione per dormire. Sembra un paradosso, ma è spesso il segno che il problema sta cambiando. E un deposito morbido è anche il più facile da aspirare."
+     ]
+    },
+    {
+     "titolo": "Gli esami",
+     "paragrafi": [
+      "La radiografia mostra bene il calcio e la sua forma. L’ecografia aggiunge due cose: dice in quale punto esatto del tendine si trova, e se è duro o morbido. Un deposito duro lascia dietro di sé un’ombra netta. Uno morbido no.",
+      "Con l’ecografia si controlla anche che il tendine non sia lesionato. La risonanza serve solo in alcuni casi."
+     ]
+    },
+    {
+     "titolo": "Prima le cose semplici",
+     "paragrafi": [
+      "Non tutte le calcificazioni vanno trattate. Se il dolore è sopportabile si comincia con riposo dai gesti che lo provocano, farmaci per un periodo breve e fisioterapia. Le onde d’urto sono un’altra possibilità, soprattutto con i depositi duri: servono più sedute e l’effetto si vede con il tempo.",
+      "Il lavaggio con gli aghi si considera quando il dolore non passa, o quando torna spesso."
+     ]
+    },
+    {
+     "titolo": "Il lavaggio, in quattro momenti",
+     "paragrafi": [
+      "Si chiama litoclasia ecoguidata. Si fa in ambulatorio, con anestesia locale. Lei è sdraiato, sveglio, e se vuole può guardare lo schermo."
+     ],
+     "elenco": [
+      "Si prepara un campo sterile e si addormenta la zona, dalla pelle fino alla borsa sopra il tendine",
+      "Si portano due aghi nel deposito, seguendoli con l’ecografo. Da uno entra soluzione fisiologica, dall’altro escono i cristalli",
+      "Finito il lavaggio si mette del cortisone nella borsa, per calmare l’infiammazione",
+      "Si medica la pelle e si applica del ghiaccio"
+     ],
+     "chiusura": "Il liquido che esce all’inizio è bianco come il latte. Quando torna limpido ci si ferma."
+    },
+    {
+     "titolo": "Esce tutto?",
+     "paragrafi": [
+      "Non sempre, e non è un problema. Quello che conta è togliere pressione e rompere il deposito. Il resto, di solito, lo riassorbe il corpo nelle settimane seguenti. Se il deposito è molto duro può uscire poco: anche in quel caso averlo frammentato può aiutare."
+     ]
+    },
+    {
+     "titolo": "Chi deve aspettare",
+     "paragrafi": [
+      "Prima del trattamento devo sapere se ha malattie della coagulazione, se prende anticoagulanti o aspirina, se ha allergie agli anestetici. Un’infezione in corso, della pelle o generale, fa rimandare. Se ha il diabete ne parliamo, perché il cortisone può alzare la glicemia per qualche giorno.",
+      "Non sospenda i farmaci da solo. Lo si decide insieme a chi li ha prescritti."
+     ]
+    },
+    {
+     "titolo": "I giorni dopo",
+     "paragrafi": [
+      "Quando finisce l’anestesia il dolore può tornare, a volte forte, per uno o due giorni. Ghiaccio e un antidolorifico di solito bastano. Il braccio si muove subito, ma senza pesi e senza lavori sopra la testa per un paio di settimane.",
+      "A distanza di settimane qualcuno ha una nuova fase di dolore, che poi si spegne. È meglio saperlo, così non ci si spaventa. Si fa un controllo ecografico e si riprende la fisioterapia, perché dopo mesi di dolore la spalla si è irrigidita."
+     ]
+    },
+    {
+     "titolo": "Che cosa fare la notte, intanto",
+     "paragrafi": [
+      "Nei giorni peggiori molti pazienti dormono meglio semiseduti, con due cuscini dietro la schiena. Se si sdraia sul fianco sano, abbracci un cuscino: il braccio malato resta sostenuto e il tendine tira di meno. Sul lato che fa male è meglio non dormire.",
+      "Di giorno non tenga il braccio fermo contro il corpo per paura. Piccoli movimenti a pendolo, con il busto piegato in avanti e il braccio che dondola, mantengono mobile l’articolazione. Eviti invece di sollevare pesi e di prendere oggetti dai ripiani alti. Il ghiaccio va bene per dieci minuti, con un panno in mezzo."
+     ]
+    },
+    {
+     "titolo": "Che cosa portare",
+     "paragrafi": [
+      "Porti la radiografia, anche se è di qualche anno fa: confrontarla con l’ecografia di oggi dice se il deposito sta cambiando. Porti anche l’elenco dei farmaci e, se ha già fatto infiltrazioni o onde d’urto, quante e quando."
+     ]
+    },
+    {
+     "titolo": "E l’intervento?",
+     "paragrafi": [
+      "È una possibilità per i pochi casi in cui il dolore resta dopo mesi di cure. Si fa in artroscopia. Prima di arrivarci, però, c’è di solito parecchio da provare."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "sciatica-ernia",
+   "categoria": "Schiena",
+   "titolo": "Ernia del disco e sciatica: che cosa fare nelle prime settimane",
+   "img": "/cerino-m5bh/img/accoglienza.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita fisiatrica né le indicazioni del Suo medico.",
+   "intro": "Il dolore parte dalla schiena, scende nella gamba e arriva al piede. La prima paura è l’operazione. Nella maggior parte dei casi non serve. Ma ci sono segnali per cui non bisogna aspettare, e conviene conoscerli.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa succede nella schiena",
+     "paragrafi": [
+      "Tra una vertebra e l’altra c’è un disco: un anello resistente con dentro un nucleo morbido. Se l’anello cede, una parte del nucleo sporge o esce. È l’ernia. Se tocca una radice del nervo sciatico, il dolore si sente lungo la gamba.",
+      "A far male non è solo la pressione. Intorno al disco si crea un’infiammazione, ed è spesso quella a dare il dolore più acuto. Per questo si può stare meglio anche se l’ernia è ancora al suo posto."
+     ]
+    },
+    {
+     "titolo": "Sciatica o mal di schiena?",
+     "paragrafi": [
+      "Se il dolore resta in basso, tra le costole e i glutei, è una lombalgia. Se scende sotto il ginocchio, con formicolio o una zona della gamba che sente meno, è probabile che sia coinvolta una radice.",
+      "Il punto preciso dà un’indicazione. Se il fastidio arriva all’alluce è coinvolta di solito una radice, se arriva al mignolo un’altra. In visita controllo la forza, i riflessi e la sensibilità."
+     ]
+    },
+    {
+     "titolo": "Quando andare subito al Pronto Soccorso",
+     "paragrafi": [
+      "Sono situazioni rare, ma non si rimandano."
+     ],
+     "elenco": [
+      "Non riesce a urinare, o perde urina o feci senza accorgersene",
+      "Non sente più la zona tra le gambe, dove tocca la sella di una bicicletta",
+      "Una gamba perde forza in poche ore, o il piede non si alza più",
+      "Il dolore è cominciato dopo una caduta importante",
+      "C’è febbre insieme al mal di schiena"
+     ],
+     "chiusura": "In questi casi non chiami per un appuntamento: vada in ospedale."
+    },
+    {
+     "titolo": "La risonanza serve subito?",
+     "paragrafi": [
+      "Di solito no. Nelle prime settimane non cambia le cure, se non ci sono i segnali elencati sopra. E può spaventare senza motivo: un’ernia o una protrusione si trovano anche in molte persone che non hanno alcun dolore.",
+      "La si chiede se il dolore non cala dopo circa sei settimane, se c’è un deficit di forza, o se si pensa a un’infiltrazione o a un intervento."
+     ]
+    },
+    {
+     "titolo": "Muoversi, anche poco",
+     "paragrafi": [
+      "Il riposo assoluto a letto rallenta la ripresa. Un giorno o due di calma vanno bene, poi conviene camminare, anche solo dieci minuti più volte al giorno. Se una posizione fa scendere il dolore lungo la gamba, la eviti. Se lo fa risalire verso la schiena, è un buon segno.",
+      "Per dormire molti trovano sollievo sul fianco, con un cuscino tra le ginocchia, oppure sulla schiena con un cuscino sotto le ginocchia."
+     ]
+    },
+    {
+     "titolo": "Le cure che si possono valutare",
+     "paragrafi": [
+      "Si comincia dai farmaci, scelti con il medico e per il tempo necessario. Appena il dolore lo permette si passa agli esercizi. Le manipolazioni vertebrali hanno senso in alcuni casi e sono da evitare in altri: con un deficit di forza, per esempio, non si fanno.",
+      "Tra i trattamenti che eseguo in studio ci sono l’ossigeno-ozonoterapia e le infiltrazioni. Non servono a tutti e non tolgono l’ernia. Possono aiutare a ridurre il dolore nella fase più dura, così che si possa ricominciare a muoversi. Prima di proporle guardo gli esami e controllo che non ci siano motivi per non farle."
+     ]
+    },
+    {
+     "titolo": "L’ernia può ridursi da sola?",
+     "paragrafi": [
+      "Sì, e succede più spesso di quanto si pensi. Il corpo può riassorbire il materiale uscito, soprattutto se l’ernia è grande e recente. Ci vogliono mesi. Nel frattempo il compito delle cure è tenere basso il dolore e conservare forza e movimento."
+     ]
+    },
+    {
+     "titolo": "Quando si pensa a operare",
+     "paragrafi": [
+      "L’intervento serve a liberare la radice, non a togliere il mal di schiena in generale. Se c’è una perdita di forza che peggiora, o i segnali da Pronto Soccorso, si decide in fretta. Se invece c’è solo dolore, si parla di intervento quando dopo sei, dodici settimane di cure la vita di tutti i giorni è ancora molto limitata. In quel caso indirizzo dal chirurgo, con gli esami già pronti."
+     ]
+    },
+    {
+     "titolo": "Perché non torni",
+     "paragrafi": [
+      "Dopo un episodio, il rischio che la schiena faccia di nuovo male c’è. Quello che aiuta di più è banale: muoversi con regolarità, rinforzare addome, glutei e schiena, non fumare, alzarsi dalla sedia almeno ogni ora. Il gesto da imparare è sollevare un peso piegando le gambe e tenendolo vicino al corpo.",
+      "Se il lavoro la costringe a stare seduto o a guidare a lungo, me lo dica in visita: spesso si parte da lì."
+     ]
+    },
+    {
+     "titolo": "Al lavoro e in macchina",
+     "paragrafi": [
+      "Se sta seduto a lungo, tenga i piedi ben appoggiati e lo schermo all’altezza degli occhi. Un piccolo cuscino dietro la zona lombare aiuta. In macchina avvicini il sedile, così non deve allungare la gamba sul pedale, e si fermi ogni ora per fare due passi. Se il dolore è ancora forte, per qualche giorno è meglio che guidi qualcun altro."
+     ]
+    },
+    {
+     "titolo": "Che cosa portare alla visita",
+     "paragrafi": [
+      "Porti le radiografie e la risonanza, se le ha, anche vecchie. L’elenco dei farmaci che prende. E, se può, un appunto con tre cose: quando è cominciato, dove arriva il dolore, che cosa lo fa peggiorare."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "tallonite",
+   "categoria": "Piede",
+   "titolo": "Tallonite: perché il primo passo del mattino fa male",
+   "img": "/cerino-m5bh/img/t-piedi.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita fisiatrica né le indicazioni del Suo medico.",
+   "intro": "Si scende dal letto, si appoggia il piede e sembra di pestare un chiodo. Dopo qualche passo va meglio. La sera torna. È un racconto che sento spesso, e quasi sempre riguarda la fascia plantare.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è la fascia plantare",
+     "paragrafi": [
+      "È una banda di tessuto robusto che va dal tallone alle dita. Tiene su l’arco del piede e si tende a ogni passo. Se il carico è troppo, o cambia troppo in fretta, il punto in cui si attacca al tallone si irrita.",
+      "Di notte il piede sta in punta e la fascia si accorcia. Al primo passo viene stirata di colpo: ecco il dolore. Dopo un po’ si scalda e il fastidio cala."
+     ]
+    },
+    {
+     "titolo": "E la spina?",
+     "paragrafi": [
+      "Nella radiografia si vede a volte una punta d’osso sotto il tallone. Fa impressione, ma raramente è la causa. Molte persone ce l’hanno e non sentono nulla, altre hanno molto dolore e nessuna spina. Non è quella che va tolta: va curata la fascia."
+     ]
+    },
+    {
+     "titolo": "Chi rischia di più",
+     "paragrafi": [
+      "Non c’è una causa sola. Di solito se ne sommano due o tre."
+     ],
+     "elenco": [
+      "Molte ore in piedi, soprattutto su pavimenti duri",
+      "Corsa, se si aumentano i chilometri in fretta",
+      "Qualche chilo in più",
+      "Polpacci rigidi",
+      "Piede molto piatto o molto cavo",
+      "Scarpe consumate, oppure ciabatte e infradito tutto il giorno"
+     ]
+    },
+    {
+     "titolo": "Quando non è la fascia",
+     "paragrafi": [
+      "Se il dolore è dietro il tallone, dove appoggia la scarpa, è più probabile che riguardi il tendine d’Achille. Se di notte brucia e formicola, può essere un nervo. Se è comparso dopo un aumento brusco dell’attività e fa male anche stringendo il tallone ai lati, bisogna escludere una frattura da stress.",
+      "Un dolore a tutti e due i talloni in una persona giovane, con rigidità al mattino, merita qualche domanda in più."
+     ]
+    },
+    {
+     "titolo": "La visita e l’ecografia",
+     "paragrafi": [
+      "Con le dita cerco il punto esatto. Poi guardo la fascia con l’ecografo: quando è irritata appare più spessa e più scura del normale. Lo spessore di solito resta sotto i quattro millimetri. L’ecografia mostra anche se ci sono piccole lesioni.",
+      "Se serve, valuto l’appoggio con la pedana baropodometrica. È una piattaforma con centinaia di sensori: misura dove cade il peso, da fermo e camminando. Aiuta a capire se un plantare ha senso, e di che tipo."
+     ]
+    },
+    {
+     "titolo": "Gli esercizi, prima di tutto",
+     "paragrafi": [
+      "Sono la parte più noiosa e quella che conta di più. Due bastano per cominciare. Il primo: da seduto, tirare le dita del piede verso di sé e tenere dieci secondi, dieci volte, prima ancora di scendere dal letto. Il secondo: allungare il polpaccio contro il muro, trenta secondi per gamba, tre volte al giorno.",
+      "Vanno fatti per settimane. Se dopo tre giorni non cambia nulla non vuol dire che non funzionano."
+     ]
+    },
+    {
+     "titolo": "Scarpe e carico",
+     "paragrafi": [
+      "Una scarpa con un po’ di tacco, due o tre centimetri, e una suola che ammortizza riduce la tensione sulla fascia. Anche in casa: camminare scalzi sul marmo, in questa fase, non aiuta. Chi corre può spesso continuare, ma meno, e al posto di qualche uscita può usare la bicicletta."
+     ]
+    },
+    {
+     "titolo": "Onde d’urto",
+     "paragrafi": [
+      "Quando dopo qualche mese il dolore è ancora lì, le onde d’urto sono una possibilità. Sono impulsi acustici indirizzati sul punto dolente. Di solito servono alcune sedute, a distanza di circa una settimana. Durante il trattamento si sente fastidio, regolabile. L’effetto si giudica dopo settimane, non il giorno dopo.",
+      "Non si fanno in gravidanza, con malattie della coagulazione, su una zona infetta. Se porta un pacemaker me lo dica prima."
+     ]
+    },
+    {
+     "titolo": "Infiltrazioni",
+     "paragrafi": [
+      "Il cortisone può spegnere il dolore in fretta, ma l’effetto spesso non dura e ripeterlo può indebolire la fascia. Lo uso con prudenza, in casi scelti, e guardando l’ago con l’ecografo."
+     ]
+    },
+    {
+     "titolo": "Quanto ci vuole",
+     "paragrafi": [
+      "Nella maggior parte delle persone passa, ma con calma: si parla di mesi. Chi arriva presto e fa gli esercizi di solito ci mette meno. Se il dolore Le ha cambiato il modo di camminare, venga prima: dopo un po’ cominciano a lamentarsi anche il ginocchio e la schiena."
+     ]
+    },
+    {
+     "titolo": "Il ghiaccio e il massaggio",
+     "paragrafi": [
+      "Sono rimedi semplici, da affiancare agli esercizi e non da usare al loro posto. Una bottiglietta d’acqua congelata, fatta rotolare sotto il piede per cinque minuti la sera, dà sollievo a molti. Va bene anche una pallina, ma senza schiacciare proprio sul punto che fa male. Se la pelle è insensibile per il diabete, il ghiaccio non si usa."
+     ]
+    },
+    {
+     "titolo": "Un diario di due settimane",
+     "paragrafi": [
+      "Prima della visita può essere utile segnare tre cose, ogni giorno: quanto fa male il primo passo, da zero a dieci, quante ore è stato in piedi e che scarpe portava. Dopo due settimane spesso si vede da soli che cosa peggiora le cose.",
+      "Porti anche le scarpe che usa di più. La suola consumata da un lato racconta come appoggia il piede meglio di tante parole."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  }
+ ]
+}

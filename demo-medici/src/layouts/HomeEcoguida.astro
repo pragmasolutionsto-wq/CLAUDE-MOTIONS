@@ -1,0 +1,122 @@
+---
+// Layout "ecoguida" (prima demo: Dott. Alessandro Cerino, fisiatra, Salerno).
+// Dentro la C del suo marchio c'è il suo studio vero: il cerchio si apre, la camera va sull'ecografo portatile accanto al lettino, lo schermo si accende ed esce dalla foto, poi 6 passaggi di un'infiltrazione all'anca (scripts/ecomuscolo.ts).
+// Urbanist + Cabin, blu e verde acqua del marchio, blu della divisa. Prefisso CSS eg-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[]; const L = x.sedi.luoghi[0];
+const wa = `https://wa.me/${P.whatsapp}?text=${encodeURIComponent('Buongiorno Dottore, vorrei prenotare una visita.')}`;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['L’ecografo', '#come-lavoro'], ['Provi l’ago', '#ago'], ['Calcificazioni', '#lavaggio'], ['Appoggio', '#appoggio'], ['Dove fa male', '#zone'], ['Dove ricevo', '#sedi']]; const h2 = 'eg-h2 font-head';
+const anni = [['1998', 'Laurea in Medicina e Chirurgia, Napoli Federico II, 110 e lode'], ['1999', 'Consulente tecnico del Tribunale di Salerno, da allora'], ['2002', 'Specializzazione in Medicina Fisica e Riabilitazione, Roma La Sapienza, 70 e lode'], ['2003', 'Master in agopuntura a Tor Vergata, dopo quello in osteopatia'], ['2010', 'Medico di squadra: Salernitana, poi Melfi e Alma Salerno'], ['2012', 'Dottorato di ricerca, La Sapienza']];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="flex items-center gap-2 sm:gap-3" aria-label="Dott. Alessandro Cerino, inizio pagina"><svg class="eg-marchio h-11 w-11 shrink-0" viewBox="0 0 245 245" aria-hidden="true"><use href="#eg-m" /></svg><span class="leading-[1.1]"><span class="block whitespace-nowrap font-head text-[18px] font-bold sm:text-[22px]">Dott. Alessandro Cerino</span><span class="block whitespace-nowrap text-[14.5px] text-muted">Medico fisiatra</span></span></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[17px] font-medium xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+  <svg width="0" height="0" class="absolute" aria-hidden="true"><symbol id="eg-m" viewBox="0 0 245 245"><g set:html={x.marchio} /></symbol></svg>
+
+  <main class="eg">
+    <section class="eg-scena" data-scena id="come-lavoro"><div class="eg-palco" data-palco>
+      <div class="eg-hero" data-hero-section data-pannello>
+        <div class="eg-hero__t"><h1 class="eg-h1 font-head"><span class="eg-riga"><span data-riga>Fisiatra</span></span> <span class="eg-riga"><span data-riga>a Salerno</span></span></h1>
+          <p class="eg-hero__p" data-entra>{x.hero.testo}</p>
+          <div class="eg-az" data-entra><a class="btn btn-primary" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="eg-link" href={telHref(P.telefono)}>{P.telefonoLabel}</a></div></div>
+        <div class="eg-tondo" data-tondo><svg viewBox="0 0 245 245" data-anello aria-hidden="true"><use href="#eg-m" /></svg><img src={`${I}studio.webp`} alt="Lo studio con l’ecografo portatile accanto al lettino" width="2000" height="921" /></div>
+      </div>
+      <div class="eg-studio" data-studio aria-hidden="true"><img src={`${I}studio.webp`} alt="" width="2000" height="921" /></div>
+      <img class="eg-lui" data-lui src={foto.ritratto} alt={foto.ritrattoAlt} width="840" height="1050" fetchpriority="high" />
+      <div class="eg-schermo" data-schermo><canvas data-c-scena role="img" aria-label="Ecografia dell’anca durante un’infiltrazione"></canvas><div class="eg-voci" data-voci aria-hidden="true"></div></div>
+      <button type="button" class="eg-dentro" data-dentro aria-pressed="false">Mostri che cosa c’è dentro</button>
+      <ol class="eg-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="900" height="790" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+      <div class="eg-indice" data-indice>{passi.map((t, i) => <button type="button" data-vai={i}>{t.nome}</button>)}</div>
+    </div></section>
+
+    <!-- AGO -->
+    <section class="eg-ago" id="ago" aria-labelledby="t-ago"><div class="eg-largo">
+      <div class="eg-testa"><h2 id="t-ago" class={h2}>Provi a trovare il punto</h2><p>Prima alla cieca, poi guardando lo schermo. Regoli l’inclinazione e la profondità dell’ago, oppure lo trascini con il dito.</p></div>
+      <div class="eg-ago__g">
+        <div class="eg-eco" data-eco-ago><canvas data-c-ago role="img" aria-label="Ecografia con un ago da guidare"></canvas><img data-ris hidden src={`${I}t-ginocchio.webp`} alt="Ecografia del ginocchio con l’ago nel versamento" width="900" height="790" loading="lazy" /><div class="eg-pelle" data-pelle><svg viewBox="0 0 112 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="112" height="100" fill="#E1F0F1" /><g class="eg-pelle__a"><g class="eg-pelle__s"><rect x="0" y="-.45" width="46" height=".9" fill="#5F7482" /><rect x="33" y="-2" width="5" height="4" fill="#2A5A8C" /><rect x="38" y="-3.6" width="30" height="7.2" rx="1" fill="#fff" stroke="#48607A" stroke-width=".7" /><rect x="39.5" y="-2.5" width="16" height="5" fill="#BFE3E6" /><rect x="55.5" y="-3" width="1.6" height="6" fill="#48607A" /><rect x="57" y="-.7" width="19" height="1.4" fill="#48607A" /><rect x="67.4" y="-5" width="1.6" height="10" rx=".6" fill="#48607A" /></g></g><path d="M0 47C22 40 58 40 112 50V100H0Z" fill="#DDAF95" /></svg><p class="font-head">Da fuori si vede solo la pelle</p></div></div>
+        <div class="eg-ago__c">
+          <div class="eg-tab" role="group" aria-label="Articolazione">{[['ginocchio', 'Ginocchio'], ['spalla', 'Spalla'], ['anca', 'Anca']].map(([k, n], i) => <button type="button" data-art={k} aria-pressed={i === 0 ? 'true' : 'false'}>{n}</button>)}</div>
+          <div class="eg-modo" role="group" aria-label="Come lavorare"><button type="button" data-modo-e="no" aria-pressed="true">Senza ecografo</button><button type="button" data-modo-e="si" aria-pressed="false">Con l’ecografo</button></div>
+          <label class="eg-rng"><span><b>Inclinazione</b><i data-ag-a></i></span><input type="range" min="8" max="75" step="1" value="50" data-angolo /></label>
+          <label class="eg-rng"><span><b>Profondità</b><i data-ag-p></i></span><input type="range" min="2" max="50" step="1" value="12" data-prof /></label>
+          <div class="eg-esito" aria-live="polite"><p class="eg-h3 font-head" data-ag-t></p><p data-ag-d></p></div>
+          <button type="button" class="btn eg-bordo" data-azione></button>
+        </div></div>
+      <div class="eg-az mt-8"><a href="#prenota" class="btn btn-primary" data-motivo="Infiltrazione al ginocchio" data-ag-pren>Chieda di un’infiltrazione</a><a class="eg-link" href={`/${m.slug}/articolo`}>L’infiltrazione all’anca, passo per passo</a></div>
+    </div></section>
+
+    <!-- LAVAGGIO -->
+    <section class="eg-lav" id="lavaggio" aria-labelledby="t-lav"><div class="eg-lav__g">
+      <div class="eg-lav__v" data-eco-lav><canvas data-c-lav role="img" aria-label="Ecografia della spalla con una calcificazione nel tendine"></canvas><img data-ris hidden src={`${I}t-lavaggio.webp`} alt="Due aghi nella calcificazione della spalla" width="900" height="790" loading="lazy" />
+        <svg class="eg-sir" data-siringa viewBox="0 0 70 260" aria-hidden="true"><rect x="31" y="0" width="8" height="34" fill="#C9D6DD" /><rect x="14" y="34" width="42" height="150" rx="5" fill="none" stroke="#DCE8EC" stroke-width="3" /><rect data-sir-l x="17" y="37" width="36" height="0" fill="#fff" /><g data-sir-s><rect x="17" y="37" width="36" height="9" fill="#DCE8EC" /><rect x="32" y="46" width="6" height="170" fill="#DCE8EC" /><rect x="18" y="214" width="34" height="7" rx="3" fill="#DCE8EC" /></g></svg></div>
+      <div class="eg-lav__c"><h2 id="t-lav" class={h2}>Una calcificazione si può lavare via</h2>
+        <ol class="eg-fasi">{(x.lito as any[]).map((l, i) => <li><button type="button" data-fase={i} aria-pressed={i === 0 ? 'true' : 'false'}>{l.nome}</button></li>)}</ol>
+        <div class="eg-lav__t" aria-live="polite"><p class="eg-h3 font-head" data-la-t></p><p data-la-d></p></div>
+        <button type="button" class="btn eg-chiaro eg-tieni" data-lava hidden>Tenga premuto per lavare</button><button type="button" class="btn eg-chiaro" data-avanti-l>Avanti</button>
+        <div class="eg-az mt-7"><a href="#prenota" class="eg-link" data-motivo="Calcificazione della spalla">Ho una calcificazione</a><a class="eg-link" href={`/${m.slug}/blog/calcificazione-spalla`}>Chi può farlo e che cosa si sente dopo</a></div></div>
+    </div></section>
+
+    <!-- PEDANA -->
+    <section class="eg-ped" id="appoggio" aria-labelledby="t-ped"><div class="eg-largo eg-ped__g">
+      <div class="eg-ped__c"><h2 id="t-ped" class={h2}>Dove cade il Suo peso</h2><p class="eg-ped__p">La pedana baropodometrica ha centinaia di sensori sotto i piedi. Sposti il cerchio e guardi come cambia l’appoggio.</p>
+        <div class="eg-tab mt-6" role="group" aria-label="Forma del piede">{[['normale', 'Regolare'], ['piatto', 'Piatto'], ['cavo', 'Cavo']].map(([k, n], i) => <button type="button" data-piede={k} aria-pressed={i === 0 ? 'true' : 'false'}>{n}</button>)}</div>
+        <div class="eg-ped__r"><label class="eg-rng"><span><b>Sinistra, destra</b><i data-pe-x></i></span><input type="range" min="-100" max="100" step="1" value="0" data-px /></label><label class="eg-rng"><span><b>Talloni, punte</b><i data-pe-y></i></span><input type="range" min="-100" max="100" step="1" value="-15" data-py /></label></div>
+        <div class="eg-esito" aria-live="polite"><p class="eg-h3 font-head" data-pe-t></p><p data-pe-d></p></div>
+        <div class="eg-az mt-5"><a href="#prenota" class="btn btn-primary" data-motivo="Esame dell’appoggio e della postura">Prenoti l’esame</a><a class="eg-link" href={`/${m.slug}/blog/tallonite`}>Il tallone che fa male al mattino</a></div></div>
+      <div class="eg-ped__v"><canvas data-c-ped role="img" aria-label="Mappa della pressione sotto i due piedi"></canvas></div>
+    </div></section>
+
+    <!-- ZONE -->
+    <section class="eg-zone" id="zone" aria-labelledby="t-zone"><div class="eg-largo"><h2 id="t-zone" class={h2} data-reveal>Dove Le fa male?</h2>
+      <div class="eg-zone__g"><div class="eg-zone__l" role="group" aria-label="Zona del corpo">{(x.zone as any[]).map((z, i) => <button type="button" class="font-head" data-zona={z.id} aria-pressed={i === 1 ? 'true' : 'false'}>{z.nome}</button>)}</div>
+        <div class="eg-zone__p" data-zp aria-live="polite">{(x.zone as any[]).map((z, i) => <div data-pan={z.id} hidden={i !== 1}><p class="eg-zone__i">{z.intro}</p><div class="eg-zone__c"><div><p class="eg-h4 font-head">Che cosa può essere</p><ul>{z.voci.map((v: string) => <li>{v}</li>)}</ul></div><div><p class="eg-h4 font-head">Che cosa posso fare</p><ul>{z.cura.map((v: string) => <li>{v}</li>)}</ul></div></div><div class="eg-az mt-7"><a href="#prenota" class="btn btn-primary" data-motivo={z.mot}>Prenoti per questo</a>{z.href && <a class="eg-link" href={`/${m.slug}/${z.href}`}>Legga di più</a>}</div></div>)}</div></div>
+    </div></section>
+
+    <!-- PRIMA -->
+    <section class="eg-pri" aria-labelledby="t-pri"><div class="eg-largo"><div class="eg-testa"><h2 id="t-pri" class={h2}>Prima di venire me lo dica</h2><p>Alcune condizioni cambiano le cure possibili. Segni quelle che La riguardano e guardi che cosa succede.</p></div>
+      <div class="eg-pri__g"><fieldset><legend class="sr-only">Le Sue condizioni</legend>{(x.prima as any[]).map((p) => <label><input type="checkbox" data-cond={p.id} data-nota={p.nota} /><span>{p.nome}</span></label>)}</fieldset>
+        <div><dl class="eg-reg">{(x.regole as any[]).map((r, i) => <div data-reg={i}><dt class="font-head">{r.nome}</dt><dd data-rs></dd></div>)}</dl><p class="eg-pri__n" aria-live="polite" data-pr-n></p><a href="#prenota" class="btn btn-primary mt-5" data-aggiungi>Prenoti e lo scriva nella richiesta</a></div></div>
+      <p class="eg-nota">Indicazioni generali. Non sospenda nessun farmaco da solo: si decide in visita, insieme a chi L’ha prescritto.</p></div></section>
+
+    <!-- CHI SONO -->
+    <section class="eg-chi" id="chi-sono" aria-labelledby="t-chi"><figure><img src={`${I}scrivania.webp`} alt="Il Dott. Alessandro Cerino alla scrivania del suo studio" width="800" height="677" loading="lazy" /></figure>
+      <div class="eg-chi__t"><h2 id="t-chi" class={h2} data-reveal>Infiltro da più di vent’anni</h2>
+        <p>Sono il responsabile sanitario del Cerino Center. Mi occupo di dolore e di movimento: ginocchia, spalle, anche, mani, schiena. Le infiltrazioni all’anca le faccio guardando l’ago con l’ecografo, da più di dieci anni.</p><p>Tengo corsi di tecniche infiltrative per altri medici e sono stato consigliere nazionale della società italiana dei fisiatri per la parte interventistica.</p>
+        <dl data-stagger>{anni.map(([a, t]) => <div><dt class="font-head">{a}</dt><dd>{t}</dd></div>)}</dl></div></section>
+
+    <section class="eg-aree" id="aree" aria-labelledby="t-aree"><div class="eg-largo"><h2 id="t-aree" class={h2} data-reveal>Che cosa faccio in studio</h2>
+      <ul data-stagger>{(x.servizi as any[]).map((s) => <li><h3 class="font-head">{s.nome}</h3><p>{s.voci}</p><p class="eg-aree__l"><a href="#prenota" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={`/${m.slug}/${s.href}`}>Legga</a>}</p></li>)}</ul></div></section>
+
+    <section class="eg-sedi" id="sedi" aria-labelledby="t-sedi"><div class="eg-sedi__f"><img src={`${I}accoglienza.webp`} alt="L’accoglienza del Cerino Center" width="1600" height="737" loading="lazy" /><img src={`${I}corridoio.webp`} alt="Il corridoio con la porta blu e il marchio del centro" width="737" height="1600" loading="lazy" /></div>
+      <div class="eg-largo eg-sedi__g"><h2 id="t-sedi" class={h2}>Cerino Center</h2><div><p class="eg-sedi__i">{L.indirizzo}<br />{L.citta}</p><p class="mt-3"><a class="eg-link" href={mapsHref(L.indirizzo, L.citta)} target="_blank" rel="noopener">Come arrivare</a></p></div><dl><div><dt>Lunedì–venerdì</dt><dd>9–14 e 14.30–20</dd></div><div><dt>Sabato</dt><dd>9–13</dd></div><div><dt>Telefono</dt><dd><a href={telHref(P.telefono)}>{P.telefonoLabel}</a></dd></div></dl></div></section>
+
+    <div class="stile-eg bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="eg-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere con calma</h2>
+      <div class="eg-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="900" height="790" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="eg-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-xl border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="eg-ig"><div><img src={p.immagine} alt="" width="900" height="790" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="eg-ig eg-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="eg-fine" data-cta-finale><div class="eg-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="eg-az mt-7"><a href={wa} target="_blank" rel="noopener" class="btn eg-chiaro"><Icona nome="commento" /> WhatsApp</a><a href={telHref(P.telefono)} class="btn eg-bordo eg-bordo--c"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="eg-dati" set:html={JSON.stringify({ I, lito: x.lito, piedi: x.piedi, regole: x.regole })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/cerino.ts';</script>
+</Base>

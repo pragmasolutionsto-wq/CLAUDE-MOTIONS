@@ -1,0 +1,31 @@
+{
+ "medico": "Dott. Alessandro Cerino",
+ "sito": "https://www.alessandrocerino.com/ e https://www.cerinocenter.it/",
+ "specialita": "Fisiatria (Salerno)",
+ "logo": "logo-cerino-center.svg",
+ "colori": {
+  "blu del logo": "#3A6797",
+  "verde acqua del logo": "#7BBBC1",
+  "porta dello studio": "#1F5A6B"
+ },
+ "foto_vere": [
+  "cerino-ritratto-grafica.png (ritratto scontornato dalla sua grafica)",
+  "studio-ecografo.jpg",
+  "studio-scrivania.jpg",
+  "studio-lato.jpg",
+  "accoglienza.jpg",
+  "corridoio.jpg",
+  "corridoio-verde.jpg"
+ ],
+ "contatti": {
+  "telefono": "089 7017320",
+  "whatsapp": "328 919 4824 (sul suo sito)",
+  "email": "alce73@tin.it"
+ },
+ "da_confermare": [
+  "numero di infiltrazioni (30.000 in una pagina, oltre 6.000 in un’altra)",
+  "studi di Roma e Melfi",
+  "089 9766814 o 089 8766814"
+ ],
+ "repertorio": []
+}
