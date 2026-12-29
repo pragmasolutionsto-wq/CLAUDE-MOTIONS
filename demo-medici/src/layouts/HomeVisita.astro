@@ -1,0 +1,202 @@
+---
+// Layout "visita" (prima demo: Dott.ssa Alessandra Galeone, oculista, Taranto e provincia).
+// La visita vista dalla poltrona: la camera arretra dalla sua foto, entra nella lampada, nella lente del forottero, negli anelli del topografo, nella pupilla e arriva alla retina (scripts/tuffo.ts). Poi si provano gli esami.
+// Gabarito + Reddit Sans, blu del suo sito #006DA4, verde acqua della parete dello studio, arancio degli anelli #FF5A33. Prefisso CSS po-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, nomeCompleto, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const luoghi = x.sedi.luoghi as any[]; const tappe = x.tappe as any[]; const esami = x.esami as any[]; const mot = x.motivi as any[];
+const wa = (t: string) => `https://wa.me/${P.whatsapp}?text=${encodeURIComponent(t)}`; const waBase = wa(`Buongiorno Dottoressa, vorrei prenotare una visita per ${mot[0].frase} presso ${luoghi[0].frase}.`);
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Provi gli esami', '#prova'], ['Bambini', '#bambini'], ['Esami', '#aree'], ['Cornea', '#cornee'], ['Chi sono', '#chi-sono'], ['Studi', '#sedi']]; const imgT = ['s-studio', 't-forottero', 't-anelli', 't-occhio', 't-retina'];
+const righe: [string, number, number][] = [['K', 62, 92], ['Z O', 46, 156], ['V H D', 33, 207], ['N C R S', 23, 247], ['K D Z O V', 16, 277]]; const h2 = 'po-h2 font-head';
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 border-b border-line bg-white" style="top:var(--banner-h)">
+    <div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+      <a href={`/${m.slug}`} class="flex min-w-0 items-center gap-2.5 sm:gap-3">
+        <img src={`${I}marchio.png`} alt="" width="256" height="256" class="h-10 w-10 shrink-0" />
+        <span class="min-w-0 leading-none"><span class="block text-[12.5px] font-medium text-muted">Dott.ssa</span><span class="block whitespace-nowrap font-head text-[19px] font-semibold tracking-[-.01em] sm:text-[22px]">{m.nome}</span></span>
+      </a>
+      <nav class="hidden items-center gap-6 text-[15.5px] font-medium text-ink/80 xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+      <div class="flex shrink-0 items-center gap-5"><a href={telHref(P.telefono)} class="hidden text-[15.5px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a><a href="#prenota" class="po-tondo btn btn-primary !min-h-[42px] !px-4 text-[15px] sm:!px-5">Prenoti</a></div>
+    </div>
+  </header>
+
+  <main class="po">
+    <!-- DALLA POLTRONA ALLA RETINA -->
+    <section class="po-scena" data-scena id="come-lavoro">
+      <div class="po-palco" data-palco>
+        <img class="po-palco__img" src={`${I}hero.webp`} alt={foto.ritrattoAlt} width="2000" height="1125" fetchpriority="high" />
+        <canvas class="po-tela" data-tela aria-hidden="true"></canvas>
+        <div class="po-segni" data-segni aria-hidden="true"><span data-s="nervo"></span><span data-s="macula"></span><span data-s="vasi"></span></div>
+        <ol class="po-did">{tappe.map((t, i) => (
+          <li data-did={i}>
+            <img src={`${I}${imgT[i]}.webp`} alt="" width="960" height="540" loading="lazy" class="po-did__i" />
+            <h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p>
+            {i === 4 && <div class="po-parti"><div role="group" aria-label="Parti della retina"><button type="button" aria-pressed="false" data-parte="nervo" data-t="Il nervo ottico: da qui le immagini partono per il cervello. È la parte che il glaucoma danneggia.">Nervo ottico</button><button type="button" aria-pressed="false" data-parte="macula" data-t="La macula: il punto con cui si legge e si riconoscono i volti.">Macula</button><button type="button" aria-pressed="false" data-parte="vasi" data-t="I vasi: qui si vedono dal vivo, e raccontano anche diabete e pressione alta.">Vasi</button></div><p data-parte-t aria-live="polite">Tocchi un nome per vedere dov’è.</p></div>}
+          </li>))}
+        </ol>
+        <nav class="po-rail" aria-label="Tappe della visita">{tappe.map((t, i) => <button type="button" data-va={i}><i aria-hidden="true"></i><span>{t.nome}</span></button>)}</nav>
+      </div>
+      <div class="po-hero" data-hero-section>
+        <h1 class="po-h1 font-head"><span class="po-riga"><span data-riga>Si accomodi.</span></span><span class="po-riga"><span data-riga>La visita</span></span><span class="po-riga"><span data-riga>comincia da qui.</span></span></h1>
+        <p class="mt-5 max-w-[30rem] text-[17.5px] leading-relaxed sm:text-[19px]" data-entra>{x.hero.testo}</p>
+        <div class="po-box mt-6" data-entra>
+          <label><span>Per che cosa</span><select data-motivo-h>{mot.map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label>
+          <label><span>In quale studio</span><select data-sede-h>{luoghi.map((l) => <option value={l.frase}>{l.citta0}</option>)}</select></label>
+          <a class="btn btn-primary" data-invia href={waBase} target="_blank" rel="noopener"><Icona nome="commento" /> {x.hero.ctaPrenota}</a>
+        </div>
+        <button type="button" class="po-siedi" data-siedi data-entra><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M7 4.5v15l12-7.5z" fill="currentColor" /></svg></i>Entri nella visita, dura 15 secondi</button>
+      </div>
+    </section>
+
+    <!-- UNO O DUE -->
+    <section id="prova" class="po-buio" aria-labelledby="t-prova">
+      <div class="po-lente">
+        <div class="po-oculare"><div class="po-oculare__v" data-disco>
+          <svg viewBox="0 0 320 320" role="img" aria-label="Tabellone delle lettere visto attraverso la lente"><g data-lettere font-family="var(--f-head)" font-weight="700" text-anchor="middle" fill="#101A1D">{righe.map(([t, d, y]) => <text x="160" y={y} font-size={d} style="letter-spacing:.06em">{t}</text>)}</g></svg>
+        </div><p class="po-oculare__n" data-prova aria-live="polite">Lente 1</p></div>
+        <div>
+          <h2 id="t-prova" class={h2} data-domanda aria-live="polite">Meglio la uno o la due?</h2>
+          <p class="mt-5 max-w-lg text-[18px] leading-relaxed text-deep-ink">La domanda che sentirà più volte. Faccia finta di essere un mio paziente: confronti le due lenti e scelga quella con cui legge meglio.</p>
+          <div data-gioco class="mt-7">
+            <div class="po-12" role="group" aria-label="Lenti"><button type="button" data-l="1" aria-pressed="true" class="font-head">1</button><button type="button" data-l="2" aria-pressed="false" class="font-head">2</button></div>
+            <div class="mt-4 flex flex-wrap gap-3"><button type="button" class="btn po-chiaro" data-meglio>Vedo meglio con la 1</button><button type="button" class="btn po-bordo" data-pari>Per me sono uguali</button></div>
+            <div class="po-punti" aria-hidden="true">{[0, 1, 2, 3, 4, 5].map(() => <i data-punto></i>)}</div>
+          </div>
+          <div data-lente-esito hidden class="mt-7"><p class="font-head text-[2.2rem] font-semibold leading-none text-white" data-e-t></p><p class="mt-3 max-w-lg text-[18px] leading-relaxed" data-e-p></p><div class="mt-5 flex flex-wrap gap-3"><button type="button" class="btn po-chiaro" data-altro>Un altro paziente</button><a href="#prenota" class="btn po-bordo" data-motivo="Controllo della vista">Controlli la Sua vista</a></div></div>
+        </div>
+      </div>
+
+      <!-- ANELLI -->
+      <div class="po-topo" id="anelli">
+        <div class="po-topo__t">
+          <h2 class={h2} data-reveal>I cerchi che disegnano la cornea</h2>
+          <p class="mt-5 max-w-lg text-[18px] leading-relaxed text-deep-ink">La cornea fa da specchio. Se è regolare i cerchi restano tondi, se è storta si deformano. Il computer li trasforma in una mappa: rosso dove è più curva, blu dove è più piatta.</p>
+          <div class="po-chips mt-6" role="group" aria-label="Forma della cornea"><button type="button" data-forma="regolare" aria-pressed="false">Regolare</button><button type="button" data-forma="astigmatismo" aria-pressed="true">Astigmatismo</button><button type="button" data-forma="cheratocono" aria-pressed="false">Cheratocono</button></div>
+          <div class="mt-4 min-h-[5.6rem] max-w-lg text-[17px] leading-relaxed" aria-live="polite"><p data-nota-c="regolare" hidden>Una superficie quasi sferica: cerchi tondi e distanze uguali.</p><p data-nota-c="astigmatismo">Più curva in una direzione che nell’altra: i cerchi diventano ovali e la mappa disegna una clessidra. Provi a girarla con il dito.</p><p data-nota-c="cheratocono" hidden>In un punto la cornea si assottiglia e sporge: i cerchi si stringono lì, e sulla mappa compare una zona rossa.</p></div>
+          <label class="po-range-l"><span>Quanto è marcato</span><input type="range" min="10" max="100" value="65" class="po-range" data-quanto /></label>
+          <p class="mt-5 text-[17px]"><b class="text-white">Prima dell’esame:</b> niente lenti a contatto per almeno 2-3 giorni. <a href={`/${m.slug}/blog/topografia-cheratocono`} class="po-link !text-white">Come si legge la mappa</a></p>
+        </div>
+        <div class="po-topo__c">
+          <canvas data-cornea tabindex="0" role="img" aria-label="Cornea con gli anelli riflessi. Con le frecce gira l’asse."></canvas>
+          <div class="po-due" role="group" aria-label="Che cosa guardare"><button type="button" data-modo-c="anelli" aria-pressed="true">Anelli</button><button type="button" data-modo-c="mappa" aria-pressed="false">Mappa</button></div>
+          <p class="po-leg" data-leg data-on="no"><span>Più piatta</span><i></i><i></i><i></i><i></i><i></i><i></i><span>Più curva</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAMPO VISIVO -->
+    <section class="po-campo" id="campo" aria-labelledby="t-campo">
+      <div class="po-campo__t">
+        <h2 id="t-campo" class={h2} data-reveal>Guardi la croce. Prema quando vede una luce.</h2>
+        <p class="mt-5 max-w-lg text-[18px] leading-relaxed text-muted">È l’esame del campo visivo: serve a scoprire se manca qualcosa ai lati, prima che Lei se ne accorga. In studio dura circa 15 minuti per occhio. Qui meno di un minuto.</p>
+        <div data-avvio class="mt-7"><button type="button" class="btn btn-primary" data-inizia>Cominci la prova</button><p class="mt-3 text-[15.5px] text-muted">Copra un occhio con la mano. Usi il pulsante grande, la barra spaziatrice o tocchi la cupola.</p></div>
+        <button type="button" class="po-visto font-head" data-visto hidden>Vista!<small data-conta>1 di 28</small><i aria-hidden="true"><b data-barra></b></i></button>
+        <div data-ris hidden class="mt-8">
+          <div class="po-chips po-chips--ch" role="group" aria-label="Mappe"><button type="button" data-mv="mio" aria-pressed="true">La Sua prova</button><button type="button" data-mv="iniziale" aria-pressed="false">Glaucoma iniziale</button><button type="button" data-mv="avanzato" aria-pressed="false">Glaucoma avanzato</button></div>
+          <p class="mt-4 min-h-[5.2rem] max-w-lg text-[17.5px] leading-relaxed" data-ris-t aria-live="polite"></p>
+          <a href="#prenota" class="po-link" data-motivo="Glaucoma o pressione dell’occhio">Prenoti l’esame vero</a>
+        </div>
+      </div>
+      <div class="po-cupola" data-cupola data-stato="pronto"><canvas data-mappa-c aria-hidden="true"></canvas><span class="po-croce" aria-hidden="true"></span><span class="po-luce" data-luce data-on="no" aria-hidden="true"></span></div>
+    </section>
+
+    <!-- BAMBINI -->
+    <section class="po-bimbi" id="bambini" aria-labelledby="t-bimbi" data-bimbi>
+      <figure class="po-bimbi__f"><img src={foto.ritratto} alt="La Dott.ssa Galeone vista con gli occhi di un bambino" width="1000" height="1251" loading="lazy" data-eta-img /></figure>
+      <div class="po-bimbi__t">
+        <h2 id="t-bimbi" class={h2} data-reveal>Così mi vede un bambino</h2>
+        <p class="mt-6 font-head text-[2.1rem] font-semibold leading-none text-brand sm:text-[2.6rem]" data-eta-n>Alla nascita</p>
+        <p class="mt-3 min-h-[5.6rem] max-w-xl text-[19px] leading-relaxed" data-eta-t></p>
+        <input type="range" min="0" max="6" step="0.01" value="0" class="po-range po-range--ch" data-eta aria-label="Età del bambino" />
+        <p class="flex justify-between text-[14.5px] text-muted" aria-hidden="true"><span>Nascita</span><span>6 anni</span></p>
+        <p class="po-fare"><Icona nome="calendario" class="h-6 w-6 shrink-0" /><span data-eta-f></span></p>
+        <p class="mt-6 max-w-xl text-[17.5px] leading-relaxed text-muted">Visito i bambini da 0 a 14 anni. La visita dura circa un’ora e mezza: valutazione ortottica, misura della vista senza e con le gocce, esame della parte anteriore e del fondo dell’occhio.</p>
+        <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#prenota" class="btn btn-primary" data-motivo="Visita di un bambino">Prenoti per Suo figlio</a><a href={`/${m.slug}/articolo`} class="po-link">Come si svolge la prima visita</a></div>
+      </div>
+    </section>
+
+    <!-- ESAMI -->
+    <section class="po-esami" id="aree" aria-labelledby="t-esami">
+      <div class="mx-auto max-w-[1440px]">
+        <div class="po-testa"><h2 id="t-esami" class={h2} data-reveal>Gli esami, e come prepararsi</h2><p class="max-w-lg text-[18px] leading-relaxed text-muted" data-reveal>Spunti quelli che Le hanno prescritto: Le dico che cosa fare prima e quanto tempo tenere libero.</p></div>
+        <div class="po-esami__g">
+          <ul class="po-lista">{esami.map((e, i) => <li data-e-riga={e.id} data-on={i === 0 ? 'si' : 'no'}><label><input type="checkbox" value={e.id} data-esame /><span class="po-spunta" aria-hidden="true"><Icona nome="check" class="h-4 w-4" /></span><span class="min-w-0"><b class="font-head">{e.nome}</b><small>{e.a}</small><small class="po-per">{e.per}</small></span></label></li>)}</ul>
+          <div class="po-foglio"><div>
+            <div class="po-foglio__f">{esami.map((e, i) => <img src={e.foto} alt={e.alt} width="1100" height="619" loading="lazy" data-e-foto={e.id} data-on={i === 0 ? 'si' : 'no'} />)}</div>
+            <div class="po-foglio__t"><h3 class="font-head">Prima di venire</h3><ul data-prep aria-live="polite"></ul><dl data-tempi></dl><a class="btn btn-primary mt-5 w-full" data-chiedi href={wa('Buongiorno Dottoressa, vorrei informazioni sugli esami.')} target="_blank" rel="noopener"><Icona nome="commento" /> Chieda su WhatsApp</a></div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORNEE -->
+    <section class="po-cornee" id="cornee" aria-labelledby="t-cornee">
+      <div class="po-cellule"><canvas data-cellule role="img" aria-label="Cellule dell’endotelio corneale viste al microscopio, disegno"></canvas><span data-velo aria-hidden="true"></span></div>
+      <div class="po-cornee__t">
+        <h2 id="t-cornee" class={h2}>Tocchi una cellula. Non ricresce.</h2>
+        <p class="mt-5 text-[17.5px] leading-relaxed">Queste cellule tengono trasparente la cornea. Quando ne muore una, le vicine si allargano per coprire il vuoto.</p>
+        <p class="mt-5 flex flex-wrap items-baseline gap-x-3"><b class="font-head text-[3.4rem] leading-none text-brand" data-densita>2.500</b><span class="text-[16px] text-muted">cellule per mm²</span></p>
+        <p class="mt-2 min-h-[4.9rem] text-[17.5px] font-medium leading-relaxed" data-c-stato aria-live="polite"></p>
+        <div class="mt-3 flex flex-wrap gap-3"><button type="button" class="btn po-bordo-s" data-togli>Una malattia avanza</button><button type="button" class="btn po-bordo-s" data-rifai>Ricominci</button></div>
+        <p class="mt-7 border-t border-line pt-5 text-[17.5px] leading-relaxed">Sono consulente della Fondazione Banca degli Occhi del Veneto, che raccoglie, controlla e prepara le cornee donate. «Il nostro primo impegno è fare in modo che la donazione sia una scelta libera, consapevole e in grado di dare conforto», ho detto a Lo Jonio.</p>
+        <p class="mt-3"><a href={`/${m.slug}/blog/donazione-trapianto-cornea`} class="po-link">Donare le cornee: come funziona</a></p>
+      </div>
+    </section>
+
+    <!-- CHI SONO -->
+    <section class="po-chi" id="chi-sono" aria-labelledby="t-chi">
+      <figure class="po-chi__f"><img src={`${I}a-scriv.webp`} alt="La Dott.ssa Alessandra Galeone alla scrivania, con un modello dell’occhio" width="1200" height="675" loading="lazy" /></figure>
+      <div class="po-chi__g">
+        <div><h2 id="t-chi" class={h2} data-reveal>Chi sono</h2>
+          <p class="mt-5 text-[20px] leading-relaxed sm:text-[23px]">Sono medico chirurgo, specialista in Oftalmologia. Visito adulti e bambini nei miei quattro studi in provincia di Taranto.</p>
+          <p class="mt-5 text-[17.5px] leading-relaxed text-muted">In studio seguo i difetti della vista, lo strabismo, l’occhio secco, il glaucoma, la cataratta e le malattie della cornea e della retina. A Venezia ho lavorato sulla preparazione dei tessuti per il trapianto di cornea, e su questo ho scritto articoli e capitoli di libri.</p>
+        </div>
+        <ol class="po-studi" data-stagger>{(x.studi as string[][]).map(([a, t, d]) => <li><b class="font-head">{a}</b><span><strong>{t}</strong>{d}</span></li>)}</ol>
+      </div>
+      <details class="po-pubb"><summary class="font-head">Le mie pubblicazioni<span aria-hidden="true"></span></summary><ul>{(x.pubb as string[][]).map(([r, t, doi]) => <li><a href={`https://doi.org/${doi}`} target="_blank" rel="noopener"><small>{r}</small><span lang="en">{t}</span></a></li>)}</ul></details>
+    </section>
+
+    <!-- STUDI -->
+    <section class="po-sedi" id="sedi" aria-labelledby="t-sedi">
+      <div class="po-sedi__f"><img src={`${I}s-studio.webp`} alt="La poltrona e gli strumenti nello studio" width="1600" height="900" loading="lazy" data-scorre /></div>
+      <div class="po-sedi__c">
+        <div class="po-testa"><h2 id="t-sedi" class={h2} data-reveal>Quattro studi</h2><div><p class="text-[18px] leading-relaxed">Dal martedì al venerdì, 9:00-13:00 e 14:30-20:30.</p><div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2"><button type="button" class="btn po-bordo-s" data-vicino><Icona nome="pin" /> Trovi il più vicino a me</button><span class="text-[16px] font-medium" data-vic-t aria-live="polite"></span></div></div></div>
+        <ul class="po-sedi__l" data-sedi-l>{luoghi.map((l) => <li data-sede-riga><h3 class="font-head">{l.citta0}</h3><p>{l.breve}<small data-km></small></p><p class="po-sedi__a"><a href={telHref(l.tel)}><Icona nome="tel" class="h-5 w-5" /> {l.telLabel}</a><a href={mapsHref(l.indirizzo, l.citta0)} target="_blank" rel="noopener"><Icona nome="pin" class="h-5 w-5" /> Mappa</a></p><a href="#prenota" class="btn btn-primary" data-sede-p={l.citta0}>Prenoti qui</a></li>)}</ul>
+        <p class="mt-6 text-[17px]">Per tutti gli studi: <a href={telHref(P.telefono)} class="po-link">{P.telefonoLabel}</a>, anche WhatsApp, oppure <a href={`mailto:${x.sedi.email}`} class="po-link">{x.sedi.email}</a></p>
+      </div>
+    </section>
+
+    <div class="stile-visita bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <!-- ARTICOLI + INSTAGRAM -->
+    <section id="articoli" class="px-4 py-16 sm:px-8 sm:py-28"><div class="mx-auto max-w-[1440px]">
+      <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Da leggere</h2><a href={`/${m.slug}/blog`} class="po-link">Tutti gli articoli</a></div>
+      <div class="po-art mt-10">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1100" height="619" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[2.2rem] font-semibold leading-none sm:text-[3rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>
+        {ig.post.map((p: any) => (
+          <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-2xl border border-line bg-white sm:w-[60%] lg:w-auto">
+            <header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14.5px] font-semibold">{ig.handle}</span></header>
+            {p.stile === 'bimbo' && <div class="flex aspect-square flex-col bg-brand text-white"><div class="po-bi"><span><img src={p.immagine} alt="" width="1000" height="1251" loading="lazy" /></span><span><img src={p.immagine} alt="" width="1000" height="1251" loading="lazy" /></span></div><p class="px-6 py-5 font-head text-[1.7rem] font-semibold leading-[1.08]">{p.titolo}</p></div>}
+            {p.stile === 'foto' && <div class="relative aspect-square overflow-hidden"><img src={p.immagine} alt="" width="1400" height="788" loading="lazy" class="h-full w-full object-cover object-[36%_50%]" /><p class="absolute inset-x-0 bottom-0 bg-deep px-6 py-5 font-head text-[1.7rem] font-semibold leading-[1.08] text-white">{p.titolo}</p></div>}
+            {p.stile === 'lista' && <div class="flex aspect-square flex-col justify-between bg-surface p-6"><p class="font-head text-[2.6rem] font-semibold leading-[.98]">{p.titolo}</p><ul>{p.punti.map((k: string) => <li class="border-t border-ink/25 py-2.5 text-[16.5px] font-medium leading-snug">{k}</li>)}</ul></div>}
+            <p class="px-4 py-4 text-[14.5px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p>
+          </article>))}
+      </div>
+    </div></section>
+
+    <section class="po-fine" data-cta-finale><img src={`${I}hero.webp`} alt="La Dott.ssa Alessandra Galeone" width="2000" height="1125" loading="lazy" /><div><h2 class={h2}>{P.titolo}</h2><p class="mt-5 max-w-md text-[18px] leading-relaxed">{P.testo}</p><div class="mt-7 flex flex-wrap gap-3"><a href={waBase} target="_blank" rel="noopener" class="btn btn-primary"><Icona nome="commento" /> Scriva su WhatsApp</a><a href={telHref(P.telefono)} class="btn po-bordo-s bg-white"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div></section>
+  </main>
+  <script type="application/json" id="po-dati" set:html={JSON.stringify({ wa: P.whatsapp, I, eta: x.eta, esami: esami.map(({ id, nome, pre, tempo, lenti, gocce }) => ({ id, nome, pre, tempo, lenti, gocce })), luoghi: luoghi.map(({ citta0, lat, lon }) => ({ citta0, lat, lon })) })} />
+  <Footer m={m} />
+  <CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/visita.ts';</script>
+</Base>

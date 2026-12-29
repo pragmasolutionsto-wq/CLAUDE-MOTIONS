@@ -1,0 +1,901 @@
+{
+ "slug": "galeone-vk57",
+ "layout": "visita",
+ "sitoOrigine": "https://www.alessandragaleone.it/",
+ "titolo": "Dott.ssa",
+ "nome": "Alessandra Galeone",
+ "specialita": "Medico chirurgo, oculista",
+ "firma": "Oculista",
+ "citta": "Taranto",
+ "meta": {
+  "title": "Dott.ssa Alessandra Galeone · Oculista a Taranto, San Giorgio Jonico, Grottaglie e San Marzano",
+  "description": "Oculista per adulti e bambini a Taranto e provincia. Visita pediatrica, cornea e topografia, glaucoma, campo visivo, OCT, laser YAG. Entri in studio e provi gli esami prima di venire."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott.ssa Alessandra Galeone, oculista",
+  "marchio": "/galeone-vk57/img/marchio.png",
+  "logoChiaro": "/galeone-vk57/img/marchio.png"
+ },
+ "foto": {
+  "ritratto": "/galeone-vk57/img/ritratto.webp",
+  "volto": "/galeone-vk57/img/volto.webp",
+  "ritrattoAlt": "La Dott.ssa Alessandra Galeone, oculista, in camice nel suo studio"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Si accomodi. La visita comincia da qui.",
+  "testo": "Sono oculista a Taranto e in provincia, per adulti e bambini. Prima di prenotare, provi a sedersi sulla mia poltrona.",
+  "ctaPrenota": "Prenoti su WhatsApp",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "id": "visita",
+   "nome": "Controllo della vista",
+   "frase": "un controllo della vista"
+  },
+  {
+   "id": "bambino",
+   "nome": "Visita di un bambino",
+   "frase": "mio figlio"
+  },
+  {
+   "id": "ortottica",
+   "nome": "Strabismo o occhio pigro",
+   "frase": "una valutazione ortottica"
+  },
+  {
+   "id": "glaucoma",
+   "nome": "Glaucoma o pressione dell’occhio",
+   "frase": "un controllo della pressione dell’occhio"
+  },
+  {
+   "id": "cornea",
+   "nome": "Cornea, cheratocono, topografia",
+   "frase": "un controllo della cornea"
+  },
+  {
+   "id": "secco",
+   "nome": "Occhi secchi, rossi o che bruciano",
+   "frase": "un bruciore agli occhi"
+  },
+  {
+   "id": "retina",
+   "nome": "Retina o macula",
+   "frase": "un controllo della retina"
+  },
+  {
+   "id": "cataratta",
+   "nome": "Cataratta o laser YAG",
+   "frase": "un controllo della cataratta"
+  }
+ ],
+ "aree": {
+  "titolo": "",
+  "intro": "",
+  "voci": []
+ },
+ "fiducia": [],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "metodo": {
+  "titolo": "",
+  "intro": "",
+  "punti": []
+ },
+ "banda": {
+  "img": "",
+  "titolo": "",
+  "testo": ""
+ },
+ "articolo": {
+  "id": "prima-visita-bambino",
+  "categoria": "Bambini",
+  "titolo": "La prima visita oculistica del bambino: quando farla e che cosa succede",
+  "img": "/galeone-vk57/img/e-bimbi.webp",
+  "tempoLettura": "7 min",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+  "intro": "Un bambino che vede poco quasi mai lo dice. Non può: è convinto che tutti vedano come lui. Per questo la prima visita non si fa quando si lamenta, ma quando è l’età giusta. Qui Le spiego i momenti da non saltare, i segnali da non ignorare e che cosa faccio, passo per passo, quando un bambino si siede sulla mia poltrona.",
+  "sezioni": [
+   {
+    "titolo": "Perché i primi anni contano più degli altri",
+    "paragrafi": [
+     "Alla nascita gli occhi ci sono già, ma il cervello deve ancora imparare a usarli. Impara guardando. Se in questi anni un occhio manda un’immagine sfocata, o se i due occhi non guardano nello stesso punto, il cervello finisce per ascoltare solo l’occhio migliore. L’altro resta indietro: è l’ambliopia, quello che tutti chiamano occhio pigro.",
+     "L’occhio pigro si tratta, e i risultati sono in genere migliori quando si comincia presto. Con il passare degli anni il recupero diventa più difficile. Ecco perché una visita fatta a tre anni vale più di una fatta a dieci."
+    ]
+   },
+   {
+    "titolo": "Quando portarlo",
+    "paragrafi": [
+     "Alla nascita, in ospedale, si controlla il riflesso rosso: un esame di pochi secondi che serve a escludere problemi importanti come la cataratta congenita. Nei primi mesi è il pediatra a seguire lo sviluppo della vista.",
+     "In assenza di segnali particolari, un buon momento per la prima visita completa è attorno ai tre anni: il bambino collabora, indica i disegni, tiene la testa ferma. Un secondo controllo utile è prima della scuola elementare, quando si comincia a leggere e a guardare la lavagna. Poi il ritmo dipende da quello che si trova."
+    ],
+    "elenco": [
+     "Riflesso rosso, alla nascita",
+     "Prima visita completa, attorno ai 3 anni",
+     "Controllo prima della scuola, attorno ai 6 anni",
+     "Subito, a qualsiasi età, se c’è un segnale"
+    ],
+    "chiusura": "Se in famiglia ci sono strabismo, occhio pigro, miopia forte o malattie degli occhi, è prudente anticipare: ne parli con il pediatra o mi chiami."
+   },
+   {
+    "titolo": "I segnali da non aspettare",
+    "paragrafi": [
+     "Alcuni comportamenti meritano una visita senza attendere l’età consigliata. Uno solo non significa che ci sia un problema, ma va capito."
+    ],
+    "elenco": [
+     "Un occhio che devia, sempre o solo quando è stanco",
+     "La testa inclinata di lato per guardare",
+     "Occhi strizzati davanti alla televisione",
+     "Libri e tablet tenuti vicinissimi",
+     "Occhi spesso rossi, che lacrimano o che si strofina",
+     "Una pupilla che appare bianca nelle fotografie"
+    ],
+    "chiusura": "L’ultimo punto è il più urgente: una pupilla bianca, dal vivo o in foto, va fatta vedere subito."
+   },
+   {
+    "titolo": "Che cosa succede in studio",
+    "paragrafi": [
+     "La visita dura circa un’ora e mezza. È lunga perché è fatta a tappe, con le pause che servono a un bambino.",
+     "Si comincia con la valutazione ortottica: guardo come si muovono gli occhi, se lavorano insieme, se il bambino percepisce la profondità. Poi misuro quanto vede, con i disegni o con le lettere secondo l’età, prima un occhio e poi l’altro.",
+     "A questo punto si mettono le gocce. Si chiama cicloplegia: per qualche ora l’occhio smette di mettere a fuoco da solo. I bambini hanno una capacità di messa a fuoco così forte che riescono a nascondere un difetto anche importante. Con le gocce il difetto viene fuori, e la misura degli occhiali è affidabile.",
+     "Infine osservo la parte anteriore dell’occhio e, con la pupilla dilatata, il fondo: la retina e il nervo ottico. Nessuno di questi esami fa male. Le gocce possono bruciare per qualche secondo."
+    ]
+   },
+   {
+    "titolo": "Dopo le gocce",
+    "paragrafi": [
+     "Per alcune ore il bambino vede sfocato da vicino e la luce gli dà fastidio. È normale e passa da sé. Porti un cappellino o un paio di occhiali da sole, e non programmi compiti o letture per quel pomeriggio."
+    ]
+   },
+   {
+    "titolo": "Come prepararlo",
+    "paragrafi": [
+     "Gli dica la verità, in parole semplici: guarderemo dei disegni, metteremo delle gocce, useremo una luce. Non prometta che non sentirà nulla e non usi la visita come una minaccia. Se ha un pupazzo a cui tiene, lo porti: avere in mano qualcosa di suo lo aiuta a stare tranquillo.",
+     "Scelga un orario in cui di solito è riposato. E se porta già gli occhiali, li prenda con sé insieme alla prescrizione più recente."
+    ]
+   },
+   {
+    "titolo": "E se servono gli occhiali?",
+    "paragrafi": [
+     "Un bambino che ne ha bisogno, quando li mette, di solito non li toglie più. All’inizio può volerci qualche giorno. La montatura deve essere leggera, stabile sul naso e abbastanza grande da non farlo guardare sopra il bordo.",
+     "Se c’è un occhio pigro, agli occhiali può aggiungersi un bendaggio dell’occhio migliore per alcune ore al giorno. I tempi li decidiamo insieme e li verifichiamo ai controlli. È la costanza della famiglia, più di ogni altra cosa, a fare la differenza."
+    ]
+   },
+   {
+    "titolo": "Che cosa portare",
+    "paragrafi": [
+     "Porti il libretto pediatrico, eventuali visite precedenti, gli occhiali e l’elenco delle medicine. Se ha una foto in cui l’occhio sembra deviare, me la mostri: a volte lo strabismo compare solo a fine giornata, e in studio non si vede.",
+     "Se i genitori portano gli occhiali, o ne hanno avuto bisogno da piccoli, me lo dica: la miopia e altri difetti hanno una componente familiare, e cambiano la frequenza dei controlli."
+    ]
+   }
+  ]
+ },
+ "blog": [
+  {
+   "id": "topografia-cheratocono",
+   "categoria": "Cornea",
+   "titolo": "Topografia corneale: che cosa dice la mappa a colori della Sua cornea",
+   "img": "/galeone-vk57/img/e-topo.webp",
+   "tempoLettura": "6 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Mento sull’appoggio, fronte ferma, e davanti agli occhi una serie di cerchi luminosi. Dura pochi secondi e non tocca nulla. Alla fine esce una mappa piena di colori che molti pazienti si portano a casa senza sapere come leggerla. Vediamo che cosa racconta.",
+   "sezioni": [
+    {
+     "titolo": "A che cosa servono quei cerchi",
+     "paragrafi": [
+      "La cornea è la superficie trasparente davanti all’iride, e si comporta come uno specchio curvo. Se le si proietta davanti una serie di cerchi, li riflette. Su una cornea regolare i cerchi restano rotondi e alla stessa distanza. Dove la superficie è più curva si stringono, dove è più piatta si allargano.",
+      "Lo strumento fotografa il riflesso, misura la distanza tra un cerchio e l’altro in migliaia di punti e la trasforma in colori. L’idea ha più di un secolo: si chiamano anelli di Placido, dal nome dell’oculista portoghese che li usò per primo."
+     ]
+    },
+    {
+     "titolo": "Come si leggono i colori",
+     "paragrafi": [
+      "Come in una carta geografica. I colori caldi, arancio e rosso, indicano le zone più curve. I colori freddi, verde e blu, quelle più piatte. Un colore da solo non vuol dire malattia: conta il disegno che formano tutti insieme, e conta il confronto tra i due occhi."
+     ],
+     "elenco": [
+      "Colori sfumati e regolari: superficie quasi sferica",
+      "Una clessidra o un papillon: astigmatismo regolare",
+      "Una zona rossa spostata, di solito in basso: superficie irregolare, da approfondire"
+     ]
+    },
+    {
+     "titolo": "Il cheratocono",
+     "paragrafi": [
+      "Nel cheratocono la cornea si assottiglia in un punto e tende a sporgere in avanti, come un piccolo cono. Compare in genere tra l’adolescenza e i trent’anni e può avanzare per un po’, poi rallentare.",
+      "All’inizio si scambia facilmente per un astigmatismo che cambia: occhiali rifatti due volte in un anno, e ancora la sensazione di non vedere pulito. La topografia può mostrarlo quando con la lampada a fessura non si vede ancora nulla. Per questo la consiglio ai ragazzi con un astigmatismo che aumenta e a chi ha un parente stretto con il cheratocono.",
+      "Un’abitudine da perdere: strofinarsi gli occhi. È un gesto associato al cheratocono e alla sua progressione, e chi soffre di allergia lo fa decine di volte al giorno. Se gli occhi prudono, si cura il prurito."
+     ]
+    },
+    {
+     "titolo": "Quando la chiedo",
+     "paragrafi": [
+      "Non serve a tutti e non serve sempre. La prescrivo quando la forma della cornea cambia una decisione."
+     ],
+     "elenco": [
+      "Astigmatismo elevato, irregolare o che aumenta",
+      "Sospetto di cheratocono, o controllo di uno già noto",
+      "Prima di valutare un laser per togliere gli occhiali",
+      "Dopo un trapianto di cornea",
+      "Per scegliere e controllare lenti a contatto particolari"
+     ],
+     "chiusura": "Spesso la completo con la pachimetria, che misura lo spessore della cornea. Forma e spessore si leggono insieme."
+    },
+    {
+     "titolo": "Come prepararsi",
+     "paragrafi": [
+      "C’è una sola regola, ma è importante: niente lenti a contatto per almeno due o tre giorni prima. Le lenti appoggiano sulla cornea e la modellano un poco. Se le toglie la mattina stessa, la mappa mostra la forma lasciata dalla lente e non la Sua.",
+      "Con le lenti rigide il tempo può essere più lungo: me lo dica quando prenota. Per il resto non servono gocce, non servono accorgimenti e dopo può guidare."
+     ]
+    },
+    {
+     "titolo": "Durante l’esame",
+     "paragrafi": [
+      "Lei è seduto, con mento e fronte appoggiati. Le chiedo di guardare il punto al centro dei cerchi e di tenere gli occhi ben aperti per qualche secondo. Se l’occhio è secco, il riflesso si rompe e la mappa viene male: in quel caso si sbatte le palpebre e si ripete.",
+      "Un occhio per volta, pochi minuti in tutto. Nessun contatto e nessun dolore."
+     ]
+    },
+    {
+     "titolo": "E se la mappa non è regolare?",
+     "paragrafi": [
+      "Il primo passo è capire se sta cambiando. Una mappa sola è una fotografia; due mappe a distanza di mesi raccontano un movimento. Se la cornea è stabile spesso bastano occhiali o lenti a contatto adatte. Se peggiora si valuta il cross-linking, un trattamento che punta a irrigidire la cornea e a rallentare la progressione. Nei casi più avanzati si parla di trapianto.",
+      "Di cornee mi occupo anche fuori dallo studio, come consulente della Fondazione Banca degli Occhi del Veneto. È uno dei motivi per cui insisto sulla diagnosi precoce: arrivare presto lascia più strade aperte."
+     ]
+    },
+    {
+     "titolo": "Topografia, pachimetria, tomografia: non sono la stessa cosa",
+     "paragrafi": [
+      "I nomi si confondono. La topografia descrive la superficie anteriore della cornea. La pachimetria ne misura lo spessore. La tomografia della cornea ricostruisce insieme superficie anteriore, posteriore e spessore. Sono esami che si completano, e non sempre servono tutti: quale fare dipende dalla domanda a cui dobbiamo rispondere.",
+      "Se ha già una di queste mappe, la porti anche se è vecchia. Un esame di cinque anni fa, accanto a quello di oggi, spesso vale più di un esame in più."
+     ]
+    },
+    {
+     "titolo": "Conservi le mappe",
+     "paragrafi": [
+      "Tenga le stampe o i file, con la data. Se cambia oculista, sono il documento più utile che può portare con sé. Un referto scritto dice «astigmatismo»; la mappa dice dove, quanto e in che direzione sta andando."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donazione-trapianto-cornea",
+   "categoria": "Cornea",
+   "titolo": "Donare le cornee: come funziona e che cosa succede dopo",
+   "img": "/galeone-vk57/img/t-occhio.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Sulla donazione e sul trapianto di cornea c’è ancora poca informazione, e tante domande che in studio vengono fatte a bassa voce. Collaboro con la Fondazione Banca degli Occhi del Veneto e ho lavorato sulla preparazione di questi tessuti. Provo a rispondere in modo semplice.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è la cornea",
+     "paragrafi": [
+      "È il tessuto trasparente che forma la parte anteriore dell’occhio. Spessa circa mezzo millimetro, non contiene vasi sanguigni: è per questo che la luce la attraversa. Se perde la trasparenza o la forma, la vista si riduce anche quando tutto il resto dell’occhio è sano.",
+      "È fatta a strati. Il più interno si chiama endotelio, un tappeto di cellule esagonali che pompa via l’acqua e tiene la cornea trasparente. Nell’adulto queste cellule praticamente non si riproducono: se ne muore una, le vicine si allargano per coprire il vuoto. Finché sono abbastanza, non ce ne accorgiamo. Quando sono troppo poche la cornea si gonfia e si opacizza."
+     ]
+    },
+    {
+     "titolo": "Quando si arriva al trapianto",
+     "paragrafi": [
+      "Il trapianto si prende in considerazione quando la cornea è danneggiata e le altre cure non bastano. Le cause più comuni sono diverse tra loro."
+     ],
+     "elenco": [
+      "Cheratocono avanzato",
+      "Malattie dell’endotelio, come la distrofia di Fuchs",
+      "Scompenso della cornea dopo altri interventi all’occhio",
+      "Cicatrici da infezioni o traumi",
+      "Insuccesso di un trapianto precedente"
+     ],
+     "chiusura": "La decisione si prende con calma, dopo gli esami, pesando i benefici attesi e i rischi nel singolo caso."
+    },
+    {
+     "titolo": "Come si fa",
+     "paragrafi": [
+      "È un intervento di microchirurgia, eseguito con l’aiuto di un microscopio operatorio. Il chirurgo rimuove la parte malata della cornea e la sostituisce con il tessuto sano di un donatore. Dura da mezz’ora a un’ora e mezza e può essere fatto in anestesia locale o generale.",
+      "Fino a pochi anni fa si sostituiva quasi sempre tutto lo spessore. Oggi, quando è possibile, si sostituisce solo lo strato malato: quello anteriore nel cheratocono, quello interno nelle malattie dell’endotelio. In molti casi significa meno punti e un recupero più rapido. Il tessuto per questi trapianti può essere preparato in anticipo dalla banca degli occhi: è il lavoro che ho seguito a Venezia."
+     ]
+    },
+    {
+     "titolo": "Che cosa fa una banca degli occhi",
+     "paragrafi": [
+      "Tra chi dona e chi riceve c’è un passaggio di cui si parla poco. La banca raccoglie i tessuti, li controlla, li conserva, li prepara e li distribuisce agli ospedali. Ogni cornea viene esaminata al microscopio: si contano le cellule dell’endotelio, si verifica che sia trasparente, si escludono le infezioni. Solo quelle idonee arrivano in sala operatoria."
+     ]
+    },
+    {
+     "titolo": "Chi può donare",
+     "paragrafi": [
+      "Molte più persone di quante si creda. Le cornee si possono donare anche a età avanzata e anche se si portano gli occhiali o si è stati operati di cataratta: l’idoneità la valuta la banca, caso per caso. Le cornee si donano dopo la morte, entro poche ore, e il prelievo non altera il volto.",
+      "La volontà si può dichiarare in vita, per esempio in Comune quando si rinnova la carta d’identità, all’ASL, oppure con un’iscrizione all’AIDO. In mancanza di una dichiarazione, la scelta viene chiesta ai familiari in un momento molto difficile. Parlarne prima in casa è un regalo anche per loro."
+     ]
+    },
+    {
+     "titolo": "Una scelta libera",
+     "paragrafi": [
+      "Quello che ho detto a un settimanale di Taranto vale anche qui: il nostro primo impegno è fare in modo che la donazione sia una scelta libera, consapevole e in grado di dare conforto. Il mio compito non è convincere. È fare in modo che chi decide, sì o no, lo faccia sapendo di che cosa si parla."
+     ]
+    },
+    {
+     "titolo": "Dopo il trapianto",
+     "paragrafi": [
+      "La cornea non ha vasi sanguigni, e questo la rende più tollerata di altri tessuti. Il rigetto però è possibile, anche a distanza di tempo. Si usano colliri per mesi e i controlli non si saltano.",
+      "Chi ha un trapianto deve conoscere quattro segnali: occhio rosso, fastidio alla luce, vista che cala, dolore. Se ne compare uno, si chiama lo stesso giorno. Un rigetto preso presto in molti casi si può curare."
+     ]
+    },
+    {
+     "titolo": "Le domande che mi fanno più spesso",
+     "paragrafi": [
+      "Chi riceve la cornea saprà chi l’ha donata? No, la donazione è anonima. Il colore degli occhi cambia? No, perché il colore è dell’iride e la cornea è trasparente. Si trapianta tutto l’occhio? No: si trapianta la cornea, perché il nervo ottico oggi non si può ricollegare.",
+      "E ancora: costa qualcosa alla famiglia? No, la donazione è gratuita. Se una persona era molto anziana ha senso proporla? Sì, perché decide l’esame del tessuto e non la data di nascita. Un tessuto non adatto al trapianto può essere utile alla ricerca, se la famiglia è d’accordo."
+     ]
+    },
+    {
+     "titolo": "Se vuole parlarne",
+     "paragrafi": [
+      "Se ha una malattia della cornea, se Le hanno proposto un trapianto e vuole capire meglio, o se ha una domanda sulla donazione, ne parliamo in visita. Porti le topografie, la conta delle cellule e gli esami che ha già fatto: partiamo da lì, con calma."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "occhio-secco-blefarite",
+   "categoria": "Superficie",
+   "titolo": "Occhi che bruciano a fine giornata: occhio secco e blefarite",
+   "img": "/galeone-vk57/img/a-rosso.webp",
+   "tempoLettura": "6 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Bruciore, sensazione di sabbia, occhi rossi la sera, a volte perfino lacrime che scendono da sole. Sembra una contraddizione, e invece spesso è occhio secco. In molti casi il problema non comincia nell’occhio, ma sul bordo delle palpebre.",
+   "sezioni": [
+    {
+     "titolo": "La lacrima non è solo acqua",
+     "paragrafi": [
+      "La lacrima è un velo sottilissimo fatto di acqua, mucina e grasso. Il grasso sta in superficie e fa da coperchio: rallenta l’evaporazione. Lo producono le ghiandole di Meibomio, una fila di piccole ghiandole dentro le palpebre, con lo sbocco proprio dietro le ciglia.",
+      "Se il grasso è poco o troppo denso, il velo si rompe in fretta tra un battito e l’altro. L’occhio resta scoperto, si irrita e reagisce lacrimando. Quella lacrima però è quasi solo acqua: scivola via e non risolve."
+     ]
+    },
+    {
+     "titolo": "Che cos’è la blefarite",
+     "paragrafi": [
+      "È l’infiammazione del bordo delle palpebre. Può essere acuta, spesso per un’infezione o un’allergia, oppure cronica, legata al cattivo funzionamento delle ghiandole o alla dermatite seborroica. La forma cronica va e viene, ed è quella che vedo più spesso."
+     ],
+     "elenco": [
+      "Prurito e bruciore sul bordo delle palpebre",
+      "Crosticine alla base delle ciglia al mattino",
+      "Palpebre arrossate, a volte un po’ gonfie",
+      "Orzaioli o calazi che tornano",
+      "Vista che si appanna e torna pulita sbattendo gli occhi"
+     ],
+     "chiusura": "Chi ha la rosacea ne soffre più spesso: se è il Suo caso, me lo dica."
+    },
+    {
+     "titolo": "Che cosa peggiora le cose",
+     "paragrafi": [
+      "Davanti a uno schermo si sbattono le palpebre molto meno del solito, e quando lo si fa spesso non le si chiude del tutto. L’aria condizionata, il riscaldamento, il vento e il fumo fanno il resto. Nelle giornate di scirocco o di maestrale chi ha gli occhi secchi se ne accorge subito.",
+      "Contano anche alcune medicine, le lenti a contatto portate troppe ore, i cambiamenti ormonali dopo la menopausa e certe malattie generali."
+     ]
+    },
+    {
+     "titolo": "Che cosa guardo in visita",
+     "paragrafi": [
+      "Alla lampada a fessura osservo il bordo delle palpebre, lo sbocco delle ghiandole e la superficie dell’occhio. Con una goccia colorata misuro quanti secondi resiste il velo lacrimale prima di rompersi e vedo se ci sono piccole aree di sofferenza sulla cornea.",
+      "Lo strumento è collegato a una telecamera: Le mostro sullo schermo quello che vedo io. Aiuta a capire perché una cura fatta di piccoli gesti quotidiani ha senso."
+     ]
+    },
+    {
+     "titolo": "La cura comincia dalle palpebre",
+     "paragrafi": [
+      "Per la blefarite cronica la base è l’igiene. Non è un rimedio di ripiego: è la terapia. Va fatta ogni giorno nelle fasi attive e qualche volta la settimana per mantenere."
+     ],
+     "elenco": [
+      "Impacchi caldi sulle palpebre chiuse, per alcuni minuti: sciolgono il grasso addensato",
+      "Un massaggio leggero verso le ciglia, per svuotare le ghiandole",
+      "Pulizia del bordo con prodotti adatti, senza strofinare l’occhio",
+      "Lacrime artificiali, scelte in base al tipo di secchezza"
+     ],
+     "chiusura": "Quando serve aggiungo antibiotici o antinfiammatori per periodi limitati. I colliri al cortisone non si prendono da soli: possono alzare la pressione dell’occhio."
+    },
+    {
+     "titolo": "Che cosa può cambiare da oggi",
+     "paragrafi": [
+      "Tenga lo schermo un po’ più in basso degli occhi, così la palpebra resta più chiusa. Ogni venti minuti guardi lontano e sbatta le palpebre lentamente una decina di volte. Non si faccia arrivare l’aria del condizionatore in faccia, nemmeno in macchina. All’aperto porti gli occhiali.",
+      "Se usa lenti a contatto rispetti le ore e la data di sostituzione. E non abusi dei colliri che «tolgono il rosso»: a lungo andare possono peggiorarlo."
+     ]
+    },
+    {
+     "titolo": "Quando non è occhio secco",
+     "paragrafi": [
+      "Il rossore ha molte cause e alcune non aspettano. Se c’è dolore vero, se la vista cala, se la luce dà molto fastidio, se è entrato qualcosa nell’occhio o se porta lenti a contatto e l’occhio è rosso e dolente, serve una visita lo stesso giorno."
+     ],
+     "elenco": [
+      "Dolore forte",
+      "Calo della vista",
+      "Forte fastidio alla luce",
+      "Occhio rosso e dolente con le lenti a contatto",
+      "Trauma o prodotto chimico nell’occhio"
+     ],
+     "chiusura": "Con una sostanza chimica si lava subito, a lungo, con acqua corrente. Poi si va in pronto soccorso."
+    },
+    {
+     "titolo": "Come si fa un impacco che funziona",
+     "paragrafi": [
+      "Il calore deve durare. Un batuffolo bagnato si raffredda in un minuto e serve a poco: meglio una mascherina riscaldabile o un panno pulito, da scaldare di nuovo quando si intiepidisce. Deve essere caldo ma sopportabile sul polso, mai bollente.",
+      "Subito dopo, con il dito pulito, si massaggia dall’alto verso il basso sulla palpebra superiore e dal basso verso l’alto su quella inferiore. Infine si pulisce il bordo. Bastano pochi minuti, meglio la sera, quando i residui della giornata e del trucco sono ancora lì."
+     ]
+    },
+    {
+     "titolo": "Quanto tempo ci vuole",
+     "paragrafi": [
+      "I primi miglioramenti arrivano di solito dopo alcune settimane, non dopo due giorni. La blefarite cronica si controlla più che guarire una volta per tutte: chi mantiene l’abitudine alla pulizia ha in genere meno ricadute.",
+      "Alla visita porti i colliri che ha già provato, anche i flaconi finiti. Sapere che cosa non ha funzionato fa risparmiare tempo a tutti e due."
+     ]
+    }
+   ]
+  }
+ ],
+ "instagram": {
+  "handle": "dr.alessandra_galeone",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "bimbo",
+    "titolo": "Così mi vede un neonato. E così a un anno.",
+    "immagine": "/galeone-vk57/img/ritratto.webp",
+    "didascalia": "Alla nascita si vedono soprattutto luci e contrasti, da vicino. Il resto si impara guardando. La prima visita completa? Attorno ai 3 anni, anche se sembra tutto a posto.",
+    "hashtag": "#oculista #bambini #taranto"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Questi cerchi disegnano la Sua cornea.",
+    "immagine": "/galeone-vk57/img/s-anelli.webp",
+    "didascalia": "Si chiama topografia corneale. Dura pochi secondi e non tocca l’occhio. Una cosa sola da ricordare: niente lenti a contatto per almeno 2-3 giorni prima.",
+    "hashtag": "#cornea #cheratocono #topografiacorneale"
+   },
+   {
+    "stile": "lista",
+    "titolo": "Porti questi alla visita.",
+    "punti": [
+     "Gli occhiali, anche quelli vecchi",
+     "Gli esami già fatti, con le immagini",
+     "I colliri che usa",
+     "Qualcuno che guidi al ritorno"
+    ],
+    "didascalia": "Le gocce offuscano la vista per qualche ora: meglio non guidare. Salvi il post per il prossimo controllo.",
+    "hashtag": "#oculista #grottaglie #sangiorgiojonico"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "info@alessandragaleone.it",
+  "luoghi": [
+   {
+    "tipo": "Studio di Taranto",
+    "nome": "Studio Oculistico Galeone",
+    "breve": "Via Emilia 67",
+    "indirizzo": "Via Emilia 67",
+    "citta": "Taranto (TA)",
+    "citta0": "Taranto",
+    "mappa": true,
+    "principale": false,
+    "frase": "lo studio di Taranto",
+    "tel": "+390997390900",
+    "telLabel": "099 739 0900",
+    "lat": 40.464,
+    "lon": 17.247
+   },
+   {
+    "tipo": "Studio di San Giorgio Jonico",
+    "nome": "Studio Oculistico Galeone",
+    "breve": "Via Lecce 37",
+    "indirizzo": "Via Lecce 37",
+    "citta": "San Giorgio Jonico (TA)",
+    "citta0": "San Giorgio Jonico",
+    "mappa": true,
+    "principale": false,
+    "frase": "lo studio di San Giorgio Jonico",
+    "tel": "+390995918024",
+    "telLabel": "099 591 8024",
+    "lat": 40.457,
+    "lon": 17.379
+   },
+   {
+    "tipo": "Studio di Grottaglie",
+    "nome": "Studio Oculistico Galeone",
+    "breve": "Via Calò 2",
+    "indirizzo": "Via Calò 2",
+    "citta": "Grottaglie (TA)",
+    "citta0": "Grottaglie",
+    "mappa": true,
+    "principale": false,
+    "frase": "lo studio di Grottaglie",
+    "tel": "+390995661963",
+    "telLabel": "099 566 1963",
+    "lat": 40.534,
+    "lon": 17.436
+   },
+   {
+    "tipo": "Studio di San Marzano di San Giuseppe",
+    "nome": "Studio Oculistico Galeone",
+    "breve": "Via Vittorio Emanuele 160",
+    "indirizzo": "Via Vittorio Emanuele 160",
+    "citta": "San Marzano di San Giuseppe (TA)",
+    "citta0": "San Marzano di San Giuseppe",
+    "mappa": true,
+    "principale": false,
+    "frase": "lo studio di San Marzano di San Giuseppe",
+    "tel": "+390994643256",
+    "telLabel": "099 464 3256",
+    "lat": 40.454,
+    "lon": 17.503
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "La poltrona è libera.",
+  "testo": "Mi scriva quale studio Le è più comodo e per chi è la visita. Porti gli occhiali che usa e gli esami già fatti. Se può venga accompagnato: dopo le gocce non si guida.",
+  "telefono": "+393273167975",
+  "telefonoLabel": "327 316 7975",
+  "chiamaLabel": "lo studio",
+  "whatsapp": "393273167975",
+  "saluto": "Dottoressa",
+  "oggettoMail": "Richiesta di visita oculistica",
+  "calendario": {
+   "titolo": "Scelga giorno e orario",
+   "intro": "Ricevo dal martedì al venerdì, 9:00-13:00 e 14:30-20:30. Mi dica quando preferisce: lo studio La ricontatta per confermare.",
+   "giorni": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "14:30",
+    "15:30",
+    "16:30",
+    "17:30",
+    "18:30",
+    "19:30"
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari indicativi, da confermare con lo studio scelto.",
+   "tipi": [
+    "Prima visita",
+    "Controllo",
+    "Esame strumentale"
+   ],
+   "motivi": [
+    "Controllo della vista",
+    "Visita di un bambino",
+    "Strabismo o occhio pigro",
+    "Glaucoma o pressione dell’occhio",
+    "Cornea, cheratocono, topografia",
+    "Occhi secchi, rossi o che bruciano",
+    "Retina o macula",
+    "Cataratta o laser YAG"
+   ],
+   "motiviFrase": [
+    "un controllo della vista",
+    "mio figlio",
+    "una valutazione ortottica",
+    "un controllo della pressione dell’occhio",
+    "un controllo della cornea",
+    "un bruciore agli occhi",
+    "un controllo della retina",
+    "un controllo della cataratta"
+   ],
+   "luoghi": [
+    {
+     "nome": "Taranto · Via Emilia 67",
+     "frase": "lo studio di Taranto"
+    },
+    {
+     "nome": "San Giorgio Jonico · Via Lecce 37",
+     "frase": "lo studio di San Giorgio Jonico"
+    },
+    {
+     "nome": "Grottaglie · Via Calò 2",
+     "frase": "lo studio di Grottaglie"
+    },
+    {
+     "nome": "San Marzano di San Giuseppe · Via Vittorio Emanuele 160",
+     "frase": "lo studio di San Marzano di San Giuseppe"
+    }
+   ],
+   "privacy": "https://www.alessandragaleone.it/privacy-policy/",
+   "privacyTesto": "I dati inseriti servono solo a preparare il messaggio di richiesta: non vengono salvati da questa pagina.",
+   "notePlaceholder": "Per esempio l’età del bambino, o da quanto tempo ha il disturbo"
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E4EFEC",
+   "ink": "#0F2024",
+   "muted": "#4A6066",
+   "line": "#C8DAD6",
+   "brand": "#006DA4",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#FF5A33",
+   "deep": "#0A1316",
+   "deep-ink": "#A9BEC2",
+   "urgenza": "#C5321A"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700;800&family=Reddit+Sans:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Gabarito",
+  "fontTesti": "Reddit Sans",
+  "fontUi": "Reddit Sans",
+  "favicon": "/galeone-vk57/img/marchio.png"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. Le prove interattive sono dimostrazioni e non misurano la Sua vista.",
+ "fonti": {
+  "brand": "/galeone-vk57/brand/brand.json",
+  "pagine": [
+   "https://www.alessandragaleone.it/",
+   "https://www.alessandragaleone.it/studio-oculistico/"
+  ]
+ },
+ "tappe": [
+  {
+   "id": "poltrona",
+   "nome": "Lo studio",
+   "titolo": "Prima parliamo",
+   "testo": "Mi racconta che cosa ha notato, da quanto tempo e che medicine usa. Poi spengo la luce."
+  },
+  {
+   "id": "lente",
+   "nome": "La vista",
+   "titolo": "Guardi dentro la lente",
+   "testo": "Il forottero contiene le lenti di prova. Le cambio una alla volta finché le lettere diventano nitide."
+  },
+  {
+   "id": "anelli",
+   "nome": "La cornea",
+   "titolo": "Adesso il centro dei cerchi",
+   "testo": "La cornea riflette gli anelli luminosi. Da come si deformano leggo la sua curva, punto per punto."
+  },
+  {
+   "id": "pupilla",
+   "nome": "La luce",
+   "titolo": "Una fessura di luce",
+   "testo": "Alla lampada a fessura vedo palpebre, cornea, iride e cristallino. Poi, attraverso la pupilla, entro."
+  },
+  {
+   "id": "retina",
+   "nome": "La retina",
+   "titolo": "Ed eccola, la retina",
+   "testo": "Con la pupilla dilatata vedo vasi, macula e nervo ottico. La pupilla torna normale in circa tre ore."
+  }
+ ],
+ "eta": [
+  {
+   "m": 0,
+   "nome": "Alla nascita",
+   "b": 22,
+   "s": 0.12,
+   "c": 1.25,
+   "testo": "Vede soprattutto luci e contrasti, a 20-30 centimetri: la distanza del viso di chi lo tiene in braccio.",
+   "fare": "Il riflesso rosso si controlla in ospedale."
+  },
+  {
+   "m": 1,
+   "nome": "1 mese",
+   "b": 16,
+   "s": 0.25,
+   "c": 1.15,
+   "testo": "Comincia a fissare un volto. Gli occhi possono ancora andare ognuno per conto suo, ogni tanto.",
+   "fare": "Lo segue il pediatra."
+  },
+  {
+   "m": 3,
+   "nome": "3 mesi",
+   "b": 10,
+   "s": 0.6,
+   "c": 1.05,
+   "testo": "Segue un oggetto con lo sguardo e distingue meglio i colori.",
+   "fare": "Se non segue un viso o una luce, ne parli con il pediatra."
+  },
+  {
+   "m": 6,
+   "nome": "6 mesi",
+   "b": 6,
+   "s": 0.9,
+   "c": 1,
+   "testo": "I due occhi lavorano insieme e comincia a percepire la profondità.",
+   "fare": "Se un occhio devia ancora, va visto adesso."
+  },
+  {
+   "m": 12,
+   "nome": "1 anno",
+   "b": 3.4,
+   "s": 1,
+   "c": 1,
+   "testo": "Riconosce le persone da lontano e indica le cose piccole.",
+   "fare": "Una visita, se in famiglia ci sono strabismo o occhio pigro."
+  },
+  {
+   "m": 36,
+   "nome": "3 anni",
+   "b": 1.2,
+   "s": 1,
+   "c": 1,
+   "testo": "Vede bene e sa indicare i disegni. Ma se un occhio vede meno, non Glielo dirà.",
+   "fare": "È il momento della prima visita completa."
+  },
+  {
+   "m": 72,
+   "nome": "6 anni",
+   "b": 0,
+   "s": 1,
+   "c": 1,
+   "testo": "La vista è quasi quella di un adulto. Comincia la scuola, la lavagna, i libri.",
+   "fare": "Un controllo prima della scuola."
+  }
+ ],
+ "esami": [
+  {
+   "id": "vista",
+   "nome": "Misura della vista",
+   "foto": "/galeone-vk57/img/e-vista.webp",
+   "alt": "Misura della vista con l’autorefrattometro",
+   "a": "Lettere, lenti e autorefrattometro per trovare la correzione giusta.",
+   "per": "Miopia, ipermetropia, astigmatismo, presbiopia",
+   "pre": "Porti gli occhiali che usa, anche quelli vecchi."
+  },
+  {
+   "id": "fondo",
+   "nome": "Fondo dell’occhio",
+   "foto": "/galeone-vk57/img/e-fondo.webp",
+   "alt": "Esame dell’occhio alla lampada a fessura",
+   "a": "Con la pupilla dilatata vedo retina, vasi e nervo ottico.",
+   "per": "Diabete, distacco di retina, macula",
+   "tempo": "La pupilla torna normale nelle 3 ore successive",
+   "gocce": true
+  },
+  {
+   "id": "tono",
+   "nome": "Pressione dell’occhio",
+   "foto": "/galeone-vk57/img/e-tono.webp",
+   "alt": "Misura della pressione dell’occhio con il tonometro",
+   "a": "La tonometria non fa male e non richiede preparazione.",
+   "per": "Glaucoma, cure con il cortisone",
+   "tempo": "10 secondi per occhio"
+  },
+  {
+   "id": "curva",
+   "nome": "Curva tonometrica",
+   "foto": "/galeone-vk57/img/e-curva.webp",
+   "alt": "Misura della pressione oculare in studio",
+   "a": "La pressione cambia durante la giornata: la misuro più volte.",
+   "per": "Glaucoma, valori al limite",
+   "tempo": "Almeno 4 misure nello stesso giorno",
+   "pre": "Tenga libera la giornata: le misure sono almeno quattro."
+  },
+  {
+   "id": "campo",
+   "nome": "Campo visivo",
+   "foto": "/galeone-vk57/img/e-campo.webp",
+   "alt": "Esame del campo visivo nella cupola luminosa",
+   "a": "Fissa un punto e preme un pulsante quando vede una luce.",
+   "per": "Glaucoma, nervo ottico, indagini medico-legali",
+   "tempo": "Circa 15 minuti per occhio",
+   "pre": "Venga riposato: serve attenzione."
+  },
+  {
+   "id": "topo",
+   "nome": "Topografia corneale",
+   "foto": "/galeone-vk57/img/e-topo.webp",
+   "alt": "Topografia della cornea con gli anelli luminosi",
+   "a": "La mappa a colori della curva della cornea.",
+   "per": "Cheratocono, astigmatismo, lenti a contatto",
+   "lenti": true
+  },
+  {
+   "id": "pachi",
+   "nome": "Pachimetria",
+   "foto": "/galeone-vk57/img/e-pachi.webp",
+   "alt": "Misura dello spessore della cornea",
+   "a": "Misura lo spessore della cornea in ogni punto.",
+   "per": "Cheratocono, glaucoma, prima di un laser"
+  },
+  {
+   "id": "oct",
+   "nome": "OCT",
+   "foto": "/galeone-vk57/img/e-oct.webp",
+   "alt": "Esame OCT in studio",
+   "a": "La retina e il nervo ottico in sezione, strato per strato, senza toccare l’occhio.",
+   "per": "Macula, diabete, glaucoma",
+   "pre": "Se ha già fatto un OCT, porti le immagini e non solo il referto."
+  },
+  {
+   "id": "orto",
+   "nome": "Valutazione ortottica",
+   "foto": "/galeone-vk57/img/e-orto.webp",
+   "alt": "Il forottero davanti agli occhi durante la visita",
+   "a": "Come si muovono gli occhi, se lavorano insieme, se c’è profondità.",
+   "per": "Strabismo, occhio pigro, visione doppia"
+  },
+  {
+   "id": "bimbi",
+   "nome": "Visita pediatrica",
+   "foto": "/galeone-vk57/img/e-bimbi.webp",
+   "alt": "Una bambina davanti al tabellone delle lettere",
+   "a": "Ortottica, vista prima e dopo le gocce, fondo dell’occhio. Da 0 a 14 anni.",
+   "per": "Bambini, anche senza disturbi",
+   "tempo": "Circa un’ora e mezza",
+   "gocce": true,
+   "pre": "Porti il libretto pediatrico e un gioco a cui tiene."
+  },
+  {
+   "id": "yag",
+   "nome": "Laser YAG",
+   "foto": "/galeone-vk57/img/e-yag.webp",
+   "alt": "Strumento laser",
+   "a": "Riapre la membrana che si è opacizzata dopo l’intervento di cataratta.",
+   "per": "Cataratta secondaria",
+   "tempo": "Pochi secondi, in ambulatorio",
+   "pre": "Porti la documentazione dell’intervento di cataratta."
+  }
+ ],
+ "studi": [
+  [
+   "2015",
+   "Laurea in Medicina e Chirurgia",
+   "Università La Sapienza, Roma. 110/110 e lode"
+  ],
+  [
+   "2019",
+   "Banca degli Occhi del Veneto",
+   "Sei mesi al Centro Internazionale di Fisiopatologia Oculare, Padiglione Rama, Venezia"
+  ],
+  [
+   "2020",
+   "Specializzazione in Oftalmologia",
+   "Università Aldo Moro, Bari. 70/70 e lode"
+  ],
+  [
+   "Oggi",
+   "Studio e ricerca",
+   "Ricevo in quattro studi e sono consulente della Fondazione Banca degli Occhi del Veneto"
+  ]
+ ],
+ "pubb": [
+  [
+   "Cornea, 2020",
+   "Eye Bank Management of Irregular Descemet Stripping Automated Endothelial Keratoplasty Lenticules",
+   "10.1097/ICO.0000000000002539"
+  ],
+  [
+   "J Ophthalmol, 2020",
+   "Limited Vitrectomy versus Complete Vitrectomy for Epiretinal Membranes: A Comparative Multicenter Trial",
+   "10.1155/2020/6871207"
+  ],
+  [
+   "Cornea, 2020",
+   "The Influence of Speed During Stripping in Descemet Membrane Endothelial Keratoplasty Tissue Preparation",
+   "10.1097/ICO.0000000000002338"
+  ],
+  [
+   "Case Rep Ophthalmol Med, 2020",
+   "Surgical Management of Complications after Dexamethasone Implant",
+   "10.1155/2020/4837689"
+  ],
+  [
+   "Medicine, 2019",
+   "Multi-drug resistant Enterococcus faecium in late-onset keratitis after deep anterior lamellar keratoplasty",
+   "10.1097/MD.0000000000017140"
+  ]
+ ]
+}

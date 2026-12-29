@@ -1,0 +1,23 @@
+{
+ "medico": "Dott.ssa Alessandra Galeone",
+ "specialita": "Oculistica",
+ "sito": "https://www.alessandragaleone.it/",
+ "instagram": "@dr.alessandra_galeone",
+ "logo": "cropped-b9a8…png (200x68) e marchio 512px: occhio bianco su cerchio azzurro #48BEFF",
+ "colori": {
+  "azzurro_logo": "#48BEFF",
+  "blu_sito": "#006DA4",
+  "parete_studio": "#A9CBC5",
+  "anelli": "#FF5A33"
+ },
+ "font_sito": "Montserrat/Roboto",
+ "font_demo": "Gabarito + Reddit Sans",
+ "foto": "servizio fotografico vero dello studio (pagina Studio Oculistico)",
+ "escluse": "foto 1288648 (schermo OCT con nome e data di nascita di una paziente) e altre con schermi leggibili",
+ "non_pubblicato": "indirizzi privati, telefono e mail personali, data di nascita presenti nel CV in PDF",
+ "discrepanza": "link WhatsApp del sito senza prefisso 39",
+ "contatti": {
+  "telefono": "327 316 7975",
+  "email": "info@alessandragaleone.it"
+ }
+}
