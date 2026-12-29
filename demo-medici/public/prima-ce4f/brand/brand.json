@@ -1,0 +1,28 @@
+{
+ "medico": "Dott.ssa Maria Elisa Prima",
+ "sito": "https://www.primaelisa.it/",
+ "specialita": "Dermatologia e Venereologia, Catania",
+ "logo": "Logo-Dott.ssa-M.-Elisa-Prima.png (chiaro: Logo-W.png)",
+ "colori": {
+  "blu logo": "#0062D8",
+  "viola divisa": "#5A4478",
+  "bianco": "#FFFFFF"
+ },
+ "font_sito": "Lato",
+ "foto_vere": [
+  "WhatsApp-Image-2023-03-08-at-19.06.36.jpeg (ritratto, fondo bianco, scontornato)",
+  "og2.jpg (alla scrivania; diplomi sfocati perché si leggeva la data di nascita)",
+  "WhatsApp-Image-2020-04-10 (tre foto dello studio)"
+ ],
+ "repertorio": "stock già presenti sul suo sito, in repertorio/",
+ "contatti": {
+  "telefono": "095 538760",
+  "cellulare": "347 0408516",
+  "email": "elisaprima@hotmail.com",
+  "indirizzo": "Via Verona 19, Catania"
+ },
+ "da_confermare": [
+  "orari",
+  "WhatsApp sul cellulare"
+ ]
+}

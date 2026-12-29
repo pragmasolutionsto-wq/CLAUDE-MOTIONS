@@ -1,0 +1,138 @@
+---
+// Layout "chioma" (prima demo: Dott.ssa Maria Elisa Prima, dermatologa, Catania).
+// Il suo marchio è un profilo di donna fatto come una ciocca: ventiduemila capelli lo disegnano accanto alla sua foto, poi si staccano e vanno a posarsi su una testa in 3D (scripts/chioma.ts).
+// Alegreya Sans + Mukta, blu del logo, viola della sua divisa, lilla. Prefisso CSS ci-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const mot = x.motivi as any[]; const l0 = x.sedi.luoghi[0]; const cad = x.cadute as any[], ev = x.eventi as any[], cure = x.cure as any[], luci = x.luci as any[];
+const mail = (t: string) => `mailto:${x.sedi.email}?subject=${encodeURIComponent(P.oggettoMail)}&body=${encodeURIComponent(t)}`; const primaRiga = 'Buongiorno Dottoressa, vorrei prenotare una visita';
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Capelli', '#testa'], ['Laser', '#laser'], ['Dermatite', '#dermatite'], ['Nei', '#nei'], ['Viso', '#viso'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'ci-h2 font-head';
+const tinte = [['neri', '#1D1719'], ['castani', '#5A3422'], ['biondi', '#C79F5E'], ['rossi', '#A5481E'], ['grigi', '#A9A9AD']];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="flex items-center gap-3 leading-[1.12]" aria-label="Dott.ssa Maria Elisa Prima, inizio pagina"><img src={`${I}marchio.png`} alt="" width="110" height="242" class="h-12 w-auto" /><span><span class="block whitespace-nowrap font-head text-[19px] font-extrabold sm:text-[22px]">Maria Elisa Prima</span><span class="block whitespace-nowrap text-[13.5px] text-muted">Dermatologa, Catania</span></span></a>
+    <nav class="hidden items-center gap-6 whitespace-nowrap text-[16.5px] font-semibold xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+    <div class="flex shrink-0 items-center gap-5"><a href={telHref(P.telefono)} class="hidden text-[17px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a><a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15.5px]">Prenoti</a></div>
+  </div></header>
+
+  <main class="ci">
+    <section class="ci-scena" data-scena id="come-lavoro">
+      <div class="ci-hero" data-hero-section>
+        <figure class="ci-hero__f"><img class="ci-hero__m" src={`${I}marchio.png`} alt="" width="110" height="242" /><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1009" height="1532" fetchpriority="high" /></figure>
+        <div class="ci-hero__t" data-pannello><div>
+          <h1 class="ci-h1 font-head"><span class="ci-riga"><span data-riga>Dermatologa</span></span><span class="ci-riga"><span data-riga>a Catania</span></span></h1>
+          <p class="mt-4 max-w-[29rem] text-[19px] leading-relaxed" data-entra>{x.hero.testo}</p>
+          <div class="ci-box mt-6" data-entra>
+            <label><span>Per che cosa?</span><select data-motivo-h>{mot.map((k, i) => <option value={i}>{k.nome}</option>)}</select></label>
+            <div class="ci-box__b"><a class="btn btn-primary" data-invia href={mail(`${primaRiga} per ${mot[0].frase}.`)}><Icona nome="mail" /> Scriva una mail</a><a class="btn ci-bordo" href={telHref(P.telefono)}><Icona nome="tel" /> {P.telefonoLabel}</a></div>
+            <p class="text-[16.5px] text-muted">Via Verona 19, su appuntamento</p>
+          </div></div>
+        </div>
+      </div>
+      <div class="ci-palco" data-palco>
+        <canvas data-c-scena aria-hidden="true"></canvas>
+        <div class="ci-foto" data-foto aria-hidden="true"><img src={foto.ritratto} alt="" width="1009" height="1532" /></div>
+        <ol class="ci-tappe">{(x.tappe as any[]).map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="900" height="700" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+      </div>
+    </section>
+
+    <!-- LA TESTA -->
+    <section class="ci-tes" id="testa" aria-labelledby="t-tes"><div class="ci-largo">
+      <div class="ci-tes__g"><div class="ci-tes__h"><h2 id="t-tes" class={h2}>Come cadono i Suoi capelli?</h2><p>Dal modo in cui si diradano capisco già molto. Giri la testa, scelga il tipo di caduta e la porti avanti.</p></div>
+        <div class="ci-tes__v"><canvas data-c-testa role="img" aria-label="Testa in 3D con i capelli che si diradano: si trascina per girarla"></canvas><img data-ris hidden src={`${I}t-area.webp`} alt="Testa vista da dietro con una chiazza senza capelli" width="900" height="700" loading="lazy" /><p class="ci-man" data-man aria-hidden="true">Trascini per girarla</p></div>
+        <div class="ci-tes__c">
+          <div class="ci-tab" role="group" aria-label="Tipo di caduta">{cad.map((c, i) => <button type="button" data-cad={i} aria-pressed={i === 0 ? 'true' : 'false'}>{c.nome}</button>)}</div>
+          <label class="ci-rng"><span><b>Quanto è avanti</b></span><input type="range" min="0" max="100" step="1" value="0" data-grav /></label>
+          <div class="ci-tes__e" aria-live="polite"><p class="font-head" data-cad-t></p><p data-cad-d></p></div>
+          <div class="ci-opz"><div class="ci-interr" role="group" aria-label="Lunghezza">{['Lunghi', 'Corti'].map((t, i) => <button type="button" data-corti={i} aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}</div>
+            <div class="ci-tinte" role="group" aria-label="Colore dei capelli">{tinte.map(([n, c], i) => <button type="button" data-tinta={n} aria-label={`Capelli ${n}`} aria-pressed={i === 0 ? 'true' : 'false'} style={`--t:${c}`}></button>)}</div></div>
+          <div class="ci-az"><a href="#prenota" class="btn btn-primary" data-motivo="Caduta dei capelli">Me li faccia vedere</a><button type="button" class="ci-link" data-giraf>Giri dall’altra parte</button></div>
+        </div>
+      </div></div></section>
+
+    <!-- QUANDO È COMINCIATA -->
+    <section class="ci-tem" id="quando" aria-labelledby="t-tem"><div class="ci-largo">
+      <div class="ci-testa"><h2 id="t-tem" class={h2}>La causa è di qualche mese fa</h2><p>Nella caduta diffusa la domanda giusta è che cosa è successo prima. Me lo dica, e Le mostro che cosa aspettarsi.</p></div>
+      <div class="ci-tem__s"><div class="ci-chip" role="group" aria-label="Che cosa è successo">{ev.map((e, i) => <button type="button" data-ev={i} aria-pressed={i === 0 ? 'true' : 'false'}>{e.nome}</button>)}</div><label><span>Quando?</span><select data-quando></select></label></div>
+      <canvas data-c-tem role="img" aria-label="Linea del tempo: i capelli appesi si diradano e poi ricrescono"></canvas>
+      <div class="ci-tem__r" aria-live="polite"><p class="font-head" data-tem-t></p><dl><div><dt>Cadono</dt><dd data-tem-1></dd></div><div><dt>Spuntano i nuovi</dt><dd data-tem-2></dd></div><div><dt>Torna il volume</dt><dd data-tem-3></dd></div></dl></div>
+      <p class="ci-nota">I tempi sono indicativi e cambiano da persona a persona. Se la caduta dura più di sei mesi, conviene cercare un’altra causa. <a href={`/${m.slug}/articolo`}>Legga l’articolo</a></p>
+    </div></section>
+
+    <!-- LASER -->
+    <section class="ci-las" id="laser" aria-labelledby="t-las"><div class="ci-largo">
+      <div class="ci-testa"><h2 id="t-las" class={h2}>Ogni laser vede una cosa sola</h2><p>Un laser è un colore solo. Se lo assorbe il sangue, scalda i capillari. Se lo assorbe il pigmento, scalda il pelo. Scelga il problema e dia un impulso.</p></div>
+      <div class="ci-las__g"><canvas data-c-las role="img" aria-label="Pelle in sezione colpita dal laser, e sotto le curve di assorbimento di sangue, melanina e acqua"></canvas>
+        <div class="ci-las__c"><div class="ci-voci" role="group" aria-label="Che problema c’è">{luci.map((l, i) => <button type="button" data-luce={i} aria-pressed={i === 0 ? 'true' : 'false'}>{l.nome}</button>)}</div>
+          <div class="ci-las__e" aria-live="polite"><p class="font-head" data-las-t></p><p data-las-d></p></div>
+          <div class="ci-az"><button type="button" class="btn ci-bianco" data-impulso>Dia un impulso</button><a href="#prenota" class="ci-link" data-motivo="Laser: peli, capillari o tatuaggi">Prenoti una valutazione</a></div></div></div>
+      <p class="ci-nota">Schema semplificato. Prima di trattare una macchia va sempre guardata con il dermatoscopio. <a href={`/${m.slug}/blog/laser`}>Perché è importante</a></p>
+    </div></section>
+
+    <!-- DERMATITE -->
+    <section class="ci-der" id="dermatite" aria-labelledby="t-der"><div class="ci-largo ci-der__g">
+      <div class="ci-der__v"><canvas data-c-fig role="img" aria-label="Figura umana in 3D con le zone della pelle colpite, che cambia con l’età"></canvas><img data-ris-f hidden src={`${I}fig.webp`} alt="Figura di bambino con le pieghe dei gomiti e i polsi arrossati" width="700" height="900" loading="lazy" /></div>
+      <div><h2 id="t-der" class={h2}>La dermatite atopica cambia posto con l’età</h2><p class="mt-4 max-w-xl text-[19px] leading-relaxed">In sei casi su dieci comincia prima dei due anni. Poi si sposta. Faccia crescere la figura e la giri.</p>
+        <label class="ci-rng mt-6"><span><b>Età</b><i data-eta-n></i></span><input type="range" min="0" max="100" step="1" value="0" data-eta /></label>
+        <div class="ci-der__e" aria-live="polite"><p class="font-head" data-eta-t></p><p data-eta-d></p></div>
+        <div class="ci-az"><a href="#prenota" class="btn btn-primary" data-motivo="Dermatite atopica">Prenoti per la dermatite</a><button type="button" class="ci-link" data-dietro>La guardi da dietro</button></div></div>
+    </div></section>
+
+    <!-- NEI -->
+    <section class="ci-nei" id="nei" aria-labelledby="t-nei"><div class="ci-nei__v" data-pelle><canvas data-c-nei aria-hidden="true"></canvas><div data-nei-b></div></div>
+      <div class="ci-nei__t"><h2 id="t-nei" class={h2}>Trovi i due nei che sono cambiati</h2><p class="mt-4 text-[19px] leading-relaxed">È la stessa schiena, a un anno di distanza. Passi da un’immagine all’altra e tocchi i due nei diversi. È quello che faccio io nella mappatura.</p>
+        <div class="ci-interr mt-6" role="group" aria-label="Quale immagine">{['Un anno fa', 'Oggi'].map((t, i) => <button type="button" data-anno={i} aria-pressed={i === 1 ? 'true' : 'false'}>{t}</button>)}</div>
+        <div class="ci-nei__e" aria-live="polite"><p class="font-head" data-nei-t></p><p data-nei-d></p></div>
+        <div class="ci-az"><a href="#prenota" class="btn btn-primary" data-motivo="Controllo dei nei">Prenoti un controllo</a><button type="button" class="ci-link" data-nei-0>Altra schiena</button></div></div>
+    </section>
+
+    <!-- VISO -->
+    <section class="ci-vis" id="viso" aria-labelledby="t-vis"><div class="ci-largo">
+      <div class="ci-testa"><h2 id="t-vis" class={h2}>Ha una data importante? Conti all’indietro</h2><p>Un matrimonio, una laurea, l’estate. Ogni trattamento ha i suoi tempi. Metta la data e guardi quando si comincia.</p></div>
+      <div class="ci-vis__s"><label><span>Il giorno che conta</span><input type="date" data-evento /></label><p class="font-head" data-evento-t aria-live="polite"></p></div>
+      <ul class="ci-pian">{cure.map((c) => <li data-cura={c.id}><b class="font-head">{c.nome}</b><div class="ci-pian__b" aria-hidden="true"><i data-tratto></i></div><p data-cura-t></p><small>{c.dopo}</small></li>)}</ul>
+      <div class="ci-az mt-8"><a href="#prenota" class="btn btn-primary" data-motivo="Trattamenti per il viso">Ne parliamo in studio</a><a class="ci-link" href={`/${m.slug}/blog/tempi`}>Quanto durano</a></div>
+      <p class="ci-nota">Tempi indicativi, con un po’ di margine. Il numero di sedute si decide in visita. Non tutti i trattamenti sono adatti a tutti.</p>
+    </div></section>
+
+    <!-- AREE -->
+    <section class="ci-aree" id="aree" aria-labelledby="t-aree"><div class="ci-largo"><h2 id="t-aree" class={h2} data-reveal>Di che cosa mi occupo</h2>
+      <div class="ci-aree__g" data-stagger>{(x.servizi as any[]).map((s) => <article><h3 class="font-head">{s.nome}</h3><p>{s.voci.join(', ')}</p><p class="ci-aree__l"><a href="#prenota" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={`/${m.slug}/${s.href}`}>Legga</a>}</p></article>)}</div></div></section>
+
+    <!-- CHI SONO -->
+    <section class="ci-chi" id="chi-sono" aria-labelledby="t-chi"><figure><img src={foto.scrivania || `${I}scrivania.webp`} alt="La Dott.ssa Maria Elisa Prima alla scrivania del suo studio" width="1600" height="1066" loading="lazy" /></figure>
+      <div class="ci-largo ci-chi__g"><h2 id="t-chi" class={h2} data-reveal>Chi sono</h2>
+        <div><p class="text-[21px] leading-relaxed">Sono dermatologa e venereologa. Mi sono laureata in Medicina a Catania con il massimo dei voti, e qui mi sono specializzata. Poi ho scelto di approfondire i tumori della pelle con un master a Napoli.</p><p class="mt-4 text-[19px] leading-relaxed text-ink/85">Nel mio studio seguo malattie della pelle, dei capelli e delle unghie, negli adulti e nei bambini. Faccio anche laser e medicina estetica, sempre dopo una visita: prima viene la salute della pelle.</p></div>
+        <dl class="ci-cv" data-stagger><div><dt>2000</dt><dd>Laurea in Medicina e Chirurgia all’Università di Catania, con il massimo dei voti</dd></div><div><dt>2005</dt><dd>Specializzazione in Dermatologia e Venereologia, Università di Catania</dd></div><div><dt>Master</dt><dd>Dermatologia oncologica, secondo livello, Università di Napoli</dd></div><div><dt>Corsi</dt><dd>Laserterapia</dd></div></dl></div></section>
+
+    <section class="ci-sedi" id="sedi" aria-labelledby="t-sedi"><div class="ci-sedi__f"><img src={`${I}attesa.webp`} alt="La sala d’attesa dello studio, con due divani e una pianta" width="1024" height="767" loading="lazy" /><img src={`${I}ingresso.webp`} alt="Il banco di accoglienza dello studio" width="1024" height="768" loading="lazy" /></div>
+      <div class="ci-sedi__t"><h2 id="t-sedi" class={h2} data-reveal>Dove ricevo</h2><p class="ci-ind font-head">{l0.indirizzo}<br />{l0.citta}</p><p class="mt-3 text-[18.5px]">Su appuntamento.</p>
+        <p class="ci-tel font-head"><a href={telHref(l0.telefono)}>{l0.telefonoLabel}</a><a href="tel:+393470408516">347 0408516</a></p><div class="ci-az mt-6"><a class="btn btn-primary" href={mapsHref(l0.indirizzo, l0.citta)} target="_blank" rel="noopener"><Icona nome="pin" /> Come arrivare</a><a class="ci-link" href="https://www.miodottore.it/maria-elisa-prima/dermatologo-medico-estetico/catania" target="_blank" rel="noopener">Sono anche su MioDottore</a></div></div></section>
+
+    <div class="stile-ci bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="ci-largo">
+      <h2 id="t-art" class={h2} data-reveal>Per saperne di più</h2>
+      <div class="ci-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1200" height="800" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="ci-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-2xl border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="ci-ig"><div><img src={p.immagine} alt="" width="900" height="700" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="ci-ig ci-ig--n"><p class="font-head">{p.numero}</p><p>{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[15.5px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="ci-fine" data-cta-finale><div><h2 class={h2}>{P.titolo}</h2><p class="mt-5 max-w-md text-[19px] leading-relaxed">{P.testo}</p><div class="mt-8 flex flex-wrap gap-3"><a href={telHref(P.telefono)} class="btn ci-bianco"><Icona nome="tel" /> {P.telefonoLabel}</a><a href={mail(`${primaRiga}.`)} class="btn ci-bordo ci-bordo--c"><Icona nome="mail" /> Mi scriva</a></div></div><img src={foto.ritratto} alt="La Dott.ssa Maria Elisa Prima" width="1009" height="1532" loading="lazy" /></section>
+  </main>
+  <script type="application/json" id="ci-dati" set:html={JSON.stringify({ mail: x.sedi.email, ogg: P.oggettoMail, motivi: mot, cad, ev, cure, luci })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/prima.ts';</script>
+</Base>

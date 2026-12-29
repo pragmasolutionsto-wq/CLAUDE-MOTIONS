@@ -1,0 +1,857 @@
+{
+ "slug": "prima-ce4f",
+ "layout": "chioma",
+ "sitoOrigine": "https://www.primaelisa.it/",
+ "titolo": "Dott.ssa",
+ "nome": "Maria Elisa Prima",
+ "specialita": "Dermatologa e venereologa",
+ "firma": "Dermatologa",
+ "citta": "Catania",
+ "meta": {
+  "title": "Dott.ssa Maria Elisa Prima · Dermatologa a Catania, via Verona",
+  "description": "Dermatologa e venereologa a Catania, in via Verona 19: caduta dei capelli e alopecia, controllo dei nei, acne, dermatite, psoriasi, laser e medicina estetica."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott.ssa Maria Elisa Prima, dermatologa"
+ },
+ "foto": {
+  "ritratto": "/prima-ce4f/img/ritratto.webp",
+  "volto": "/prima-ce4f/img/volto.webp",
+  "ritrattoAlt": "La Dott.ssa Maria Elisa Prima con la divisa viola dello studio"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Dermatologa a Catania",
+  "testo": "Sono Elisa Prima. Curo la pelle, i capelli e le unghie di adulti e bambini. Prima cerco la causa, poi parliamo della cura.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "nome": "Caduta dei capelli",
+   "frase": "la caduta dei capelli"
+  },
+  {
+   "nome": "Controllo dei nei",
+   "frase": "il controllo dei nei"
+  },
+  {
+   "nome": "Acne o cicatrici da acne",
+   "frase": "l’acne"
+  },
+  {
+   "nome": "Dermatite atopica",
+   "frase": "una dermatite"
+  },
+  {
+   "nome": "Psoriasi",
+   "frase": "la psoriasi"
+  },
+  {
+   "nome": "Macchie della pelle",
+   "frase": "delle macchie sulla pelle"
+  },
+  {
+   "nome": "Laser: peli, capillari o tatuaggi",
+   "frase": "un trattamento laser"
+  },
+  {
+   "nome": "Trattamenti per il viso",
+   "frase": "un trattamento estetico del viso"
+  },
+  {
+   "nome": "Pelle dei bambini",
+   "frase": "mio figlio"
+  },
+  {
+   "nome": "Infezioni e malattie veneree",
+   "frase": "un problema dermatologico"
+  }
+ ],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "articolo": {
+  "id": "effluvium",
+  "categoria": "Capelli",
+  "titolo": "Capelli che cadono tutti insieme: perché succede mesi dopo",
+  "img": "/prima-ce4f/img/t-eff.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+  "intro": "Il lavandino pieno, la spazzola piena, la paura di restare senza. È la caduta che spaventa di più, e di solito è quella che passa. Si chiama telogen effluvium.",
+  "sezioni": [
+   {
+    "titolo": "Quanti capelli è normale perdere",
+    "paragrafi": [
+     "In testa abbiamo circa centomila capelli. Ognuno cresce per anni, poi si ferma, riposa per circa tre mesi e cade. Al suo posto ne nasce un altro. Capita a tutti, tutti i giorni, in un ordine sparso che non si nota.",
+     "Per questo trovare cinquanta o cento capelli al giorno è normale. Chi li lava due volte a settimana ne vedrà di più il giorno del lavaggio, perché escono insieme quelli rimasti impigliati nei giorni prima. Non è lo shampoo che li fa cadere.",
+     "Anche la stagione conta. Alla fine dell’estate e in autunno molte persone notano una caduta un po’ più abbondante, che rientra da sola in poche settimane."
+    ]
+   },
+   {
+    "titolo": "Che cosa succede nel telogen effluvium",
+    "paragrafi": [
+     "A volte il corpo riceve un colpo e molti capelli smettono di crescere nello stesso momento. Vanno a riposo tutti insieme. Lì per lì non se ne accorge nessuno, perché un capello a riposo resta al suo posto.",
+     "Due o tre mesi dopo arriva il nuovo ciclo, e quelli vecchi cadono insieme. È qui che ci si spaventa: la caduta è forte, soprattutto quando si lavano o si spazzolano i capelli, e non sembra esserci un motivo. Il motivo c’è, ma è vecchio di mesi."
+    ]
+   },
+   {
+    "titolo": "Le cause più comuni",
+    "paragrafi": [
+     "In visita la prima domanda che faccio è: che cosa è successo tre mesi fa? Spesso la risposta arriva subito."
+    ],
+    "elenco": [
+     "Un parto: durante la gravidanza i capelli cadono meno, dopo recuperano tutti insieme",
+     "Una febbre alta o un’infezione importante",
+     "Un intervento chirurgico o un ricovero",
+     "Una dieta drastica, con poche proteine o poco ferro",
+     "Alcuni farmaci, iniziati o sospesi",
+     "Un periodo di forte stress"
+    ],
+    "chiusura": "Quando non c’è un evento chiaro cerco altre cause. Le più frequenti sono la carenza di ferro e i problemi della tiroide, che si vedono con esami del sangue semplici."
+   },
+   {
+    "titolo": "Come si riconosce",
+    "paragrafi": [
+     "Il telogen effluvium è diffuso: i capelli si diradano un po’ dappertutto, senza chiazze. La cute sembra sana, non fa male e non ci sono croste. Il capello che cade ha alla radice un piccolo bulbo bianco. Molti pensano che sia “la radice persa per sempre”. È il contrario: è il segno che il capello aveva finito il suo ciclo, e che il follicolo è ancora lì.",
+     "Se invece compare una chiazza tonda e liscia, penso all’alopecia areata. Se il diradamento è lento e riguarda le tempie, il vertice o la riga centrale, penso all’alopecia androgenetica. Sono malattie diverse, con cure diverse, e a volte sono presenti insieme."
+    ]
+   },
+   {
+    "titolo": "Quanto dura",
+    "paragrafi": [
+     "Di solito la caduta forte dura da tre a sei mesi, poi rallenta da sola. La ricrescita comincia già prima, ma si vede tardi: i capelli crescono circa un centimetro al mese. Dopo tre mesi si notano i primi capelli corti e dritti lungo l’attaccatura. Per ritrovare il volume di prima serve spesso un anno, a volte di più se i capelli sono lunghi.",
+     "Se la caduta va avanti oltre i sei mesi parliamo di forma cronica. In quel caso conviene rifare il punto, perché può esserci una causa che non abbiamo ancora trovato."
+    ]
+   },
+   {
+    "titolo": "Che cosa si può fare",
+    "paragrafi": [
+     "La cosa più importante è trovare la causa e, se c’è ancora, correggerla. Se manca il ferro si reintegra il ferro. Se la tiroide non lavora bene si cura la tiroide. Se la causa è un parto o una febbre, di solito basta aspettare, ma sapere che cosa sta succedendo toglie già molta ansia.",
+     "Gli integratori presi a caso servono a poco quando non manca nulla. In alcuni casi prescrivo una terapia locale per accompagnare la ricrescita. Lo decido dopo la visita, guardando la cute e gli esami."
+    ],
+    "elenco": [
+     "Li lavi quando servono: lavarli meno non li fa cadere meno",
+     "Eviti le code molto tirate",
+     "Mangi abbastanza proteine",
+     "Non cominci cure forti prima di avere una diagnosi"
+    ]
+   },
+   {
+    "titolo": "Quando venire in visita",
+    "paragrafi": [
+     "Venga se la caduta dura da più di due mesi, se vede chiazze, se la cute prude, fa male o si squama, o se il diradamento si concentra in un punto. Venga anche se la caduta La preoccupa e basta: è un motivo sufficiente.",
+     "Porti gli esami del sangue recenti, se li ha, e l’elenco dei farmaci. E provi a ricordare che cosa è successo nei tre o quattro mesi prima. In visita guardo la cute con il dermatoscopio e tiro piano piccole ciocche, per capire quanti capelli si staccano. Non fa male e dura pochi minuti. Quasi sempre, alla fine, so già dirLe di che cosa si tratta e che cosa aspettarsi nei mesi successivi. Nella pagina iniziale trova un calendario che fa questo conto al posto Suo."
+    ]
+   }
+  ],
+  "tempoLettura": "4 min"
+ },
+ "blog": [
+  {
+   "id": "mappatura",
+   "categoria": "Prevenzione",
+   "titolo": "Mappatura dei nei: perché si confrontano le immagini",
+   "img": "/prima-ce4f/img/nei.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+   "intro": "Un neo che cambia si nota poco se lo si vede ogni giorno. Per questo non ci si affida alla memoria, né alla Sua né alla mia.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è la mappatura",
+     "paragrafi": [
+      "È un controllo di tutta la pelle, dalla testa ai piedi, che si fa con il dermatoscopio. È una lente con una luce particolare, che permette di vedere sotto la superficie. A occhio nudo un neo è una macchia marrone. Con il dermatoscopio diventa un disegno: linee, punti, zone più chiare e più scure.",
+      "Quel disegno dice molto. In un neo tranquillo di solito è ordinato. In un neo da tenere d’occhio l’ordine si perde. L’esame non fa male, non è invasivo e dura poco."
+     ]
+    },
+    {
+     "titolo": "Perché serve tornare",
+     "paragrafi": [
+      "Una sola visita dice com’è un neo oggi. La seconda dice se è cambiato, e spesso è l’informazione più importante. Il melanoma nelle fasi iniziali può somigliare a un neo qualunque. Quello che lo tradisce è il movimento: cresce, cambia colore, cambia forma, mentre gli altri restano fermi.",
+      "Inoltre molti melanomi non nascono da un neo che c’era già. Compaiono sulla pelle sana, come una macchia nuova. Se non si sa com’era la pelle prima, una macchia nuova in mezzo a cinquanta nei passa inosservata."
+     ]
+    },
+    {
+     "titolo": "Chi dovrebbe farla più spesso",
+     "paragrafi": [
+      "Un controllo ogni tanto è una buona idea per tutti gli adulti. Alcune persone però hanno un rischio più alto, e per loro consiglio visite più regolari."
+     ],
+     "elenco": [
+      "Chi ha la pelle chiara, lentiggini, occhi e capelli chiari",
+      "Chi ha molti nei, oppure nei grandi o irregolari",
+      "Chi ha avuto un melanoma, o ha un genitore, un fratello o un figlio che l’ha avuto",
+      "Chi da bambino o da ragazzo ha preso scottature forti",
+      "Chi prende farmaci che abbassano le difese immunitarie"
+     ],
+     "chiusura": "Ogni quanto tornare lo decidiamo insieme alla prima visita. Per molte persone basta una volta l’anno."
+    },
+    {
+     "titolo": "Che cosa guardare a casa",
+     "paragrafi": [
+      "Tra una visita e l’altra può controllarsi da solo, una volta al mese, davanti allo specchio e con buona luce. Per la schiena si faccia aiutare. Non deve capire se un neo è pericoloso: deve solo notare se uno è diverso."
+     ],
+     "elenco": [
+      "Un neo che non somiglia agli altri",
+      "Una metà diversa dall’altra",
+      "Bordi frastagliati o poco netti",
+      "Più colori nella stessa macchia",
+      "Un neo che cresce, si alza, prude o sanguina"
+     ],
+     "chiusura": "Se nota una di queste cose non aspetti il controllo dell’anno prossimo. Chiami e lo dica: un neo che cambia non si mette in fondo alla lista."
+    },
+    {
+     "titolo": "I punti che si dimenticano",
+     "paragrafi": [
+      "Il sole è il primo fattore di rischio, ma il melanoma può comparire anche dove il sole non arriva. Nella visita guardo anche le piante dei piedi, gli spazi tra le dita, le unghie, il cuoio capelluto e le orecchie. A casa sono le zone che si saltano sempre.",
+      "Una riga scura sotto un’unghia che non è dovuta a un colpo, o una macchia che si allarga sotto un piede, vanno fatte vedere."
+     ]
+    },
+    {
+     "titolo": "Come prepararsi alla visita",
+     "paragrafi": [
+      "Venga senza smalto e senza trucco. Eviti l’abbronzatura fresca e gli autoabbronzanti, perché cambiano il colore dei nei. Se ha referti o foto vecchie li porti: anche una foto del mare di cinque anni fa, dove si vede la schiena, può essere utile.",
+      "Se c’è un neo in particolare che La preoccupa, me lo indichi subito. Partiamo da quello."
+     ]
+    },
+    {
+     "titolo": "E se un neo non convince?",
+     "paragrafi": [
+      "Se vedo qualcosa che non mi piace, di solito propongo di toglierlo e farlo analizzare. È un piccolo intervento in anestesia locale. L’esame istologico è l’unico che dà una risposta certa.",
+      "Togliere un neo sospetto non vuol dire avere un melanoma. La maggior parte dei nei tolti per prudenza risulta benigna. Il senso del controllo è proprio questo: arrivare presto, quando il problema è ancora piccolo. E una cosa che molti temono non è vera: togliere un neo con un bisturi non lo fa diventare cattivo.",
+      "Altre volte il dubbio è più leggero. In quel caso fotografo il neo, lo misuro e La rivedo dopo tre mesi. Se è rimasto identico, continuiamo a controllarlo. Se è cambiato, lo togliamo. In tre mesi un neo tranquillo di solito non cambia."
+     ]
+    },
+    {
+     "titolo": "E i bambini?",
+     "paragrafi": [
+      "Nei bambini i nei nuovi sono normali: compaiono e crescono insieme a loro, fino all’età adulta. Il melanoma nell’infanzia è molto raro. Un controllo ha senso se c’è un neo presente dalla nascita, soprattutto se è grande, o se uno cresce molto più in fretta degli altri.",
+      "La cosa più utile che si può fare per loro è un’altra: evitare le scottature. Maglietta, cappello, ombra nelle ore centrali e crema rimessa spesso. La pelle di un bambino è più delicata, e le scottature di quegli anni pesano anche da adulti."
+     ]
+    }
+   ],
+   "tempoLettura": "4 min"
+  },
+  {
+   "id": "laser",
+   "categoria": "Laser",
+   "titolo": "Quale laser per quale problema: dipende da che cosa vede la luce",
+   "img": "/prima-ce4f/img/laser.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+   "intro": "«Dottoressa, ha il laser?» È una domanda che sento spesso. La risposta è un’altra domanda: per che cosa? Un laser per i peli non toglie i capillari, e viceversa.",
+   "sezioni": [
+    {
+     "titolo": "Un laser è un solo colore",
+     "paragrafi": [
+      "La luce del sole contiene tutti i colori. Quella di un laser ne contiene uno, sempre lo stesso. Quel colore si misura in nanometri: 595, 755, 1064 e così via. È un numero che conta molto, perché decide chi assorbe la luce e chi la lascia passare.",
+      "È come una maglietta nera al sole: si scalda molto più di una bianca, perché assorbe. Nella pelle succede la stessa cosa. Se scelgo il colore giusto, si scalda solo quello che voglio colpire, e la pelle intorno resta quasi com’era."
+     ]
+    },
+    {
+     "titolo": "Chi assorbe la luce nella pelle",
+     "paragrafi": [
+      "Gli attori sono tre. Il sangue, per l’emoglobina, che gli dà il rosso. La melanina, il pigmento scuro dei peli e delle macchie. E l’acqua, che è quasi ovunque. Ogni laser è fatto per parlare con uno di loro."
+     ],
+     "elenco": [
+      "Capillari e rossori del viso: serve una luce che il sangue assorbe, come il dye laser a 595 nanometri",
+      "Capillari delle gambe, più profondi: il Nd:YAG a 1064 nanometri arriva più in basso",
+      "Peli scuri: il laser ad alessandrite a 755 nanometri colpisce la melanina del pelo",
+      "Macchie e tatuaggi: il Q-switched dà impulsi brevissimi, che frantumano il pigmento",
+      "Cicatrici, pori, rughe: CO₂ ed erbium agiscono sull’acqua, quindi sulla superficie della pelle"
+     ]
+    },
+    {
+     "titolo": "Peli: perché servono più sedute",
+     "paragrafi": [
+      "Il laser funziona sui peli in crescita, e in ogni momento sono solo una parte. Per questo le sedute si ripetono a distanza di alcune settimane. Il risultato è migliore se la pelle è chiara e il pelo è scuro. Sui peli bianchi o molto biondi il laser non funziona, perché manca il pigmento che deve assorbire la luce.",
+      "Si parla di riduzione duratura. Qualche pelo negli anni può tornare, soprattutto se ci sono cause ormonali."
+     ]
+    },
+    {
+     "titolo": "Tatuaggi: li toglie il corpo",
+     "paragrafi": [
+      "Il laser non cancella l’inchiostro. Lo rompe in frammenti piccolissimi. A portarli via sono poi le cellule di pulizia dell’organismo, i macrofagi, nelle settimane successive. Ecco perché tra una seduta e l’altra bisogna aspettare, e perché ne servono diverse. Il nero è il colore più facile. Il giallo e alcuni verdi sono i più difficili."
+     ]
+    },
+    {
+     "titolo": "CO₂ frazionato: tanti punti piccoli",
+     "paragrafi": [
+      "Il laser CO₂ frazionato non colpisce tutta la pelle. Crea tanti punti microscopici e lascia sana la pelle tra uno e l’altro. Da quelle isole parte la riparazione. La seduta dura circa trenta minuti, con una crema anestetica, e la guarigione di solito richiede quattro o cinque giorni.",
+      "L’erbium è più delicato e resta più in superficie. Il recupero è più rapido e il rossore dura meno. La scelta tra i due dipende da quanto è profondo il problema e da quanto tempo può stare a casa."
+     ]
+    },
+    {
+     "titolo": "Prima di una macchia, una diagnosi",
+     "paragrafi": [
+      "Questa è la cosa a cui tengo di più. Una macchia scura sul viso può essere una lentiggine solare, un melasma, una cheratosi. Ma può essere anche un melanoma. Se si passa il laser su un melanoma, la macchia si schiarisce e il tumore resta. Per questo prima di trattare una macchia la guardo sempre con il dermatoscopio."
+     ]
+    },
+    {
+     "titolo": "Quando è meglio aspettare",
+     "paragrafi": [
+      "Con la pelle abbronzata molti laser non si usano: la melanina dell’abbronzatura assorbe la luce al posto del bersaglio, e si rischiano ustioni e macchie. A Catania il sole è forte per molti mesi, quindi il periodo migliore va dall’autunno all’inizio della primavera."
+     ],
+     "elenco": [
+      "Non venga abbronzato e non usi autoabbronzanti",
+      "Non strappi i peli con la ceretta nelle settimane prima: il laser ha bisogno della radice",
+      "Mi dica se prende farmaci, soprattutto quelli per l’acne",
+      "Mi dica se ha avuto l’herpes sulle labbra o cicatrici spesse",
+      "Dopo la seduta usi una protezione alta"
+     ],
+     "chiusura": "Il numero di sedute e il laser adatto si decidono in visita, guardando la Sua pelle."
+    },
+    {
+     "titolo": "E la luce pulsata?",
+     "paragrafi": [
+      "La luce pulsata non è un laser. È un lampo che contiene molti colori insieme, e con dei filtri se ne sceglie una parte. È versatile: si può usare per i rossori diffusi, per le macchie superficiali e per i peli. È anche meno precisa, e sulla pelle scura va usata con più cautela.",
+      "Non è una versione minore del laser: è uno strumento diverso. In certi casi è la scelta giusta, in altri no. Per i peli sottili e chiari, per esempio, spesso rende poco."
+     ]
+    },
+    {
+     "titolo": "Fa male?",
+     "paragrafi": [
+      "Dipende dal laser e dalla zona. Molti pazienti descrivono la sensazione come un elastico che schiocca sulla pelle. Quando serve uso una crema anestetica o l’aria fredda. Dopo, la zona può restare rossa e calda per qualche ora, a volte per qualche giorno. Le dico sempre prima che cosa aspettarsi, così può organizzarsi con il lavoro."
+     ]
+    }
+   ],
+   "tempoLettura": "4 min"
+  },
+  {
+   "id": "tempi",
+   "categoria": "Medicina estetica",
+   "titolo": "Botulino, filler, needling: quando cominciare e quanto durano",
+   "img": "/prima-ce4f/img/scrivania.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita dermatologica né le indicazioni del Suo medico.",
+   "intro": "Molti vengono da me due settimane prima di un matrimonio. Per alcune cose è tardi, per altre è il momento giusto. Conviene sapere i tempi prima.",
+   "sezioni": [
+    {
+     "titolo": "Il botulino",
+     "paragrafi": [
+      "La tossina botulinica rilassa i muscoli che piegano la pelle. Si usa per le rughe della fronte, tra le sopracciglia e intorno agli occhi. Si usa anche contro la sudorazione eccessiva. Non riempie: le rughe si distendono perché il muscolo sotto lavora meno.",
+      "L’effetto non è immediato. Comincia dopo alcuni giorni ed è completo dopo circa due settimane. Poi dura in genere dai tre ai sei mesi, finché il nervo torna a comandare il muscolo. Se c’è una data importante, farlo un mese prima lascia il tempo per un piccolo ritocco."
+     ]
+    },
+    {
+     "titolo": "Il filler",
+     "paragrafi": [
+      "Il filler di acido ialuronico serve a dare volume o a riempire un solco: le pieghe ai lati del naso, le labbra, il contorno del viso. L’acido ialuronico è già presente nella pelle, e il corpo lo riassorbe piano piano. La durata va dai quattro ai dodici mesi, secondo la zona e il prodotto.",
+      "Il risultato si vede subito, ma nei primi giorni ci possono essere gonfiore e lividi. Per questo anche qui consiglio di tenersi tre o quattro settimane di margine."
+     ]
+    },
+    {
+     "titolo": "Il needling",
+     "paragrafi": [
+      "Un piccolo rullo con aghi sottili crea dei microfori. La pelle li ripara producendo nuovo collagene. Lo uso per le cicatrici da acne, le smagliature e la grana della pelle.",
+      "Qui serve pazienza. In genere si fanno tre o quattro sedute, a uno o due mesi l’una dall’altra. La produzione di collagene è massima dopo sei-otto settimane, e i primi risultati si notano dopo due o tre mesi. Se vuole arrivare pronto all’estate, si comincia in inverno."
+     ]
+    },
+    {
+     "titolo": "Il peeling",
+     "paragrafi": [
+      "Si applica una sostanza che fa staccare gli strati più superficiali. Ce ne sono di leggeri, medi e profondi. Quelli leggeri si ripetono a distanza di alcune settimane e richiedono poco riposo. Quelli più profondi hanno un recupero più lungo.",
+      "Dopo un peeling la pelle è più sensibile al sole. In estate si evita, oppure si scelgono formule delicate con una protezione molto attenta."
+     ]
+    },
+    {
+     "titolo": "La radiofrequenza",
+     "paragrafi": [
+      "Scalda gli strati profondi e fa contrarre le fibre di collagene. Non è invasiva, si torna subito alle proprie attività e si può fare anche in estate. Il miglioramento è graduale, e chi si aspetta un cambiamento netto dopo la prima volta resta deluso. Non si fa a chi porta un pacemaker."
+     ]
+    },
+    {
+     "titolo": "La biorivitalizzazione",
+     "paragrafi": [
+      "Sono piccole iniezioni superficiali di sostanze che la pelle ha già, come acido ialuronico, vitamine e aminoacidi. Non cambiano la forma del viso e non cancellano le rughe. Servono a dare idratazione e luminosità a una pelle spenta o segnata dal sole.",
+      "Di solito si comincia con alcune sedute vicine, poi si passa a un richiamo ogni tanto. Per qualche giorno possono restare piccoli segni nei punti delle iniezioni. Meglio non farla alla vigilia di un evento."
+     ]
+    },
+    {
+     "titolo": "E la pelle di tutti i giorni?",
+     "paragrafi": [
+      "Nessun trattamento funziona bene su una pelle trascurata. La protezione solare è la cosa che conta di più, tutto l’anno. Poi un detergente delicato e una crema adatta al Suo tipo di pelle. Bastano poche cose, usate con costanza. Spesso in visita tolgo prodotti, invece di aggiungerne. Se usa già molte creme, faccia una foto alle etichette e me la mostri: capita che due prodotti buoni, usati insieme, irritino la pelle."
+     ]
+    },
+    {
+     "titolo": "Che cosa La invito a evitare",
+     "paragrafi": [
+      "Fare tutto insieme è quasi sempre un errore. Se qualcosa non va, non si capisce che cosa è stato. E un viso che cambia molto in un giorno si nota, nel modo sbagliato."
+     ],
+     "elenco": [
+      "Una prova nuova a pochi giorni da un evento",
+      "Il sole subito prima e subito dopo laser e peeling",
+      "Prezzi molto bassi senza sapere quale prodotto si usa",
+      "Trattamenti iniettivi fatti da chi non è medico"
+     ],
+     "chiusura": "Mi dica sempre se è in gravidanza, se allatta, se prende anticoagulanti o se ha avuto reazioni in passato. In alcuni casi è meglio rimandare."
+    },
+    {
+     "titolo": "Come lavoro",
+     "paragrafi": [
+      "Prima guardo la pelle, poi parliamo. A volte chi viene per una ruga ha una macchia che va controllata prima. A volte quello che dà fastidio si risolve con una crema e un po’ di costanza. Se un trattamento non mi sembra utile, lo dico.",
+      "Se decidiamo di farlo, scriviamo insieme un calendario: che cosa, quando e in che ordine. Le dico anche quali piccoli effetti aspettarsi nei giorni dopo, così può scegliere il momento più comodo. Di solito lavoro per gradi: si può sempre aggiungere, togliere è più difficile. E dopo ogni trattamento ci rivediamo per controllare il risultato a mente fredda. Così il prossimo passo lo decidiamo con calma. Nella pagina iniziale trova uno strumento che, partendo dalla data del Suo evento, conta all’indietro le settimane. È indicativo, ma Le evita di accorgersene tardi."
+     ]
+    }
+   ],
+   "tempoLettura": "4 min"
+  }
+ ],
+ "instagram": {
+  "handle": "dott.ssa.elisaprima",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "In rosso quelli che stanno per cadere. È normale.",
+    "immagine": "/prima-ce4f/img/t-fase.webp",
+    "didascalia": "In ogni momento circa un capello su dieci è a riposo. Fra poco cadrà, e al suo posto ne crescerà un altro.",
+    "hashtag": "#capelli #dermatologa #catania"
+   },
+   {
+    "stile": "numero",
+    "numero": "Che cosa è successo tre mesi fa?",
+    "titolo": "È la prima domanda che faccio a chi perde molti capelli.",
+    "didascalia": "Un parto, una febbre alta, una dieta dura. La caduta arriva dopo, quando non ci si pensa più.",
+    "hashtag": "#telogeneffluvium #cadutacapelli"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Una chiazza tonda e liscia, comparsa in pochi giorni.",
+    "immagine": "/prima-ce4f/img/t-area.webp",
+    "didascalia": "È l’alopecia areata. Viene anche ai bambini, e il follicolo non è morto. Va vista presto.",
+    "hashtag": "#alopeciaareata #dermatologia"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "elisaprima@hotmail.com",
+  "luoghi": [
+   {
+    "tipo": "Studio medico",
+    "nome": "Catania, via Verona",
+    "breve": "Via Verona 19",
+    "indirizzo": "Via Verona 19",
+    "citta": "Catania",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di via Verona 19 a Catania",
+    "telefono": "+39095538760",
+    "telefonoLabel": "095 538760"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Parliamone in studio.",
+  "testo": "Mi dica che cosa ha notato e da quanto tempo. Se ha esami del sangue recenti o vecchi referti, li porti.",
+  "whatsapp": null,
+  "telefono": "+39095538760",
+  "telefonoLabel": "095 538760",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottoressa",
+  "oggettoMail": "Richiesta di visita dermatologica",
+  "calendario": {
+   "titolo": "Scelga giorno e orario",
+   "intro": "Ricevo su appuntamento in via Verona 19. Scelga quando Le farebbe comodo: lo studio Le risponde per confermare.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:30",
+    "16:30",
+    "17:30",
+    "18:30"
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari indicativi, da confermare con lo studio.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Caduta dei capelli",
+    "Controllo dei nei",
+    "Acne o cicatrici da acne",
+    "Dermatite atopica",
+    "Psoriasi",
+    "Macchie della pelle",
+    "Laser: peli, capillari o tatuaggi",
+    "Trattamenti per il viso",
+    "Pelle dei bambini",
+    "Infezioni e malattie veneree"
+   ],
+   "motiviFrase": {
+    "Caduta dei capelli": "la caduta dei capelli",
+    "Controllo dei nei": "il controllo dei nei",
+    "Acne o cicatrici da acne": "l’acne",
+    "Dermatite atopica": "una dermatite",
+    "Psoriasi": "la psoriasi",
+    "Macchie della pelle": "delle macchie sulla pelle",
+    "Laser: peli, capillari o tatuaggi": "un trattamento laser",
+    "Trattamenti per il viso": "un trattamento estetico del viso",
+    "Pelle dei bambini": "mio figlio",
+    "Infezioni e malattie veneree": "un problema dermatologico"
+   },
+   "luoghi": [
+    {
+     "nome": "Catania, via Verona 19",
+     "frase": "lo studio di via Verona 19 a Catania"
+    }
+   ],
+   "notePlaceholder": "Es. perdo molti capelli da due mesi",
+   "privacy": "https://www.primaelisa.it/privacy-policy.html",
+   "privacyTesto": ""
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#EFECF4",
+   "ink": "#1B1622",
+   "muted": "#5F5869",
+   "line": "#D9D3E1",
+   "brand": "#0059C7",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#4B3A66",
+   "deep": "#241A35",
+   "deep-ink": "#D3CADF",
+   "urgenza": "#B3261E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Mukta:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Alegreya Sans",
+  "fontTesti": "Mukta",
+  "fontUi": "Mukta",
+  "favicon": "/prima-ce4f/img/favicon.png"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. La testa in 3D e i nei sono illustrazioni, non pazienti.",
+ "fonti": [
+  "https://www.primaelisa.it/",
+  "https://www.primaelisa.it/dermatologo-a-catania.html",
+  "https://www.primaelisa.it/alopecia-a-catania.html",
+  "https://www.primaelisa.it/laser-terapia-a-catania.html"
+ ],
+ "tappe": [
+  {
+   "id": "tanti",
+   "titolo": "In testa ne abbiamo circa centomila",
+   "testo": "Ogni giorno ne cadono cinquanta, anche cento. Succede a tutti, e non si vede."
+  },
+  {
+   "id": "fase",
+   "titolo": "Nove su dieci stanno crescendo",
+   "testo": "In blu quelli che crescono, e lo fanno per anni. In rosso quelli a riposo: fra poco cadranno, e ne nasceranno altri."
+  },
+  {
+   "id": "eff",
+   "titolo": "A volte vanno a riposo tutti insieme",
+   "testo": "Dopo un parto, una febbre alta, una dieta dura. Cadono due o tre mesi più tardi, un po’ dappertutto. È il telogen effluvium."
+  },
+  {
+   "id": "area",
+   "titolo": "A volte cadono in un punto solo",
+   "testo": "Una chiazza tonda e liscia, comparsa in pochi giorni. È l’alopecia areata, e viene anche ai bambini."
+  },
+  {
+   "id": "sottili",
+   "titolo": "A volte diventano sottili",
+   "testo": "Ogni capello ricresce più fine e più corto del precedente. È l’alopecia androgenetica, e riguarda uomini e donne."
+  },
+  {
+   "id": "guardo",
+   "titolo": "Cause diverse, cure diverse",
+   "testo": "Per questo la prima cosa che faccio è guardare. E chiedere da quando, come e quanto."
+  }
+ ],
+ "cadute": [
+  {
+   "id": "eff",
+   "nome": "Diffusa",
+   "k": "eff",
+   "titoli": [
+    "Una caduta normale",
+    "Se ne accorge in doccia",
+    "La coda è più sottile",
+    "Il volume si è dimezzato"
+   ],
+   "testo": "Cadono un po’ dappertutto, senza chiazze. Di solito c’è una causa di due o tre mesi prima, e di solito ricrescono."
+  },
+  {
+   "id": "area",
+   "nome": "A chiazze",
+   "k": "area",
+   "titoli": [
+    "Tutto in ordine",
+    "Una chiazza",
+    "Due chiazze",
+    "Chiazze che si uniscono"
+   ],
+   "testo": "Alopecia areata: le difese attaccano il follicolo, che però resta vivo. Può interessare anche barba e sopracciglia. Prima si vede, meglio è."
+  },
+  {
+   "id": "uomo",
+   "nome": "Nell’uomo",
+   "k": "uomo",
+   "titoli": [
+    "Nessun diradamento",
+    "Si stempiano i lati",
+    "Si apre il vertice",
+    "Resta la corona"
+   ],
+   "testo": "Alopecia androgenetica maschile: tempie e vertice. Riguarda più della metà degli uomini. Curata presto, si può rallentare."
+  },
+  {
+   "id": "donna",
+   "nome": "Nella donna",
+   "k": "donna",
+   "titoli": [
+    "Nessun diradamento",
+    "La riga si allarga appena",
+    "La riga si vede",
+    "Si intravede la cute"
+   ],
+   "testo": "Alopecia androgenetica femminile: la riga centrale si allarga, l’attaccatura davanti resta. Riguarda circa tre donne su dieci."
+  }
+ ],
+ "eventi": [
+  {
+   "id": "parto",
+   "nome": "Un parto",
+   "da": 2.5,
+   "dura": 5,
+   "frase": "il parto"
+  },
+  {
+   "id": "febbre",
+   "nome": "Una febbre alta",
+   "da": 2,
+   "dura": 3.5,
+   "frase": "la febbre"
+  },
+  {
+   "id": "dieta",
+   "nome": "Una dieta drastica",
+   "da": 2.5,
+   "dura": 4,
+   "frase": "la dieta"
+  },
+  {
+   "id": "intervento",
+   "nome": "Un intervento",
+   "da": 2.5,
+   "dura": 3.5,
+   "frase": "l’intervento"
+  },
+  {
+   "id": "stress",
+   "nome": "Un periodo duro",
+   "da": 2.5,
+   "dura": 4.5,
+   "frase": "quel periodo"
+  }
+ ],
+ "cure": [
+  {
+   "id": "botulino",
+   "nome": "Botulino",
+   "sedute": 1,
+   "ogni": 0,
+   "prima": 4,
+   "estate": 1,
+   "dopo": "Effetto pieno dopo circa due settimane. Dura in genere dai tre ai sei mesi."
+  },
+  {
+   "id": "filler",
+   "nome": "Filler",
+   "sedute": 1,
+   "ogni": 0,
+   "prima": 4,
+   "estate": 1,
+   "dopo": "Si vede subito, ma lasci passare gonfiore e lividi. Dura dai quattro ai dodici mesi."
+  },
+  {
+   "id": "needling",
+   "nome": "Needling",
+   "sedute": 3,
+   "ogni": 6,
+   "prima": 8,
+   "estate": 1,
+   "dopo": "Il collagene nuovo è al massimo dopo sei-otto settimane. Per questo si comincia molto prima."
+  },
+  {
+   "id": "peeling",
+   "nome": "Peeling",
+   "sedute": 4,
+   "ogni": 3,
+   "prima": 3,
+   "estate": 0,
+   "dopo": "Dopo ogni seduta la pelle teme il sole."
+  },
+  {
+   "id": "co2",
+   "nome": "Laser CO₂",
+   "sedute": 1,
+   "ogni": 0,
+   "prima": 9,
+   "estate": 0,
+   "dopo": "Quattro o cinque giorni per guarire, poi il rossore sfuma piano."
+  },
+  {
+   "id": "peli",
+   "nome": "Laser per i peli",
+   "sedute": 6,
+   "ogni": 6,
+   "prima": 3,
+   "estate": 0,
+   "dopo": "Colpisce solo i peli in crescita, quindi le sedute si ripetono."
+  }
+ ],
+ "luci": [
+  {
+   "id": "viso",
+   "nome": "Capillari del viso",
+   "nm": 595,
+   "laser": "Dye laser",
+   "col": "#E8A200",
+   "chi": "sangue",
+   "testo": "A 595 nanometri il sangue assorbe molto. Il capillare si scalda e si chiude, la pelle intorno quasi non se ne accorge."
+  },
+  {
+   "id": "gambe",
+   "nome": "Capillari delle gambe",
+   "nm": 1064,
+   "laser": "Nd:YAG",
+   "col": "#8A2433",
+   "chi": "sangue",
+   "testo": "Il sangue ne assorbe meno, ma questa luce arriva più in profondità. Serve dove i vasi sono più in basso."
+  },
+  {
+   "id": "peli",
+   "nome": "Peli",
+   "nm": 755,
+   "laser": "Alessandrite",
+   "col": "#C2183C",
+   "chi": "melanina",
+   "testo": "La melanina la assorbe, il sangue poco. Il calore scende lungo il pelo fino alla radice. Sui peli bianchi non funziona."
+  },
+  {
+   "id": "macchie",
+   "nome": "Macchie e tatuaggi",
+   "nm": 1064,
+   "laser": "Q-switched",
+   "col": "#8A2433",
+   "chi": "melanina",
+   "testo": "Impulsi brevissimi che rompono il pigmento in frammenti. A portarli via ci pensa il corpo, nelle settimane dopo."
+  },
+  {
+   "id": "rughe",
+   "nome": "Rughe sottili",
+   "nm": 2940,
+   "laser": "Erbium",
+   "col": "#5F5869",
+   "chi": "acqua",
+   "testo": "Qui l’acqua assorbe quasi tutto. La luce si ferma in superficie, quindi il lavoro è delicato e il recupero più rapido."
+  },
+  {
+   "id": "cicatrici",
+   "nome": "Cicatrici e pori",
+   "nm": 10600,
+   "laser": "CO₂ frazionato",
+   "col": "#5F5869",
+   "chi": "acqua",
+   "testo": "Tanti punti microscopici, con pelle sana in mezzo. Da lì parte la riparazione. Di solito quattro o cinque giorni."
+  }
+ ],
+ "servizi": [
+  {
+   "nome": "Capelli e unghie",
+   "mot": "Caduta dei capelli",
+   "href": "articolo",
+   "voci": [
+    "Telogen effluvium",
+    "Alopecia areata",
+    "Alopecia androgenetica",
+    "Malattie delle unghie"
+   ]
+  },
+  {
+   "nome": "Nei e tumori della pelle",
+   "mot": "Controllo dei nei",
+   "href": "blog/mappatura",
+   "voci": [
+    "Mappatura dei nei",
+    "Screening del melanoma",
+    "Terapia fotodinamica",
+    "Dermatologia chirurgica"
+   ]
+  },
+  {
+   "nome": "Malattie della pelle",
+   "mot": "Dermatite atopica",
+   "href": "",
+   "voci": [
+    "Acne e cicatrici",
+    "Dermatite atopica",
+    "Psoriasi",
+    "Rosacea e couperose",
+    "Allergie della pelle",
+    "Micosi"
+   ]
+  },
+  {
+   "nome": "Bambini",
+   "mot": "Pelle dei bambini",
+   "href": "",
+   "voci": [
+    "Dermatite atopica",
+    "Alopecia areata",
+    "Nei dei più piccoli"
+   ]
+  },
+  {
+   "nome": "Laser",
+   "mot": "Laser: peli, capillari o tatuaggi",
+   "href": "blog/laser",
+   "voci": [
+    "Epilazione con alessandrite",
+    "Capillari e angiomi",
+    "Macchie e tatuaggi",
+    "Laser CO₂ ed erbium"
+   ]
+  },
+  {
+   "nome": "Viso",
+   "mot": "Trattamenti per il viso",
+   "href": "blog/tempi",
+   "voci": [
+    "Peeling",
+    "Needling",
+    "Biorivitalizzazione",
+    "Filler e botulino",
+    "Radiofrequenza",
+    "Luce pulsata"
+   ]
+  },
+  {
+   "nome": "Venereologia",
+   "mot": "Infezioni e malattie veneree",
+   "href": "",
+   "voci": [
+    "Diagnosi e cura delle malattie sessualmente trasmesse"
+   ]
+  }
+ ]
+}
