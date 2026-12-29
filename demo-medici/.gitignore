@@ -3,3 +3,4 @@ dist/
 .astro/
 shots/
 .vercel/
+*.whl
