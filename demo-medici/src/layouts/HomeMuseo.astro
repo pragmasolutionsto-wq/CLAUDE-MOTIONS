@@ -1,0 +1,245 @@
+---
+// Layout "museo" (prima demo: Dott. Giuseppe Trabucchi, oculista, Legnano, fondatore di Occhiocapolavoro).
+// Si entra in una sala: prima la sua foto, poi il ponte di Monet che si avvicina e cambia come cambiava per gli occhi del pittore.
+// Hedvig Letters Serif + Familjen Grotesk, azzurro della parete del suo studio, blu #1F3E73, rosso delle sue sedie #E0452A, angoli vivi. Prefisso CSS mu-.
+// Interattivi: ponte in 5 date con lente "occhio sano", sala con 6 malattie su 7 dipinti (scripts/visione.ts), intervento di cataratta da fare con il cursore in 4 epoche, strumenti, quadreria filtrabile, WhatsApp.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, nomeCompleto, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const foto = x.foto; const P = x.prenota; const ig = x.instagram; const I = `/${m.slug}/img/`; const L = x.sedi.luoghi[0];
+const quadri = x.quadri as any[]; const Q = (id: string) => quadri.find((k) => k.id === id); const ponte = x.ponte as any[]; const viste = x.viste as any[]; const epoche = x.epoche as any[]; const strum = x.strumenti as any[]; const saggi = x.saggi as any[]; const altri = x.altri as any[];
+const temi = ['Tutti', ...new Set(altri.map((a) => a.tema))] as string[];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const wa = (t: string) => `https://wa.me/${P.whatsapp}?text=${encodeURIComponent(t)}`;
+const waBase = wa(`Buongiorno Dottore, vorrei prenotare una visita per ${x.motivi[0].frase}.`);
+const nomeMotivo = (id: string) => (x.motivi as any[]).find((k) => k.id === id).nome;
+const nav = [['Guardi così', '#aree'], ['La cataratta', '#cataratta'], ['La visita', '#come-lavoro'], ['Chi sono', '#chi-sono'], ['Occhiocapolavoro', '#occhiocapolavoro'], ['Dove ricevo', '#sedi']];
+const h2 = 'mu-h2 font-head';
+const filtri = ['none', 'sepia(.5) saturate(1.15) brightness(.92) blur(1px)', 'sepia(.95) saturate(1.7) hue-rotate(-14deg) brightness(.6) blur(4px)', 'saturate(.75) hue-rotate(28deg) brightness(1.04) blur(1.5px)', 'none'];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="mu-testa sticky z-40 h-16 border-b border-line bg-white" style="top:var(--banner-h)">
+    <div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+      <a href={`/${m.slug}`} class="flex min-w-0 items-center gap-2.5 sm:gap-3">
+        <img src={`${I}marchio-q.png`} alt="" width="256" height="256" class="h-9 w-9 shrink-0" />
+        <span class="min-w-0 leading-none"><span class="block whitespace-nowrap font-head text-[16.5px] sm:text-[22px]">{nomeCompleto(m)}</span><span class="mt-1 block truncate text-[13px] text-muted">Oculista a Legnano</span></span>
+      </a>
+      <nav class="hidden items-center gap-6 text-[15.5px] font-medium text-ink/80 xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+      <div class="flex shrink-0 items-center gap-5">
+        <a href={telHref(P.telefono)} class="hidden text-[15.5px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a>
+        <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-4 text-[15px] sm:!px-5">Prenoti</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SALA D'INGRESSO: la sua foto, poi il ponte -->
+    <section class="mu-scena" data-scena>
+      <div class="mu-hero" data-hero data-hero-section>
+        <div class="mu-hero__t">
+          <h1 class="mu-h1 font-head"><span class="mu-riga"><span data-riga>Curo gli occhi.</span></span><span class="mu-riga"><span data-riga>E li cerco</span></span><span class="mu-riga"><span data-riga>nei quadri.</span></span></h1>
+          <p class="mt-5 max-w-[33rem] text-[17.5px] leading-relaxed sm:text-[19px]" data-entra>{x.hero.testo}</p>
+          <div class="mu-box mt-7" data-booking data-entra>
+            <label class="mu-sel"><span>Per che cosa</span><select data-motivo-select>{(x.motivi as any[]).map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label>
+            <a class="btn btn-primary" data-invia href={waBase} target="_blank" rel="noopener"><Icona nome="commento" /> {x.hero.ctaPrenota}</a>
+          </div>
+        </div>
+        <figure class="mu-hero__f" data-hero-foto><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1500" height="1380" fetchpriority="high" /></figure>
+      </div>
+
+      <div class="mu-palco" data-palco>
+        <canvas class="mu-tela" data-tela aria-hidden="true"></canvas>
+        <img class="mu-palco__img" data-palco-img src={Q('ponte').img} alt="Claude Monet, Il ponte giapponese, 1899" width="1280" height="1032" loading="lazy" />
+        <div class="mu-cart" data-cart>
+          <h2 class="font-head">Guardi bene questo ponte</h2>
+          <p class="mt-3 text-[17px] leading-relaxed">Claude Monet lo dipinge nel 1899. Tra poco lo vedrà come lo vedeva lui, anno dopo anno, mentre la cataratta gli cambiava i colori.</p>
+          <p class="mt-4 text-[14px] leading-snug text-muted">Il ponte giapponese, 1899<br />National Gallery of Art, Washington</p>
+        </div>
+        <ol class="mu-date" data-date>
+          {ponte.map((t, i) => (
+            <li data-data={i}>
+              <img src={`${I}o-ponte-m.webp`} alt="" width="720" height="580" loading="lazy" class="mu-date__img" style={`filter:${filtri[i]}`} />
+              <p class="mu-anno font-head">{t.anno}</p>
+              <h3 class="font-head">{t.titolo}</h3>
+              <p class="mt-2 text-[16.5px] leading-relaxed sm:text-[17px]">{t.testo}</p>
+              {i === 4 && <a href={`/${m.slug}/blog/monet-cataratta`} class="mu-link mt-3">Tutta la storia di Monet</a>}
+            </li>
+          ))}
+        </ol>
+        <div class="mu-anni" data-anni role="group" aria-label="Vada a un anno">{ponte.map((t, i) => <button type="button" data-anno={i} aria-pressed={i === 0 ? 'true' : 'false'}>{t.anno}</button>)}</div>
+        <p class="mu-aiuto" data-aiuto>Passi il mouse sul quadro: nel cerchio vede un occhio sano</p>
+      </div>
+    </section>
+
+    <!-- SEI MODI DI VEDERE -->
+    <section id="aree" class="mu-vedi" aria-labelledby="t-aree" data-vedi>
+      <div class="mu-vedi__testa">
+        <h2 id="t-aree" class={h2} data-reveal>Come vede chi…</h2>
+        <p class="max-w-xl text-[17.5px] leading-relaxed text-muted" data-reveal>Sei disturbi che curo, visti da dentro. Scelga un quadro, sposti lo sguardo, aumenti la gravità. Se riconosce qualcosa, ne parliamo.</p>
+      </div>
+      <div class="mu-chips" role="tablist" aria-label="Disturbi della vista" data-chips>{viste.map((v, i) => <button type="button" role="tab" id={`v-${v.id}`} aria-controls="v-scheda" aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-vista={v.id}>{v.nome}</button>)}</div>
+      <div class="mu-banco">
+        <div class="mu-sala" data-sala tabindex="0" role="group" aria-label="Quadro nella sala. Con le frecce sposta lo sguardo.">
+          <canvas data-sala-tela aria-hidden="true"></canvas>
+          <img class="mu-sala__img" data-sala-img src={Q('girasoli').img} alt="" width="575" height="720" loading="lazy" />
+          <p class="mu-targa" data-targa>{Q('girasoli').autore}, {Q('girasoli').titolo}, {Q('girasoli').anno}</p>
+          <span class="mu-mira" data-mira aria-hidden="true"></span>
+        </div>
+        <div class="mu-comandi">
+          <label class="mu-grav"><span>Quanto è avanzata</span><input type="range" min="0" max="100" value="45" data-grav class="mu-range" aria-valuetext="media" /><span class="mu-grav__e" aria-hidden="true"><i>All’inizio</i><i>Avanzata</i></span></label>
+          <button type="button" class="mu-sano" data-sano aria-pressed="false"><Icona nome="lente" /> <span>Veda con un occhio sano</span></button>
+          <div class="mu-quadri" role="group" aria-label="Scelga il quadro">{quadri.map((k) => <button type="button" data-quadro={k.id} aria-pressed={k.id === 'girasoli' ? 'true' : 'false'} aria-label={`${k.autore}, ${k.titolo}`}><img src={k.id === 'ponte' ? `${I}o-ponte-m.webp` : k.img} alt="" width="96" height="72" loading="lazy" /></button>)}</div>
+        </div>
+        <div class="mu-scheda" id="v-scheda" role="tabpanel" aria-labelledby="v-cataratta" data-scheda>
+          {viste.map((v, i) => (
+            <div data-sch={v.id} hidden={i !== 0}>
+              <h3 class="font-head">{v.nome}</h3>
+              <p class="mt-3 text-[18px] leading-relaxed">{v.nota}</p>
+              <dl class="mu-dl">
+                <div><dt>Che cosa si nota</dt><dd>{v.segni.join(', ').replace(/, (\p{Lu})/gu, (_: string, c: string) => `, ${c.toLowerCase()}`)}.</dd></div>
+                <div><dt>Come la controllo</dt><dd>{v.esami}.</dd></div>
+                <div><dt>Come si cura</dt><dd>{v.cura}</dd></div>
+              </dl>
+              {v.urgente && <p class="mu-urg">Se succede adesso non aspetti la visita: vada in pronto soccorso.</p>}
+              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#prenota" class="btn btn-primary" data-motivo={nomeMotivo(v.motivo)}>Ne parliamo in visita</a>{v.art && <a href={v.art} class="mu-link">Legga l’articolo</a>}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- L'INTERVENTO NEI SECOLI -->
+    <section id="cataratta" class="mu-op" aria-labelledby="t-op" data-op>
+      <div class="mx-auto max-w-[1500px]">
+        <div class="mu-op__testa"><h2 id="t-op" class={h2} data-reveal>Togliere la cataratta, da 2600 anni</h2><p class="max-w-lg text-[17.5px] leading-relaxed" data-reveal>Muova lo strumento e guardi che cosa succede dentro l’occhio. Il quadro Le mostra che cosa vede il paziente, prima e dopo.</p></div>
+        <div class="mu-epoche" role="tablist" aria-label="Epoche">{epoche.map((e, i) => <button type="button" role="tab" id={`e-${e.id}`} aria-controls="e-scheda" aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-epoca={e.id}><b class="font-head">{e.anno}</b><span>{e.nome}</span></button>)}</div>
+        <div class="mu-op__g">
+          <div class="mu-occhio">
+            <svg viewBox="0 0 700 440" role="img" aria-label="Sezione dell’occhio durante l’intervento" data-occhio>
+              <defs><clipPath id="cl-lente"><ellipse cx="0" cy="0" rx="30" ry="58" /></clipPath></defs>
+              <g data-raggi fill="none" stroke-width="3" stroke-linecap="round"><path data-rg="0" /><path data-rg="1" /><path data-rg="2" /></g>
+              <circle cx="400" cy="220" r="182" fill="none" stroke="#fff" stroke-width="13" />
+              <path d="M548 126 A176 176 0 0 1 396 396" fill="none" stroke="var(--c-brand2)" stroke-width="6" opacity=".0" />
+              <path d="M446 51 A175 175 0 0 1 446 389" fill="none" stroke="#F0A08F" stroke-width="7" />
+              <path d="M566 252 L640 276 M560 278 L632 304" stroke="#fff" stroke-width="12" stroke-linecap="round" />
+              <path data-cornea d="M262 118 C196 150 196 290 262 322" fill="none" stroke="#BFD6F0" stroke-width="11" stroke-linecap="round" />
+              <path d="M252 120 A182 182 0 0 0 252 320" fill="none" stroke="var(--c-brand)" stroke-width="16" />
+              <g fill="#7FA3D6"><path data-iride-a d="M266 122 L278 122 L284 176 L276 180 Z" /><path data-iride-b d="M266 318 L278 318 L284 264 L276 260 Z" /></g>
+              <g stroke="#7FA3D6" stroke-width="2.5" data-zonule><path d="M282 134 L314 166" /><path d="M282 306 L314 274" /></g>
+              <g data-cristallino><ellipse cx="0" cy="0" rx="30" ry="58" fill="#D9B45B" stroke="#F3DFA6" stroke-width="3" /><path d="M-13 -36 A40 48 0 0 0 -13 36 M12 -34 A40 46 0 0 1 12 34" fill="none" stroke="#A97F2A" stroke-width="3" /></g>
+              <g data-pezzi></g>
+              <g data-iol><path d="M0 -40 C22 -58 10 -72 -6 -66 M0 40 C-22 58 -10 72 6 66" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" /><ellipse cx="0" cy="0" rx="9" ry="42" fill="#CFE6FF" stroke="#fff" stroke-width="4" /></g>
+              <g data-strumento stroke-linecap="round"></g>
+            </svg>
+          </div>
+          <div class="mu-op__s" id="e-scheda" role="tabpanel" aria-labelledby="e-ago" data-e-scheda>
+            {epoche.map((e, i) => <div data-ep={e.id} hidden={i !== 0}><h3 class="font-head">{e.titolo}</h3><p class="mt-3 text-[17.5px] leading-relaxed">{e.testo}</p></div>)}
+            <label class="mu-gesto"><span data-gesto>{epoche[0].gesto}</span><input type="range" min="0" max="100" value="0" class="mu-range mu-range--ch" data-mano /></label>
+            <figure class="mu-esito"><div><img src={I + 'o-parlamento.webp'} alt="Il Parlamento di Londra di Monet, visto dal paziente" width="720" height="636" loading="lazy" data-esito-img /></div><figcaption data-esito aria-live="polite">Così vede prima di cominciare.</figcaption></figure>
+          </div>
+        </div>
+        <p class="mt-8 max-w-3xl text-[16px] leading-relaxed text-deep-ink">Il disegno è semplificato. Oggi l’intervento si fa di solito con gocce anestetiche e lente standard o premium: rischi e scelta della lente si discutono prima, alla visita. <a href={`/${m.slug}/articolo`} class="font-semibold text-white underline underline-offset-4">Quando si decide di operare</a></p>
+      </div>
+    </section>
+
+    <!-- LA VISITA -->
+    <section id="come-lavoro" class="px-4 py-16 sm:px-8 sm:py-28" aria-labelledby="t-come">
+      <div class="mx-auto max-w-[1500px]">
+        <h2 id="t-come" class={h2} data-reveal>Prima guardo, poi decidiamo</h2>
+        <div class="mu-visita mt-9">
+          <div class="mu-str" data-str>
+            <div class="mu-str__f">{strum.map((s, i) => <img src={s.foto} alt={s.nome} width="760" height="570" loading="lazy" data-str-f={i} class:list={[{ on: i === 0 }]} />)}</div>
+            <div class="mu-str__d" aria-live="polite">{strum.map((s, i) => <div data-str-d={i} hidden={i !== 0}><p class="text-[18px] leading-relaxed">{s.a}</p><p class="mt-2 text-[16px] text-muted">{s.per}</p></div>)}</div>
+          </div>
+          <div>
+            <p class="max-w-lg text-[17.5px] leading-relaxed">Ogni visita comincia dalla vista e dalla lampada a fessura. Il resto dipende da quello che trovo. Tocchi uno strumento per sapere a che cosa serve.</p>
+            <div class="mu-str__l" role="group" aria-label="Strumenti">{strum.map((s, i) => <button type="button" data-str-b={i} aria-pressed={i === 0 ? 'true' : 'false'} class="font-head">{s.nome}</button>)}</div>
+          </div>
+        </div>
+        <div class="mu-faq mt-16 sm:mt-24">
+          <h3 class="font-head text-[2rem] leading-tight sm:text-[2.6rem]" data-reveal>Quello che mi chiedono prima di venire</h3>
+          <div>{(x.faq as string[][]).map(([d, r]) => <details name="faq"><summary>{d}<span aria-hidden="true"></span></summary><p>{r}</p></details>)}</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHI SONO -->
+    <section id="chi-sono" class="mu-chi" aria-labelledby="t-chi">
+      <div class="mu-chi__g">
+        <figure class="mu-chi__f" data-reveal><img src={`${I}visita.webp`} alt="Il Dott. Trabucchi esamina una paziente alla lampada a fessura" width="584" height="386" loading="lazy" /></figure>
+        <div class="mu-chi__t">
+          <h2 id="t-chi" class={h2} data-reveal>Chi sono</h2>
+          <p class="mt-5 text-[20px] leading-relaxed sm:text-[23px]">Sono specialista in clinica e chirurgia oftalmica. Dirigo l’Unità Operativa Complessa di Oculistica dell’ASST Ovest Milanese e ricevo nel mio studio di Legnano.</p>
+          <p class="mt-5 max-w-2xl text-[17.5px] leading-relaxed text-ink/85">Opero soprattutto la parte anteriore dell’occhio: cataratta, chirurgia refrattiva, trapianto di cornea, glaucoma. Seguo anche le malattie della retina. Con il Prof. Rosario Brancato del San Raffaele e il Prof. Riccardo Pratesi del CNR di Firenze ho contribuito alle prime applicazioni del laser a diodo in oculistica.</p>
+          <p class="mt-4 max-w-2xl text-[17.5px] leading-relaxed text-ink/85">Sono membro della Società Italiana di Scienze Oftalmologiche e della Società Oftalmologica Lombarda.</p>
+        </div>
+      </div>
+      <dl class="mu-num">{(x.numeri as string[][]).map(([n, t]) => <div><dt class="order-2">{t}</dt><dd class="order-1"><span class="block font-sans text-[17px] leading-snug tracking-normal text-ink">Oltre</span><span class="block font-head" data-conta={n.replace('.', '')}>{n}</span></dd></div>)}</dl>
+    </section>
+
+    <!-- OCCHIOCAPOLAVORO -->
+    <section id="occhiocapolavoro" class="mu-parete" aria-labelledby="t-occ" data-parete>
+      <div class="mx-auto max-w-[1500px]">
+        <div class="mu-op__testa"><h2 id="t-occ" class={h2} data-reveal>Occhiocapolavoro</h2><p class="max-w-lg text-[17.5px] leading-relaxed" data-reveal>È il progetto che ho fondato per raccontare l’occhio: nell’arte, nella storia, nel mito. Ho scritto anche un libro, «L’occhio nell’Antico e nel Nuovo Testamento» (2020).</p></div>
+        <div class="mu-quadreria">{saggi.map((s, i) => { const k = Q(s.quadro); return <a href={s.url} target="_blank" rel="noopener" class={`mu-app mu-app--${i}`}><span class="mu-app__q"><img src={k.id === 'ponte' ? `${I}o-ponte-m.webp` : k.img} alt={`${k.autore}, ${k.titolo}`} width={k.w} height={k.h} loading="lazy" /></span><span class="mu-app__t"><b class="font-head">{s.titolo}</b><small>{k.autore}, {k.titolo}, {k.anno}</small></span></a>; })}</div>
+        <div class="mu-altri">
+          <div class="mu-filtri" role="group" aria-label="Argomento">{temi.map((t, i) => <button type="button" data-tema={t} aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}</div>
+          <ul data-altri>{altri.map((a) => <li data-t={a.tema}><a href={a.url} target="_blank" rel="noopener"><span class="font-head">{a.titolo}</span><small>{a.tema}</small><Icona nome="freccia" class="h-5 w-5 shrink-0" /></a></li>)}</ul>
+          <a href="https://www.occhiocapolavoro.it/articoli/" target="_blank" rel="noopener" class="btn btn-primary mt-7">Tutti gli articoli su occhiocapolavoro.it</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOVE -->
+    <section id="sedi" class="px-4 py-16 sm:px-8 sm:py-28" aria-labelledby="t-sedi">
+      <div class="mu-dove mx-auto max-w-[1500px]">
+        <figure class="mu-dove__a" data-reveal><img src={`${I}attesa.webp`} alt="La sala d’attesa dello studio di Legnano, con le sedie rosse" width="1400" height="1050" loading="lazy" /></figure>
+        <div class="mu-dove__t">
+          <h2 id="t-sedi" class={h2} data-reveal>Dove ricevo</h2>
+          <p class="mt-5 font-head text-[1.7rem] leading-snug">{L.indirizzo}<br />20025 {L.citta}</p>
+          <p class="mt-3 text-[17.5px]">Dal lunedì al venerdì, 16:30-19:00</p>
+          <ul class="mu-cont"><li><a href={telHref(P.telefono)}><Icona nome="tel" class="h-5 w-5" /> {P.telefonoLabel}</a></li><li><a href={waBase} target="_blank" rel="noopener"><Icona nome="commento" class="h-5 w-5" /> WhatsApp 379 204 6020</a></li><li><a href={`mailto:${x.sedi.email}`}><Icona nome="mail" class="h-5 w-5" /> Scriva una mail</a></li><li><a href={mapsHref(L.indirizzo, 'Legnano')} target="_blank" rel="noopener"><Icona nome="pin" class="h-5 w-5" /> Apra la mappa</a></li></ul>
+        </div>
+        <figure class="mu-dove__b" data-reveal><img src={`${I}sede.webp`} alt="L’edificio dello studio in via Ciro Menotti" width="360" height="480" loading="lazy" /></figure>
+        <figure class="mu-dove__c" data-reveal><img src={`${I}studio.webp`} alt="La stanza delle visite" width="1400" height="1050" loading="lazy" /></figure>
+      </div>
+    </section>
+
+    <div class="stile-museo bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <!-- ARTICOLI + INSTAGRAM -->
+    <section id="articoli" class="px-4 py-16 sm:px-8 sm:py-28">
+      <div class="mx-auto max-w-[1500px]">
+        <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Da leggere</h2><a href={`/${m.slug}/blog`} class="mu-link">Tutti gli articoli</a></div>
+        <div class="mu-art mt-10">{blog.map((b) => <a href={b.href}><span class="mu-art__i"><img src={b.img} alt="" width="720" height="580" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+
+        <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[2.2rem] leading-none sm:text-[3rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+        <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>
+          {ig.post.map((p: any) => (
+            <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto">
+              <header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14.5px] font-semibold">{ig.handle}</span></header>
+              {p.stile === 'meta' && <div class="relative flex aspect-square flex-col bg-brand text-white"><div class="mu-meta"><img src={p.immagine} alt="" width="720" height="580" loading="lazy" /><img src={p.immagine} alt="" width="720" height="580" loading="lazy" class="mu-meta__b" /></div><p class="px-6 py-5 font-head text-[1.75rem] leading-[1.08]">{p.titolo}</p></div>}
+              {p.stile === 'volto' && <div class="relative aspect-square overflow-hidden"><img src={p.immagine} alt="" width="544" height="720" loading="lazy" class="h-full w-full object-cover object-[50%_18%]" /><span class="mu-macchia" aria-hidden="true"></span><p class="absolute inset-x-0 bottom-0 bg-white px-6 py-4 font-head text-[1.75rem] leading-[1.08] text-ink">{p.titolo}</p></div>}
+              {p.stile === 'lista' && <div class="flex aspect-square flex-col justify-between bg-brand2 p-6 text-ink"><p class="font-head text-[2.9rem] leading-[.95]">{p.titolo}</p><ul>{p.punti.map((k: string) => <li class="border-t border-ink/40 py-2.5 text-[16.5px] font-medium leading-snug">{k}</li>)}</ul></div>}
+              <p class="px-4 py-4 text-[14.5px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="mu-fine" data-cta-finale>
+      <figure><img src={foto.ritratto} alt="Il Dott. Giuseppe Trabucchi" width="1500" height="1380" loading="lazy" /></figure>
+      <div><h2 class="font-head">{P.titolo}</h2><p class="mt-5 max-w-lg text-[18px] leading-relaxed">{P.testo}</p><div class="mt-7 flex flex-wrap gap-3"><a href={waBase} target="_blank" rel="noopener" class="btn bg-white text-brand hover:bg-surface"><Icona nome="commento" /> Scriva su WhatsApp</a><a href={telHref(P.telefono)} class="btn border border-white text-white hover:bg-white hover:text-brand"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div>
+    </section>
+  </main>
+  <script type="application/json" id="mu-dati" set:html={JSON.stringify({ wa: P.whatsapp, quadri, ponte, viste: viste.map(({ id, quadro }) => ({ id, quadro })), epoche: epoche.map(({ id, gesto, fine }) => ({ id, gesto, fine })) })} />
+  <Footer m={m} />
+  <CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/museo.ts';</script>
+</Base>

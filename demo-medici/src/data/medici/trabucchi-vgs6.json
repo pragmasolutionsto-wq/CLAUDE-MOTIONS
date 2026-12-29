@@ -1,0 +1,1009 @@
+{
+ "slug": "trabucchi-vgs6",
+ "layout": "museo",
+ "sitoOrigine": "https://www.studiomedicodottgiuseppetrabucchi.it/",
+ "titolo": "Dott.",
+ "nome": "Giuseppe Trabucchi",
+ "specialita": "Oculista, clinica e chirurgia oftalmica",
+ "firma": "Oculista",
+ "citta": "Legnano",
+ "meta": {
+  "title": "Dott. Giuseppe Trabucchi · Oculista a Legnano: cataratta, glaucoma, retina, laser",
+  "description": "Oculista e chirurgo a Legnano, direttore dell’Oculistica dell’ASST Ovest Milanese. Cataratta, glaucoma, retina, cornea e chirurgia refrattiva. Provi a guardare un Monet come lo vede chi ha la cataratta."
+ },
+ "brand": {
+  "header": "testo",
+  "logoAlt": "Dott. Giuseppe Trabucchi, oculista",
+  "logoChiaro": "/trabucchi-vgs6/img/marchio-chiaro.png",
+  "marchio": "/trabucchi-vgs6/img/marchio-q.png"
+ },
+ "foto": {
+  "ritratto": "/trabucchi-vgs6/img/ritratto.webp",
+  "volto": "/trabucchi-vgs6/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Giuseppe Trabucchi, oculista a Legnano, in camice nel suo studio"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Curo gli occhi. E li cerco nei quadri.",
+  "testo": "Sono oculista e chirurgo a Legnano. Dirigo l’Oculistica dell’ASST Ovest Milanese e ho fondato Occhiocapolavoro, dove racconto l’occhio attraverso l’arte.",
+  "ctaPrenota": "Prenoti su WhatsApp",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "id": "visita",
+   "nome": "Controllo della vista",
+   "frase": "un controllo della vista"
+  },
+  {
+   "id": "cataratta",
+   "nome": "Cataratta",
+   "frase": "una cataratta"
+  },
+  {
+   "id": "refrattiva",
+   "nome": "Miopia, astigmatismo, ipermetropia",
+   "frase": "la chirurgia refrattiva"
+  },
+  {
+   "id": "glaucoma",
+   "nome": "Glaucoma o pressione alta dell’occhio",
+   "frase": "il glaucoma"
+  },
+  {
+   "id": "macula",
+   "nome": "Maculopatia o linee storte",
+   "frase": "un problema alla macula"
+  },
+  {
+   "id": "diabete",
+   "nome": "Controllo della retina con il diabete",
+   "frase": "un controllo della retina con il diabete"
+  },
+  {
+   "id": "retina",
+   "nome": "Mosche volanti o altri problemi della retina",
+   "frase": "un problema alla retina"
+  },
+  {
+   "id": "cornea",
+   "nome": "Cornea e trapianto",
+   "frase": "un problema alla cornea"
+  },
+  {
+   "id": "occhiali",
+   "nome": "Occhiali o lenti a contatto",
+   "frase": "la prescrizione degli occhiali"
+  }
+ ],
+ "aree": {
+  "titolo": "",
+  "intro": "",
+  "voci": []
+ },
+ "fiducia": [],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "metodo": {
+  "titolo": "",
+  "intro": "",
+  "punti": []
+ },
+ "banda": {
+  "img": "",
+  "titolo": "",
+  "testo": ""
+ },
+ "articolo": {
+  "id": "cataratta",
+  "categoria": "Cataratta",
+  "titolo": "Cataratta: come cambia la vista e quando si decide di operare",
+  "img": "/trabucchi-vgs6/img/o-girasoli.webp",
+  "tempoLettura": "7 min",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+  "intro": "Quasi nessuno si accorge del giorno in cui comincia. I colori si scaldano un poco, i fari di sera danno più fastidio, la luce sul libro non basta mai. La cataratta è lenta, e proprio per questo ci si abitua. Qui Le spiego che cosa succede, quali segnali contano e come si decide se e quando operare.",
+  "sezioni": [
+   {
+    "titolo": "Una lente che si opacizza",
+    "paragrafi": [
+     "Dietro l’iride, la parte colorata dell’occhio, c’è il cristallino: una lente trasparente, grande più o meno come una lenticchia, che mette a fuoco le immagini sulla retina. Con gli anni le sue fibre perdono trasparenza e la luce fatica a passare. Questa opacità si chiama cataratta.",
+     "Non è una pellicola che cresce sopra l’occhio, come molti immaginano, e non si contagia da un occhio all’altro. Di solito interessa entrambi gli occhi, ma con tempi diversi: uno può essere molto più avanti dell’altro."
+    ]
+   },
+   {
+    "titolo": "I segnali che si notano",
+    "paragrafi": [
+     "Il calo della vista è spesso l’ultimo sintomo di cui i pazienti mi parlano. Prima arrivano altre cose, che si attribuiscono alla stanchezza o agli occhiali vecchi."
+    ],
+    "elenco": [
+     "Vista offuscata, come attraverso un vetro sporco",
+     "Aloni attorno a lampioni e fari",
+     "Abbagliamento, soprattutto guidando di sera",
+     "Colori spenti o ingialliti",
+     "Meno contrasto: un gradino grigio su un pavimento grigio",
+     "Immagine sdoppiata guardando con un occhio solo",
+     "Occhiali che vanno cambiati spesso"
+    ],
+    "chiusura": "Nessuno di questi segnali, da solo, significa che si tratta di cataratta. Significano che è il momento di un controllo."
+   },
+   {
+    "titolo": "Perché i colori cambiano",
+    "paragrafi": [
+     "Il cristallino che invecchia tende a ingiallire e a scurirsi. Trattiene prima di tutto la luce blu e viola, e lascia passare meglio i gialli e i rossi. Chi ha la cataratta da tempo vede quindi un mondo più caldo e più scuro, ma siccome il cambiamento dura anni non se ne accorge.",
+     "Capita che i pazienti lo scoprano dopo l’intervento al primo occhio, quando coprono prima l’uno e poi l’altro: il bianco del camice non è lo stesso bianco. È successo anche a Claude Monet, e nei suoi quadri si vede bene."
+    ]
+   },
+   {
+    "titolo": "Come faccio la diagnosi",
+    "paragrafi": [
+     "La visita comincia dalla misura della vista, con e senza occhiali. Poi alla lampada a fessura osservo il cristallino, la cornea e la parte anteriore dell’occhio; misuro la pressione e controllo il fondo.",
+     "Il fondo dell’occhio è importante quanto il cristallino. Se la vista è calata, devo capire quanto dipende dalla cataratta e quanto, eventualmente, dalla retina o dal nervo ottico. Per questo può servire l’OCT, un esame che mostra gli strati della retina senza contatto e in pochi minuti."
+    ]
+   },
+   {
+    "titolo": "Quando si decide di operare",
+    "paragrafi": [
+     "Non esiste più l’idea che la cataratta debba «maturare». Si valuta l’intervento quando il disturbo incide sulla vita di ogni giorno: guidare, leggere, lavorare, scendere le scale con sicurezza.",
+     "Due persone con la stessa opacità possono fare scelte diverse, ed è giusto. Un autista e un pensionato che legge con una buona lampada non hanno le stesse esigenze. Ci sono poi casi in cui è l’occhio a suggerire di non aspettare: per esempio quando il cristallino, ingrossandosi, può alzare la pressione, o quando la cataratta impedisce di controllare la retina."
+    ]
+   },
+   {
+    "titolo": "Che cosa succede durante l’intervento",
+    "paragrafi": [
+     "Attraverso un’incisione molto piccola il cristallino opaco viene frammentato e aspirato. Al suo posto si inserisce una lente artificiale pieghevole, che si apre nell’occhio e lì resta.",
+     "Nella maggior parte dei casi l’anestesia è locale, spesso solo con gocce. Il paziente resta sveglio e in genere l’intervento è ben tollerato. Come ogni operazione ha dei rischi, rari ma reali: li discutiamo prima, con calma, insieme ai benefici attesi nel Suo caso."
+    ]
+   },
+   {
+    "titolo": "La lente: standard o premium",
+    "paragrafi": [
+     "La lente standard mette a fuoco a una distanza, di solito da lontano; per leggere servono gli occhiali. Le lenti premium cercano di ridurre la dipendenza dagli occhiali, correggendo l’astigmatismo o offrendo più distanze di fuoco.",
+     "Non esiste una lente migliore per tutti. Alcune lenti premium, per esempio, possono dare aloni di notte, e non sono indicate se la retina ha dei problemi. La scelta parte da come vive: quanto guida di sera, quanto legge, se lavora al computer. E parte dagli esami, non dal catalogo."
+    ]
+   },
+   {
+    "titolo": "Dopo l’intervento",
+    "paragrafi": [
+     "Il recupero visivo è spesso rapido, già nei primi giorni, ma varia da persona a persona. Si usano colliri per alcune settimane e si evitano, all’inizio, sforzi intensi, piscina e strofinamento dell’occhio.",
+     "I controlli sono programmati prima di operare e servono a seguire la guarigione. Se dopo l’intervento compaiono dolore forte, calo improvviso della vista o arrossamento che aumenta, non aspetti il controllo: chiami subito."
+    ]
+   },
+   {
+    "titolo": "E se torna ad appannarsi?",
+    "paragrafi": [
+     "A distanza di mesi o anni la membrana che sostiene la lente può opacizzarsi. Qualcuno la chiama «cataratta secondaria», ma la cataratta non ricresce. Si tratta di solito in ambulatorio con il laser YAG, dopo una visita che conferma che la causa è quella."
+    ]
+   },
+   {
+    "titolo": "Che cosa portare alla visita",
+    "paragrafi": [
+     "Porti gli occhiali che usa, anche quelli vecchi, gli esami oculistici che ha già fatto e l’elenco delle medicine. Se possibile venga accompagnato: le gocce per dilatare la pupilla offuscano la vista per alcune ore e non è prudente guidare."
+    ]
+   }
+  ]
+ },
+ "blog": [
+  {
+   "id": "monet-cataratta",
+   "categoria": "Occhi e arte",
+   "titolo": "Monet e la cataratta: che cosa vedeva il pittore delle ninfee",
+   "img": "/trabucchi-vgs6/img/o-ponte-m.webp",
+   "tempoLettura": "6 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Tra il ponte giapponese dipinto nel 1899 e quelli degli anni Venti c’è una distanza enorme. Nei primi si contano le ninfee. Negli ultimi il ponte quasi non si riconosce, sommerso da rossi e marroni. In mezzo c’è una cataratta a entrambi gli occhi, diagnosticata attorno al 1912.",
+   "sezioni": [
+    {
+     "titolo": "Il giardino di Giverny",
+     "paragrafi": [
+      "Claude Monet aveva fatto costruire il ponte nel giardino d’acqua di Giverny, e lo dipinse molte volte. Il quadro del 1899, oggi alla National Gallery of Art di Washington, è un buon punto di partenza: i verdi sono tanti e distinti, il ponte ha un azzurro freddo, ogni ninfea ha il suo tocco di bianco o di rosa.",
+      "Per un oculista è quasi un esame della vista. Dice che quell’occhio, in quel momento, separava bene i toni vicini e i dettagli piccoli."
+     ]
+    },
+    {
+     "titolo": "La diagnosi, attorno al 1912",
+     "paragrafi": [
+      "A Monet fu riscontrata una cataratta bilaterale. Nel 1913 consultò a Londra l’oculista Richard Liebreich, che gli consigliò di intervenire. Monet rifiutò: temeva che l’operazione gli cambiasse per sempre il modo di vedere i colori.",
+      "Non era una paura irragionevole. La chirurgia di allora era molto diversa da quella di oggi, il recupero era lungo e senza cristallino bisognava portare occhiali spessi. Altri artisti che conosceva non erano stati soddisfatti dell’esito."
+     ]
+    },
+    {
+     "titolo": "I tubetti con l’etichetta",
+     "paragrafi": [
+      "Negli anni seguenti la vista peggiorò. Monet raccontava che i rossi gli sembravano fangosi e che i toni intermedi gli sfuggivano. Cominciò a etichettare i tubetti di colore e a disporli sulla tavolozza sempre nello stesso ordine, così da sapere che cosa stava usando anche quando non lo distingueva.",
+      "È un adattamento che riconosco in molti pazienti, anche se non dipingono: chi mette sempre la stessa lampadina più forte, chi abbina i vestiti chiedendo a qualcuno se il calzino è blu o nero."
+     ]
+    },
+    {
+     "titolo": "Perché proprio i blu",
+     "paragrafi": [
+      "Il cristallino con la cataratta ingiallisce. Funziona come un filtro: ferma prima la luce viola e blu, poi quella verde, e lascia passare gialli, arancioni e rossi. Il risultato è una scena più calda, più scura e meno nitida.",
+      "Nei quadri di quegli anni i blu si spengono e arrivano rossi, bruni e gialli molto intensi. I contorni si allargano. Le pennellate diventano più grandi, perché il dettaglio fine non si vede più."
+     ]
+    },
+    {
+     "titolo": "Era la malattia o era lo stile?",
+     "paragrafi": [
+      "Qui serve prudenza. Monet era un pittore che sperimentava da decenni, e nessuno può dire con certezza quanto di un quadro venga dall’occhio e quanto dalla volontà. Le due cose, probabilmente, si sono intrecciate.",
+      "Quello che si può dire è che le modifiche dei colori sono coerenti con ciò che una cataratta avanzata fa alla vista. E che lui stesso se ne lamentava."
+     ]
+    },
+    {
+     "titolo": "L’operazione del 1923",
+     "paragrafi": [
+      "Alla fine fu l’amico Georges Clemenceau, medico e uomo di Stato, a convincerlo. Nel 1923 Monet si fece operare all’occhio destro. All’epoca si toglieva il cristallino e non si metteva nulla al suo posto: la lente artificiale sarebbe arrivata solo decenni dopo.",
+      "La guarigione fu faticosa. Senza il filtro giallo del cristallino, l’occhio operato riceveva di colpo molta più luce blu, e Monet si lamentava di vedere tutto bluastro. Con occhiali speciali, messi a punto dal dottor Jacques Mawas, riuscì a tornare al lavoro e a completare le grandi Ninfee."
+     ]
+    },
+    {
+     "titolo": "Che cosa cambierebbe oggi",
+     "paragrafi": [
+      "Oggi il cristallino opaco si toglie attraverso un’incisione molto piccola e si sostituisce subito con una lente artificiale. Le lenti attuali filtrano i raggi ultravioletti, e alcune anche parte della luce blu.",
+      "Qualcosa però resta uguale. Molti pazienti, dopo il primo occhio, notano che i bianchi sono più bianchi e i blu più vivi, e qualcuno per qualche giorno trova il mondo «freddo». Di solito ci si abitua presto."
+     ]
+    },
+    {
+     "titolo": "Che cosa mi insegna questa storia",
+     "paragrafi": [
+      "Racconto spesso Monet in visita perché spiega tre cose meglio di un disegno. La prima: la cataratta non toglie solo nitidezza, cambia i colori. La seconda: siccome è lenta, chi ce l’ha è l’ultimo ad accorgersene. La terza: rimandare per paura è umano, ma conviene decidere conoscendo le possibilità di oggi, non quelle di un secolo fa."
+     ],
+     "chiusura": "Se vuole provare, nella pagina iniziale può guardare il ponte del 1899 con una cataratta simulata: i blu sono i primi ad andarsene."
+    },
+    {
+     "titolo": "Vedere l’ultravioletto",
+     "paragrafi": [
+      "C’è un dettaglio che incuriosisce sempre. Il cristallino naturale ferma i raggi ultravioletti; senza cristallino, l’occhio può percepirne una piccola parte come un chiarore azzurro o violetto. Alcuni studiosi hanno ipotizzato che sia successo anche a Monet con l’occhio operato.",
+      "Non possiamo verificarlo, ma aiuta a capire quanto quella lente grande come una lenticchia conti nel modo in cui vediamo il mondo."
+     ]
+    },
+    {
+     "titolo": "Quando fare un controllo",
+     "paragrafi": [
+      "Se i colori Le sembrano spenti, se di sera i fari La abbagliano o se Le serve sempre più luce per leggere, vale la pena fare una visita. Può essere la cataratta, ma anche altro: secchezza, un difetto da correggere, un problema della retina. Si capisce solo guardando."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "glaucoma-campo-visivo",
+   "categoria": "Glaucoma",
+   "titolo": "Glaucoma: perché non ci si accorge di perdere la vista ai lati",
+   "img": "/trabucchi-vgs6/img/o-carte.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Il glaucoma non fa male e, all’inizio, non toglie nitidezza: si continua a leggere anche le righe piccole. Intanto però si perdono pezzi di campo visivo, di solito ai lati, e il cervello riempie i vuoti. È il motivo per cui si scopre quasi sempre durante una visita fatta per altro.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa si danneggia",
+     "paragrafi": [
+      "Le immagini raccolte dalla retina arrivano al cervello attraverso il nervo ottico, un cavo fatto di circa un milione di fibre. Nel glaucoma queste fibre si perdono poco alla volta. Quelle perse non ricrescono: per questo lo scopo delle cure è conservare quelle che ci sono.",
+      "Il fattore di rischio più importante, e l’unico su cui oggi possiamo agire, è la pressione dentro l’occhio. Non ha a che fare con quella del braccio: si può avere la pressione arteriosa perfetta e quella oculare alta."
+     ]
+    },
+    {
+     "titolo": "Perché non lo si nota",
+     "paragrafi": [
+      "Se una zona del campo visivo si spegne, il cervello non mostra una macchia nera. La completa con quello che c’è intorno, un po’ come succede sempre nel punto cieco, che tutti abbiamo e nessuno vede. In più l’altro occhio copre buona parte di quello che manca.",
+      "Così chi ha un glaucoma iniziale racconta al massimo di urtare qualche spigolo, di non aver visto arrivare una bicicletta, di perdere il segno della riga. Più spesso non racconta nulla, perché si sente bene."
+     ]
+    },
+    {
+     "titolo": "Chi deve controllarsi di più",
+     "paragrafi": [
+      "Un controllo della pressione e del nervo ottico è consigliabile per tutti dopo i 40 anni, anche se la vista è buona. Diventa più importante in alcune situazioni."
+     ],
+     "elenco": [
+      "Un genitore, un fratello o una sorella con il glaucoma",
+      "Miopia elevata",
+      "Uso prolungato di cortisone",
+      "Traumi all’occhio, anche lontani nel tempo",
+      "Pressione oculare già trovata alta",
+      "Età oltre i 60 anni"
+     ],
+     "chiusura": "La familiarità è il dato che dimentichiamo più spesso di dire. Se in famiglia qualcuno «metteva le gocce per la pressione dell’occhio», me lo racconti."
+    },
+    {
+     "titolo": "Gli esami",
+     "paragrafi": [
+      "La tonometria misura la pressione: dura pochi secondi. Da sola non basta, perché ci sono persone con pressione alta e nervo sano, e persone con glaucoma e pressione nella norma.",
+      "Alla lampada a fessura osservo la testa del nervo ottico. L’OCT misura lo spessore delle fibre nervose e permette di confrontarlo negli anni. Il campo visivo computerizzato è l’esame in cui si guarda un punto fisso e si preme un pulsante ogni volta che compare una luce: disegna la mappa di ciò che l’occhio vede davvero."
+     ],
+     "chiusura": "Il campo visivo stanca, e il primo spesso viene male. Non si preoccupi: si ripete, e il secondo di solito è più attendibile."
+    },
+    {
+     "titolo": "Come si cura",
+     "paragrafi": [
+      "Tutte le cure hanno lo stesso obiettivo: abbassare la pressione dell’occhio fino a un valore sicuro per quel nervo. Si comincia spesso con i colliri, da mettere ogni giorno alla stessa ora.",
+      "Il laser selettivo, chiamato SLT, agisce sul punto da cui defluisce il liquido dell’occhio. Si fa in ambulatorio e in molti casi permette di ridurre o rimandare le gocce; l’effetto può calare con il tempo e a volte si ripete. Quando colliri e laser non bastano si passa alla chirurgia, che crea una nuova via di uscita per il liquido."
+     ]
+    },
+    {
+     "titolo": "Il problema delle gocce",
+     "paragrafi": [
+      "Il collirio funziona solo se si mette, e il glaucoma non dà sintomi che lo ricordino. È normale saltare qualche giorno, soprattutto se le gocce bruciano. Preferisco saperlo che scoprirlo dal campo visivo.",
+      "Se il collirio Le dà fastidio, ci sono alternative: altre molecole, formulazioni senza conservanti, il laser. Non lo sospenda da solo."
+     ]
+    },
+    {
+     "titolo": "Una forma diversa: l’attacco acuto",
+     "paragrafi": [
+      "Esiste anche un glaucoma che non aspetta. Nell’attacco acuto la pressione sale in poche ore e l’occhio fa molto male, è rosso, vede annebbiato con aloni colorati attorno alle luci; possono comparire mal di testa, nausea e vomito."
+     ],
+     "chiusura": "È un’urgenza: in questo caso non prenoti una visita, vada subito in pronto soccorso."
+    },
+    {
+     "titolo": "Con quale frequenza tornare",
+     "paragrafi": [
+      "Dipende dal rischio e da quanto la situazione è stabile. All’inizio i controlli sono più vicini, perché devo capire a che velocità si muove la malattia. Quando le misure sono stabili si possono allontanare.",
+      "Conservi gli esami e li porti ogni volta. Nel glaucoma il confronto tra oggi e tre anni fa vale più di qualsiasi singolo numero."
+     ]
+    },
+    {
+     "titolo": "Se glielo hanno appena diagnosticato",
+     "paragrafi": [
+      "La parola fa paura, perché si pensa subito alla cecità. La maggior parte delle persone che si curano con regolarità mantiene una vista utile per la vita. Il rischio è maggiore per chi lo scopre tardi o smette le cure.",
+      "Se ha fratelli, sorelle o figli adulti, dica loro di farsi controllare: è il consiglio più utile che può dare.",
+      "Alla prima visita porti i referti che ha già, anche quelli che Le sembrano superati, e il nome dei colliri che usa o che ha provato. Se può, venga accompagnato: potrei dilatare la pupilla e per alcune ore non è prudente guidare."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maculopatia-retina-diabete",
+   "categoria": "Retina",
+   "titolo": "Linee storte e macchie: quando il problema è la retina",
+   "img": "/trabucchi-vgs6/img/o-cezanne1.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "intro": "Lo stipite di una porta che fa una curva. Una lettera che sparisce in mezzo alla parola. Una macchia scura che si sposta con lo sguardo. Sono segnali diversi dalla vista annebbiata della cataratta, e spesso arrivano dalla retina. Vale la pena saperli distinguere, perché in alcuni casi conta anche il giorno.",
+   "sezioni": [
+    {
+     "titolo": "La retina e il suo centro",
+     "paragrafi": [
+      "La retina è il tessuto sottile che riveste il fondo dell’occhio e trasforma la luce in segnali. Al centro c’è la macula, pochi millimetri che usiamo per tutto ciò che è fine: leggere, riconoscere un volto, infilare un ago.",
+      "Quando si ammala la macula, la vista ai lati resta. Si cammina senza problemi per casa ma non si legge più l’etichetta. Quando si ammala la periferia, all’inizio può non accorgersene nessuno."
+     ]
+    },
+    {
+     "titolo": "La degenerazione maculare",
+     "paragrafi": [
+      "È legata all’età e ne esistono due forme. Quella secca è lenta: servono anni, e si notano luci insufficienti e lettere che mancano. Quella umida è dovuta a vasi anomali che perdono liquido sotto la retina e può peggiorare in settimane.",
+      "Il segnale tipico della forma umida è la deformazione: le righe del quaderno, le piastrelle, gli infissi appaiono ondulati. Se lo nota da un giorno all’altro, chieda una visita in tempi brevi. Per la forma umida ci sono farmaci che si iniettano nell’occhio e che funzionano meglio se si comincia presto."
+     ]
+    },
+    {
+     "titolo": "Il diabete e la retina",
+     "paragrafi": [
+      "Il glucosio alto per anni rovina i vasi più piccoli, e quelli della retina sono tra i primi. I vasi perdono liquido, si chiudono, a volte ne crescono di nuovi, fragili, che sanguinano. Tutto questo può andare avanti a lungo senza alcun sintomo.",
+      "Per questo chi ha il diabete dovrebbe controllare il fondo dell’occhio con regolarità, in genere una volta l’anno, anche se vede benissimo. Le cure comprendono un buon controllo della glicemia e della pressione, il laser, le iniezioni e, nei casi avanzati, la chirurgia."
+     ]
+    },
+    {
+     "titolo": "Il caso Cézanne",
+     "paragrafi": [
+      "Paul Cézanne aveva il diabete. Dipinse la montagna Sainte-Victoire decine di volte, e negli ultimi quadri le forme si spezzano in tasselli di colore. Si lamentava dei suoi occhi e diceva che le linee rette a volte gli sembravano interrompersi.",
+      "Qualcuno ha pensato a un danno della retina. È un’ipotesi suggestiva, e come tale va presa: nessuno ha mai visitato il fondo dei suoi occhi con gli strumenti di oggi, e Cézanne aveva ottime ragioni artistiche per dipingere così."
+     ]
+    },
+    {
+     "titolo": "Mosche volanti e lampi",
+     "paragrafi": [
+      "I puntini e i filamenti che fluttuano, le «mosche volanti», sono comuni e nella maggior parte dei casi innocui: sono addensamenti del vitreo, il gel che riempie l’occhio.",
+      "Cambia tutto se compaiono all’improvviso, numerosi, insieme a lampi di luce, o se una tenda scura copre una parte della vista. Possono essere i segni di una rottura o di un distacco di retina."
+     ],
+     "elenco": [
+      "Pioggia improvvisa di puntini neri",
+      "Lampi ai lati, anche a occhi chiusi",
+      "Un’ombra o una tenda che avanza da un lato",
+      "Calo improvviso della vista"
+     ],
+     "chiusura": "In questi casi non aspetti un appuntamento: vada in pronto soccorso o chiami lo stesso giorno."
+    },
+    {
+     "titolo": "Provi con una griglia",
+     "paragrafi": [
+      "A casa può fare una prova semplice. Metta gli occhiali da lettura, copra un occhio e guardi il centro di un foglio a quadretti alla distanza a cui legge di solito. Le righe devono essere tutte dritte e tutte presenti. Poi cambi occhio.",
+      "Lo faccia un occhio per volta: con entrambi aperti, quello sano nasconde il problema dell’altro. La prova non sostituisce la visita. Serve ad accorgersi prima di un cambiamento."
+     ]
+    },
+    {
+     "titolo": "Gli esami che uso",
+     "paragrafi": [
+      "Dopo aver dilatato la pupilla osservo il fondo dell’occhio, compresa la periferia. L’OCT, la tomografia ottica, mostra gli strati della retina in sezione: si vede se c’è liquido, dove, quanto. Non tocca l’occhio, non usa raggi X e dura pochi minuti.",
+      "Le immagini restano salvate. Nelle malattie della macula il confronto da una visita all’altra guida la cura più del numero di righe lette sul tabellone."
+     ]
+    },
+    {
+     "titolo": "Laser e chirurgia",
+     "paragrafi": [
+      "Il laser sulla retina serve a saldare i bordi di una rottura prima che diventi un distacco e a trattare alcune forme di retinopatia diabetica. Si fa in ambulatorio, con gocce anestetiche.",
+      "Il distacco richiede invece la sala operatoria, e i tempi contano: se la macula è ancora attaccata si cerca di intervenire presto. Il risultato dipende soprattutto da quanto e da quanto tempo la retina si era staccata."
+     ]
+    },
+    {
+     "titolo": "Che cosa può fare Lei",
+     "paragrafi": [
+      "Non fumi: il fumo è uno dei fattori di rischio modificabili più importanti per la macula. Tenga sotto controllo glicemia e pressione. Mangi verdura a foglia e pesce. E non salti i controlli quando si sente bene, perché è il momento in cui servono di più.",
+      "Se ha già fatto un’OCT o una fotografia del fondo dell’occhio, porti le immagini e non solo il referto. Alla visita venga accompagnato, se può: con la pupilla dilatata si vede sfocato per alcune ore."
+     ]
+    }
+   ]
+  }
+ ],
+ "instagram": {
+  "handle": "occhiocapolavoro",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "meta",
+    "titolo": "A sinistra Monet. A destra Monet con la cataratta.",
+    "immagine": "/trabucchi-vgs6/img/o-ponte-m.webp",
+    "didascalia": "Il cristallino che invecchia ingiallisce e trattiene la luce blu. Il mondo diventa più caldo e più scuro, così piano che non ce ne accorgiamo. A Monet fu diagnosticata attorno al 1912.",
+    "hashtag": "#cataratta #monet #occhiocapolavoro"
+   },
+   {
+    "stile": "volto",
+    "titolo": "Se la macula si ammala, è il volto a sparire.",
+    "immagine": "/trabucchi-vgs6/img/o-autoritratto.webp",
+    "didascalia": "La macula è il centro della retina: serve a leggere e a riconoscere le persone. Righe storte o una macchia al centro meritano una visita in tempi brevi.",
+    "hashtag": "#maculopatia #retina #vangogh"
+   },
+   {
+    "stile": "lista",
+    "titolo": "Venga accompagnato.",
+    "punti": [
+     "Le gocce dilatano la pupilla",
+     "La vista resta offuscata per alcune ore",
+     "Porti gli occhiali che usa, anche vecchi",
+     "E gli esami già fatti"
+    ],
+    "didascalia": "Quattro cose da sapere prima della visita oculistica. Salvi il post per il prossimo controllo.",
+    "hashtag": "#oculista #legnano #prevenzione"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "info@studiomedicodottgiuseppetrabucchi.it",
+  "luoghi": [
+   {
+    "tipo": "Studio di Legnano",
+    "nome": "Studio medico Dott. Giuseppe Trabucchi",
+    "breve": "Via Ciro Menotti 42/B",
+    "indirizzo": "Via Ciro Menotti 42/B",
+    "citta": "Legnano (MI)",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio di Legnano"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Ci vediamo in studio.",
+  "testo": "Scriva su WhatsApp o chiami. Alla visita porti gli occhiali che usa, gli esami già fatti e l’elenco delle medicine. Se può, venga accompagnato: dopo le gocce non si guida.",
+  "telefono": "+390331420339",
+  "telefonoLabel": "0331 420339",
+  "chiamaLabel": "lo studio",
+  "whatsapp": "393792046020",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita oculistica",
+  "calendario": {
+   "titolo": "Scelga giorno e orario",
+   "intro": "Ricevo dal lunedì al venerdì, dalle 16:30 alle 19:00. Mi dica quando preferisce: lo studio La ricontatta per confermare.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [],
+   "pomeriggio": [
+    "16:30",
+    "17:00",
+    "17:30",
+    "18:00",
+    "18:30"
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari indicativi, da confermare con lo studio.",
+   "tipi": [
+    "Prima visita",
+    "Controllo",
+    "Seconda opinione su un intervento"
+   ],
+   "motivi": [
+    "Controllo della vista",
+    "Cataratta",
+    "Miopia, astigmatismo, ipermetropia",
+    "Glaucoma o pressione alta dell’occhio",
+    "Maculopatia o linee storte",
+    "Controllo della retina con il diabete",
+    "Mosche volanti o altri problemi della retina",
+    "Cornea e trapianto",
+    "Occhiali o lenti a contatto"
+   ],
+   "motiviFrase": [
+    "un controllo della vista",
+    "una cataratta",
+    "la chirurgia refrattiva",
+    "il glaucoma",
+    "un problema alla macula",
+    "un controllo della retina con il diabete",
+    "un problema alla retina",
+    "un problema alla cornea",
+    "la prescrizione degli occhiali"
+   ],
+   "luoghi": [
+    {
+     "nome": "Legnano · Via Ciro Menotti 42/B",
+     "frase": "lo studio di Legnano"
+    }
+   ],
+   "privacy": null,
+   "privacyTesto": "I dati inseriti servono solo a preparare il messaggio di richiesta: non vengono salvati da questa pagina.",
+   "notePlaceholder": "Per esempio da quanto tempo ha il disturbo e se è già stato operato agli occhi"
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E3EAF1",
+   "ink": "#121B2A",
+   "muted": "#55637A",
+   "line": "#CBD6E1",
+   "brand": "#1F3E73",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#E0452A",
+   "deep": "#101A2C",
+   "deep-ink": "#BBC8DA",
+   "urgenza": "#C5321A"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Familjen+Grotesk:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Hedvig Letters Serif",
+  "fontTesti": "Familjen Grotesk",
+  "fontUi": "Familjen Grotesk",
+  "favicon": "/trabucchi-vgs6/img/marchio-q.png"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. I dipinti sono opere di pubblico dominio (National Gallery of Art, Washington; The Metropolitan Museum of Art, New York). Le simulazioni della vista sono indicative.",
+ "fonti": {
+  "brand": "/trabucchi-vgs6/brand/brand.json",
+  "pagine": [
+   "https://www.studiomedicodottgiuseppetrabucchi.it/",
+   "https://www.occhiocapolavoro.it/"
+  ]
+ },
+ "quadri": [
+  {
+   "id": "ponte",
+   "titolo": "Il ponte giapponese",
+   "autore": "Claude Monet",
+   "anno": "1899",
+   "museo": "National Gallery of Art, Washington",
+   "img": "/trabucchi-vgs6/img/o-ponte.webp",
+   "w": 1280,
+   "h": 1032
+  },
+  {
+   "id": "girasoli",
+   "titolo": "Il giardino dell’artista a Vétheuil",
+   "autore": "Claude Monet",
+   "anno": "1881",
+   "museo": "National Gallery of Art, Washington",
+   "img": "/trabucchi-vgs6/img/o-girasoli.webp",
+   "w": 575,
+   "h": 720
+  },
+  {
+   "id": "carte",
+   "titolo": "I giocatori di carte",
+   "autore": "Paul Cézanne",
+   "anno": "1890-92",
+   "museo": "The Metropolitan Museum of Art, New York",
+   "img": "/trabucchi-vgs6/img/o-carte.webp",
+   "w": 720,
+   "h": 584
+  },
+  {
+   "id": "autoritratto",
+   "titolo": "Autoritratto",
+   "autore": "Vincent van Gogh",
+   "anno": "1889",
+   "museo": "National Gallery of Art, Washington",
+   "img": "/trabucchi-vgs6/img/o-autoritratto.webp",
+   "w": 544,
+   "h": 720
+  },
+  {
+   "id": "cezanne1",
+   "titolo": "La montagna Sainte-Victoire e il viadotto",
+   "autore": "Paul Cézanne",
+   "anno": "1882-85",
+   "museo": "The Metropolitan Museum of Art, New York",
+   "img": "/trabucchi-vgs6/img/o-cezanne1.webp",
+   "w": 720,
+   "h": 582
+  },
+  {
+   "id": "parlamento",
+   "titolo": "Il Parlamento di Londra, tramonto",
+   "autore": "Claude Monet",
+   "anno": "1903",
+   "museo": "National Gallery of Art, Washington",
+   "img": "/trabucchi-vgs6/img/o-parlamento.webp",
+   "w": 720,
+   "h": 636
+  },
+  {
+   "id": "cipressi",
+   "titolo": "Campo di grano con cipressi",
+   "autore": "Vincent van Gogh",
+   "anno": "1889",
+   "museo": "The Metropolitan Museum of Art, New York",
+   "img": "/trabucchi-vgs6/img/o-cipressi.webp",
+   "w": 720,
+   "h": 559
+  }
+ ],
+ "ponte": [
+  {
+   "anno": "1899",
+   "titolo": "Monet vede così",
+   "testo": "Dipinge il ponte del suo giardino di Giverny. I verdi sono tutti diversi, il ponte è di un azzurro freddo, le ninfee si contano.",
+   "g": 0,
+   "o": 0,
+   "b": 0
+  },
+  {
+   "anno": "1912",
+   "titolo": "I blu cominciano a spegnersi",
+   "testo": "Gli trovano la cataratta a entrambi gli occhi. Il cristallino ingiallisce e trattiene la luce blu. L’anno dopo, a Londra, gli consigliano di operarsi. Rifiuta.",
+   "g": 0.5,
+   "o": 0.3,
+   "b": 0
+  },
+  {
+   "anno": "1922",
+   "titolo": "Etichetta i tubetti di colore",
+   "testo": "Non li distingue più. Restano i rossi, i gialli e i bruni, e i contorni si allargano. Nei quadri di questi anni il ponte quasi non si riconosce.",
+   "g": 1,
+   "o": 0.85,
+   "b": 0
+  },
+  {
+   "anno": "1923",
+   "titolo": "Dopo l’operazione, tutto è blu",
+   "testo": "Lo convince l’amico Clemenceau. Si fa operare all’occhio destro: senza il filtro giallo del cristallino il mondo gli sembra bluastro. Con occhiali speciali torna a dipingere.",
+   "g": 0,
+   "o": 0.28,
+   "b": 1
+  },
+  {
+   "anno": "Oggi",
+   "titolo": "Il cristallino si sostituisce",
+   "testo": "Si toglie quello opaco e al suo posto si mette una lente artificiale, nella stessa seduta. Quale, si decide insieme: dipende da come vive e da come sta la retina.",
+   "g": 0,
+   "o": 0,
+   "b": 0
+  }
+ ],
+ "viste": [
+  {
+   "id": "cataratta",
+   "nome": "Cataratta",
+   "quadro": "girasoli",
+   "nota": "I colori ingialliscono e la luce si sparge. È lenta: spesso chi ce l’ha è l’ultimo ad accorgersene.",
+   "segni": [
+    "Aloni attorno ai fari",
+    "Colori spenti",
+    "Occhiali da cambiare spesso"
+   ],
+   "esami": "Lampada a fessura, fondo dell’occhio, OCT della retina",
+   "cura": "Intervento mini-invasivo con lente standard o premium, quando il disturbo pesa sulla vita di ogni giorno.",
+   "motivo": "cataratta",
+   "art": "/trabucchi-vgs6/articolo"
+  },
+  {
+   "id": "glaucoma",
+   "nome": "Glaucoma",
+   "quadro": "carte",
+   "nota": "La vista si perde ai lati, senza dolore. Qui i lati sono scuriti apposta: nella realtà il cervello riempie i vuoti, e chi ha il glaucoma non se ne accorge.",
+   "segni": [
+    "All’inizio nessuno",
+    "Spigoli urtati, gradini mancati",
+    "Familiari con la stessa malattia"
+   ],
+   "esami": "Tonometria, campo visivo computerizzato, OCT del nervo ottico",
+   "cura": "Colliri, laser selettivo SLT, chirurgia. Servono ad abbassare la pressione e a rallentare il danno.",
+   "motivo": "glaucoma",
+   "art": "/trabucchi-vgs6/blog/glaucoma-campo-visivo"
+  },
+  {
+   "id": "macula",
+   "nome": "Maculopatia",
+   "quadro": "autoritratto",
+   "nota": "Guardi il viso: scompare. La macchia segue lo sguardo, e attorno le linee si piegano.",
+   "segni": [
+    "Righe ondulate",
+    "Lettere che mancano",
+    "Volti difficili da riconoscere"
+   ],
+   "esami": "Fondo dell’occhio, OCT della macula",
+   "cura": "Dipende dalla forma. In quella umida si comincia presto, con farmaci iniettati nell’occhio.",
+   "motivo": "macula",
+   "art": "/trabucchi-vgs6/blog/maculopatia-retina-diabete"
+  },
+  {
+   "id": "diabete",
+   "nome": "Retinopatia diabetica",
+   "quadro": "cezanne1",
+   "nota": "Macchie sparse e zone sfocate, che cambiano da un giorno all’altro. Anche Cézanne era diabetico.",
+   "segni": [
+    "A lungo nessuno",
+    "Macchie che si muovono",
+    "Vista che varia nella giornata"
+   ],
+   "esami": "Fondo dell’occhio una volta l’anno, OCT",
+   "cura": "Controllo della glicemia, laser, iniezioni e, nei casi avanzati, chirurgia.",
+   "motivo": "diabete",
+   "art": "/trabucchi-vgs6/blog/maculopatia-retina-diabete"
+  },
+  {
+   "id": "distacco",
+   "nome": "Distacco di retina",
+   "quadro": "parlamento",
+   "nota": "Una tenda scura avanza da un lato, spesso preceduta da lampi e da una pioggia di puntini.",
+   "segni": [
+    "Lampi di luce",
+    "Puntini neri improvvisi",
+    "Un’ombra che copre una parte"
+   ],
+   "esami": "Esame del fondo con la pupilla dilatata",
+   "cura": "Le rotture si possono saldare con il laser. Il distacco si opera, e i tempi contano.",
+   "motivo": "retina",
+   "urgente": true,
+   "art": "/trabucchi-vgs6/blog/maculopatia-retina-diabete"
+  },
+  {
+   "id": "miopia",
+   "nome": "Miopia",
+   "quadro": "cipressi",
+   "nota": "Da vicino è tutto nitido, da lontano no. Qui il quadro è appeso in fondo alla sala.",
+   "segni": [
+    "Occhi socchiusi per vedere lontano",
+    "Cartelli stradali sfocati",
+    "Mal di testa"
+   ],
+   "esami": "Misura della vista, topografia della cornea",
+   "cura": "Occhiali, lenti a contatto oppure laser (PRK o LASIK), se la cornea è adatta.",
+   "motivo": "refrattiva",
+   "art": null
+  }
+ ],
+ "epoche": [
+  {
+   "id": "ago",
+   "anno": "600 a.C.",
+   "nome": "Sushruta, India",
+   "titolo": "Un ago spinge il cristallino giù",
+   "testo": "Il cristallino opaco non si toglie: si sposta, facendolo cadere sul fondo dell’occhio. La luce torna, ma senza lente è tutto sfocato.",
+   "gesto": "Spinga l’ago",
+   "fine": "Luce sì, nitidezza no."
+  },
+  {
+   "id": "taglio",
+   "anno": "1747",
+   "nome": "Jacques Daviel, Francia",
+   "titolo": "Il cristallino esce intero",
+   "testo": "È la prima estrazione. Serve un taglio largo nella cornea, e senza anestesia. Dopo si portano occhiali molto spessi.",
+   "gesto": "Estragga il cristallino",
+   "fine": "L’occhio è libero, ma servono lenti molto spesse."
+  },
+  {
+   "id": "ultrasuoni",
+   "anno": "1967",
+   "nome": "Charles Kelman, Stati Uniti",
+   "titolo": "Gli ultrasuoni lo frantumano",
+   "testo": "Una sonda sottile rompe il cristallino in pezzetti e li aspira. Il taglio diventa piccolissimo: è la facoemulsificazione.",
+   "gesto": "Aspiri i frammenti",
+   "fine": "Via il cristallino opaco. Manca ancora la lente."
+  },
+  {
+   "id": "lente",
+   "anno": "Oggi",
+   "nome": "In sala operatoria",
+   "titolo": "Una lente nuova, che si apre da sola",
+   "testo": "Dalla stessa piccola incisione entra una lente pieghevole. Si distende al suo posto e lì rimane. Può essere standard o premium.",
+   "gesto": "Inserisca la lente",
+   "fine": "La luce torna a fuoco sulla retina."
+  }
+ ],
+ "strumenti": [
+  {
+   "nome": "Lampada a fessura",
+   "foto": "/trabucchi-vgs6/img/s-fessura.webp",
+   "a": "Vedo cornea, iride e cristallino ingranditi. È il primo passo di ogni visita.",
+   "per": "Cataratta, cornea, infiammazioni"
+  },
+  {
+   "nome": "OCT",
+   "foto": "/trabucchi-vgs6/img/s-oct.webp",
+   "a": "Una sezione della retina, strato per strato, in pochi minuti e senza toccare l’occhio.",
+   "per": "Macula, glaucoma, diabete"
+  },
+  {
+   "nome": "Campo visivo",
+   "foto": "/trabucchi-vgs6/img/s-campo.webp",
+   "a": "Lei guarda un punto e preme un pulsante quando vede una luce. Ne esce la mappa di ciò che vede ai lati.",
+   "per": "Glaucoma, nervo ottico"
+  },
+  {
+   "nome": "Topografo corneale",
+   "foto": "/trabucchi-vgs6/img/s-topografo.webp",
+   "a": "Misura la curva della cornea in ogni punto. Senza questa mappa non si decide un laser.",
+   "per": "Miopia, astigmatismo, cheratocono"
+  },
+  {
+   "nome": "Laser SLT",
+   "foto": "/trabucchi-vgs6/img/s-slt.webp",
+   "a": "Agisce sulla via di uscita del liquido per abbassare la pressione. Si fa in ambulatorio.",
+   "per": "Glaucoma"
+  },
+  {
+   "nome": "Laser YAG",
+   "foto": "/trabucchi-vgs6/img/s-yag.webp",
+   "a": "Apre la membrana che a volte si opacizza dietro la lente, mesi o anni dopo la cataratta.",
+   "per": "Dopo la cataratta"
+  },
+  {
+   "nome": "Laser verde",
+   "foto": "/trabucchi-vgs6/img/s-verde.webp",
+   "a": "Salda i bordi di una rottura e tratta alcune forme di retinopatia.",
+   "per": "Retina, diabete"
+  }
+ ],
+ "numeri": [
+  [
+   "35",
+   "anni di esperienza"
+  ],
+  [
+   "20.000",
+   "interventi eseguiti"
+  ],
+  [
+   "400",
+   "pubblicazioni scientifiche"
+  ]
+ ],
+ "saggi": [
+  {
+   "quadro": "ponte",
+   "tema": "Pittori",
+   "titolo": "Come la cataratta trasformò il modo di vedere e dipingere di Monet",
+   "url": "https://www.occhiocapolavoro.it/come-la-cataratta-trasformo-il-modo-di-vedere-e-dipingere-di-monet/"
+  },
+  {
+   "quadro": "autoritratto",
+   "tema": "Pittori",
+   "titolo": "Lo sguardo negli autoritratti di Van Gogh",
+   "url": "https://www.occhiocapolavoro.it/lo-sguardo-come-studio-introspettivo-negli-autoritratti-di-van-gogh/"
+  },
+  {
+   "quadro": "cezanne1",
+   "tema": "Pittori",
+   "titolo": "Paul Cézanne e la Sainte-Victoire: metamorfosi artistica o decadimento visivo?",
+   "url": "https://www.occhiocapolavoro.it/paul-cezanne-e-mont-sainte-victoire-metamorfosi-artistica-o-decadimento-visivo/"
+  },
+  {
+   "quadro": "cipressi",
+   "tema": "Pittori",
+   "titolo": "La metamorfosi cromatica di Vincent van Gogh",
+   "url": "https://www.occhiocapolavoro.it/dai-dipinti-cupi-e-grigi-al-trionfo-dei-colori-caldi-la-metamorfosi-cromatica-di-vincent-van-gogh/"
+  }
+ ],
+ "altri": [
+  {
+   "tema": "Pittori",
+   "titolo": "Le donne senza occhi di Modigliani",
+   "url": "https://www.occhiocapolavoro.it/le-donne-senza-occhi-di-modigliani/"
+  },
+  {
+   "tema": "Pittori",
+   "titolo": "Lo sguardo che segue: il misterioso effetto Monna Lisa",
+   "url": "https://www.occhiocapolavoro.it/lo-sguardo-che-segue-il-misterioso-effetto-monna-lisa/"
+  },
+  {
+   "tema": "Pittori",
+   "titolo": "Lo sguardo impossibile di Escher",
+   "url": "https://www.occhiocapolavoro.it/lo-sguardo-impossibile-di-escher-fra-geometria-percezione-e-illusioni-ottiche/"
+  },
+  {
+   "tema": "Storia",
+   "titolo": "Dove, quando e con quale tecnica è iniziata la chirurgia della cataratta",
+   "url": "https://www.occhiocapolavoro.it/dove-quando-e-con-quale-tecnica-e-iniziata-la-chirurgia-della-cataratta/"
+  },
+  {
+   "tema": "Storia",
+   "titolo": "Bach e Händel: dalla musica a un destino comune, la cecità",
+   "url": "https://www.occhiocapolavoro.it/johann-sebastian-bach-e-george-frideric-handel-dalla-passione-per-la-musica-ad-un-destino-comune-la-cecita/"
+  },
+  {
+   "tema": "Storia",
+   "titolo": "Gli occhi di San Francesco: la sofferenza e la cecità",
+   "url": "https://www.occhiocapolavoro.it/gli-occhi-di-san-francesco-la-sofferenza-e-la-cecita/"
+  },
+  {
+   "tema": "Storia",
+   "titolo": "Il collirio: perché si chiama così?",
+   "url": "https://www.occhiocapolavoro.it/il-collirio-perche-si-chiama-cosi/"
+  },
+  {
+   "tema": "Mito",
+   "titolo": "Pietrificare con lo sguardo: il mito di Medusa",
+   "url": "https://www.occhiocapolavoro.it/pietrificare-con-lo-sguardo-il-mito-di-medusa/"
+  },
+  {
+   "tema": "Mito",
+   "titolo": "Il mito di Argo che tutto vede",
+   "url": "https://www.occhiocapolavoro.it/il-mito-di-argo-che-tutto-vede/"
+  },
+  {
+   "tema": "Mito",
+   "titolo": "Sulle orme del malocchio",
+   "url": "https://www.occhiocapolavoro.it/dai-riti-ancestrali-alle-superstizioni-moderne-sulle-orme-del-malocchio/"
+  },
+  {
+   "tema": "Salute",
+   "titolo": "Fumare fa male anche agli occhi",
+   "url": "https://www.occhiocapolavoro.it/fumare-fa-male-anche-agli-occhi/"
+  },
+  {
+   "tema": "Salute",
+   "titolo": "Come la luce artificiale altera il buio, il sonno e la vista",
+   "url": "https://www.occhiocapolavoro.it/inquinamento-luminoso-come-la-luce-artificiale-altera-il-buio-il-sonno-e-la-vista/"
+  },
+  {
+   "tema": "Salute",
+   "titolo": "L’intelligenza artificiale in oftalmologia",
+   "url": "https://www.occhiocapolavoro.it/lintelligenza-artificiale-in-oftalmologia/"
+  }
+ ],
+ "faq": [
+  [
+   "Posso guidare dopo la visita?",
+   "Se servono le gocce per dilatare la pupilla, no: la vista resta offuscata per alcune ore. Si faccia accompagnare o usi i mezzi pubblici. Se la dilatazione serva o no dipende dal tipo di visita: lo chieda quando prenota."
+  ],
+  [
+   "L’intervento fa male?",
+   "La maggior parte degli interventi si fa in anestesia locale o con gocce, ed è in genere ben tollerata. Lei resta sveglio."
+  ],
+  [
+   "Quanto si aspetta tra visita e intervento?",
+   "Dipende dal tipo di intervento e dalla Sua disponibilità. In genere i tempi sono più brevi che nelle strutture pubbliche."
+  ],
+  [
+   "Quanto ci vuole per tornare a vedere bene?",
+   "Varia da persona a persona e da intervento a intervento. In molti casi il miglioramento comincia già nei primi giorni."
+  ],
+  [
+   "Dopo la cataratta dovrò portare gli occhiali?",
+   "Dipende dalla lente scelta e dai Suoi occhi. In molti casi servono molto meno, a volte solo per leggere."
+  ],
+  [
+   "Prescrive occhiali e lenti a contatto?",
+   "Sì. Se servono, a fine visita Le do la prescrizione."
+  ],
+  [
+   "Ci sono controlli dopo l’intervento?",
+   "Sì, sono programmati prima di operare e servono a seguire la guarigione e il recupero della vista."
+  ]
+ ]
+}
