@@ -1,0 +1,1082 @@
+{
+ "slug": "coviello-rfxt",
+ "layout": "goniometro",
+ "sitoOrigine": "https://www.ortopedicobaricoviello.com/",
+ "titolo": "Dott.",
+ "nome": "Michele Coviello",
+ "specialita": "Chirurgo ortopedico, spalla e arto superiore",
+ "firma": "Chirurgo ortopedico",
+ "citta": "Bari",
+ "meta": {
+  "title": "Dott. Michele Coviello · Ortopedico a Bari, Bitonto e Bitetto: spalla e arto superiore",
+  "description": "Chirurgo ortopedico a Bari. Spalla congelata, cuffia dei rotatori, instabilità, infiltrazioni ecoguidate e PRP. Ricevo a Bari, Bitonto e Bitetto. Prenoti su WhatsApp."
+ },
+ "brand": {
+  "header": "marchio",
+  "logoAlt": "Dott. Michele Coviello, chirurgo ortopedico",
+  "logoChiaro": "/coviello-rfxt/img/marchio-chiaro.png",
+  "marchio": "/coviello-rfxt/img/marchio-q.png"
+ },
+ "foto": {
+  "ritratto": "/coviello-rfxt/img/ritratto.webp",
+  "volto": "/coviello-rfxt/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Michele Coviello in camice, con il goniometro nel taschino"
+ },
+ "hero": {
+  "eyebrow": "Chirurgo ortopedico a Bari",
+  "titolo": "Fin dove arriva il Suo braccio?",
+  "testo": "Mi occupo soprattutto di spalla e arto superiore. La prima cosa che faccio in visita è misurare quanto si muove: il goniometro lo tengo sempre nel taschino.",
+  "ctaPrenota": "Prenoti su WhatsApp",
+  "ctaContatta": "Chiami"
+ },
+ "motivi": [
+  {
+   "id": "spalla",
+   "nome": "Dolore alla spalla",
+   "frase": "un dolore alla spalla"
+  },
+  {
+   "id": "congelata",
+   "nome": "Spalla bloccata",
+   "frase": "una spalla bloccata"
+  },
+  {
+   "id": "cuffia",
+   "nome": "Cuffia dei rotatori",
+   "frase": "una lesione della cuffia dei rotatori"
+  },
+  {
+   "id": "lussata",
+   "nome": "Spalla che esce",
+   "frase": "una spalla instabile"
+  },
+  {
+   "id": "mano",
+   "nome": "Mano e polso",
+   "frase": "un problema alla mano"
+  },
+  {
+   "id": "ginocchio",
+   "nome": "Ginocchio",
+   "frase": "un problema al ginocchio"
+  },
+  {
+   "id": "anca",
+   "nome": "Anca",
+   "frase": "un problema all’anca"
+  },
+  {
+   "id": "piede",
+   "nome": "Piede",
+   "frase": "un problema al piede"
+  },
+  {
+   "id": "infiltrazione",
+   "nome": "Infiltrazioni e PRP",
+   "frase": "valutare un’infiltrazione"
+  },
+  {
+   "id": "trauma",
+   "nome": "Trauma o frattura",
+   "frase": "un trauma recente"
+  },
+  {
+   "id": "altro",
+   "nome": "Altro",
+   "frase": "un altro problema ortopedico"
+  }
+ ],
+ "aree": {
+  "titolo": "",
+  "intro": "",
+  "voci": []
+ },
+ "fiducia": [],
+ "bio": {
+  "titolo": "Chi sono",
+  "paragrafi": [],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "metodo": {
+  "titolo": "",
+  "intro": "",
+  "punti": []
+ },
+ "banda": {
+  "img": "",
+  "titolo": "",
+  "testo": ""
+ },
+ "articolo": {
+  "id": "spalla-congelata",
+  "categoria": "Spalla",
+  "titolo": "Spalla congelata: perché si blocca e quanto dura",
+  "img": "/coviello-rfxt/img/r-spalla.webp",
+  "tempoLettura": "7 min",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+  "intro": "Comincia con un dolore sordo, spesso senza una caduta o uno sforzo da ricordare. Poi, settimana dopo settimana, il braccio sale sempre meno. Allacciare il reggiseno, infilare la giacca, prendere la cintura dell’auto diventano un problema. Si chiama capsulite adesiva, o spalla congelata. Le spiego che cosa succede e che cosa si può fare.",
+  "sezioni": [
+   {
+    "titolo": "Che cosa si congela",
+    "paragrafi": [
+     "Attorno alla spalla c’è una capsula, un manicotto sottile ed elastico che tiene insieme la testa dell’omero e la scapola. In condizioni normali è abbondante: in basso forma una piega che si distende quando il braccio sale. È grazie a questa riserva di tessuto che la spalla è l’articolazione più mobile del corpo.",
+     "Nella capsulite il manicotto si infiamma, si ispessisce e si ritira. La piega scompare. L’articolazione è come un vestito diventato due taglie più piccolo: l’osso è sano, i tendini spesso anche, ma non c’è più spazio per muoversi."
+    ]
+   },
+   {
+    "titolo": "Come si distingue da un tendine rotto",
+    "paragrafi": [
+     "È la domanda che mi faccio per prima. In entrambi i casi il braccio non sale. La differenza si vede quando provo a sollevarlo io.",
+     "Se il tendine è rotto, Lei non riesce ad alzare il braccio da solo, ma con la mia mano sale quasi del tutto: l’articolazione è libera, manca il motore. Se la spalla è congelata si ferma anche con il mio aiuto, più o meno allo stesso punto. Spesso il primo movimento a sparire è la rotazione in fuori, quella che si fa per pettinarsi o per aprire una porta con il gomito al fianco."
+    ],
+    "chiusura": "Per questo misuro i gradi due volte: quelli che fa Lei e quelli che faccio fare io."
+   },
+   {
+    "titolo": "Chi rischia di più",
+    "paragrafi": [
+     "Colpisce soprattutto tra i 40 e i 60 anni, più spesso le donne. In molti casi non si trova una causa. In altri c’è un terreno favorevole."
+    ],
+    "elenco": [
+     "diabete, che aumenta il rischio e tende a rendere il decorso più lungo",
+     "malattie della tiroide",
+     "una spalla tenuta ferma a lungo, dopo una frattura, un intervento o un ictus",
+     "una capsulite già avuta all’altra spalla"
+    ],
+    "chiusura": "Se ha più di 40 anni e una spalla si blocca senza motivo, può valere la pena controllare la glicemia e la tiroide. Ne parli con il Suo medico di famiglia."
+   },
+   {
+    "titolo": "Le tre fasi",
+    "paragrafi": [
+     "Il decorso si descrive in tre fasi, anche se nella realtà si sovrappongono e i tempi cambiano molto da una persona all’altra."
+    ],
+    "elenco": [
+     "Fase dolorosa: il dolore domina, soprattutto di notte e quando si dorme su quel lato. Il movimento comincia a ridursi. Dura da qualche settimana ad alcuni mesi.",
+     "Fase rigida: il dolore si attenua, la rigidità resta. Il braccio si ferma sempre allo stesso punto. Può durare molti mesi.",
+     "Fase di scongelamento: il movimento torna poco alla volta."
+    ],
+    "chiusura": "In totale si parla spesso di uno o due anni, a volte di più. Molte persone recuperano gran parte del movimento, ma una quota conserva un po’ di rigidità o di fastidio. Dirlo subito evita di sentirsi in ritardo dopo un mese."
+   },
+   {
+    "titolo": "Gli esami che servono",
+    "paragrafi": [
+     "La diagnosi si fa quasi sempre con la visita. La radiografia serve a escludere altro: un’artrosi, una calcificazione, una frattura passata inosservata. Con l’ecografia, che eseguo durante la visita, controllo i tendini della cuffia.",
+     "La risonanza non è obbligatoria. La chiedo se qualcosa non torna, per esempio se la forza è molto ridotta o se il quadro non segue il decorso che mi aspetto."
+    ]
+   },
+   {
+    "titolo": "Che cosa si può fare",
+    "paragrafi": [
+     "La cura cambia con la fase. Quando il dolore è forte, l’obiettivo è farLa dormire e proteggere il movimento che resta. Forzare in quel momento peggiora le cose."
+    ],
+    "elenco": [
+     "Farmaci contro il dolore, per periodi limitati e tenendo conto delle altre medicine che prende.",
+     "Infiltrazione con cortisone, soprattutto nella fase dolorosa: può ridurre il dolore nelle prime settimane. Se è diabetico va programmata con attenzione, perché può alzare la glicemia per alcuni giorni.",
+     "Fisioterapia ed esercizi a casa, più intensi man mano che il dolore scende.",
+     "Distensione della capsula con liquido, in casi scelti."
+    ],
+    "chiusura": "Se dopo mesi di cure la spalla resta molto rigida e La limita ogni giorno, si può discutere un intervento in artroscopia per liberare la capsula. È una strada per pochi, non il punto di partenza."
+   },
+   {
+    "titolo": "Gli esercizi, e la regola del dolore",
+    "paragrafi": [
+     "Il più semplice è il pendolo: ci si appoggia a un tavolo con la mano sana, si lascia pendere il braccio e lo si fa oscillare piano. La spalla non lavora, si muove e basta. Poi vengono le mani sul ripiano, il bastone per la rotazione, la puleggia.",
+     "La regola è una: deve sentire tirare, non fare male. Se il dolore resta alto anche dopo aver finito, ha esagerato. Meglio due o tre volte al giorno per pochi minuti che una seduta lunga ogni tanto. Il calore prima di cominciare aiuta molte persone."
+    ],
+    "chiusura": "Faccia solo gli esercizi che Le abbiamo indicato io o il fisioterapista. Quelli giusti in una fase possono essere sbagliati in quella prima."
+   },
+   {
+    "titolo": "Misurare aiuta",
+    "paragrafi": [
+     "La rigidità cambia lentamente, e chi la vive ogni giorno fatica ad accorgersi dei progressi. Per questo Le consiglio di misurare: sempre alla stessa ora, una volta alla settimana, da un lato e dall’altro. Basta segnare con una matita sul muro fin dove arriva la mano, oppure usare il telefono come misuratore. Dieci gradi in un mese sembrano pochi. In sei mesi sono la differenza tra infilare la giacca da soli e chiedere aiuto."
+    ]
+   },
+   {
+    "titolo": "Quando chiamare",
+    "paragrafi": [
+     "Fissi una visita se una spalla fa male da più di qualche settimana e il braccio sale meno dell’altro. Si faccia vedere in fretta, invece, dopo una caduta con impossibilità a muovere il braccio, se la spalla è gonfia, calda e ha la febbre, oppure se ha perso forza all’improvviso. Il dolore alla spalla sinistra con peso al petto, fiato corto o sudore freddo non è un problema ortopedico: chiami il 118."
+    ]
+   }
+  ]
+ },
+ "blog": [
+  {
+   "id": "dolore-spalla-alzare-braccio",
+   "categoria": "Spalla",
+   "titolo": "Fa male quando alzo il braccio: che cosa può essere",
+   "img": "/coviello-rfxt/img/r-eco.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+   "intro": "Prendere un piatto dallo scaffale in alto, stendere i panni, mettersi una maglia. È il racconto con cui iniziano molte delle mie visite. Il punto in cui fa male dice già parecchio, se si sa come leggerlo.",
+   "sezioni": [
+    {
+     "titolo": "Uno spazio di pochi millimetri",
+     "paragrafi": [
+      "Sopra la testa dell’omero c’è una sporgenza della scapola, l’acromion. È il tetto della spalla. Tra il tetto e la testa passa il tendine del sovraspinato, protetto da un cuscinetto pieno di liquido, la borsa.",
+      "Quando il braccio sale, lo spazio si riduce. In una spalla che lavora bene i muscoli della cuffia tengono la testa dell’omero centrata e tutto scorre. Se la cuffia è debole o il tendine è sofferente, la testa risale un po’, la borsa viene compressa e si infiamma."
+     ]
+    },
+    {
+     "titolo": "L’arco doloroso",
+     "paragrafi": [
+      "Alzi il braccio di lato, lentamente, e faccia attenzione a quando comincia il dolore. Se compare intorno ai 60 gradi, resta fino a circa 120 e poi diminuisce, si parla di arco doloroso. Fa pensare al tendine del sovraspinato e alla borsa.",
+      "Se invece il dolore arriva solo alla fine, con il braccio quasi verticale, può c’entrare la piccola articolazione tra clavicola e acromion. Se fa male fin dall’inizio e il braccio si ferma presto, penso a una capsulite. Sono indizi, non diagnosi: servono a decidere che cosa guardare."
+     ]
+    },
+    {
+     "titolo": "Tendinite, tendinosi, lesione",
+     "paragrafi": [
+      "Le tre parole si usano spesso come sinonimi, ma descrivono cose diverse."
+     ],
+     "elenco": [
+      "Tendinite: il tendine è infiammato, di solito dopo uno sforzo nuovo o ripetuto.",
+      "Tendinosi: il tendine è consumato, con fibre disordinate. È un processo lento, legato all’età e al lavoro che si fa.",
+      "Lesione: una parte delle fibre, o tutto il tendine, si è staccata. Può essere parziale o completa."
+     ],
+     "chiusura": "Una lesione non significa per forza intervento. Dopo i 60 anni molte persone hanno una lesione della cuffia e non lo sanno, perché non dà fastidio. Si cura la persona, non l’immagine."
+    },
+    {
+     "titolo": "Che cosa faccio in visita",
+     "paragrafi": [
+      "Prima La ascolto: da quanto dura, che lavoro fa, se il dolore La sveglia di notte. Poi guardo le due spalle insieme e misuro il movimento, quello che fa Lei e quello che riesco a fare io.",
+      "Provo i tendini uno alla volta, chiedendoLe di spingere contro la mia mano. Alla fine faccio l’ecografia: vedo la borsa e i tendini mentre si muovono, e Le mostro sullo schermo quello che sto guardando. La radiografia serve per l’osso e le calcificazioni. La risonanza la chiedo se sospetto una lesione importante o se si pensa di operare."
+     ]
+    },
+    {
+     "titolo": "Da dove si comincia",
+     "paragrafi": [
+      "Nella maggior parte dei casi si comincia senza bisturi. Lo scopo è ridare ai muscoli della cuffia e della scapola la forza di tenere l’omero al suo posto."
+     ],
+     "elenco": [
+      "Ridurre per qualche settimana i gesti che fanno male, senza immobilizzare la spalla.",
+      "Esercizi mirati, seguiti da un fisioterapista, per almeno due o tre mesi.",
+      "Antinfiammatori per periodi brevi, se può prenderli.",
+      "Un’infiltrazione guidata dall’ecografo, se il dolore impedisce di fare gli esercizi."
+     ],
+     "chiusura": "L’infiltrazione da sola non risolve: apre una finestra con meno dolore, e in quella finestra bisogna lavorare. Con il cortisone poi non si esagera, perché ripeterlo troppe volte può indebolire il tendine."
+    },
+    {
+     "titolo": "Quando si parla di intervento",
+     "paragrafi": [
+      "Se il tendine si è rotto per un trauma, in una persona attiva, conviene valutarlo presto: con il passare dei mesi il muscolo si ritira e la riparazione diventa più difficile. È la situazione in cui non bisogna aspettare.",
+      "Nelle lesioni da usura si prova prima la riabilitazione. Si pensa all’intervento se dopo alcuni mesi il dolore e la debolezza limitano ancora la vita di ogni giorno. Di solito si fa in artroscopia: piccoli accessi, una telecamera, e il tendine viene ancorato di nuovo all’osso.",
+      "Il recupero richiede impegno. In genere si porta un tutore per alcune settimane, poi si riprende il movimento, e infine la forza. Per i lavori pesanti e lo sport servono diversi mesi. Lo dico prima, perché la riabilitazione conta quanto l’intervento."
+     ]
+    },
+    {
+     "titolo": "Dormire con la spalla che fa male",
+     "paragrafi": [
+      "Di notte il dolore spesso aumenta. Qualche accorgimento aiuta: dormire sulla schiena con un cuscino sotto il gomito, in modo che il braccio non cada indietro, oppure sul lato sano abbracciando un cuscino. Eviti di stare sul lato dolente e di tenere il braccio sopra la testa."
+     ]
+    },
+    {
+     "titolo": "Lavoro e sport",
+     "paragrafi": [
+      "Imbianchini, elettricisti, parrucchieri, magazzinieri: chi lavora con le mani sopra le spalle ha un rischio maggiore. Quando si può, conviene alzare sé stessi e non il braccio, con una scala o un rialzo. E alternare i gesti durante la giornata.",
+      "In palestra, eviti le alzate laterali con il pollice verso il basso e i pesi dietro la nuca finché il dolore non è passato. Nuoto e tennis si riprendono per gradi, partendo dalla tecnica e non dai chilometri."
+     ]
+    },
+    {
+     "titolo": "I segnali da non rimandare",
+     "paragrafi": [
+      "Alcune situazioni vanno viste in tempi brevi."
+     ],
+     "elenco": [
+      "dopo una caduta o uno strappo il braccio non sale più",
+      "la spalla ha una forma diversa dall’altra",
+      "c’è formicolio o perdita di forza che scende fino alla mano",
+      "febbre, gonfiore e calore",
+      "dolore al petto, al braccio o alla mandibola con fiato corto: chiami il 118"
+     ],
+     "chiusura": "Per tutto il resto, se il dolore dura da più di tre o quattro settimane, fissi una visita. Porti gli esami che ha già, anche vecchi."
+    }
+   ]
+  },
+  {
+   "id": "prp-infiltrazioni",
+   "categoria": "Infiltrazioni",
+   "titolo": "PRP: che cos’è, quando lo valuto e che cosa aspettarsi",
+   "img": "/coviello-rfxt/img/prp.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+   "intro": "Me lo chiedono sempre più spesso: «Dottore, faccio le piastrine?». Il PRP è una possibilità seria per alcuni problemi e una spesa inutile per altri. Le spiego come funziona, senza farne un miracolo.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa c’è nella siringa",
+     "paragrafi": [
+      "PRP sta per plasma ricco di piastrine. Si parte da un normale prelievo del Suo sangue. La provetta viene centrifugata: i globuli rossi vanno sul fondo, sopra resta il plasma, e al confine si concentrano le piastrine. Quella parte si preleva e si inietta dove serve.",
+      "Le piastrine non servono solo a fermare il sangue. Dentro contengono granuli con molte proteine, i fattori di crescita, che partecipano alla riparazione dei tessuti. L’idea è portarne una quantità maggiore in un punto che da solo guarisce con fatica, come un tendine consumato."
+     ]
+    },
+    {
+     "titolo": "In quali casi lo prendo in considerazione",
+     "paragrafi": [
+      "In ortopedia le indicazioni più studiate sono tre."
+     ],
+     "elenco": [
+      "Tendini sofferenti da tempo, che non hanno risposto agli esercizi: gomito del tennista, sovraspinato, rotuleo.",
+      "Artrosi del ginocchio, soprattutto nelle forme lievi e moderate.",
+      "In sala operatoria, come aiuto agli innesti d’osso quando se n’è perso molto."
+     ],
+     "chiusura": "Lo propongo di solito come secondo passo, dopo che la strada più semplice è stata percorsa sul serio. Un tendine che non ha mai fatto gli esercizi giusti deve cominciare da lì."
+    },
+    {
+     "titolo": "Quando non serve",
+     "paragrafi": [
+      "Se la cartilagine è scomparsa e le ossa si toccano, il PRP non la ricostruisce. In un’artrosi avanzata può dare poco o nulla, e lo dico prima di farLe spendere soldi. Lo stesso vale per un tendine completamente staccato: nessuna infiltrazione lo riattacca.",
+      "Ci sono poi situazioni in cui si evita o si rimanda: infezioni in corso, piastrine basse, alcune malattie del sangue, tumori in trattamento. Se prende anticoagulanti o antiaggreganti me lo dica: non li sospenda da solo."
+     ]
+    },
+    {
+     "titolo": "Che cosa dicono gli studi",
+     "paragrafi": [
+      "Gli studi sono tanti e non tutti concordano. Il motivo principale è che sotto il nome PRP ci sono prodotti diversi: cambia la concentrazione, cambia la presenza dei globuli bianchi, cambia il numero di infiltrazioni.",
+      "Ho collaborato a un lavoro pubblicato nel 2023 su Musculoskeletal Surgery che ha confrontato una singola infiltrazione di PRP con le onde d’urto nella tendinosi del sovraspinato. Il risultato: il PRP non è stato inferiore. Significa che è un’alternativa ragionevole, non che è superiore a tutto il resto. È così che cerco di presentarlo."
+     ]
+    },
+    {
+     "titolo": "Come si svolge la seduta",
+     "paragrafi": [
+      "Dall’arrivo all’uscita passa di solito meno di un’ora."
+     ],
+     "elenco": [
+      "Si fa un piccolo prelievo dal braccio.",
+      "La provetta gira nella centrifuga per alcuni minuti.",
+      "Si disinfetta la pelle e si inietta il preparato. Con l’ecografo vedo l’ago e il punto esatto.",
+      "Si resta seduti qualche minuto, poi si va a casa."
+     ],
+     "chiusura": "La procedura si fa in centri autorizzati e con materiali dedicati. Se glielo propongono senza parlarLe di autorizzazioni e di consenso informato, chieda spiegazioni."
+    },
+    {
+     "titolo": "I giorni dopo",
+     "paragrafi": [
+      "È normale avere più dolore per due o tre giorni, a volte anche una settimana. Fa parte della reazione che si vuole provocare. Si usa il ghiaccio e, se serve, il paracetamolo. Gli antinfiammatori di solito si evitano nei giorni vicini all’infiltrazione, perché potrebbero ridurne l’effetto: segua le indicazioni che Le do.",
+      "Il ritorno alle attività è graduale. Camminare e usare il braccio per le cose leggere va bene quasi subito. Per i carichi e lo sport si aspetta, e il programma di esercizi resta la parte più importante."
+     ]
+    },
+    {
+     "titolo": "Quando si vede il risultato",
+     "paragrafi": [
+      "Non è un antidolorifico. L’effetto, quando c’è, arriva piano: si comincia a valutarlo dopo quattro o sei settimane e il bilancio si fa intorno ai tre mesi. Per questo fisso un controllo e non una seconda infiltrazione automatica.",
+      "In alcune persone il beneficio dura diversi mesi, in altre è modesto, in altre non arriva. Nessuno può garantirlo prima. Quello che posso fare è scegliere bene chi ha più probabilità di trarne vantaggio."
+     ]
+    },
+    {
+     "titolo": "PRP, acido ialuronico o cortisone?",
+     "paragrafi": [
+      "Sono tre strumenti diversi."
+     ],
+     "elenco": [
+      "Il cortisone riduce l’infiammazione in fretta, per qualche settimana. Va usato con misura.",
+      "L’acido ialuronico lubrifica l’articolazione. Si usa soprattutto nell’artrosi.",
+      "Il PRP punta a stimolare la riparazione. È più lento e costa di più."
+     ],
+     "chiusura": "La scelta dipende dal problema, dalla fase in cui si trova e da che cosa ha già provato. A volte la risposta giusta è nessuna delle tre."
+    },
+    {
+     "titolo": "Quanto costa e che cosa portare",
+     "paragrafi": [
+      "L’infiltrazione di PRP parte da 250 euro. Il prezzo finale dipende dalla zona e dal quadro, e glielo dico prima di procedere. Alla visita porti radiografie, ecografie e risonanze già fatte, l’elenco delle medicine e, se ce l’ha, un emocromo recente.",
+      "Mi dica anche che cosa ha già fatto: quali esercizi, per quante settimane, quante infiltrazioni e con quale risultato. È l’informazione che mi serve di più per capire se il PRP ha senso nel Suo caso, oppure se conviene tornare un passo indietro e fare meglio quello che era stato interrotto troppo presto."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frattura-femore-anziano",
+   "categoria": "Traumi",
+   "titolo": "Frattura del femore a 80 anni: perché si opera in fretta",
+   "img": "/coviello-rfxt/img/podio.webp",
+   "tempoLettura": "7 min",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ortopedica né le indicazioni del Suo medico.",
+   "intro": "Una caduta in casa, di notte, andando in bagno. Il dolore all’inguine, la gamba più corta e girata in fuori. In ospedale è una delle scene che vedo più spesso. Ai figli che mi aspettano fuori dalla sala dico quasi sempre le stesse cose. Le scrivo qui.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa si rompe",
+     "paragrafi": [
+      "Quando si parla di frattura del femore nell’anziano, di solito si intende la parte alta, vicino all’anca. Le zone sono due e la differenza conta, perché cambia l’intervento."
+     ],
+     "elenco": [
+      "Il collo del femore, il tratto che collega la testa al resto dell’osso. Se la frattura è scomposta, la testa può non ricevere più sangue.",
+      "La zona dei trocanteri, appena sotto. Qui il sangue arriva bene e l’osso può guarire, se viene tenuto fermo."
+     ],
+     "chiusura": "Alla base c’è quasi sempre l’osteoporosi: l’osso è fragile e basta una caduta dalla propria altezza."
+    },
+    {
+     "titolo": "Perché entro 48 ore",
+     "paragrafi": [
+      "Le linee guida indicano di operare entro 48 ore dal ricovero, se le condizioni lo permettono. La ragione non è la frattura in sé, è il letto. A 80 anni ogni giorno disteso costa forza ai muscoli, favorisce le infezioni ai polmoni, le piaghe, i trombi e la confusione mentale.",
+      "Operare presto serve a rimettere in piedi la persona presto. A volte qualche ora in più è necessaria: per un anticoagulante, uno scompenso del cuore, un’infezione. In quel caso l’attesa ha uno scopo e viene spiegata."
+     ]
+    },
+    {
+     "titolo": "Chiodo o protesi",
+     "paragrafi": [
+      "Se si rompe il collo e la frattura è scomposta, di solito si sostituisce la parte rotta con una protesi, parziale o totale. Se la frattura è nella zona dei trocanteri, si usa un chiodo: entra nel canale del femore da un piccolo taglio sul fianco, e una o due viti arrivano fino alla testa per tenerla.",
+      "La posizione di quelle viti non è un dettaglio. Se sono troppo lontane dalla punta della testa, in un osso fragile possono farsi strada e uscire: si chiama cut-out, e può richiedere un nuovo intervento."
+     ]
+    },
+    {
+     "titolo": "Che cosa abbiamo studiato",
+     "paragrafi": [
+      "Con il mio reparto, l’Ortopedia del Di Venere diretta dal Dott. Vincenzo Caiaffa, e l’Università di Foggia abbiamo analizzato le fratture dei trocanteri trattate con un chiodo a doppia vite. Abbiamo misurato la distanza tra la punta delle viti e l’apice della testa, e l’abbiamo confrontata con quello che era successo dopo.",
+      "Il lavoro è uscito a giugno 2024 su Bone & Joint Open. Il messaggio pratico è semplice: quella distanza è un fattore di rischio e va controllata in sala, con le radiografie, prima di chiudere. Pochi millimetri, visti in tempo, contano."
+     ]
+    },
+    {
+     "titolo": "Il giorno dopo",
+     "paragrafi": [
+      "La parte che sorprende i familiari è questa: il giorno dopo l’intervento, quando si può, ci si siede. Spesso si prova ad alzarsi, con il fisioterapista e un deambulatore. Fa paura, e un po’ di dolore c’è. Ma l’impianto è messo proprio per permetterlo.",
+      "Il dolore va trattato bene, perché chi ha male non si muove. Se una persona anziana diventa confusa, agitata o molto assonnata dopo l’intervento, lo dica subito al personale: è il delirium, è frequente e si può affrontare."
+     ]
+    },
+    {
+     "titolo": "Che cosa possono fare i familiari",
+     "paragrafi": [
+      "Molto, e fin dalle prime ore."
+     ],
+     "elenco": [
+      "Portare occhiali, apparecchio acustico e dentiera: senza, la confusione aumenta.",
+      "Portare l’elenco preciso delle medicine, con le dosi.",
+      "Dire come camminava prima: da sola, con il bastone, solo in casa.",
+      "Restare vicini nei primi giorni, ricordare la data e il luogo, parlare delle cose di sempre.",
+      "Pensare subito alla casa: chi la aiuta, dove dorme, com’è il bagno."
+     ]
+    },
+    {
+     "titolo": "Tornerà a camminare come prima?",
+     "paragrafi": [
+      "È la domanda che tutti fanno, e merita una risposta onesta. Una parte delle persone torna al livello di prima, altre camminano ma con un aiuto in più, altre perdono parte dell’autonomia. Conta soprattutto come stava prima della caduta, quanto è stata rapida la ripresa e quanto è seguita la riabilitazione.",
+      "I progressi più grandi si vedono nei primi tre mesi, ma si continua a migliorare anche dopo. Mangiare abbastanza proteine, muoversi ogni giorno e non restare soli fa una differenza vera."
+     ]
+    },
+    {
+     "titolo": "Evitare la seconda frattura",
+     "paragrafi": [
+      "Chi si è rotto un femore ha un rischio più alto di rompere altro. Eppure molti tornano a casa senza una cura per l’osteoporosi. Chieda sempre: «E per l’osso, che cosa facciamo?». Servono di solito una valutazione della vitamina D e del calcio, e un farmaco scelto con il medico.",
+      "Poi c’è la casa. Via i tappeti che scivolano, una luce accesa di notte tra il letto e il bagno, una maniglia vicino al water e nella doccia, scarpe chiuse al posto delle ciabatte. E un controllo della vista e delle medicine che danno sonno o abbassano la pressione."
+     ]
+    },
+    {
+     "titolo": "Se succede in casa",
+     "paragrafi": [
+      "Dopo una caduta, se la persona ha dolore all’inguine e non riesce ad appoggiare la gamba, non la faccia alzare. La copra, chiami il 118 e non le dia da mangiare o da bere: potrebbe dover essere operata. Annoti l’ora della caduta e le medicine del giorno. Sono le prime cose che Le chiederemo."
+     ]
+    }
+   ]
+  }
+ ],
+ "instagram": {
+  "handle": "dott.michelecoviello_ortopedico",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "gradi",
+    "titolo": "Fa male solo tra 60 e 120 gradi?",
+    "didascalia": "Alzi il braccio di lato, piano. Se il dolore arriva a metà e poi si riduce, si chiama arco doloroso: borsa e tendine passano nel punto più stretto. Non è una diagnosi, ma è la prima cosa da raccontarmi in visita.",
+    "hashtag": "#spalla #ortopedia #bari"
+   },
+   {
+    "stile": "prova",
+    "titolo": "Tendine rotto o spalla congelata?",
+    "punti": [
+     [
+      "Da solo",
+      "non sale in nessuno dei due casi"
+     ],
+     [
+      "Con aiuto",
+      "sale: penso al tendine"
+     ],
+     [
+      "Con aiuto",
+      "resta fermo: penso alla capsula"
+     ]
+    ],
+    "didascalia": "Una prova semplice, che in visita faccio sempre. Poi servono la visita vera e l’ecografia per capire.",
+    "hashtag": "#spallacongelata #cuffiadeirotatori"
+   },
+   {
+    "stile": "foto",
+    "immagine": "/coviello-rfxt/img/portogallo.webp",
+    "titolo": "In sala, a imparare",
+    "didascalia": "Portogallo, Hospital da Luz Arrábida, con il Dr. Alcindo Silva. Guardare come opera chi lo fa da più tempo è il modo migliore per tornare a casa con qualcosa di utile.",
+    "hashtag": "#chirurgiaortopedica #formazione"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": null,
+  "luoghi": [
+   {
+    "tipo": "Studio AlbaMed",
+    "nome": "Studio AlbaMed",
+    "breve": "Piazza Giulio Cesare 30",
+    "indirizzo": "Piazza Giulio Cesare 30",
+    "citta": "Bari",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio AlbaMed di Bari"
+   },
+   {
+    "tipo": "Therapia",
+    "nome": "Therapia",
+    "breve": "Vico Modugno",
+    "indirizzo": "Vico Modugno",
+    "citta": "Bitonto",
+    "mappa": true,
+    "principale": true,
+    "frase": "Therapia a Bitonto"
+   },
+   {
+    "tipo": "Studio Beato Giacomo",
+    "nome": "Studio Beato Giacomo",
+    "breve": "Via Santa Maria Goretti 30",
+    "indirizzo": "Via Santa Maria Goretti 30",
+    "citta": "Bitetto",
+    "mappa": true,
+    "principale": true,
+    "frase": "lo studio Beato Giacomo di Bitetto"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Mi racconti fin dove arriva.",
+  "testo": "Scriva o chiami. Alla visita porti radiografie, ecografie e risonanze, anche vecchie, e l’elenco delle medicine.",
+  "telefono": "+393938165088",
+  "telefonoLabel": "393 816 5088",
+  "chiamaLabel": "il numero diretto",
+  "whatsapp": "393938165088",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita ortopedica",
+  "calendario": {
+   "titolo": "Scelga giorno e orario",
+   "intro": "Mi dica quando e dove preferisce: La ricontatto per confermare.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "notaOrari": "Orari indicativi, da confermare con lo studio scelto.",
+   "tipi": [
+    "Prima visita",
+    "Visita di controllo",
+    "Visita a domicilio"
+   ],
+   "motivi": [
+    "Dolore alla spalla",
+    "Spalla bloccata",
+    "Cuffia dei rotatori",
+    "Spalla che esce",
+    "Mano e polso",
+    "Ginocchio",
+    "Anca",
+    "Piede",
+    "Infiltrazioni e PRP",
+    "Trauma o frattura",
+    "Altro"
+   ],
+   "motiviFrase": [
+    "un dolore alla spalla",
+    "una spalla bloccata",
+    "una lesione della cuffia dei rotatori",
+    "una spalla instabile",
+    "un problema alla mano",
+    "un problema al ginocchio",
+    "un problema all’anca",
+    "un problema al piede",
+    "valutare un’infiltrazione",
+    "un trauma recente",
+    "un altro problema ortopedico"
+   ],
+   "luoghi": [
+    {
+     "nome": "Bari · Studio AlbaMed",
+     "frase": "lo studio AlbaMed di Bari"
+    },
+    {
+     "nome": "Bitonto · Therapia",
+     "frase": "Therapia a Bitonto"
+    },
+    {
+     "nome": "Bitetto · Studio Beato Giacomo",
+     "frase": "lo studio Beato Giacomo di Bitetto"
+    }
+   ],
+   "privacy": null,
+   "privacyTesto": "I dati inseriti servono solo a preparare il messaggio di richiesta: non vengono salvati da questa pagina.",
+   "notePlaceholder": "Per esempio da quanto tempo ha il disturbo e fin dove riesce ad alzare il braccio"
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#EDF3F0",
+   "ink": "#112523",
+   "muted": "#546A66",
+   "line": "#D3DFDA",
+   "brand": "#1F4B49",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#E2572F",
+   "deep": "#0E2A29",
+   "deep-ink": "#BCD2CB",
+   "urgenza": "#D8452E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,500..900&family=Rethink+Sans:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Big Shoulders",
+  "fontTesti": "Rethink Sans",
+  "fontUi": "Rethink Sans",
+  "favicon": "/coviello-rfxt/img/marchio-q.png"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. Modello della spalla: Z-Anatomy e BodyParts3D, licenza CC BY-SA 4.0, adattato.",
+ "fonti": {
+  "brand": "/coviello-rfxt/brand/brand.json",
+  "pagine": [
+   "https://www.ortopedicobaricoviello.com/",
+   "https://www.ortopedicobaricoviello.com/curriculum",
+   "https://www.ortopedicobaricoviello.com/fisioterapia",
+   "https://www.ortopedicobaricoviello.com/prestazioni",
+   "https://www.ortopedicobaricoviello.com/sedi",
+   "https://www.ortopedicobaricoviello.com/in-evidenza"
+  ]
+ },
+ "luoghi": [
+  {
+   "id": "bari",
+   "nome": "Bari",
+   "centro": "Studio AlbaMed",
+   "indirizzo": "Piazza Giulio Cesare 30",
+   "cap": "70124",
+   "citta": "Bari",
+   "tel": "+393202799285",
+   "telLabel": "320 279 9285",
+   "frase": "lo studio AlbaMed di Bari"
+  },
+  {
+   "id": "bitonto",
+   "nome": "Bitonto",
+   "centro": "Therapia",
+   "indirizzo": "Vico Modugno",
+   "cap": "70032",
+   "citta": "Bitonto",
+   "tel": "+390803718708",
+   "telLabel": "080 371 8708",
+   "frase": "Therapia a Bitonto"
+  },
+  {
+   "id": "bitetto",
+   "nome": "Bitetto",
+   "centro": "Studio Beato Giacomo",
+   "indirizzo": "Via Santa Maria Goretti 30",
+   "cap": "",
+   "citta": "Bitetto",
+   "tel": "+393381504092",
+   "telLabel": "338 150 4092",
+   "frase": "lo studio Beato Giacomo di Bitetto"
+  }
+ ],
+ "tappe": [
+  {
+   "titolo": "Il braccio comincia a salire",
+   "testo": "Il sovraspinato avvia il movimento e tiene la testa dell’omero centrata, mentre il deltoide la tira in alto. Se il tendine è malato, spesso il primo dolore si sente qui.",
+   "da": 0,
+   "gradi": 40
+  },
+  {
+   "titolo": "L’arco doloroso",
+   "testo": "Tra 60 e 120 gradi il tendine passa nello spazio più stretto, sotto l’acromion. Se fa male in questo tratto e poi il dolore si riduce, penso alla borsa e alla cuffia.",
+   "da": 60,
+   "gradi": 105
+  },
+  {
+   "titolo": "Da qui sale anche la scapola",
+   "testo": "Per arrivare in alto non basta la spalla. Ruota la scapola, si solleva la clavicola. Una scapola che non accompagna il braccio ne limita la corsa.",
+   "da": 120,
+   "gradi": 170
+  },
+  {
+   "titolo": "Dietro, la cuffia",
+   "testo": "Sovraspinato, sottospinato, piccolo rotondo e, davanti, il sottoscapolare. Quattro muscoli, quattro tendini attorno alla testa dell’omero. In visita li provo uno per uno.",
+   "da": 60,
+   "gradi": 60
+  },
+  {
+   "titolo": "E quando si blocca",
+   "testo": "Nella spalla congelata la capsula si infiamma e si irrigidisce. Il braccio si ferma presto, anche se a sollevarlo sono io.",
+   "da": 70,
+   "gradi": 70
+  }
+ ],
+ "spalle": [
+  {
+   "id": "libera",
+   "nome": "Sana",
+   "max": 175,
+   "aiuto": 175,
+   "titolo": "Si alza fino in cima",
+   "testo": "Lo trascini in alto: omero, scapola e clavicola si muovono insieme, senza scatti.",
+   "gira": "La mano può ruotare in fuori con il braccio alzato, come per lanciare una palla.",
+   "fare": "Se la Sua arriva fin qui su entrambi i lati e senza dolore, è un buon segno.",
+   "motivo": "spalla",
+   "art": null
+  },
+  {
+   "id": "conflitto",
+   "nome": "Borsite e conflitto",
+   "max": 175,
+   "aiuto": 175,
+   "titolo": "Fa male a metà strada",
+   "testo": "Il braccio arriva in alto, ma tra 60 e 120 gradi la borsa e il tendine vengono compressi. È il punto che duole quando si prende un piatto dalla credenza.",
+   "gira": "Ruotando in fuori, lo spazio sotto l’acromion si libera un po’.",
+   "fare": "Di solito si comincia da esercizi mirati e farmaci per periodi brevi. L’infiltrazione ecoguidata si valuta caso per caso. L’artroscopia non è il primo passo.",
+   "motivo": "spalla",
+   "art": "/coviello-rfxt/blog/dolore-spalla-alzare-braccio"
+  },
+  {
+   "id": "cuffia",
+   "nome": "Tendine rotto",
+   "max": 75,
+   "aiuto": 170,
+   "titolo": "Da solo non sale",
+   "testo": "Il sovraspinato è lesionato: il braccio si ferma presto. Ora provi ad aiutarlo con l’altra mano. L’articolazione è libera, manca chi la muove.",
+   "gira": "In rotazione la forza diminuisce: è uno dei test che faccio in visita.",
+   "fare": "Ecografia e, se serve, risonanza. Poi si decide: riabilitazione oppure riparazione in artroscopia, secondo l’età, il tipo di lesione e che cosa Lei deve fare con quel braccio.",
+   "motivo": "cuffia",
+   "art": "/coviello-rfxt/blog/dolore-spalla-alzare-braccio"
+  },
+  {
+   "id": "congelata",
+   "nome": "Spalla congelata",
+   "max": 65,
+   "aiuto": 70,
+   "titolo": "Non sale nemmeno con l’aiuto",
+   "testo": "La capsula è rigida. Provi ad aiutare il braccio: si ferma quasi allo stesso punto. È la differenza più utile rispetto a un tendine rotto.",
+   "gira": "La rotazione in fuori è spesso il primo movimento che si perde.",
+   "fare": "Farmaci, infiltrazioni ed esercizi graduali, con pazienza: può richiedere molti mesi. L’artroscopia si considera se il resto non basta.",
+   "motivo": "congelata",
+   "art": "/coviello-rfxt/articolo"
+  },
+  {
+   "id": "instabile",
+   "nome": "Spalla che esce",
+   "max": 175,
+   "aiuto": 175,
+   "titolo": "Il movimento c’è, la fiducia no",
+   "testo": "Alzi il braccio a 90 gradi e poi lo ruoti in fuori: la testa dell’omero scivola in avanti. È la posizione in cui molti sentono che la spalla sta per uscire.",
+   "gira": "Così la testa dell’omero spinge in avanti contro il cercine, l’anello che la trattiene.",
+   "fare": "Dopo la prima lussazione si valutano età, sport e danni al cercine. Si lavora sui muscoli. Se la spalla continua a uscire si discute l’intervento.",
+   "motivo": "lussata",
+   "art": null
+  }
+ ],
+ "zone": [
+  {
+   "id": "spalla",
+   "nome": "Spalla",
+   "testo": "È l’articolazione che ho studiato di più: tre periodi in Inghilterra e un master dedicato. La diagnosi parte dalla visita e dall’ecografia. Quando si opera, spesso si può fare in artroscopia, con piccoli accessi.",
+   "punti": [
+    "Cuffia dei rotatori",
+    "Conflitto e borsite",
+    "Spalla congelata",
+    "Instabilità",
+    "Fratture"
+   ],
+   "foto": "/coviello-rfxt/img/r-spalla.webp",
+   "motivo": "spalla",
+   "art": "/coviello-rfxt/articolo"
+  },
+  {
+   "id": "mano",
+   "nome": "Mano e gomito",
+   "testo": "Formicolio di notte, un dito che scatta, un pollice che fa male a girare la chiave. Quando serve operare, molti di questi interventi si fanno in day service, e si torna a casa in giornata.",
+   "punti": [
+    "Tunnel carpale",
+    "Dito a scatto",
+    "De Quervain",
+    "Dupuytren",
+    "Cisti",
+    "Tunnel cubitale"
+   ],
+   "foto": "/coviello-rfxt/img/r-benda.webp",
+   "motivo": "mano",
+   "art": null
+  },
+  {
+   "id": "ginocchio",
+   "nome": "Ginocchio",
+   "testo": "Menischi e legamento crociato si trattano in artroscopia, quando serve. Per l’artrosi si comincia da esercizio, peso e infiltrazioni. La protesi arriva quando il dolore limita la vita di ogni giorno.",
+   "punti": [
+    "Menischi",
+    "Crociato anteriore",
+    "Artrosi",
+    "Protesi"
+   ],
+   "foto": "/coviello-rfxt/img/r-ghiaccio.webp",
+   "motivo": "ginocchio",
+   "art": null
+  },
+  {
+   "id": "anca",
+   "nome": "Anca",
+   "testo": "Artrosi dell’anca e fratture del femore. Sulle fratture dell’anziano ho condotto uno studio nel mio reparto: quello che ho visto lì guida il modo in cui lavoro.",
+   "punti": [
+    "Artrosi",
+    "Protesi",
+    "Fratture del femore"
+   ],
+   "foto": "/coviello-rfxt/img/r-sala.webp",
+   "motivo": "anca",
+   "art": "/coviello-rfxt/blog/frattura-femore-anziano"
+  },
+  {
+   "id": "piede",
+   "nome": "Piede",
+   "testo": "Valuto come appoggia, come cammina e quale scarpa porta. Non ogni alluce valgo va operato: conta quanto fa male, non quanto è storto.",
+   "punti": [
+    "Alluce valgo",
+    "Dita a martello",
+    "Piede piatto",
+    "Neuroma di Morton"
+   ],
+   "foto": "/coviello-rfxt/img/r-medica.webp",
+   "motivo": "piede",
+   "art": null
+  },
+  {
+   "id": "traumi",
+   "nome": "Traumi",
+   "testo": "Distorsioni, lussazioni, fratture, tendini rotti. In ospedale me ne occupo ogni giorno. Dopo un trauma recente porti le radiografie e la lettera del pronto soccorso.",
+   "punti": [
+    "Fratture",
+    "Lussazioni",
+    "Tendine d’Achille",
+    "Lesioni muscolari"
+   ],
+   "foto": "/coviello-rfxt/img/r-artroscopio.webp",
+   "motivo": "trauma",
+   "art": null
+  }
+ ],
+ "listino": [
+  {
+   "id": "visita",
+   "nome": "Prima visita ortopedica",
+   "da": 130,
+   "frase": "una prima visita ortopedica",
+   "nota": ""
+  },
+  {
+   "id": "controllo",
+   "nome": "Visita di controllo",
+   "da": 100,
+   "frase": "una visita di controllo",
+   "nota": ""
+  },
+  {
+   "id": "eco",
+   "nome": "Ecografia",
+   "da": 50,
+   "frase": "un’ecografia",
+   "nota": "insieme alla visita"
+  },
+  {
+   "id": "infil",
+   "nome": "Infiltrazione",
+   "da": 70,
+   "frase": "un’infiltrazione",
+   "nota": ""
+  },
+  {
+   "id": "ecoinf",
+   "nome": "Infiltrazione ecoguidata",
+   "da": 130,
+   "frase": "un’infiltrazione ecoguidata",
+   "nota": ""
+  },
+  {
+   "id": "prp",
+   "nome": "Infiltrazione di PRP",
+   "da": 250,
+   "frase": "un’infiltrazione di PRP",
+   "nota": ""
+  },
+  {
+   "id": "bend",
+   "nome": "Bendaggio funzionale",
+   "da": 50,
+   "frase": "un bendaggio funzionale",
+   "nota": ""
+  },
+  {
+   "id": "medic",
+   "nome": "Medicazione o rimozione dei punti",
+   "da": 50,
+   "frase": "una medicazione",
+   "nota": ""
+  },
+  {
+   "id": "casa",
+   "nome": "Visita a domicilio",
+   "da": 150,
+   "frase": "una visita a domicilio",
+   "nota": ""
+  },
+  {
+   "id": "legale",
+   "nome": "Consulenza medico-legale",
+   "da": 250,
+   "frase": "una consulenza medico-legale",
+   "nota": ""
+  }
+ ],
+ "esercizi": [
+  {
+   "nome": "Pendolo",
+   "testo": "Si appoggi a un ripiano con l’altra mano e lasci pendere il braccio. La spalla resta morbida, il braccio oscilla piano.",
+   "sec": 30,
+   "rip": 2,
+   "come": "Movimento passivo: la spalla non lavora."
+  },
+  {
+   "nome": "Mani sul tavolo",
+   "testo": "Mani sul ripiano all’altezza dei fianchi. Cammini all’indietro fino a distendere la spalla, con il peso sui piedi.",
+   "sec": 30,
+   "rip": 3,
+   "come": "Senza arrivare al dolore."
+  },
+  {
+   "nome": "Bastone in fuori",
+   "testo": "Asciugamano sotto il gomito, bastone tra le mani. Con la mano sana spinga piano l’altra verso l’esterno.",
+   "sec": 5,
+   "rip": 5,
+   "come": "La spalla non si alza."
+  },
+  {
+   "nome": "Bastone dietro",
+   "testo": "Bastone dietro la schiena. Lo tiri piano verso il centro della colonna, tenga, poi rilassi.",
+   "sec": 30,
+   "rip": 2,
+   "come": "Senza arrivare al dolore."
+  },
+  {
+   "nome": "Puleggia",
+   "testo": "Da seduto, schiena dritta. La puleggia solleva il braccio con l’aiuto dell’altro. Tenga la posizione in alto.",
+   "sec": 15,
+   "rip": 3,
+   "come": "Tenga 10-15 secondi."
+  },
+  {
+   "nome": "Alla porta",
+   "testo": "Avambraccio lungo il telaio, gomito a 90 gradi. Ruoti il corpo piano finché sente tirare davanti.",
+   "sec": 30,
+   "rip": 2,
+   "come": "Stretching avanzato: solo se glielo ho indicato."
+  }
+ ],
+ "storia": [
+  {
+   "anno": "Laurea",
+   "titolo": "Medicina, a Bari",
+   "testo": "Laurea con lode all’Università Aldo Moro. Poi la specializzazione in Ortopedia al Policlinico.",
+   "foto": null,
+   "alt": "",
+   "did": ""
+  },
+  {
+   "anno": "Specialità",
+   "titolo": "Cinque ospedali",
+   "testo": "Altamura, Molfetta, San Paolo, Monopoli, Di Venere: ho finito la specializzazione lavorando nei reparti della provincia.",
+   "foto": null,
+   "alt": "",
+   "did": ""
+  },
+  {
+   "anno": "2023–2025",
+   "titolo": "La spalla, in Inghilterra",
+   "testo": "Tre periodi tra Londra e Reading con il Dott. Giuseppe Sforza e il Prof. Ofer Levy, che ha ideato una propria protesi di spalla.",
+   "foto": "/coviello-rfxt/img/reading.webp",
+   "alt": "Il Dott. Coviello con il Prof. Ofer Levy al Berkshire Independent Hospital di Reading",
+   "did": "Con il Prof. Ofer Levy, al centro. Berkshire Independent Hospital, Reading"
+  },
+  {
+   "anno": "Dottorato",
+   "titolo": "La ricerca",
+   "testo": "Dottorato in Neuroscienze all’Università di Foggia. Presento i dati del reparto ai congressi e insegno all’Università di Bari.",
+   "foto": "/coviello-rfxt/img/podio.webp",
+   "alt": "Il Dott. Coviello al podio di un congresso",
+   "did": "Sul podio: navigazione computerizzata nelle fratture di femore"
+  },
+  {
+   "anno": "2026",
+   "titolo": "Spalla e gomito",
+   "testo": "Master di secondo livello all’UniCamillus di Roma e abilitazione scientifica nazionale come professore associato di Ortopedia.",
+   "foto": "/coviello-rfxt/img/portogallo.webp",
+   "alt": "Il Dott. Coviello in sala operatoria con il Dr. Alcindo Silva",
+   "did": "Con il Dr. Alcindo Silva, al centro. Hospital da Luz Arrábida, Portogallo"
+  }
+ ],
+ "studi": [
+  {
+   "anno": "2025",
+   "rivista": "Eur Rev Med Pharmacol Sci",
+   "titolo": "Tiroide e fratture del femore prossimale nell’anziano",
+   "nota": "Che cosa succede agli ormoni della tiroide dopo la frattura, e se aiuta a prevedere il decorso.",
+   "url": "https://www.europeanreview.org/article/37097"
+  },
+  {
+   "anno": "2024",
+   "rivista": "Bone & Joint Open",
+   "titolo": "Quanto conta la posizione della vite nel chiodo femorale",
+   "nota": "Lo studio nato nel mio reparto, sulle fratture operate entro 48 ore dal ricovero.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38823797/"
+  },
+  {
+   "anno": "2023",
+   "rivista": "Musculoskeletal Surgery",
+   "titolo": "PRP e onde d’urto nella tendinosi del sovraspinato",
+   "nota": "Una singola infiltrazione a confronto con le onde d’urto. È risultata non inferiore.",
+   "url": null
+  },
+  {
+   "anno": "2023",
+   "rivista": "Minerva Orthopedics",
+   "titolo": "Gomito instabile: due tecniche a confronto",
+   "nota": "Revisione sulla ricostruzione del legamento collaterale ulnare.",
+   "url": null
+  }
+ ],
+ "video": [
+  {
+   "id": "JP2qvLszVQ0",
+   "titolo": "Capsulite adesiva, in due parole",
+   "foto": "/coviello-rfxt/img/v-congelata.webp",
+   "sotto": "La spalla congelata"
+  },
+  {
+   "id": "f04AqR4R-Nk",
+   "titolo": "L’intervista sul PRP",
+   "foto": "/coviello-rfxt/img/v-prp.webp",
+   "sotto": "A Therapia, Bitonto"
+  }
+ ]
+}

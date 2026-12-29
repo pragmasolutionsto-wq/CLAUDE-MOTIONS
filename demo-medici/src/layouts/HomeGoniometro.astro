@@ -1,0 +1,231 @@
+---
+// Layout "goniometro" (prima demo: Dott. Michele Coviello, chirurgo ortopedico, Bari). Costruito sul goniometro che tiene nel taschino del camice nella sua foto.
+// La foto si ingrandisce sul taschino, lo strumento diventa 3D e misura una spalla vera (scripts/spalla3d.ts) mentre il braccio sale.
+// Big Shoulders + Rethink Sans, verde scuro del logo #1F4B49, segno arancio #E2572F, angoli vivi. Prefisso CSS go-.
+// Interattivi: spalla 3D da alzare (5 quadri, aiuto, rotazione), goniometro col telefono (sensore di movimento) o a mano, esercizi con timer, listino con somma, prenotazione WhatsApp.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, nomeCompleto, type Medico } from '../lib/medici';
+
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any;
+const foto = x.foto; const P = x.prenota; const ig = x.instagram; const I = `/${m.slug}/img/`;
+const tappe = x.tappe as any[]; const spalle = x.spalle as any[]; const zone = x.zone as any[]; const listino = x.listino as any[]; const eser = x.esercizi as any[]; const storia = x.storia as any[];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const wa = (t: string) => `https://wa.me/${P.whatsapp}?text=${encodeURIComponent(t)}`;
+const waBase = wa('Buongiorno Dottore, vorrei prenotare una visita ortopedica.');
+const nav = [['La spalla', '#muova'], ['Si misuri', '#misura'], ['Cosa curo', '#aree'], ['Prezzi', '#come-lavoro'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi'], ['Articoli', '#articoli']];
+const h2 = 'go-h2 font-head';
+// quadrante: 0° in basso, sale da entrambi i lati fino a 180° in alto
+const pt = (g: number, r: number, s = -1) => [+(s * r * Math.sin((g * Math.PI) / 180)).toFixed(2), +(r * Math.cos((g * Math.PI) / 180)).toFixed(2)];
+const tacche = [-1, 1].flatMap((s) => Array.from({ length: 91 }, (_, i) => { const g = i * 2, l = g % 10 === 0 ? 13 : g % 10 === 4 || g % 10 === 6 ? 6 : 8; const [a, b] = pt(g, 190, s), [c, d] = pt(g, 190 - l, s); return { a, b, c, d, f: g % 10 === 0 }; }));
+const numeri = [-1, 1].flatMap((s) => [0, 30, 60, 90, 120, 150, 180].filter((g) => s < 0 || (g && g < 180)).map((g) => { const [a, b] = pt(g, 158, s); return { g, a, b }; }));
+const arco = (a: number, b: number, r: number) => { const [x1, y1] = pt(a, r), [x2, y2] = pt(b, r); return `M${x1} ${y1}A${r} ${r} 0 0 1 ${x2} ${y2}`; };
+const minuti = (e: any) => `${e.sec} secondi, ${e.rip} volte`;
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 border-b border-line bg-white" style="top:var(--banner-h)">
+    <div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+      <a href={`/${m.slug}`} class="flex min-w-0 items-center gap-2 sm:gap-3">
+        <img src={`${I}marchio-verde.png`} alt="" width="420" height="183" class="h-[26px] w-auto shrink-0 sm:h-9" />
+        <span class="min-w-0 leading-none"><span class="block truncate font-head text-[19px] font-bold sm:text-[24px]">{nomeCompleto(m)}</span><span class="mt-1 block truncate text-[12.5px] text-muted">Chirurgo ortopedico, Bari</span></span>
+      </a>
+      <nav class="hidden items-center gap-6 text-[15px] font-medium text-ink/80 xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+      <div class="flex shrink-0 items-center gap-5">
+        <a href={telHref(P.telefono)} class="hidden text-[15px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a>
+        <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15px]">Prenoti</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- APERTURA: dalla foto al goniometro -->
+    <section class="go-scena" data-scena aria-label="Come misuro una spalla">
+      <div class="go-hero" data-hero-section data-hero>
+        <div class="go-foto" data-foto>
+          <img src={foto.ritratto} alt={foto.ritrattoAlt} width="1300" height="1629" fetchpriority="high" data-foto-img />
+          <svg class="go-mira" data-mira viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="none" stroke="var(--c-brand2)" stroke-width="3" stroke-dasharray="289" data-mira-c /></svg>
+        </div>
+        <div class="go-testo" data-testo>
+          <h1 class="go-h1 font-head">{['Fin dove', 'arriva il Suo', 'braccio?'].map((r) => <span class="go-riga"><span data-riga>{r}</span></span>)}</h1>
+          <p class="mt-4 max-w-[33rem] text-[16.5px] leading-relaxed text-ink/85 sm:text-[18px]" data-entra>{m.hero.testo}</p>
+          <div class="go-box mt-6" data-entra data-booking data-wa={P.whatsapp} data-email="" data-oggetto={P.oggettoMail} data-saluto="Dottore">
+            <label class="go-sel"><span>Per che cosa</span><select data-motivo-select>{(x.motivi as any[]).map((k) => <option value={k.frase}>{k.nome}</option>)}</select></label>
+            <label class="go-sel"><span>Dove</span><select data-sede-select>{(x.luoghi as any[]).map((l) => <option value={l.frase}>{l.nome}, {l.centro}</option>)}</select></label>
+            <a data-prenota href={waBase} target="_blank" rel="noopener" class="btn btn-primary"><Icona nome="commento" /> {m.hero.ctaPrenota}</a>
+          </div>
+        </div>
+      </div>
+      <div class="go-palco" data-palco>
+        <div class="go-tela" data-tela><canvas data-canvas aria-hidden="true"></canvas><img class="go-poster" data-poster src={`${I}spalla-libera.webp`} alt="Le ossa e i muscoli della spalla destra" width="1200" height="1000" loading="lazy" /></div>
+        <p class="go-gradi font-head" data-gradi aria-hidden="true"><span data-gradi-n>10</span>°</p>
+        <ol class="go-tappe" data-tappe>
+          {tappe.map((t) => <li data-t><p class="go-da font-head">{t.gradi === t.da ? `${t.da}°` : `${t.da}°–${t.gradi === 40 ? 60 : t.gradi === 105 ? 120 : 180}°`}</p><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}
+        </ol>
+        <a href="#muova" class="go-salta" data-salta>Salti e provi Lei</a>
+      </div>
+    </section>
+
+    <!-- LA MUOVA LEI -->
+    <section id="muova" class="go-muova" aria-labelledby="t-muova">
+      <div class="go-muova__testa"><h2 id="t-muova" class={h2} data-reveal>Ora la muova Lei</h2><p class="max-w-xl text-[17px] leading-relaxed text-ink/80">Scelga un problema e trascini il braccio verso l’alto. Vedrà dove si ferma, e perché.</p></div>
+      <div class="go-quadri" role="group" aria-label="Scelga il problema">{spalle.map((s, i) => <button type="button" data-quadro={s.id} aria-pressed={String(i === 0)}>{s.nome}</button>)}</div>
+      <div class="go-banco" data-banco>
+        <div class="go-prova" data-prova>
+          <canvas data-canvas2 aria-hidden="true"></canvas><img class="go-poster" data-poster2 src={`${I}spalla-libera.webp`} alt="La spalla destra vista davanti" width="1200" height="1000" loading="lazy" />
+          <p class="go-lettura font-head" data-lettura><span data-n>10</span>°</p>
+          <p class="go-segnale" data-segnale role="status"></p>
+          <button type="button" class="go-mano" data-mano aria-label="Trascini il braccio. Con la tastiera usi il cursore sotto."><Icona nome="dx" class="h-5 w-5 -rotate-90" /></button>
+          <div class="go-viste" role="group" aria-label="Punto di vista">{[['davanti', 'Davanti'], ['dietro', 'Dietro'], ['vicino', 'Da vicino']].map(([k, t], i) => <button type="button" data-vista={k} aria-pressed={String(i === 0)}>{t}</button>)}</div>
+        </div>
+        <div class="go-comandi">
+          <label class="block"><span class="flex items-baseline justify-between text-[15px] font-semibold"><span>Alzi il braccio</span><span class="tabular-nums" data-r-n>10°</span></span><input type="range" class="go-range" min="10" max="175" value="10" data-alza /></label>
+          <div class="go-interr">
+            <button type="button" data-aiuto aria-pressed="false"><b>Con l’aiuto</b><span>Lo sollevo io</span></button>
+            <button type="button" data-ruota aria-pressed="false"><b>Ruoti in fuori</b><span>Come per pettinarsi</span></button>
+          </div>
+        </div>
+        <div class="go-scheda" data-scheda aria-live="polite">
+          <h3 class="font-head" data-s-titolo>{spalle[0].titolo}</h3>
+          <p data-s-testo>{spalle[0].testo}</p>
+          <p class="go-gira" data-s-gira>{spalle[0].gira}</p>
+          <p class="go-fare" data-s-fare>{spalle[0].fare}</p>
+          <p class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3"><a href={waBase} target="_blank" rel="noopener" class="btn btn-primary" data-s-wa><Icona nome="commento" /> Me ne parli</a><a href={`/${m.slug}/articolo`} class="font-semibold text-brand hover:underline" data-s-art hidden>Legga l’articolo</a></p>
+        </div>
+      </div>
+      <script type="application/json" data-spalle set:html={JSON.stringify(spalle.map((s) => ({ ...s, frase: (x.motivi as any[]).find((k) => k.id === s.motivo).frase })))} />
+    </section>
+
+    <!-- IL TELEFONO COME GONIOMETRO -->
+    <section id="misura" class="go-misura" aria-labelledby="t-misura">
+      <div class="go-misura__in">
+        <div class="go-misura__t">
+          <h2 id="t-misura" class={h2} data-reveal>Misuri la Sua spalla</h2>
+          <p class="mt-5 max-w-[34rem] text-[17.5px] leading-relaxed text-deep-ink" data-solo-tel hidden>Il telefono sente quanto si inclina. Lo tenga in mano, braccio lungo il fianco, prema il pulsante e alzi il braccio di lato, piano, fin dove riesce.</p>
+          <p class="mt-5 max-w-[34rem] text-[17.5px] leading-relaxed text-deep-ink" data-solo-pc>Apra questa pagina dal telefono: diventa un goniometro. Da qui può trascinare la lancetta fin dove arriva il Suo braccio, prima uno e poi l’altro.</p>
+          <div class="go-lati" role="group" aria-label="Quale braccio">{[['destro', 'Destro'], ['sinistro', 'Sinistro']].map(([k, t], i) => <button type="button" data-lato={k} aria-pressed={String(i === 0)}><span>{t}</span><b class="font-head" data-val={k}>–</b></button>)}</div>
+          <button type="button" class="btn go-sensore" data-sensore hidden>Cominci con il destro</button>
+          <p class="go-esito" data-esito role="status">Segni il primo braccio.</p>
+          <a class="btn go-invia" data-invia href={waBase} target="_blank" rel="noopener" hidden><Icona nome="commento" /> Mi mandi la misura</a>
+          <p class="mt-6 max-w-[34rem] text-[14px] leading-relaxed text-deep-ink/80">È un’indicazione, non una misura clinica. Si fermi se sente dolore e non lo faccia dopo un trauma o un intervento recente.</p>
+        </div>
+        <div class="go-quadrante" data-quadrante>
+          <svg viewBox="-215 -215 430 430" role="img" aria-label="Quadrante del goniometro">
+            <circle r="205" class="q-lastra" /><circle r="190" class="q-filo" /><circle r="112" class="q-filo" />
+            {tacche.map((t) => <line x1={t.a} y1={t.b} x2={t.c} y2={t.d} class={t.f ? 'q-t f' : 'q-t'} />)}
+            {numeri.map((n) => <text x={n.a} y={n.b} class="q-n font-head" text-anchor="middle" dominant-baseline="central">{n.g}</text>)}
+            <path d="" class="q-altro" data-q-altro /><path d="" class="q-arco" data-q-arco />
+            <g data-q-lancia><line x1="0" y1="0" x2="0" y2="176" class="q-lancia" /><circle cx="0" cy="176" r="15" class="q-pomo" /></g><circle r="66" class="q-centro" />
+          </svg>
+          <p class="go-quadrante__n font-head"><span data-q-n>10</span>°</p>
+          <label class="sr-only" for="q-range">Gradi del braccio</label><input id="q-range" type="range" min="0" max="180" value="10" class="go-range go-range--chiaro" data-q-range />
+        </div>
+      </div>
+    </section>
+
+    <!-- COSA CURO -->
+    <section id="aree" class="px-4 py-16 sm:px-8 sm:py-24" aria-labelledby="t-aree">
+      <div class="mx-auto max-w-[1500px]">
+        <h2 id="t-aree" class={h2} data-reveal>Dove Le fa male?</h2>
+        <div class="go-zone mt-9" data-zone>
+          {zone.map((z, i) => (
+            <details name="zona" open={i === 0} data-zona={i}>
+              <summary><span class="font-head">{z.nome}</span></summary>
+              <div class="go-zona">
+                <img src={z.foto} alt="" width="1300" height="800" loading="lazy" />
+                <div><p class="text-[17.5px] leading-relaxed">{z.testo}</p><ul class="go-punti">{z.punti.map((p: string) => <li>{p}</li>)}</ul><p class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3"><a href="#prenota" class="btn btn-primary" data-motivo={(x.motivi as any[]).find((k) => k.id === z.motivo).frase}>Prenoti per questo</a>{z.art && <a href={z.art} class="font-semibold text-brand hover:underline">Legga l’articolo</a>}</p></div>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- PREZZI -->
+    <section id="come-lavoro" class="bg-surface px-4 py-16 sm:px-8 sm:py-24" aria-labelledby="t-prezzi">
+      <div class="mx-auto grid max-w-[1500px] gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-4"><h2 id="t-prezzi" class={h2} data-reveal>Quanto costa</h2><p class="mt-5 text-[17.5px] leading-relaxed text-ink/85">Spunti quello che Le serve. Il totale è il prezzo di partenza: quello preciso dipende dal caso, e glielo dico prima di procedere.</p><p class="mt-4 text-[17.5px] leading-relaxed text-ink/85">In ospedale, al Di Venere di Bari, opero con il Servizio sanitario nazionale.</p>
+          <div class="go-totale" data-totale><p class="font-head"><small>da</small> <span data-tot>130</span> €</p><p data-tot-voci class="text-[15px] text-deep-ink">Prima visita ortopedica</p><a href={wa('Buongiorno Dottore, vorrei prenotare una prima visita ortopedica.')} target="_blank" rel="noopener" class="btn" data-tot-wa><Icona nome="commento" /> Prenoti queste prestazioni</a></div>
+        </div>
+        <ul class="go-listino lg:col-span-8" data-listino>{listino.map((l, i) => <li><label><input type="checkbox" value={l.da} data-frase={l.frase} data-nome={l.nome} data-id={l.id} checked={i === 0} /><span class="go-spunta" aria-hidden="true"><Icona nome="check" class="h-4 w-4" /></span><span class="flex-1"><b>{l.nome}</b>{l.nota && <small>{l.nota}</small>}</span><span class="go-prezzo font-head"><small>da</small> {l.da} €</span></label></li>)}</ul>
+      </div>
+    </section>
+
+    <!-- CHI SONO -->
+    <section id="chi-sono" class="go-chi px-4 py-16 sm:px-8 sm:py-24" aria-labelledby="t-chi" data-chi>
+      <div class="mx-auto max-w-[1500px] lg:grid lg:grid-cols-12 lg:gap-12">
+        <div class="go-chi__f lg:col-span-5">
+          <h2 id="t-chi" class={h2} data-reveal>Chi sono</h2>
+          <p class="mt-5 max-w-[34rem] text-[18px] leading-relaxed">Lavoro all’Unità di Ortopedia dell’Ospedale Di Venere di Bari, diretta dal Dott. Vincenzo Caiaffa. Alla spalla ho dedicato gran parte della formazione, anche in Inghilterra, accanto a chi la opera da più tempo.</p>
+          <svg class="go-chi__g" viewBox="-215 -215 430 430" aria-hidden="true"><g data-chi-ruota><circle r="205" class="q-lastra" /><circle r="190" class="q-filo" />{tacche.map((t) => <line x1={t.a} y1={t.b} x2={t.c} y2={t.d} class={t.f ? 'q-t f' : 'q-t'} />)}</g><line x1="0" y1="-205" x2="0" y2="-120" class="q-lancia" /><text x="0" y="6" text-anchor="middle" dominant-baseline="central" class="go-chi__a font-head" data-chi-anno>{storia[0].anno}</text></svg>
+        </div>
+        <ol class="go-storia lg:col-span-7">{storia.map((s) => <li data-anno={s.anno}><p class="go-storia__a font-head">{s.anno}</p><h3 class="font-head">{s.titolo}</h3><p>{s.testo}</p>{s.foto && <figure><img src={s.foto} alt={s.alt} width="940" height="530" loading="lazy" /><figcaption>{s.did}</figcaption></figure>}</li>)}</ol>
+      </div>
+      <div class="mx-auto mt-16 max-w-[1500px]">
+        <h3 class="font-head text-[2.2rem] font-bold leading-none sm:text-[3rem]" data-reveal>Su che cosa ho fatto ricerca</h3>
+        <ul class="go-studi mt-6">{(x.studi as any[]).map((s) => <li><span class="font-head">{s.anno}</span><div><b>{s.titolo}</b><p>{s.nota}</p></div><p class="go-studi__r">{s.url ? <a href={s.url} target="_blank" rel="noopener">{s.rivista}</a> : s.rivista}</p></li>)}</ul>
+        <p class="mt-5 text-[15px] text-muted">Faccio parte di SIOT, OTODI, AO Trauma e SICSeG, la società italiana di chirurgia della spalla e del gomito. Eseguo ecografie muscoloscheletriche con formazione SIUMB.</p>
+      </div>
+    </section>
+
+    <!-- ESERCIZI + VIDEO -->
+    <section class="go-ese" aria-labelledby="t-ese" id="esercizi">
+      <div class="mx-auto grid max-w-[1500px] gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-5"><h2 id="t-ese" class={h2} data-reveal>Gli esercizi, con il tempo giusto</h2><p class="mt-5 max-w-lg text-[17.5px] leading-relaxed">Sono quelli che spiego a chi seguo. Faccia solo quelli che Le ho indicato. Deve sentire tirare, non fare male.</p>
+          <ul class="go-elenco" data-elenco>{eser.map((e, i) => <li><button type="button" data-ese={i} aria-pressed={String(i === 0)}><b>{e.nome}</b><span>{minuti(e)}</span></button></li>)}</ul></div>
+        <div class="go-timer lg:col-span-7" data-timer>
+          <svg viewBox="-215 -215 430 430" aria-hidden="true"><circle r="196" class="t-fondo" /><circle r="196" class="t-corsa" data-t-arco transform="rotate(-90)" pathLength="100" stroke-dasharray="0 100" />{tacche.filter((t) => t.f).map((t) => <line x1={t.a * 0.9} y1={t.b * 0.9} x2={t.c * 0.9} y2={t.d * 0.9} class="t-t" />)}</svg>
+          <div class="go-timer__c"><p class="font-head go-timer__n" data-t-n>{eser[0].sec}</p><p data-t-stato>secondi</p></div>
+          <div class="go-timer__t"><h3 class="font-head" data-t-nome>{eser[0].nome}</h3><p data-t-testo>{eser[0].testo}</p><p class="font-semibold" data-t-come>{eser[0].come}</p><p class="go-serie" data-t-serie aria-hidden="true">{Array.from({ length: eser[0].rip }, () => <i></i>)}</p><p class="flex flex-wrap gap-3"><button type="button" class="btn go-via" data-t-via>Avvii</button><button type="button" class="btn go-poi" data-t-poi>Il prossimo</button></p></div>
+        </div>
+        <script type="application/json" data-eserdati set:html={JSON.stringify(eser)} />
+      </div>
+      <div class="go-video mx-auto mt-14 max-w-[1500px]">{(x.video as any[]).map((v) => <button type="button" data-yt={v.id} aria-label={`Guardi il video: ${v.titolo}`}><img src={v.foto} alt="" width="900" height="506" loading="lazy" /><span class="go-video__t"><b class="font-head">{v.titolo}</b><span>{v.sotto}</span></span><i aria-hidden="true"><svg viewBox="0 0 20 20" width="20" height="20"><path d="M5 3l12 7-12 7z" fill="currentColor" /></svg></i></button>)}</div>
+    </section>
+
+    <!-- SEDI -->
+    <section id="sedi" class="px-4 py-16 sm:px-8 sm:py-24" aria-labelledby="t-sedi">
+      <div class="mx-auto max-w-[1500px]">
+        <h2 id="t-sedi" class={h2} data-reveal>Dove ricevo</h2>
+        <div class="go-sedi mt-9">{(x.luoghi as any[]).map((l) => <article><img src={`${I}${l.id}.webp`} alt="" width="545" height="545" loading="lazy" /><div><h3 class="font-head">{l.nome}</h3><p class="mt-1 text-[17px] font-semibold">{l.centro}</p><p class="text-[16px] text-ink/80">{l.indirizzo}<br />{[l.cap, l.citta].filter(Boolean).join(' ')}</p><p class="mt-3"><a href={telHref(l.tel)} class="font-semibold hover:text-brand">{l.telLabel}</a></p><p class="mt-4 flex flex-wrap gap-x-5 gap-y-2 font-semibold"><a href="#prenota" data-vai-sede={l.nome} class="text-brand hover:underline">Prenoti qui</a><a href={mapsHref(l.indirizzo, `${l.cap} ${l.citta} BA`)} target="_blank" rel="noopener" class="hover:text-brand">Apra la mappa</a></p></div></article>)}</div>
+        <div class="mt-6 grid gap-6 text-[16.5px] leading-relaxed md:grid-cols-2"><p class="border-t-2 border-brand pt-4"><b>In ospedale</b><br />Unità Operativa di Ortopedia, Ospedale Di Venere, Bari.</p><p class="border-t-2 border-brand pt-4"><b>A casa Sua</b><br />Se muoversi è difficile, vengo io. Mi scriva la zona e il motivo: la visita a domicilio parte da 150 €.</p></div>
+      </div>
+    </section>
+
+    <div class="stile-goniometro bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <!-- ARTICOLI + INSTAGRAM -->
+    <section id="articoli" class="px-4 py-16 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-[1500px]">
+        <div class="flex flex-wrap items-end justify-between gap-4"><h2 class={h2} data-reveal>Da leggere prima della visita</h2><a href={`/${m.slug}/blog`} class="font-semibold text-brand hover:underline">Tutti gli articoli</a></div>
+        <div class="go-art mt-9">{blog.map((b) => <a href={b.href}><img src={b.img} alt="" width="900" height="600" loading="lazy" /><span class="block"><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></span></a>)}</div>
+
+        <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="font-head text-[2.4rem] font-bold leading-none sm:text-[3.4rem]" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+        <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>
+          {ig.post.map((p: any) => (
+            <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto">
+              <header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14px] font-semibold">{ig.handle}</span></header>
+              {p.stile === 'gradi' && <div class="relative aspect-square overflow-hidden bg-surface"><svg viewBox="-215 -215 430 430" class="absolute -right-[34%] top-[16%] w-[104%]" aria-hidden="true">{tacche.map((t) => <line x1={t.a} y1={t.b} x2={t.c} y2={t.d} class={t.f ? 'q-t f' : 'q-t'} />)}<path d={arco(60, 120, 160)} fill="none" stroke="var(--c-brand2)" stroke-width="44" /><line x1="0" y1="0" x2={pt(90, 184)[0]} y2={pt(90, 184)[1]} stroke="var(--c-brand)" stroke-width="7" /><circle r="13" fill="var(--c-brand)" /></svg><p class="absolute left-6 right-6 top-6 font-head text-[2.5rem] font-extrabold leading-[.92] text-brand">{p.titolo}</p></div>}
+              {p.stile === 'prova' && <div class="flex aspect-square flex-col justify-between bg-brand p-6 text-white"><p class="font-head text-[2.7rem] font-extrabold leading-[.92]">{p.titolo}</p><ul>{p.punti.map((k: string[]) => <li class="flex items-baseline gap-4 border-t border-white/30 py-3"><span class="w-[6.2rem] shrink-0 font-head text-[1.6rem] font-bold leading-none">{k[0]}</span><span class="text-[15.5px] leading-snug">{k[1]}</span></li>)}</ul></div>}
+              {p.stile === 'foto' && <div class="flex aspect-square flex-col bg-brand2"><img src={p.immagine} alt="" width="584" height="486" loading="lazy" class="min-h-0 flex-1 object-cover object-[50%_60%]" /><p class="px-6 py-4 font-head text-[2.5rem] font-extrabold leading-[.92] text-ink">{p.titolo}</p></div>}
+              <p class="px-4 py-4 text-[14px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="go-fine" data-cta-finale>
+      <div class="go-fine__t"><h2 class="font-head">{P.titolo}</h2><p class="mt-5 max-w-lg text-[18px] leading-relaxed">{P.testo}</p><div class="mt-7 flex flex-wrap gap-3"><a href={waBase} target="_blank" rel="noopener" class="btn bg-white text-brand hover:bg-brand2 hover:text-ink"><Icona nome="commento" /> Scriva su WhatsApp</a><a href={telHref(P.telefono)} class="btn border border-white text-white hover:bg-white hover:text-brand"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div>
+      <div class="go-fine__f"><img src={`${I}orizzontale.webp`} alt="Il Dott. Michele Coviello" width="1300" height="999" loading="lazy" /></div>
+    </section>
+  </main>
+
+  <Footer m={m} />
+  <CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/goniometro.ts';</script>
+</Base>

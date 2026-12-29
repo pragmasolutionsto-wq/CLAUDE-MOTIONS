@@ -1,0 +1,25 @@
+{
+ "medico": "Dott. Michele Coviello",
+ "specialita": "Ortopedia e Traumatologia",
+ "sito": "https://www.ortopedicobaricoviello.com/",
+ "logo": "monogramma MC con la spalla dentro la C (sito): ricolorato su trasparente",
+ "colori": {
+  "verde_logo": "#274E4C",
+  "verde_pulsanti": "#1A4D0A"
+ },
+ "font_sito": "Oswald + Open Sans; demo: Big Shoulders + Rethink Sans",
+ "motivo": "il goniometro che tiene nel taschino del camice nella sua foto",
+ "contatti": {
+  "telefono": "393 816 5088",
+  "whatsapp": "393 816 5088 (link sul sito senza prefisso 39: corretto qui)",
+  "email": "michele.coviello@asl.bari.it (casella ASL: non usata nella demo)"
+ },
+ "sedi": [
+  "Studio AlbaMed, Piazza Giulio Cesare 30, Bari",
+  "Therapia, Vico Modugno, Bitonto",
+  "Studio Beato Giacomo, Via Santa Maria Goretti 30, Bitetto"
+ ],
+ "prezzi": "pagina Prestazioni del sito, tutti «da»",
+ "foto": "brand/foto. Reading e Portogallo: ritagliate per togliere gli adesivi delle storie Instagram. Foto di gruppo del reparto non usata (fotografo terzo).",
+ "modello3d": "Z-Anatomy / BodyParts3D, CC BY-SA 4.0"
+}
