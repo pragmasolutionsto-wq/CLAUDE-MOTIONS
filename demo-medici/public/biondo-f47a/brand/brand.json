@@ -1,0 +1,17 @@
+{
+ "medico": "Dott. Giovanni Biondo",
+ "fonte": "https://www.dermatologyforpassion.com/",
+ "logo": null,
+ "colori": {
+  "cuoio": "#A33F27 (poltrona e sottomano nella sua foto)",
+  "nero": "#1B1412",
+  "verde": "#17493F"
+ },
+ "font": "Hubot Sans + Gantari",
+ "foto": "tutte dal suo sito",
+ "repertorio": [
+  "Unsplash 1789410134501 (mano)",
+  "Unsplash 1624115965245 (via Dante, Milano)"
+ ],
+ "note": "Articoli del blog: 'freddo' parte dal suo articolo del 22/02/2023; gli altri dai suoi temi."
+}

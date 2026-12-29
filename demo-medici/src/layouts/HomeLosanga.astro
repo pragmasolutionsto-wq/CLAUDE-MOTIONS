@@ -1,0 +1,149 @@
+---
+// Layout "losanga" (prima demo: Dott. Giovanni Biondo, dermatologo, Milano).
+// Dalla lampada accesa sulla sua scrivania si entra nella macchia di luce e si arriva alla pelle in 3D: neo, dermatoscopio, losanga, punti, cicatrice (scripts/lembo.ts).
+// Hubot Sans + Gantari, cuoio della sua poltrona #A33F27, nero caldo #1B1412, verde bottiglia #17493F. Prefisso CSS lo-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const mot = x.motivi as any[]; const l0 = x.sedi.luoghi[0]; const zone = x.zone as any[], storie = x.storie as any[], freddo = x.freddo as any[];
+const wa = (t: string) => `https://wa.me/${P.whatsapp}?text=${encodeURIComponent(t)}`; const primaRiga = 'Buongiorno Dottore, vorrei prenotare una visita';
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Togliere un neo', '#simulatore'], ['Una sola diagnosi', '#indizi'], ['Laser', '#laser'], ['Freddo', '#freddo'], ['Sole', '#sole'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'lo-h2 font-head';
+const mesi = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="sticky z-40 h-16 bg-white" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="font-head leading-[1.12]" aria-label="Dott. Giovanni Biondo, inizio pagina"><span class="lo-nome block whitespace-nowrap text-[19px] font-bold sm:text-[21px]">Giovanni Biondo</span><span class="block whitespace-nowrap font-sans text-[13.5px] text-muted">Dermatologo, Milano</span></a>
+    <nav class="hidden items-center gap-6 whitespace-nowrap text-[16px] font-semibold xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:text-brand">{t}</a>)}</nav>
+    <div class="flex shrink-0 items-center gap-5"><a href={telHref(P.telefono)} class="hidden text-[16.5px] font-semibold hover:text-brand md:block">{P.telefonoLabel}</a><a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[15px]">Prenoti</a></div>
+  </div></header>
+
+  <main class="lo">
+    <section class="lo-scena" data-scena id="come-lavoro">
+      <div class="lo-hero" data-hero-section>
+        <figure class="lo-hero__f"><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1436" height="1344" fetchpriority="high" /></figure>
+        <div class="lo-hero__t" data-pannello><div>
+          <h1 class="lo-h1 font-head"><span class="lo-riga"><span data-riga>Dermatologo</span></span><span class="lo-riga"><span data-riga>a Milano</span></span></h1>
+          <p class="mt-4 max-w-[29rem] text-[18.5px] leading-relaxed" data-entra>{x.hero.testo}</p>
+          <div class="lo-box mt-6" data-entra>
+            <div class="lo-interr" role="group" aria-label="Lingua del messaggio"><button type="button" data-lingua="it" aria-pressed="true">Italiano</button><button type="button" data-lingua="en" aria-pressed="false" lang="en">English</button></div>
+            <label><span data-l-et>Per che cosa?</span><select data-motivo-h>{mot.map((k, i) => <option value={i}>{k.nome}</option>)}</select></label>
+            <div class="lo-box__b"><a class="btn btn-primary" data-invia href={wa(`${primaRiga} per ${mot[0].frase}.`)} target="_blank" rel="noopener"><Icona nome="commento" /> <span data-l-wa>Scriva su WhatsApp</span></a><a class="btn lo-bordo" href={telHref(P.telefono)}><Icona nome="tel" /> {P.telefonoLabel}</a></div>
+            <p class="text-[16px] text-muted">Via Meravigli 16, dal lunedì al sabato, dalle 8 alle 20</p>
+          </div></div>
+        </div>
+      </div>
+      <div class="lo-palco" data-palco>
+        <div class="lo-foto" data-foto aria-hidden="true"><img src={foto.ritratto} alt="" width="1436" height="1344" /></div>
+        <canvas data-c-scena aria-hidden="true"></canvas>
+        <ol class="lo-tappe">{(x.tappe as any[]).map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="900" height="600" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+      </div>
+    </section>
+
+    <!-- SIMULATORE -->
+    <section class="lo-sim" id="simulatore" aria-labelledby="t-sim"><div class="lo-largo">
+      <div class="lo-testa"><h2 id="t-sim" class={h2}>Ora la disegni Lei</h2><p>Scelga dove si trova il neo e quanto è grande. Poi giri la losanga: le linee verdi sono le pieghe naturali della pelle. Chiuda, e veda che cicatrice resta.</p></div>
+      <div class="lo-sim__g">
+        <div class="lo-sim__v"><canvas data-c-sim role="img" aria-label="Pelle in 3D con un neo e la losanga da orientare: si trascina per girarla"></canvas><img data-ris hidden src={`${I}t-losanga.webp`} alt="Losanga disegnata attorno a un neo" width="900" height="600" loading="lazy" /><p class="lo-sim__m" data-sim-m aria-hidden="true">Trascini per girarla</p></div>
+        <div class="lo-sim__c">
+          <div class="lo-tab" role="group" aria-label="Dove si trova">{zone.map((z, i) => <button type="button" data-zona={z.id} aria-pressed={i === 0 ? 'true' : 'false'}>{z.nome}</button>)}</div>
+          <label class="lo-rng"><span><b>Grandezza del neo</b><i><em data-neo-n>7</em> mm</i></span><input type="range" min="3" max="12" step="1" value="7" data-neo /></label>
+          <label class="lo-rng" data-g-gira><span><b>Direzione del taglio</b><i data-gira-n></i></span><input type="range" min="-90" max="90" step="1" value="62" data-gira /></label>
+          <label class="lo-rng" data-g-tempo hidden><span><b>Tempo passato</b><i data-tempo-n></i></span><input type="range" min="0" max="100" step="1" value="0" data-tempo /></label>
+          <div class="lo-sim__e" aria-live="polite"><p class="font-head" data-sim-t></p><p data-sim-d></p></div>
+          <div class="lo-sim__b"><button type="button" class="btn btn-primary" data-chiudi>Tolga e chiuda</button><a href="#prenota" class="lo-link" data-motivo="Togliere un neo o una lesione">Ne parliamo in visita</a></div>
+          <dl class="lo-dati"><div><dt>Lunghezza</dt><dd data-sim-l></dd></div><div><dt>Via i punti</dt><dd data-sim-p></dd></div></dl>
+        </div>
+      </div>
+      <p class="lo-nota">È una simulazione, serve a capire il principio. La cicatrice vera dipende dalla zona, dalla pelle e da come si cura dopo. <a href={`/${m.slug}/articolo`}>Legga come si svolge</a></p>
+    </div></section>
+
+    <!-- UNA SOLA DIAGNOSI -->
+    <section class="lo-ind" id="indizi" aria-labelledby="t-ind"><div class="lo-largo">
+      <div class="lo-testa"><h2 id="t-ind" class={h2}>Tante diagnosi in una persona sola sono rare</h2><p>Di solito c’è un filo che le unisce, e la pelle spesso lo mostra per prima. Per questo faccio tante domande. Tocchi i quattro segni e provi a unirli.</p></div>
+      <div class="lo-tab lo-tab--s" role="group" aria-label="Quale storia">{storie.map((s, i) => <button type="button" data-storia={i} aria-pressed={i === 0 ? 'true' : 'false'}>Storia {['A', 'B', 'C', 'D'][i]}</button>)}</div>
+      <div class="lo-tela" data-tela><svg aria-hidden="true" data-fili></svg>
+        {[0, 1, 2, 3].map((i) => <button type="button" class="lo-segno" data-segno={i} aria-pressed="false"><b class="font-head"></b><small></small></button>)}
+        <div class="lo-nodo" data-nodo aria-live="polite"><p class="lo-nodo__c font-head" data-nodo-c></p><div data-nodo-r hidden><h3 class="font-head" data-nodo-t></h3><p data-nodo-d></p></div></div>
+      </div>
+      <div class="lo-ind__b"><button type="button" class="btn lo-scuro" data-unisci>Li unisca tutti</button><a href="#prenota" class="lo-link" data-motivo="Secondo parere">Mi racconti la Sua storia</a><p>Sono esempi. Avere questi disturbi non vuol dire avere quella malattia.</p></div>
+    </div></section>
+
+    <!-- LASER -->
+    <section class="lo-las" id="laser" aria-labelledby="t-las"><div class="lo-largo">
+      <div class="lo-testa"><h2 id="t-las" class={h2}>Perché una seduta di laser non basta</h2><p>Il laser arriva solo ai peli in crescita, quelli scuri e profondi. Gli altri dormono. Faccia una seduta e guardi quanti ne restano.</p></div>
+      <div class="lo-las__v"><canvas data-c-las role="img" aria-label="Pelle in sezione con i peli in fasi diverse"></canvas></div>
+      <div class="lo-las__c">
+        <fieldset><legend>La Sua pelle</legend><div class="lo-toni">{[['chiara', '#F1CFBA'], ['olivastra', '#C99872'], ['scura', '#6F4630']].map(([a, c], i) => <button type="button" data-pelle={a} aria-pressed={i === 0 ? 'true' : 'false'}><i style={`background:${c}`}></i>{a}</button>)}</div></fieldset>
+        <fieldset><legend>I peli</legend><div class="lo-toni">{[['scuri', '#2A1A14'], ['biondi', '#D9B676'], ['bianchi', '#F4F1EE']].map(([a, c], i) => <button type="button" data-pelo={a} aria-pressed={i === 0 ? 'true' : 'false'}><i style={`background:${c}`}></i>{a}</button>)}</div></fieldset>
+        <p class="lo-las__n font-head"><span data-las-n>100</span><small>peli su 100</small></p>
+        <div class="lo-las__e" aria-live="polite"><p class="font-head" data-las-t></p><p data-las-d></p></div>
+        <div class="lo-las__b"><button type="button" class="btn btn-primary" data-seduta>Faccia una seduta</button><button type="button" class="lo-link" data-las-0>Ricominci</button><a href="#prenota" class="lo-link" data-motivo="Laser per peli o tatuaggi">Prenoti una valutazione</a></div>
+      </div>
+      <p class="lo-nota">Modello semplificato. I tempi e il numero di sedute cambiano con la zona e con la persona. <a href={`/${m.slug}/blog/laser-peli`}>Come prepararsi</a></p>
+    </div></section>
+
+    <!-- FREDDO -->
+    <section class="lo-fre" id="freddo" aria-labelledby="t-fre"><div class="lo-largo lo-fre__g">
+      <div class="lo-fre__v"><canvas data-c-mano role="img" aria-label="Il palmo di una mano che cambia con la temperatura"></canvas><p class="lo-gradi font-head"><span data-gradi></span></p></div>
+      <div><h2 id="t-fre" class={h2}>Che cosa fa il freddo alla Sua pelle</h2><p class="mt-4 max-w-xl text-[18.5px] leading-relaxed">Abbassi la temperatura. Poi la rialzi piano: con il freddo conta anche come ci si riscalda.</p>
+        <label class="lo-rng lo-rng--c mt-6"><span><b>Temperatura</b><i data-gradi-2></i></span><input type="range" min="-5" max="28" step="1" value="24" data-temp /></label>
+        <div class="lo-tab lo-tab--c" role="group" aria-label="Quale disturbo">{freddo.map((f, i) => <button type="button" data-fre={f.id} aria-pressed={i === 0 ? 'true' : 'false'}>{f.nome}</button>)}</div>
+        <div class="lo-fre__e" aria-live="polite"><p class="font-head" data-fre-t></p><p data-fre-d></p></div>
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-3"><a href="#prenota" class="btn lo-bianco" data-motivo="Dermatite, psoriasi o prurito">Mi faccia vedere le mani</a><a href={`/${m.slug}/blog/freddo`} class="lo-link lo-link--c">Tutte le dermatiti da freddo</a></div></div>
+    </div></section>
+
+    <!-- SOLE -->
+    <section class="lo-sole" id="sole" aria-labelledby="t-sole">
+      <canvas data-c-sole role="img" aria-label="Una persona in piedi e la sua ombra, che si allunga e si accorcia con l’ora"></canvas>
+      <div class="lo-sole__t"><h2 id="t-sole" class={h2}>Per il sole, guardi la Sua ombra</h2>
+        <p class="lo-sole__e font-head" data-sole-t aria-live="polite"></p>
+        <label class="lo-rng"><span><b>Ora, a Milano</b><i data-ora-n></i></span><input type="range" min="6" max="21" step="0.25" value="13" data-ora /></label>
+        <label class="lo-rng"><span><b>Mese</b><i data-mese-n></i></span><input type="range" min="0" max="11" step="1" value="6" data-mese-s /></label>
+        <dl class="lo-dati"><div><dt>Ombra</dt><dd data-sole-l></dd></div><div><dt>Indice UV</dt><dd data-sole-u></dd></div></dl>
+        <p class="mt-4"><a href={`/${m.slug}/blog/sole`} class="lo-link">Quanta crema serve davvero</a></p></div>
+    </section>
+
+    <!-- AREE -->
+    <section class="lo-aree" id="aree" aria-labelledby="t-aree"><div class="lo-largo"><h2 id="t-aree" class={h2} data-reveal>Di che cosa mi occupo</h2>
+      <div class="lo-aree__g" data-stagger>{(x.servizi as any[]).map((s) => <article><h3 class="font-head">{s.nome}</h3><ul>{s.voci.map((v: string) => <li>{v}</li>)}</ul><p><a href="#prenota" class="lo-link lo-link--c" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={`/${m.slug}/${s.href}`} class="lo-link lo-link--c">Legga</a>}</p></article>)}</div>
+      <p class="mt-10 max-w-3xl text-[17.5px] leading-relaxed">In studio faccio anche videodermatoscopia, luce di Wood, patch test e prick test, fototerapia e terapia fotodinamica. Gli interventi si fanno in anestesia locale, di norma con un appuntamento dedicato. Crioterapia e curettage a volte anche durante la visita.</p></div></section>
+
+    <!-- CHI SONO -->
+    <section class="lo-chi" id="chi-sono" aria-labelledby="t-chi"><div class="lo-largo lo-chi__g">
+      <figure class="lo-chi__a"><img src={`${I}camice.webp`} alt="Il Dott. Giovanni Biondo in camice" width="1127" height="1300" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2} data-reveal>Chi sono</h2>
+        <p class="lo-frase font-head">La pelle è lo specchio di quello che succede dentro. Per leggerla bisogna scoprirla bene, e ascoltare.</p>
+        <p class="mt-5 max-w-2xl text-[18.5px] leading-relaxed">Mi sono laureato al San Raffaele di Milano e specializzato in dermatologia a Palermo, con 50 e lode. Per due anni ho lavorato all’Ospedale Galliera di Genova, tra melanomi, tumori della pelle e malattie rare. Ho eseguito oltre 3000 interventi come primo operatore.</p>
+        <dl class="lo-dati mt-7" data-stagger><div><dt>2013</dt><dd>Laurea in Medicina al San Raffaele di Milano con il massimo dei voti, tesi sulla psoriasi</dd></div><div><dt>Helsinki e Graz</dt><dd>Periodi di osservazione all’estero durante la formazione</dd></div><div><dt>2018</dt><dd>Volontario a Genova dopo il crollo del ponte Morandi</dd></div><div><dt>2019</dt><dd>Specializzazione in Dermatologia e Venereologia a Palermo, tesi sulla teledermatologia nei tumori della pelle</dd></div><div><dt>Master</dt><dd>Chirurgia plastica morfodinamica all’Università di Milano, tesi sui lembi cutanei del viso: fronte, naso, guancia, orecchio, labbro</dd></div></dl></div></div>
+      <div class="lo-largo lo-pub"><div><h3 class="font-head">Che cosa ho studiato e pubblicato</h3><ul data-stagger><li><b>2022</b><span>Venti casi di nevo di Spark, sull’American Journal of Dermatopathology</span></li><li><b>2020</b><span>Una placca sul fianco che era una vasculite rara, la granulomatosi eosinofila con poliangite</span></li><li><b>2019</b><span>Il rischio di micosi fungoide nelle persone con psoriasi</span></li><li><b>2019</b><span>Ibrutinib e pioderma gangrenoso, poster</span></li><li><b>2016</b><span>Plasma ricco di piastrine nell’alopecia areata, poster</span></li></ul></div>
+        <figure><img src={`${I}giacca.webp`} alt="Il Dott. Giovanni Biondo in giacca" width="960" height="960" loading="lazy" /></figure></div></section>
+
+    <section class="lo-sedi" id="sedi" aria-labelledby="t-sedi"><img src={`${I}milano.webp`} alt="Una via del centro di Milano verso il Castello Sforzesco" width="1800" height="1200" loading="lazy" />
+      <div class="lo-sedi__t"><h2 id="t-sedi" class={h2} data-reveal>Dove ricevo</h2><p class="lo-ind-g font-head">{l0.indirizzo}<br />{l0.citta}</p><p>Secondo piano. A pochi minuti a piedi da piazza Cordusio.</p><p>Dal lunedì al sabato, dalle 8 alle 20, su appuntamento. <span lang="en">English speaking patients are welcome.</span></p>
+        <p class="lo-tel font-head"><a href={telHref(l0.telefono)}>{l0.telefonoLabel}</a></p><div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3"><a class="btn btn-primary" href={mapsHref(`${l0.indirizzo}, ${l0.citta}`)} target="_blank" rel="noopener"><Icona nome="pin" /> Come arrivare</a><a class="lo-link" href={`mailto:${x.sedi.email}`}>Mi scriva una mail</a></div></div></section>
+
+    <div class="stile-lo bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="lo-largo">
+      <h2 id="t-art" class={h2} data-reveal>Per saperne di più</h2>
+      <div class="lo-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1200" height="800" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="lo-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[12.5px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[14.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="lo-ig"><div><img src={p.immagine} alt="" width="1200" height="800" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="lo-ig lo-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[15px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="lo-fine" data-cta-finale><img src={`${I}lampada.webp`} alt="La lampada di ottone sulla scrivania dello studio" width="552" height="860" loading="lazy" /><div><h2 class={h2}>{P.titolo}</h2><p class="mt-5 max-w-md text-[18.5px] leading-relaxed">{P.testo}</p><div class="mt-8 flex flex-wrap gap-3"><a href={wa(`${primaRiga}.`)} class="btn lo-bianco" target="_blank" rel="noopener"><Icona nome="commento" /> Mi scriva</a><a href={telHref(P.telefono)} class="btn lo-bordo lo-bordo--c"><Icona nome="tel" /> {P.telefonoLabel}</a></div></div></section>
+  </main>
+  <script type="application/json" id="lo-dati" set:html={JSON.stringify({ I, wa: P.whatsapp, motivi: mot, zone, storie, freddo, mesi })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/biondo.ts';</script>
+</Base>
