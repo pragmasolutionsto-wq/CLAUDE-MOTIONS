@@ -9,7 +9,7 @@ import { join, relative, extname } from 'node:path';
 
 const ACCOUNT = process.env.CLOUDFLARE_ACCOUNT_ID || '0d93afbbfd4d255b5c3091bd86afe3ae';
 const SLUG = process.argv[2];
-// Le prime due demo vivono su pragma-anteprime; da Delmonte in poi un progetto per medico (limite 3 MB per worker).
+// Le prime due demo vivono su pragma-anteprime; da Delmonte in poi un progetto per medico .
 const STORICHE = ['motta-m2zh', 'russo-6ajb'];
 const PROJECT = process.env.CF_PAGES_PROJECT || (SLUG ? `anteprima-${SLUG}` : 'pragma-anteprime');
 const tieni = SLUG ? [SLUG] : STORICHE;
@@ -60,8 +60,9 @@ export default {
 };
 `;
 console.log(`Worker: ${Object.keys(files).length} file, ${(worker.length / 1024).toFixed(0)} KB`);
-if (worker.length > 2.8 * 1024 * 1024) {
-  console.error('Worker oltre 2,8 MB: limite Cloudflare vicino. Riduci le immagini in img/ o passa a un progetto per medico (vedi CLAUDE.md).');
+// Cloudflare (doc. Workers limits, 22/12/2026): 64 MiB non compressi anche sul piano gratuito. 8 MB è un tetto nostro, per tenere le pagine leggere.
+if (worker.length > 8 * 1024 * 1024) {
+  console.error('Worker oltre 8 MB: pagina troppo pesante. Riduci le immagini in img/ (vedi CLAUDE.md).');
   process.exit(1);
 }
 
