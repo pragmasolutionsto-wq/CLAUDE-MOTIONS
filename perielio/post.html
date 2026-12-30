@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articolo | Perielio</title>
+<meta name="description" content="Un articolo di Perielio, il blog interattivo su spazio e pianeti.">
+<meta property="og:title" content="Articolo | Perielio">
+<meta property="og:description" content="Un articolo di Perielio, il blog interattivo su spazio e pianeti.">
+<meta property="og:type" content="article">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+<script type="module" src="/js/post.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="/">Perielio</a><nav aria-label="Principale"><a href="/blog.html">Articoli</a><a href="/laboratorio.html">Laboratorio</a></nav></header>
+<main>
+<article>
+<div class="post-hero"><canvas role="img" aria-label="Globo del pianeta di cui parla l’articolo, trascina per girarlo"></canvas>
+<div class="in"><a href="/blog.html">Tutti gli articoli</a><h1 id="title">Carico l’articolo…</h1><p class="lede" id="intro"></p><p class="meta" id="meta"></p></div></div>
+<div class="sec paper" id="article" hidden>
+<div class="post-main"><div><figure class="cover" hidden></figure><div class="prose" id="body"></div></div>
+<aside class="side" aria-label="Scheda"><button class="btn like" id="like" type="button" aria-pressed="false" hidden>Mi piace</button></aside></div>
+</div>
+</article>
+<section class="widget" hidden><h2></h2><div></div></section>
+<section class="sec paper related" hidden><div class="sec-head"><h2>Continua da qui</h2></div><div class="grid" id="related"></div></section>
+</main>
+<footer class="foot">
+<p class="brand">Perielio</p>
+<nav aria-label="Fondo pagina"><a href="/blog.html">Articoli</a><a href="/laboratorio.html">Laboratorio</a></nav>
+<p class="small">Il perielio è il punto dell’orbita più vicino al Sole. Dati dei pianeti: NASA. Mappe dei globi: Solar System Scope, licenza CC BY 4.0. Le foto degli articoli sono della NASA.</p>
+</footer>
+</body>
+</html>

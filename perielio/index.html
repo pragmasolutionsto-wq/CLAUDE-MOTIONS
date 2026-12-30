@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perielio, il blog interattivo su spazio e pianeti</title>
+<meta name="description" content="Un blog di spazio e pianeti da toccare: gira i globi 3D, muovi il Sistema solare, scopri quanto peseresti su Giove e leggi la storia di ogni pianeta.">
+<meta property="og:title" content="Perielio, il blog interattivo su spazio e pianeti">
+<meta property="og:description" content="Un blog di spazio e pianeti da toccare: gira i globi 3D, muovi il Sistema solare, scopri quanto peseresti su Giove e leggi la storia di ogni pianeta.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://static.wixstatic.com/media/f6db55_ac9c0578e36b4f9f9d2ea2104a442455~mv2.jpg/v1/fill/w_1200,h_630,al_c,q_85/perielio.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+<script type="module" src="/js/home.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="/">Perielio</a><nav aria-label="Principale"><a href="/blog.html">Articoli</a><a href="/laboratorio.html">Laboratorio</a></nav></header>
+<main>
+<section class="stage" aria-label="Esplora i pianeti">
+<canvas aria-label="Globo del pianeta, trascina per girarlo" role="img"></canvas>
+<div class="intro"><h1>Il blog di spazio e pianeti da prendere in mano</h1><p>Trascina il globo per girarlo. Scegli un altro pianeta dalla linea in basso.</p></div>
+<div class="stage-in">
+<p class="planet-name" aria-live="polite">Saturno</p>
+<div class="facts">
+<dl><div><dt>Un giorno dura</dt><dd id="day"></dd></div><div><dt>Un anno dura</dt><dd id="year"></dd></div><div><dt>Temperatura media</dt><dd id="temp"></dd></div>
+<div><dt><label for="kg">Se qui pesi <input id="kg" type="number" inputmode="numeric" min="1" max="300" value="70"> kg, lì</label></dt><dd id="w"></dd></div></dl>
+<a class="btn" id="read" href="/blog.html" hidden></a>
+</div>
+</div>
+<div class="rail" role="group" aria-label="Pianeti in ordine di distanza dal Sole"></div>
+</section>
+<section class="sec paper">
+<div class="sec-head"><h2>Ultimi articoli</h2><a href="/blog.html">Tutti gli articoli</a></div>
+<div class="grid lead" id="latest"></div><p class="status" id="latest-status">Carico gli articoli…</p>
+</section>
+<section class="sec">
+<div class="sec-head"><div><h2>Dove sono i pianeti adesso</h2><p class="lede">Posizioni vere, calcolate per la data che scegli. Metti il giorno in cui sei nato.</p></div><a class="btn" href="/laboratorio.html">Vai al laboratorio</a></div>
+<div id="orbite"></div>
+</section>
+</main>
+<footer class="foot">
+<p class="brand">Perielio</p>
+<nav aria-label="Fondo pagina"><a href="/blog.html">Articoli</a><a href="/laboratorio.html">Laboratorio</a></nav>
+<p class="small">Il perielio è il punto dell’orbita più vicino al Sole. Dati dei pianeti: NASA. Mappe dei globi: Solar System Scope, licenza CC BY 4.0. Le foto degli articoli sono della NASA.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+[
+  { "path": "/", "static": true },
+  { "path": "/blog.html", "static": true },
+  { "path": "/laboratorio.html", "static": true },
+  { "path": "/post.html?slug=[slug]", "static": false, "appDefId": "14bcded7-0066-7c35-14d7-466cb3f09103", "pageIdentifier": "wix.blog.sub_pages.post", "identifiers": { "slug": "BLOG.POST.SLUG" } }
+]
