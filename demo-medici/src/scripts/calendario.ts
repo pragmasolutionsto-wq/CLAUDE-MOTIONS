@@ -1,5 +1,5 @@
 // Calendario di richiesta prenotazione: giorno → orario → dati → invio (WhatsApp o mail già compilati).
-type Cfg = { giorni: number[]; mattina: string[]; pomeriggio: string[]; settimane: number; wa: string; sms?: string; email: string; oggetto: string; saluto?: string; soloPom?: number[]; soloMat?: number[]; giorniSede?: Record<string, number[]> };
+type Cfg = { giorni: number[]; mattina: string[]; pomeriggio: string[]; settimane: number; wa: string; sms?: string; leggi?: string; email: string; oggetto: string; saluto?: string; soloPom?: number[]; soloMat?: number[]; giorniSede?: Record<string, number[]> };
 
 const sez = document.querySelector<HTMLElement>('[data-calendario]');
 if (sez) {
@@ -154,7 +154,14 @@ if (sez) {
     errore.classList.add('hidden');
     const dataLunga = fmtLungo.format(giorno!);
     const facoltativi = [v('email') && `Email: ${v('email')}`, v('note') && `Note: ${v('note')}`].filter(Boolean);
-    const righe = [
+    const righe = cfg.leggi ? [
+      `Buongiorno, vorrei prenotare una visita con il ${cfg.leggi} per ${v('motivo')}, presso ${v('sede')}.`,
+      '',
+      `Se possibile ${dataLunga}, verso le ${ora}.`,
+      `È ${v('tipo') === 'Controllo' ? 'un controllo' : 'una prima visita'}.`,
+      `Mi chiamo ${v('nome')}, il mio numero è ${v('telefono')}.`,
+      ...(v('note') ? [`Da dire al medico: ${v('note')}`] : []),
+    ] : [
       `Buongiorno ${cfg.saluto || 'Dottore'}, vorrei prenotare una visita per ${v('motivo')} presso ${v('sede')}.`,
       '',
       `Data e ora preferite: ${dataLunga}, ore ${ora}`,
@@ -170,7 +177,8 @@ if (sez) {
       : cfg.sms ? `sms:+${cfg.sms}?&body=${encodeURIComponent(testo)}`
       : `mailto:${cfg.email}?subject=${encodeURIComponent(oggetto)}&body=${encodeURIComponent(testo)}`;
     if (cfg.wa) { invio.target = '_blank'; invio.rel = 'noopener'; }
-    invio.click();
+    if (cfg.leggi) fatto.querySelectorAll<HTMLElement>('[data-chiama]').forEach((a) => a.classList.toggle('!hidden', a.dataset.chiama !== v('sede')));
+    else invio.click();
     fatto.classList.remove('hidden');
     const tx = fatto.querySelector<HTMLElement>('[data-testo]'), co = fatto.querySelector<HTMLButtonElement>('[data-copia]');
     if (tx && co) { tx.textContent = testo; co.textContent = 'Copi il testo'; co.onclick = () => navigator.clipboard?.writeText(testo).then(() => { co.textContent = 'Copiato'; }).catch(() => { getSelection()?.selectAllChildren(tx); }); }

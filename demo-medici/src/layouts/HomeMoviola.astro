@@ -1,0 +1,125 @@
+---
+// Layout "moviola" (prima demo: Dott. Gabriele Cirillo, fisiatra e medico dello sport, Milano).
+// Nella sua foto vera dietro di lui c'è un pallone da pallavolo: esce dal poster, diventa 3D e apre la moviola, dove un atleta (scripts/atleta.ts + gesti.ts) rifà sei azioni al rallentatore fermandosi nel punto in cui ci si fa male.
+// Saira + Kantumruy Pro, blu e giallo del pallone. Prefisso CSS mv-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[]; const luoghi = x.sedi.luoghi as any[]; const st = x.stagioni as any[];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Dove fa male', '#aree'], ['Le terapie', '#terapie'], ['Appena successo', '#subito'], ['Tornare in campo', '#rientro'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'mv-h2 font-head';
+const A0 = 2001, A1 = 2016;
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="mv-head sticky z-40 h-16" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="mv-nome font-head shrink-0" aria-label="Dott. Gabriele Cirillo, inizio pagina">Gabriele Cirillo<small>Fisiatra e medico dello sport</small></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16.5px] xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="mv">
+    <section class="mv-scena" data-scena id="come-lavoro"><div class="mv-palco" data-palco>
+      <div class="mv-hero" data-hero-section data-pannello>
+        <div class="mv-hero__t"><h1 class="mv-h1 font-head"><span class="mv-riga"><span data-riga>Rivediamo</span></span> <span class="mv-riga"><span data-riga>l’azione in cui</span></span> <span class="mv-riga"><span data-riga>si è fatto male</span></span></h1>
+          <p class="mv-hero__p" data-entra>{x.hero.testo}</p>
+          <div class="mv-az" data-entra><a class="btn mv-giallo" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="mv-link" href="#aree">Trovi dove fa male</a></div></div>
+        <div class="mv-foto"><div data-foto><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1200" height="1600" fetchpriority="high" /><img class="mv-senza" src={`${I}senza.webp`} alt="" width="1200" height="1600" /></div></div>
+      </div>
+      <div class="mv-buio" data-buio></div>
+      <canvas class="mv-tela" data-c-scena role="img" aria-label="Un atleta in 3D rifà al rallentatore il gesto in cui ci si è fatti male"></canvas>
+      <img class="mv-sagoma" data-sagoma src={`${I}sagoma.webp`} alt="" width="580" height="800" />
+      <div class="mv-carta" data-carta>
+        <ol class="mv-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}g-${t.id}.webp`} alt="" width="800" height="1000" loading="lazy" /><div><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p><a class="mv-link" href="#prenota" data-motivo={t.mot}>Prenoti per questo</a></div></li>)}</ol>
+        <div class="mv-linea">{passi.map((t, i) => <button type="button" data-vai={i}><span>{t.breve}</span></button>)}</div>
+      </div>
+    </div></section>
+
+    <!-- LA SUA AZIONE -->
+    <section class="mv-aree" id="aree" aria-labelledby="t-aree"><div class="mv-largo mv-aree__g" data-azione>
+      <div class="mv-aree__a"><h2 id="t-aree" class={h2}>Che cosa stava facendo?</h2><p class="mv-p">Scelga il movimento, poi tocchi il punto che fa male.</p>
+        <div class="mv-scelte" role="group" aria-label="Movimento">{(x.gesti as any[]).map((g, i) => <button type="button" data-gesto={i} aria-pressed={i === 0 ? 'true' : 'false'}>{g.nome}</button>)}</div></div>
+      <div class="mv-tavolo"><canvas data-c-azione role="img" aria-label="Atleta in 3D che ripete il movimento scelto. Si può girare trascinando"></canvas><img data-riserva hidden src={`${I}g-scatto.webp`} alt="Un atleta mentre corre, con i muscoli dietro la coscia in evidenza" width="800" height="1000" loading="lazy" /><div class="mv-punti" data-punti></div>
+        <div class="mv-comandi"><button type="button" data-play aria-label="Metta in pausa"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M6 4h4v16H6zM14 4h4v16h-4z" /><path class="pl" d="M7 4v16l13-8z" /></svg></button><label><span class="sr-only">Punto del movimento</span><input type="range" min="0" max="1000" value="0" data-scrub /></label><button type="button" data-lento aria-pressed="true">Rallenti</button></div></div>
+      <div class="mv-aree__b"><div class="mv-zone" data-zone role="group" aria-label="Dove fa male"></div>
+        <div class="mv-esito" aria-live="polite"><h3 class="mv-h3 font-head" data-z-n></h3><p data-z-s></p><p data-z-f></p></div>
+        <div class="mv-az"><a class="btn btn-primary" href="#prenota" data-z-m>Prenoti per questo</a><a class="mv-link" href={`/${m.slug}/articolo`} data-z-a hidden>Legga l’articolo</a></div></div>
+    </div></section>
+
+    <!-- TERAPIE -->
+    <section class="mv-ter" id="terapie" aria-labelledby="t-ter"><div class="mv-largo mv-ter__g" data-terapie>
+      <div class="mv-ter__a"><h2 id="t-ter" class={h2}>Le terapie, e dove lavorano</h2><p class="mv-p">Nessuna fa tutto da sola. Le metto dentro un programma, insieme agli esercizi.</p></div>
+      <div class="mv-ter__c"><canvas data-c-terapie role="img" aria-label="La terapia scelta, appoggiata sul punto del corpo in cui si usa"></canvas><img data-riserva hidden src={`${I}g-raccolta.webp`} alt="" width="800" height="1000" loading="lazy" /></div>
+      <div class="mv-ter__b"><ul>{(x.strumenti as any[]).map((s, i) => <li><button type="button" class="font-head" data-ter={i} aria-pressed={i === 0 ? 'true' : 'false'}>{s.nome}</button></li>)}</ul><p aria-live="polite" data-ter-d>{x.strumenti[0].d}</p><a class="mv-link" href="#prenota" data-ter-m data-motivo={x.strumenti[0].mo}>Chieda se fa per Lei</a></div>
+    </div></section>
+
+    <!-- ACQUA -->
+    <section class="mv-acq" id="acqua" aria-labelledby="t-acq"><div class="mv-acq__g" data-acqua>
+      <canvas data-c-acqua role="img" aria-label="Una persona cammina in una vasca: il livello dell’acqua si può alzare e abbassare"></canvas><img data-riserva hidden src={`${I}g-acqua.webp`} alt="Una persona cammina con l’acqua al bacino" width="1200" height="900" loading="lazy" />
+      <div class="mv-acq__t"><h2 id="t-acq" class={h2}>In acqua si ricomincia prima</h2>
+        <p class="mv-kg font-head" aria-live="polite"><b data-kg>35</b> kg</p><p class="mv-p">è il peso che portano le gambe di una persona di <label class="mv-peso"><span class="sr-only">Il Suo peso in chili</span><input type="number" inputmode="numeric" min="35" max="180" value="70" data-peso /></label> chili.</p>
+        <label class="mv-rng"><b data-acq-t>Acqua al bacino</b><input type="range" min="0" max="100" value="64" data-livello aria-label="Livello dell’acqua" /></label><p data-acq-d></p>
+        <a class="mv-link" href="#prenota" data-motivo="Ritorno allo sport">Chieda dell’idrochinesiterapia</a><p class="mv-nota">Valori medi, da fermi. Camminando il carico è un po’ più alto.</p></div>
+    </div></section>
+
+    <!-- APPENA SUCCESSO -->
+    <section class="mv-sub" id="subito" aria-labelledby="t-sub"><div class="mv-largo mv-sub__g" data-subito>
+      <div><h2 id="t-sub" class={h2}>Quando è successo?</h2>
+        <div class="mv-quando" role="group" aria-label="Quanto tempo è passato">{(x.quando as any[]).map((q, i) => <button type="button" data-qua={i} aria-pressed={i === 0 ? 'true' : 'false'}>{q.n}</button>)}</div>
+        <div class="mv-sub__e" aria-live="polite">{(x.subito as any[]).map((s, i) => <div data-sub={i} hidden={i !== 0}><h3 class="font-head">{s.t}</h3><p>{s.d}</p></div>)}</div></div>
+      <fieldset class="mv-rossi"><legend class="font-head">C’è anche uno di questi segni?</legend>{(x.rossi as any[]).map((r, i) => <label><input type="checkbox" data-ros={i} /><span>{r.n}</span></label>)}
+        <p data-ros-e aria-live="polite">Se non ne segna nessuno, segua i consigli e prenoti con calma.</p><a class="mv-link" href="tel:112" data-ros-t hidden>Chiami il 112</a></fieldset>
+    </div></section>
+
+    <!-- RIENTRO -->
+    <section class="mv-rie" id="rientro" aria-labelledby="t-rie"><div class="mv-largo" data-rientro>
+      <div class="mv-rie__a"><h2 id="t-rie" class={h2}>È pronto a rientrare?</h2><p class="mv-p">Salti in avanti su una gamba sola e atterri fermo. Misuri con un metro, prima la gamba sana e poi l’altra. Lo provi solo se cammina e corre piano senza dolore.</p></div>
+      <div class="mv-pista"><canvas data-c-salto role="img" aria-label="Un atleta salta in avanti su una gamba, prima con la sana e poi con quella infortunata"></canvas><img data-riserva hidden src={`${I}g-salto.webp`} alt="Un salto in avanti su una gamba" width="1200" height="600" loading="lazy" /><div class="mv-segni" data-segni aria-hidden="true"><i data-s0></i><i data-s1></i></div></div>
+      <div class="mv-rie__g">
+        <div class="mv-cm"><label><span>Gamba sana <b data-cm0></b></span><input type="range" min="40" max="220" value="150" data-r0 /></label><label><span>Gamba infortunata <b data-cm1></b></span><input type="range" min="20" max="220" value="118" data-r1 /></label><button type="button" class="mv-link" data-salta>Riveda i due salti</button></div>
+        <div class="mv-perc" aria-live="polite"><p class="font-head"><b data-perc>79</b>%</p><p data-perc-t></p></div>
+        <fieldset class="mv-lista"><legend class="font-head">E poi, è vero che…</legend>{(x.prove as any[]).map((p, i) => <label><input type="checkbox" data-prova={i} /><span>{p.n}</span></label>)}</fieldset>
+      </div>
+      <div class="mv-rie__f"><p data-verdetto aria-live="polite"></p><a class="btn btn-primary" href="#prenota" data-motivo="Ritorno allo sport" data-porta>Porti questi dati in visita</a></div>
+    </div></section>
+
+    <!-- CHI SONO -->
+    <section class="mv-chi" id="chi-sono" aria-labelledby="t-chi"><div class="mv-largo">
+      <div class="mv-chi__g"><figure><img src={`${I}ritratto.webp`} alt="Il Dott. Gabriele Cirillo in camice, sorridente" width="1200" height="1480" loading="lazy" /></figure>
+        <div><h2 id="t-chi" class={h2}>{x.bio.titolo}</h2>{x.bio.paragrafi.map((p: string) => <p>{p}</p>)}</div></div>
+      <h3 class="mv-h3 font-head mv-stag__t">Le squadre, stagione per stagione</h3>
+      <div class="mv-stag" data-stagioni>
+        <div class="mv-gantt" style={`--n:${A1 - A0}`}><p class="mv-anni" aria-hidden="true">{Array.from({ length: 5 }, (_, i) => <span style={`--a:${i * 3}`}>{A0 + i * 3}</span>)}</p>
+          {st.map((s, i) => <button type="button" data-stag={i} data-sport={s.s} aria-pressed={i === 0 ? 'true' : 'false'} style={`--da:${s.a - A0};--l:${(s.ap ? A1 : s.b) - s.a}`}><i></i><span>{s.n}</span></button>)}</div>
+        <div class="mv-stag__d" aria-live="polite">{st.map((s, i) => <div data-sdet={i} hidden={i !== 0}>{s.img && <img src={`${I}${s.img}.webp`} alt={s.alt} width="1000" height="576" loading="lazy" />}<p class="font-head">{s.n}, {s.ap ? `dal ${s.a}` : `${s.a}-${s.b}`}</p><p>{s.c}</p></div>)}</div></div>
+      <p class="mv-legenda"><span data-sport="c">Calcio</span><span data-sport="b">Basket</span></p>
+    </div></section>
+
+    <!-- SEDI -->
+    <section class="mv-sedi" id="sedi" aria-labelledby="t-sedi"><div class="mv-largo"><h2 id="t-sedi" class={h2}>A Milano e a Cinisello Balsamo</h2>
+      <div class="mv-sedi__g">{luoghi.map((l) => <article>{l.img && <img src={`${I}${l.img}.webp`} alt={`L’ingresso del ${l.nome}`} width="1000" height="560" loading="lazy" />}<div><h3 class="mv-h3 font-head">{l.nome}</h3><p>{l.indirizzo}<br />{l.cap} {l.comune}</p>{l.orari && <p>{l.orari}.</p>}
+        <a class="mv-tel font-head" href={telHref(l.telefono)}>{l.telefonoLabel}</a><p class="mv-az"><a class="mv-link" href={mapsHref(l.indirizzo, l.comune)} target="_blank" rel="noopener">Come arrivare</a><a class="mv-link" href="#prenota" data-sede={l.scelta}>Prenoti qui</a></p></div></article>)}</div></div></section>
+
+    <div class="stile-mv"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="mv-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere in panchina</h2>
+      <div class="mv-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="800" height="1000" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="mv-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="mv-ig"><img src={p.immagine} alt="" width="800" height="800" loading="lazy" /><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="mv-ig mv-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="mv-fine" data-cta-finale><div class="mv-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="mv-az mt-7">{luoghi.map((l) => <a href={telHref(l.telefono)} class="btn mv-giallo"><Icona nome="tel" /> {l.citta.split(' ')[0]} {l.telefonoLabel}</a>)}</div></div></div></section>
+  </main>
+  <script type="application/json" id="mv-dati" set:html={JSON.stringify({ I, N: passi.length, slug: m.slug, gesti: x.gesti, acqua: x.acqua, strumenti: x.strumenti })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/cirillo.ts';</script>
+</Base>

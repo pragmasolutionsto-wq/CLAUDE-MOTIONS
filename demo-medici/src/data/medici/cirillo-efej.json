@@ -1,0 +1,1181 @@
+{
+ "slug": "cirillo-efej",
+ "layout": "moviola",
+ "sitoOrigine": "https://www.gabrielecirillo.it/web/",
+ "titolo": "Dott.",
+ "nome": "Gabriele Cirillo",
+ "specialita": "Medicina Fisica e Riabilitazione",
+ "firma": "Fisiatra e medico dello sport",
+ "citta": "Milano",
+ "meta": {
+  "title": "Dott. Gabriele Cirillo · Fisiatra e medico dello sport a Milano",
+  "description": "Fisiatra e medico dello sport a Milano e Cinisello Balsamo: strappi, ginocchio, caviglia, spalla, mal di schiena e ritorno allo sport dopo un infortunio."
+ },
+ "brand": {
+  "header": "testo",
+  "logo": null,
+  "logoChiaro": null,
+  "logoAlt": "Dott. Gabriele Cirillo, fisiatra e medico dello sport"
+ },
+ "foto": {
+  "ritratto": "/cirillo-efej/img/foto.webp",
+  "volto": "/cirillo-efej/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Gabriele Cirillo in camice bianco, sorridente, davanti a un poster con un pallone da pallavolo"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Rivediamo l’azione in cui si è fatto male",
+  "testo": "Sono fisiatra e medico dello sport. Ho seguito squadre di Serie A di calcio e di basket. Oggi curo chi gioca, e chi si è bloccato raccogliendo una penna.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaChiama": "Chiami",
+  "box": {
+   "motivi": [
+    "Visita fisiatrica",
+    "Strappo muscolare",
+    "Distorsione al ginocchio",
+    "Dolore al ginocchio",
+    "Caviglia storta",
+    "Dolore alla spalla",
+    "Dolore all’inguine",
+    "Dolore al tendine",
+    "Mal di schiena",
+    "Dolore che scende nella gamba",
+    "Dolore al collo",
+    "Ritorno allo sport"
+   ],
+   "motiviFrase": {
+    "Visita fisiatrica": "un controllo fisiatrico",
+    "Strappo muscolare": "uno strappo muscolare",
+    "Distorsione al ginocchio": "una distorsione al ginocchio",
+    "Dolore al ginocchio": "un dolore al ginocchio",
+    "Caviglia storta": "una caviglia storta",
+    "Dolore alla spalla": "un dolore alla spalla",
+    "Dolore all’inguine": "un dolore all’inguine",
+    "Dolore al tendine": "un dolore al tendine",
+    "Mal di schiena": "il mal di schiena",
+    "Dolore che scende nella gamba": "un dolore che scende nella gamba",
+    "Dolore al collo": "un dolore al collo",
+    "Ritorno allo sport": "il ritorno allo sport dopo un infortunio"
+   }
+  }
+ },
+ "passi": [
+  {
+   "id": "schiacciata",
+   "breve": "Spalla",
+   "titolo": "Qui la spalla frena il braccio",
+   "testo": "Il braccio parte da dietro e in un attimo è davanti. A fermarlo ci pensano quattro muscoli piccoli, nascosti sotto la scapola. Quando cedono, alzare il braccio fa male.",
+   "mot": "Dolore alla spalla"
+  },
+  {
+   "id": "calcio",
+   "breve": "Inguine",
+   "titolo": "Qui l’inguine è tirato al massimo",
+   "testo": "La gamba è tutta indietro e sta per partire. I muscoli all’interno della coscia sono lunghi come una corda tesa. È il dolore classico di chi calcia molto.",
+   "mot": "Dolore all’inguine"
+  },
+  {
+   "id": "scatto",
+   "breve": "Coscia",
+   "titolo": "Qui si strappa dietro la coscia",
+   "testo": "La gamba vola in avanti e il muscolo deve frenarla mentre si allunga. Il piede non ha ancora toccato terra. È in questo istante che arriva la fitta.",
+   "mot": "Strappo muscolare"
+  },
+  {
+   "id": "tiro",
+   "breve": "Ginocchio",
+   "titolo": "Qui il ginocchio cade in dentro",
+   "testo": "Non serve uno scontro. Spesso il crociato si rompe senza che nessuno La tocchi: si atterra, il ginocchio va verso l’altro, e in una frazione di secondo è fatta.",
+   "mot": "Distorsione al ginocchio"
+  },
+  {
+   "id": "storta",
+   "breve": "Caviglia",
+   "titolo": "Qui la caviglia si piega di lato",
+   "testo": "Il piede tocca terra con il bordo esterno. Il legamento davanti al malleolo è il primo a cedere. Capita in campo, e capita scendendo da un marciapiede.",
+   "mot": "Caviglia storta"
+  },
+  {
+   "id": "raccolta",
+   "breve": "Schiena",
+   "titolo": "E poi c’è chi si è solo chinato",
+   "testo": "Una palla, una cassa d’acqua, una scarpa da allacciare. Per farsi male non serve essere atleti. Il metodo però è lo stesso: capire il gesto, poi rimetterlo a posto.",
+   "mot": "Mal di schiena"
+  }
+ ],
+ "gesti": [
+  {
+   "id": "scatto",
+   "nome": "Corro",
+   "zone": [
+    {
+     "nome": "Dietro la coscia",
+     "osso": "cos_l",
+     "p": [
+      0.7,
+      6.6,
+      -0.3
+     ],
+     "az": 2.0,
+     "dist": 22,
+     "t": 0.92,
+     "succede": "Una fitta improvvisa, come un sasso. Di solito si deve smettere subito.",
+     "faccio": "Valuto quanto è estesa la lesione e se tocca il tendine. Poi si rifà la forza mentre il muscolo si allunga, che è quello che gli manca.",
+     "mot": "Strappo muscolare",
+     "fuoco": [
+      "bicf_l",
+      "semm_l",
+      "semt_l"
+     ],
+     "punti": 0,
+     "fin": 0,
+     "el": 0.05,
+     "art": "articolo"
+    },
+    {
+     "nome": "Polpaccio",
+     "osso": "gam_l",
+     "p": [
+      0.75,
+      3.4,
+      -0.6
+     ],
+     "az": 2.5,
+     "dist": 17,
+     "t": 0.3,
+     "succede": "Fa male spingendo sulla punta, sulle scale, i primi passi al mattino.",
+     "faccio": "Distinguo il muscolo dal tendine e da altri problemi, anche di circolazione. Il carico si riprende per gradi.",
+     "mot": "Strappo muscolare",
+     "fuoco": [
+      "gasm_l",
+      "gasl_l",
+      "sol_l"
+     ],
+     "punti": 0,
+     "fin": 0,
+     "el": 0.05,
+     "art": ""
+    },
+    {
+     "nome": "Tendine d’Achille",
+     "osso": "gam_l",
+     "p": [
+      0.75,
+      1.3,
+      -0.5
+     ],
+     "az": 2.3,
+     "dist": 12,
+     "t": 0.3,
+     "succede": "Rigido al mattino, si scalda correndo, poi torna più forte di prima.",
+     "faccio": "Esercizi di forza lenti e costanti per almeno tre mesi. Se serve, aggiungo laser o altre terapie fisiche.",
+     "mot": "Dolore al tendine",
+     "fuoco": [
+      "ach_l"
+     ],
+     "punti": 0,
+     "fin": 0,
+     "el": 0.05,
+     "art": ""
+    },
+    {
+     "nome": "Davanti al ginocchio",
+     "osso": "gam_l",
+     "p": [
+      0.74,
+      4.5,
+      0.5
+     ],
+     "az": 0.7,
+     "dist": 15,
+     "t": 0.12,
+     "succede": "Dolore intorno alla rotula, in discesa o dopo essere stati seduti a lungo.",
+     "faccio": "Guardo come lavorano anca e piede, non solo il ginocchio. Quasi sempre il problema è di carico.",
+     "mot": "Dolore al ginocchio",
+     "fuoco": [],
+     "punti": 1,
+     "fin": 0,
+     "el": 0.05,
+     "art": ""
+    }
+   ]
+  },
+  {
+   "id": "calcio",
+   "nome": "Calcio",
+   "zone": [
+    {
+     "nome": "Inguine",
+     "osso": "cos_r",
+     "p": [
+      -0.45,
+      7.7,
+      0.6
+     ],
+     "az": -0.1,
+     "dist": 17,
+     "t": 0.42,
+     "succede": "Dolore all’interno della coscia, nel calcio di interno e nei cambi di direzione.",
+     "faccio": "Va capito da dove viene: muscolo, anca o parete addominale danno dolori simili. Poi forza, a piccoli passi.",
+     "mot": "Dolore all’inguine",
+     "fuoco": [
+      "addl_r",
+      "addb_r",
+      "grac_r",
+      "pett_r"
+     ],
+     "punti": 0,
+     "fin": 0,
+     "el": 0.05,
+     "art": ""
+    },
+    {
+     "nome": "Davanti alla coscia",
+     "osso": "cos_r",
+     "p": [
+      -0.95,
+      6.4,
+      0.9
+     ],
+     "az": -0.5,
+     "dist": 20,
+     "t": 0.4,
+     "succede": "Una fitta calciando forte, o un punto duro che non passa.",
+     "faccio": "Controllo la lesione e il lavoro dell’anca. Il tiro è l’ultima cosa che si riprende.",
+     "mot": "Strappo muscolare",
+     "fuoco": [
+      "retto_r"
+     ],
+     "punti": 0,
+     "fin": 0,
+     "el": 0.05,
+     "art": ""
+    }
+   ]
+  },
+  {
+   "id": "tiro",
+   "nome": "Salto",
+   "zone": [
+    {
+     "nome": "Ginocchio che gira",
+     "osso": "gam_l",
+     "p": [
+      0.74,
+      4.5,
+      0.2
+     ],
+     "az": 0.1,
+     "dist": 14,
+     "t": 0.88,
+     "succede": "Un crac atterrando, il ginocchio gonfio in poche ore, la sensazione che non tenga.",
+     "faccio": "Lo valuto presto. Se il crociato è rotto, il percorso dipende da età, sport e stabilità: non sempre si opera.",
+     "mot": "Distorsione al ginocchio",
+     "fuoco": [],
+     "punti": 0,
+     "fin": 1.15,
+     "el": 0.05,
+     "art": ""
+    },
+    {
+     "nome": "Sotto la rotula",
+     "osso": "gam_l",
+     "p": [
+      0.8,
+      4.1,
+      0.75
+     ],
+     "az": 0.8,
+     "dist": 13,
+     "t": 0.24,
+     "succede": "Un punto preciso che fa male a ogni salto e ogni volta che si scende.",
+     "faccio": "Il tendine va caricato, non messo a riposo. Il programma è lungo e si misura settimana per settimana.",
+     "mot": "Dolore al tendine",
+     "fuoco": [],
+     "punti": 1,
+     "fin": 0,
+     "el": 0.05,
+     "art": ""
+    },
+    {
+     "nome": "Caviglia storta",
+     "osso": "pie_l",
+     "p": [
+      1.0,
+      0.7,
+      0.3
+     ],
+     "az": 0.9,
+     "dist": 11,
+     "t": 0.86,
+     "succede": "Piede girato, gonfiore veloce sul lato esterno.",
+     "faccio": "Escludo la frattura, poi si muove presto. L’equilibrio è ciò che evita la prossima.",
+     "mot": "Caviglia storta",
+     "fuoco": [],
+     "punti": 1,
+     "fin": 0,
+     "el": 0.05,
+     "art": "blog/caviglia-storta"
+    }
+   ]
+  },
+  {
+   "id": "schiacciata",
+   "nome": "Lancio o schiaccio",
+   "zone": [
+    {
+     "nome": "Spalla",
+     "osso": "spa_r",
+     "p": [
+      -1.4,
+      13.7,
+      -0.4
+     ],
+     "az": 2.7,
+     "dist": 17,
+     "t": 0.4,
+     "succede": "Fa male quando il braccio è in alto e indietro, e di notte su quel lato.",
+     "faccio": "Provo i tendini uno alla volta. Si riparte dalla scapola, poi dalla forza, poi dal gesto.",
+     "mot": "Dolore alla spalla",
+     "fuoco": [
+      "sovra_r",
+      "infra_r",
+      "tmin_r"
+     ],
+     "punti": 0,
+     "fin": 0,
+     "el": 0.05,
+     "art": ""
+    },
+    {
+     "nome": "Schiena bassa",
+     "osso": "l3",
+     "p": [
+      0,
+      10.2,
+      -0.4
+     ],
+     "az": 2.9,
+     "dist": 18,
+     "t": 0.38,
+     "succede": "Dolore inarcando la schiena, soprattutto nei ragazzi che si allenano tanto.",
+     "faccio": "Nei giovani cerco sempre una lesione da stress della vertebra. Va vista presto.",
+     "mot": "Mal di schiena",
+     "fuoco": [
+      "tlf"
+     ],
+     "punti": 1,
+     "fin": 0,
+     "el": 0.05,
+     "art": ""
+    }
+   ]
+  },
+  {
+   "id": "raccolta",
+   "nome": "Mi sono chinato",
+   "zone": [
+    {
+     "nome": "Schiena bloccata",
+     "osso": "l3",
+     "p": [
+      0,
+      10.2,
+      -0.5
+     ],
+     "az": 2.3,
+     "dist": 21,
+     "t": 0.5,
+     "succede": "Ci si china e non ci si rialza. Fa paura, ma di solito migliora in pochi giorni.",
+     "faccio": "Visito, escludo i segni seri, tolgo il dolore quanto basta per ricominciare a muoversi.",
+     "mot": "Mal di schiena",
+     "fuoco": [
+      "tlf"
+     ],
+     "punti": 1,
+     "fin": 0,
+     "el": 0.3,
+     "art": ""
+    },
+    {
+     "nome": "Dolore nella gamba",
+     "osso": "cos_r",
+     "p": [
+      -0.9,
+      6.6,
+      -0.4
+     ],
+     "az": 2.9,
+     "dist": 26,
+     "t": 0.42,
+     "succede": "Parte dalla schiena o dal gluteo e scende dietro la gamba, a volte fino al piede.",
+     "faccio": "Controllo forza, riflessi e sensibilità. Tra le cure ci può essere l’ozono, dentro un programma.",
+     "mot": "Dolore che scende nella gamba",
+     "fuoco": [
+      "glut_max_r",
+      "bicf_r",
+      "gasl_r"
+     ],
+     "punti": 0,
+     "fin": 0,
+     "el": 0.05,
+     "art": "blog/ozonoterapia"
+    },
+    {
+     "nome": "Ginocchio consumato",
+     "osso": "gam_r",
+     "p": [
+      -0.74,
+      4.5,
+      0.2
+     ],
+     "az": -0.2,
+     "dist": 14,
+     "t": 0.3,
+     "succede": "Rigido al mattino, dolente sulle scale, gonfio dopo una camminata lunga.",
+     "faccio": "Esercizio prima di tutto. Poi, se serve, infiltrazioni di acido ialuronico.",
+     "mot": "Dolore al ginocchio",
+     "fuoco": [],
+     "punti": 0,
+     "fin": 1.1,
+     "el": 0.05,
+     "art": ""
+    }
+   ]
+  }
+ ],
+ "acqua": [
+  {
+   "y": 0.35,
+   "t": "Fuori dall’acqua",
+   "k": 1,
+   "d": "Tutto il peso è sulle gambe. Dopo un intervento o una frattura, a volte è troppo."
+  },
+  {
+   "y": 4.6,
+   "t": "Acqua al ginocchio",
+   "k": 0.88,
+   "d": "Cambia poco, ma l’acqua già rallenta il movimento e obbliga a controllarlo."
+  },
+  {
+   "y": 9.4,
+   "t": "Acqua al bacino",
+   "k": 0.5,
+   "d": "Pesa circa la metà. Si può tornare a camminare bene quando a terra si zoppica ancora."
+  },
+  {
+   "y": 12.2,
+   "t": "Acqua allo sterno",
+   "k": 0.33,
+   "d": "Resta circa un terzo del peso. È la profondità giusta per i primi passi dopo un infortunio."
+  },
+  {
+   "y": 14.6,
+   "t": "Acqua al collo",
+   "k": 0.1,
+   "d": "Le gambe portano pochissimo. Si può correre quasi senza impatto."
+  }
+ ],
+ "strumenti": [
+  {
+   "id": "ozono",
+   "nome": "Ozonoterapia",
+   "mo": "Mal di schiena",
+   "osso": "l3",
+   "p": [
+    -0.5,
+    10.2,
+    -0.6
+   ],
+   "az": 2.6,
+   "dist": 19,
+   "d": "Una miscela di ossigeno e ozono iniettata nei muscoli vicino alla colonna. La uso soprattutto nel dolore che dalla schiena scende alla gamba.",
+   "fuoco": [],
+   "pt": 1
+  },
+  {
+   "id": "laser",
+   "nome": "Laser Nd:YAG ad alta potenza",
+   "mo": "Dolore al tendine",
+   "osso": "gam_r",
+   "p": [
+    -0.75,
+    1.4,
+    -0.4
+   ],
+   "az": -2.4,
+   "dist": 14,
+   "d": "Una luce che arriva in profondità e scalda i tessuti. Aiuta a ridurre il dolore di tendini e articolazioni, così si riesce a lavorare meglio.",
+   "fuoco": [
+    "ach_r"
+   ]
+  },
+  {
+   "id": "tecar",
+   "nome": "Tecarterapia",
+   "mo": "Strappo muscolare",
+   "osso": "cos_r",
+   "p": [
+    -0.95,
+    6.6,
+    0.9
+   ],
+   "az": -0.6,
+   "dist": 19,
+   "d": "Una corrente che produce calore dall’interno. La si passa sul muscolo con una piastra, prima degli esercizi.",
+   "fuoco": [
+    "retto_r",
+    "vlat_r"
+   ]
+  },
+  {
+   "id": "ultrasuoni",
+   "nome": "Ultrasuoni",
+   "mo": "Dolore alla spalla",
+   "osso": "bra_r",
+   "p": [
+    -1.9,
+    13.6,
+    0.6
+   ],
+   "az": -0.9,
+   "dist": 15,
+   "d": "Vibrazioni che non si sentono, trasmesse con un gel. Li uso su zone piccole, come un tendine della spalla.",
+   "fuoco": [
+    "dela_r",
+    "delc_r"
+   ]
+  },
+  {
+   "id": "tens",
+   "nome": "TENS",
+   "mo": "Mal di schiena",
+   "osso": "l3",
+   "p": [
+    0,
+    10.4,
+    -0.6
+   ],
+   "az": 3.14,
+   "dist": 20,
+   "d": "Quattro elettrodi e una corrente leggera che disturba il segnale del dolore. Non cura la causa, ma dà respiro.",
+   "fuoco": []
+  },
+  {
+   "id": "magneto",
+   "nome": "Magnetoterapia",
+   "mo": "Dolore al ginocchio",
+   "osso": "gam_r",
+   "p": [
+    -0.74,
+    4.5,
+    0.1
+   ],
+   "az": -0.6,
+   "dist": 17,
+   "d": "Un campo magnetico applicato intorno alla parte. Si usa in alcuni casi per accompagnare la riparazione dell’osso.",
+   "fuoco": []
+  },
+  {
+   "id": "meso",
+   "nome": "Mesoterapia antalgica",
+   "mo": "Dolore al collo",
+   "osso": "col",
+   "p": [
+    -0.6,
+    14.3,
+    -0.5
+   ],
+   "az": 2.8,
+   "dist": 15,
+   "d": "Piccole iniezioni nella pelle, con aghi molto corti. Il farmaco resta nella zona e se ne usa meno.",
+   "fuoco": [
+    "trad_r",
+    "tram_r",
+    "traa_r"
+   ]
+  },
+  {
+   "id": "ialuronico",
+   "nome": "Acido ialuronico",
+   "mo": "Dolore al ginocchio",
+   "osso": "gam_r",
+   "p": [
+    -0.8,
+    4.5,
+    0.3
+   ],
+   "az": -0.5,
+   "dist": 13,
+   "d": "Un’infiltrazione dentro l’articolazione, per il ginocchio con artrosi. Può ridurre il dolore per alcuni mesi.",
+   "fuoco": [],
+   "fin": 1.1
+  }
+ ],
+ "quando": [
+  {
+   "n": "Adesso",
+   "s": "nei primi minuti"
+  },
+  {
+   "n": "Stanotte",
+   "s": "nelle prime 24 ore"
+  },
+  {
+   "n": "2 giorni",
+   "s": "dopo due giorni"
+  },
+  {
+   "n": "1 settimana",
+   "s": "dopo una settimana"
+  },
+  {
+   "n": "1 mese",
+   "s": "dopo un mese"
+  }
+ ],
+ "subito": [
+  {
+   "t": "Si fermi. Non provi se regge",
+   "d": "Copra il punto con una fascia elastica e sollevi la gamba. Freddo dieci minuti, con un panno, se Le dà sollievo. Niente massaggi, niente calore, niente alcol stasera."
+  },
+  {
+   "t": "Protegga, ma non si immobilizzi",
+   "d": "Tenga la parte sollevata mentre dorme. Se riesce ad appoggiare senza zoppicare, appoggi. Se il dolore La sveglia o cresce di ora in ora, si faccia vedere."
+  },
+  {
+   "t": "Cominci a muovere piano",
+   "d": "Movimenti piccoli, dentro il limite del dolore. È anche il momento giusto per un’ecografia, se si sospetta un muscolo: prima si vede poco."
+  },
+  {
+   "t": "Se zoppica ancora, venga",
+   "d": "A questo punto dovrebbe andare meglio ogni giorno. Se è fermo allo stesso punto, conviene capire perché prima di aggiungere esercizi a caso."
+  },
+  {
+   "t": "Un mese è troppo per aspettare ancora",
+   "d": "Un dolore che dura così ha quasi sempre un motivo preciso: una lesione non vista, oppure un recupero mai finito. Lo cerchiamo insieme."
+  }
+ ],
+ "rossi": [
+  {
+   "n": "Non riesce a fare quattro passi"
+  },
+  {
+   "n": "L’osso sembra storto"
+  },
+  {
+   "n": "Piede o mano freddi, o addormentati"
+  },
+  {
+   "n": "Il ginocchio si è gonfiato in poche ore"
+  },
+  {
+   "n": "Il polpaccio è gonfio e caldo"
+  }
+ ],
+ "prove": [
+  {
+   "n": "Il punto non fa più male se lo premo"
+  },
+  {
+   "n": "Ho fatto almeno due allenamenti completi con gli altri"
+  },
+  {
+   "n": "Corro veloce e cambio direzione senza pensarci"
+  },
+  {
+   "n": "Il giorno dopo non è gonfio"
+  }
+ ],
+ "stagioni": [
+  {
+   "a": 2001,
+   "b": 2005,
+   "n": "F.C. Inter",
+   "c": "Medico sociale, Serie A",
+   "img": "inter",
+   "alt": "Il Dott. Cirillo con un collega, con i giacconi dell’Inter",
+   "s": "c"
+  },
+  {
+   "a": 2003,
+   "b": 2005,
+   "n": "Draghi Castelletto Ticino",
+   "c": "Responsabile sanitario, basket Serie B1",
+   "s": "b"
+  },
+  {
+   "a": 2003,
+   "b": 2015,
+   "n": "Nazionale italiana di basket",
+   "c": "Settore squadre nazionali: cinque Europei giovanili, dal 2006 al 2014. La collaborazione continua.",
+   "img": "nazionale",
+   "alt": "La nazionale giovanile italiana di basket festeggia con la coppa",
+   "s": "b",
+   "ap": 1
+  },
+  {
+   "a": 2005,
+   "b": 2006,
+   "n": "Montichiari",
+   "c": "Medico sociale, calcio Serie C2",
+   "s": "c"
+  },
+  {
+   "a": 2006,
+   "b": 2009,
+   "n": "Pro Sesto",
+   "c": "Medico sociale, calcio Serie C1",
+   "s": "c"
+  },
+  {
+   "a": 2008,
+   "b": 2009,
+   "n": "Basket Novara",
+   "c": "Responsabile sanitario, Serie B2",
+   "s": "b"
+  },
+  {
+   "a": 2010,
+   "b": 2013,
+   "n": "Olimpia Milano",
+   "c": "Medico sociale, basket Serie A",
+   "img": "olimpia",
+   "alt": "Foto di squadra dell’Olimpia Milano sul campo, con lo staff",
+   "s": "b"
+  },
+  {
+   "a": 2012,
+   "b": 2015,
+   "n": "A.C. Monza 1912",
+   "c": "Responsabile sanitario, Lega Pro",
+   "s": "c"
+  }
+ ],
+ "bio": {
+  "titolo": "Venticinque anni tra ospedale e bordo campo",
+  "paragrafi": [
+   "Mi sono laureato in Medicina a Cagliari nel 1994, con lode, e lì mi sono specializzato in Medicina Fisica e Riabilitazione. Nel 2006 ho aggiunto la specializzazione in Medicina dello Sport a Milano-Bicocca, nel 2016 un master in ozonoterapia.",
+   "Dal 2001 lavoro come fisiatra all’Ospedale Bassini di Cinisello Balsamo. Nello stesso anno sono diventato medico sociale dell’Inter, e per molte stagioni ospedale e squadre sono andati avanti insieme."
+  ]
+ },
+ "servizi": [],
+ "instagram": {
+  "handle": "Dott. Gabriele Cirillo",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Lo strappo arriva qui, prima che il piede tocchi terra.",
+    "immagine": "/cirillo-efej/img/q-scatto.webp",
+    "didascalia": "Il muscolo frena mentre si allunga. Per questo il recupero deve allenarlo proprio così.",
+    "hashtag": "#corsa #strappo #fisiatria"
+   },
+   {
+    "stile": "numero",
+    "numero": "1/3",
+    "titolo": "del Suo peso. È quello che portano le gambe con l’acqua allo sterno.",
+    "didascalia": "In acqua si ricomincia a camminare prima che a terra.",
+    "hashtag": "#riabilitazione #acqua"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Il ginocchio cade in dentro. Dura meno di un battito di ciglia.",
+    "immagine": "/cirillo-efej/img/q-tiro.webp",
+    "didascalia": "Il modo di atterrare si allena. Lo guardi nello specchio, piano, su una gamba.",
+    "hashtag": "#ginocchio #basket #prevenzione"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "",
+  "luoghi": [
+   {
+    "id": "milano",
+    "citta": "Milano",
+    "nome": "Casa di Cura Igea",
+    "tipo": "Casa di Cura Igea",
+    "indirizzo": "Via Caprera 3",
+    "cap": "20144",
+    "comune": "Milano",
+    "dettaglio": "Centro di riabilitazione ambulatoriale",
+    "prenota": "Prenota a Milano",
+    "telefono": "+390248593760",
+    "telefonoLabel": "02 4859 3760",
+    "frase": "la Casa di Cura Igea di Milano",
+    "scelta": "Milano, Casa di Cura Igea",
+    "orari": ""
+   },
+   {
+    "id": "cinisello",
+    "citta": "Cinisello Balsamo",
+    "nome": "CMP Bellegotti",
+    "tipo": "CMP Bellegotti",
+    "indirizzo": "Via Frova 34",
+    "cap": "20092",
+    "comune": "Cinisello Balsamo (MI)",
+    "dettaglio": "Centro medico polispecialistico",
+    "prenota": "Prenota a Cinisello",
+    "telefono": "+390266012960",
+    "telefonoLabel": "02 6601 2960",
+    "frase": "il CMP Bellegotti di Cinisello Balsamo",
+    "scelta": "Cinisello Balsamo, CMP Bellegotti",
+    "orari": "Il centro è aperto da lunedì a venerdì, 8:30-12:30 e 14:30-19:00",
+    "img": "cinisello"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Mi racconti com’è andata.",
+  "testo": "Quando è successo, che movimento stava facendo, dove ha sentito male. Da lì si comincia.",
+  "whatsapp": null,
+  "leggi": true,
+  "telefono": "+390248593760",
+  "telefonoLabel": "02 4859 3760",
+  "chiamaLabel": "la segreteria",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita",
+  "notaRichieste": "",
+  "calendario": {
+   "titolo": "Scelga la sede e il giorno",
+   "intro": "Le preparo una frase pronta da leggere al telefono alla segreteria del centro: niente da ricordare, niente da spiegare due volte.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita fisiatrica",
+    "Strappo muscolare",
+    "Distorsione al ginocchio",
+    "Dolore al ginocchio",
+    "Caviglia storta",
+    "Dolore alla spalla",
+    "Dolore all’inguine",
+    "Dolore al tendine",
+    "Mal di schiena",
+    "Dolore che scende nella gamba",
+    "Dolore al collo",
+    "Ritorno allo sport"
+   ],
+   "motiviFrase": {
+    "Visita fisiatrica": "un controllo fisiatrico",
+    "Strappo muscolare": "uno strappo muscolare",
+    "Distorsione al ginocchio": "una distorsione al ginocchio",
+    "Dolore al ginocchio": "un dolore al ginocchio",
+    "Caviglia storta": "una caviglia storta",
+    "Dolore alla spalla": "un dolore alla spalla",
+    "Dolore all’inguine": "un dolore all’inguine",
+    "Dolore al tendine": "un dolore al tendine",
+    "Mal di schiena": "il mal di schiena",
+    "Dolore che scende nella gamba": "un dolore che scende nella gamba",
+    "Dolore al collo": "un dolore al collo",
+    "Ritorno allo sport": "il ritorno allo sport dopo un infortunio"
+   },
+   "luoghi": [
+    {
+     "nome": "Milano, Casa di Cura Igea",
+     "frase": "la Casa di Cura Igea di Milano"
+    },
+    {
+     "nome": "Cinisello Balsamo, CMP Bellegotti",
+     "frase": "il CMP Bellegotti di Cinisello Balsamo"
+    }
+   ],
+   "notaOrari": "Giorni e orari sono una proposta: il posto libero lo conferma la segreteria del centro.",
+   "notePlaceholder": "Per esempio che movimento stava facendo, da quanto tempo ha dolore",
+   "privacy": "",
+   "privacyTesto": "In questa anteprima i dati restano sul Suo dispositivo: servono solo a comporre il testo da leggere al telefono."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#EFF0F6",
+   "ink": "#14143A",
+   "muted": "#565873",
+   "line": "#D6D7E3",
+   "brand": "#2B2B86",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#F0DE42",
+   "deep": "#14143A",
+   "deep-ink": "#CFD0E8",
+   "urgenza": "#D93A12"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Saira:wght@500;600;700&family=Kantumruy+Pro:ital,wght@0,400;0,500;0,700;1,400&display=swap",
+  "fontTitoli": "Saira",
+  "fontTesti": "Kantumruy Pro",
+  "fontUi": "Kantumruy Pro",
+  "favicon": "/cirillo-efej/img/favicon.svg"
+ },
+ "repertorio": "L’atleta in 3D non è un paziente: è un modello realizzato per questa anteprima da Z-Anatomy e BodyParts3D (© The Database Center for Life Science), licenza CC BY-SA 4.0.",
+ "articolo": {
+  "id": "strappo-coscia",
+  "categoria": "Muscoli",
+  "titolo": "Strappo dietro la coscia: quando si può tornare a correre",
+  "img": "/cirillo-efej/img/g-scatto.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+  "intro": "Uno scatto, una fitta dietro la coscia, come un sasso tirato da vicino. Chi l’ha provata se la ricorda. La domanda arriva subito dopo: quando posso tornare a correre? La risposta non è un numero di giorni. È una lista di cose che la gamba deve saper rifare.",
+  "sezioni": [
+   {
+    "titolo": "Perché succede proprio lì",
+    "paragrafi": [
+     "Dietro la coscia ci sono tre muscoli lunghi, gli ischiocrurali. Partono dal bacino, passano dietro l’anca e dietro il ginocchio e si attaccano sotto. Attraversano due articolazioni, quindi quando la gamba va avanti si allungano da tutti e due i capi.",
+     "Nello scatto il momento critico è l’ultimo tratto del passo, un attimo prima che il piede tocchi terra. La gamba sta volando in avanti e questi muscoli devono frenarla. Sono al massimo dell’allungamento e nello stesso tempo lavorano forte. È lì che qualche fibra può cedere.",
+     "Esiste anche un secondo tipo di strappo, più lento, che capita nei movimenti di grande apertura: un calcio alto, una spaccata, una scivolata. Fa meno impressione all’inizio, ma di solito guarisce più piano."
+    ]
+   },
+   {
+    "titolo": "Contrattura, stiramento, strappo",
+    "paragrafi": [
+     "Nel linguaggio di tutti i giorni si usano come sinonimi. Non lo sono. Nella contrattura il muscolo è teso e dolente, ma le fibre sono intere: il fastidio arriva piano, spesso il giorno dopo. Nella lesione vera il dolore arriva in un istante preciso, e di solito si deve smettere.",
+     "La gravità dipende da quante fibre si sono rotte e soprattutto da dove. Se è coinvolto il tendine, i tempi si allungano. Per questo due persone con lo stesso dolore possono avere davanti due recuperi molto diversi."
+    ]
+   },
+   {
+    "titolo": "I primi giorni",
+    "paragrafi": [
+     "Si fermi subito. Continuare per vedere se passa è il modo più semplice per allargare la lesione. Una fascia elastica, la gamba sollevata quando è a riposo, un po’ di freddo se Le dà sollievo, sempre con un panno in mezzo.",
+     "Eviti i massaggi profondi sul punto dolente e gli allungamenti forzati nei primi giorni. Se camminando zoppica, accorci il passo o usi una stampella: zoppicare a lungo crea altri problemi.",
+     "Dopo due o tre giorni, se il dolore lo permette, si ricomincia a muovere piano. Il muscolo fermo cicatrizza peggio di quello che lavora un poco."
+    ]
+   },
+   {
+    "titolo": "Serve l’ecografia?",
+    "paragrafi": [
+     "Spesso sì, ma non nelle prime ore. L’ematoma ha bisogno di uno o due giorni per farsi vedere bene, e un esame troppo precoce può sembrare più tranquillizzante di quello che è. La risonanza serve quando si sospetta il coinvolgimento del tendine, quando la perdita di forza è grande, o quando il recupero non va come dovrebbe.",
+     "L’immagine da sola però non decide il rientro. Una gamba può avere un’ecografia quasi pulita e non essere pronta, oppure il contrario."
+    ]
+   },
+   {
+    "titolo": "Il lavoro che conta",
+    "paragrafi": [
+     "La cura vera sono gli esercizi. Si parte con contrazioni leggere, senza movimento. Poi il muscolo impara di nuovo a lavorare mentre si allunga, che è esattamente quello che gli si chiede nello scatto. È la parte più importante e quella che si salta più spesso, perché dà indolenzimento.",
+     "In parallelo si allenano i glutei e il tronco, che tengono fermo il bacino. Un bacino che si inclina troppo in avanti allunga ancora di più il muscolo a ogni passo.",
+     "La corsa si riprende presto, ma a tappe: prima lenta e su linea retta, poi più veloce, poi gli allunghi. Lo scatto e il cambio di direzione arrivano per ultimi."
+    ]
+   },
+   {
+    "titolo": "Quando è pronto davvero",
+    "paragrafi": [
+     "Prima di dare il via guardo sempre le stesse cose. Se ne manca una, si aspetta."
+    ],
+    "elenco": [
+     "toccare il punto della lesione non fa più male",
+     "la gamba infortunata ha una forza simile all’altra, anche da allungata",
+     "riesce a correre vicino alla Sua velocità massima, più volte, senza fastidio",
+     "ha fatto almeno alcuni allenamenti completi con gli altri",
+     "si fida: se alleggerisce la gamba senza volerlo, non è ancora il momento"
+    ],
+    "chiusura": "Per una lesione piccola possono bastare due o tre settimane. Per una media ne servono spesso da quattro a otto. Quando c’è di mezzo il tendine si parla di mesi."
+   },
+   {
+    "titolo": "Perché si ricade",
+    "paragrafi": [
+     "È il muscolo in cui le ricadute sono più frequenti: a seconda degli studi, si rifà male tra uno sportivo su otto e uno su tre, quasi sempre nelle prime settimane dopo il rientro. La causa principale è la fretta. La seconda è smettere gli esercizi il giorno in cui il dolore sparisce.",
+     "Gli esercizi di forza in allungamento, fatti con regolarità durante la stagione, riducono il rischio in modo netto. Bastano pochi minuti, due volte a settimana, dopo l’allenamento."
+    ]
+   },
+   {
+    "titolo": "Quando venire",
+    "paragrafi": [
+     "Venga presto se ha sentito uno schiocco, se compare un livido esteso, se non riesce ad appoggiare la gamba o se il dolore è molto in alto, vicino all’osso su cui ci si siede. Venga anche se è la seconda volta nello stesso punto: in quel caso conviene cercare il motivo, non solo aspettare che passi.",
+     "Se il gonfiore è nel polpaccio, è caldo e non c’è stato un movimento che lo spieghi, non aspetti la visita: vada al pronto soccorso, perché potrebbe non essere un muscolo."
+    ]
+   }
+  ],
+  "tempoLettura": "5 minuti"
+ },
+ "blog": [
+  {
+   "id": "caviglia-storta",
+   "categoria": "Caviglia",
+   "titolo": "Caviglia storta: che cosa fare nei primi giorni",
+   "img": "/cirillo-efej/img/g-storta.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "È l’infortunio più comune dello sport, e anche quello preso più alla leggera. Si gonfia, si zoppica un po’, poi si torna a giocare. E magari si storce di nuovo due mesi dopo. Con qualche attenzione all’inizio si evita gran parte dei problemi.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa succede quando si storce",
+     "paragrafi": [
+      "Il piede appoggia sul bordo esterno e si piega verso l’interno. Sul lato di fuori della caviglia ci sono tre legamenti che devono tenere. Il primo a cedere è quasi sempre quello davanti, tra il perone e il talo.",
+      "Capita atterrando da un salto sul piede di un altro, cambiando direzione, o scendendo da un marciapiede. Il gonfiore arriva in fretta perché in quella zona ci sono molti piccoli vasi e poco spazio."
+     ]
+    },
+    {
+     "titolo": "Prima domanda: è rotto?",
+     "paragrafi": [
+      "Di solito no. Ci sono però segni che chiedono una radiografia, e i medici di pronto soccorso li cercano in tutto il mondo allo stesso modo."
+     ],
+     "elenco": [
+      "non riesce a fare quattro passi, né subito dopo né adesso",
+      "fa male premendo sull’osso, sulla parte posteriore della sporgenza esterna o interna della caviglia",
+      "fa male premendo sull’osso a metà del bordo esterno del piede, o nella parte interna del piede"
+     ],
+     "chiusura": "Se si riconosce in uno di questi punti, vada in pronto soccorso. Vale lo stesso se il piede è storto, freddo o addormentato."
+    },
+    {
+     "titolo": "Le prime 48 ore",
+     "paragrafi": [
+      "Protegga la caviglia. Una fasciatura elastica o un tutore vanno bene, stretti ma non da far cambiare colore alle dita. Tenga il piede sollevato quando è seduto. Il freddo aiuta a sentire meno male: dieci o quindici minuti, con un panno, più volte al giorno.",
+      "Non serve stare a letto. Se riesce ad appoggiare, appoggi, anche con le stampelle. Il carico leggero, dentro il limite del dolore, aiuta i tessuti a ripararsi nella direzione giusta.",
+      "Gli antinfiammatori si possono usare per pochi giorni se il dolore è forte e se il Suo medico è d’accordo. Non accelerano la guarigione."
+     ]
+    },
+    {
+     "titolo": "Dal terzo giorno: muoverla",
+     "paragrafi": [
+      "Qui si gioca la partita. La caviglia va mossa, prima in su e in giù, poi disegnando l’alfabeto con la punta del piede. Sembra poco. Serve a non farla irrigidire, soprattutto nel piegarsi in avanti, che è il movimento che si perde per primo.",
+      "Appena il dolore lo permette si passa a stare in equilibrio su un piede solo. Prima con gli occhi aperti e vicino a un muro, poi su un cuscino, poi mentre si lancia una palla."
+     ]
+    },
+    {
+     "titolo": "Perché l’equilibrio è così importante",
+     "paragrafi": [
+      "Nei legamenti ci sono sensori che dicono al cervello com’è messo il piede. Quando il legamento si lesiona, questi segnali arrivano in ritardo. Il piede sta per girare e i muscoli se ne accorgono tardi.",
+      "L’equilibrio si allena, e la prova che funziona è solida: chi fa questi esercizi per qualche settimana si storce la caviglia molto meno, soprattutto se l’ha già fatto una volta."
+     ]
+    },
+    {
+     "titolo": "Quanto ci vuole",
+     "paragrafi": [
+      "Una distorsione leggera permette di tornare a correre in una o due settimane. Una media ne chiede spesso da tre a sei. Una grave può volere tre mesi. Il gonfiore è l’ultimo ad andarsene: una caviglia un po’ gonfia la sera, dopo un mese, è normale.",
+      "Prima di tornare a giocare guardo se salta su una gamba sola come con l’altra, se cambia direzione senza pensarci, se scende bene in avanti con il ginocchio. Il tutore, nei primi mesi di sport, è una buona idea."
+     ]
+    },
+    {
+     "titolo": "Esercizi da fare in casa",
+     "paragrafi": [
+      "Bastano dieci minuti al giorno e un po’ di costanza. Se un esercizio fa male mentre lo fa, lo riduca. Se il fastidio resta fino al giorno dopo, ha fatto troppo."
+     ],
+     "elenco": [
+      "stare su un piede solo per trenta secondi, tre volte, mentre si lava i denti",
+      "salire sulle punte con due piedi, poi con uno, quindici volte",
+      "appoggiare le mani al muro e portare il ginocchio avanti senza staccare il tallone",
+      "spingere il bordo esterno del piede contro una sedia, cinque secondi, dieci volte",
+      "camminare in linea retta, un piede davanti all’altro, prima avanti e poi indietro"
+     ],
+     "chiusura": "Li faccia con tutte e due le caviglie. Quella sana Le dice com’era prima, ed è il confronto più onesto."
+    },
+    {
+     "titolo": "Scarpe, tutori, fasciature",
+     "paragrafi": [
+      "La scarpa alta non protegge quanto si crede. Quello che conta è che calzi bene e che la suola non sia consumata da un lato. Il tutore con i lacci funziona meglio della fascia elastica, e chi ha già avuto una storta fa bene a metterlo in allenamento e in partita per qualche mese. Non indebolisce la caviglia, purché gli esercizi continuino."
+     ]
+    },
+    {
+     "titolo": "Se non passa",
+     "paragrafi": [
+      "Una caviglia su cinque, a volte di più, continua a dare fastidio dopo mesi: cede, si gonfia, fa male in un punto. Non è una cosa da tenersi. Può esserci un piccolo danno della cartilagine, un tendine irritato, o semplicemente muscoli che non hanno mai ripreso a lavorare come prima.",
+      "Venga se dopo quattro o sei settimane zoppica ancora, se la caviglia cede camminando, o se si è storta più di due volte in un anno."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "ozonoterapia",
+   "categoria": "Terapie",
+   "titolo": "Ozonoterapia: a che cosa serve e che cosa aspettarsi",
+   "img": "/cirillo-efej/img/g-raccolta.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "Sull’ozono girano due idee opposte: c’è chi pensa che faccia miracoli e chi pensa che sia acqua fresca. La verità sta in mezzo. È una terapia da usare in casi precisi, insieme al resto e non al posto del resto.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è",
+     "paragrafi": [
+      "Si inietta una miscela di due gas: ossigeno, che è quasi tutto, e una piccola parte di ozono. La miscela si prepara al momento con un apparecchio, perché l’ozono dura poco, e si usa subito.",
+      "Nella zona trattata l’ozono provoca una piccola reazione controllata. L’idea è che questa spinga i tessuti a ridurre l’infiammazione e a rilassare il muscolo contratto. La concentrazione cambia secondo quello che si vuole ottenere.",
+      "Ho fatto un master universitario su questo tema nel 2016, proprio perché è una tecnica che richiede formazione: la dose e il punto contano molto."
+     ]
+    },
+    {
+     "titolo": "Quando la propongo",
+     "paragrafi": [
+      "L’uso più studiato è nel mal di schiena con dolore che scende nella gamba, quando c’è un’ernia o una protrusione del disco. In questi casi le iniezioni si fanno nei muscoli accanto alla colonna. Gli studi disponibili parlano di una riduzione del dolore in una parte dei pazienti. Non sono tutti di alta qualità, e questo va detto.",
+      "Si usa anche nel ginocchio con artrosi e in alcuni dolori di spalla o tendine. Qui i dati sono meno robusti, quindi la considero dopo aver provato quello che sappiamo funzionare meglio: esercizio, perdita di peso se serve, farmaci per periodi brevi."
+     ]
+    },
+    {
+     "titolo": "Come si svolge",
+     "paragrafi": [
+      "Si sta sdraiati o seduti. La pelle si disinfetta, si inserisce un ago sottile e si inietta il gas lentamente. Dura pochi minuti. Si può sentire un senso di peso o di bruciore nella zona, che di solito passa in fretta. Dopo resto a guardare come sta per qualche minuto, poi si torna a casa.",
+      "Un ciclo comprende in genere più sedute, una o due a settimana. Se dopo le prime quattro o cinque non è cambiato niente, non ha senso andare avanti per abitudine: ci si ferma e si ripensa."
+     ]
+    },
+    {
+     "titolo": "Chi non deve farla",
+     "paragrafi": [
+      "Prima di cominciare faccio alcune domande. L’ozono non si usa, o si usa solo dopo una valutazione attenta, in queste situazioni:"
+     ],
+     "elenco": [
+      "favismo, cioè la carenza di un enzima dei globuli rossi chiamato G6PD",
+      "gravidanza",
+      "ipertiroidismo non controllato",
+      "infarto recente o malattie di cuore instabili",
+      "problemi di coagulazione o farmaci anticoagulanti, da valutare caso per caso"
+     ],
+     "chiusura": "Mi dica sempre quali farmaci prende e se in famiglia c’è il favismo, anche se nessuno Glielo chiede."
+    },
+    {
+     "titolo": "Quali rischi ci sono",
+     "paragrafi": [
+      "Se è fatta bene e da un medico, i problemi seri sono rari. I disturbi più comuni sono il dolore nel punto dell’iniezione, un piccolo livido, qualche volta un capogiro. L’infezione è possibile, come con qualsiasi ago, ed è il motivo per cui conta la sterilità.",
+      "L’ozono non si respira mai: irrita i polmoni. È anche per questo che l’apparecchio e la stanza devono essere adatti."
+     ]
+    },
+    {
+     "titolo": "Da sola non basta",
+     "paragrafi": [
+      "Il gas può abbassare il dolore. Non rinforza i muscoli della schiena e non cambia il modo in cui solleva una cassa. Se il dolore cala e non si fa nient’altro, dopo qualche mese spesso si è da capo.",
+      "Per questo, quando la propongo, la metto dentro un programma. Il periodo in cui si sta meglio è il momento giusto per fare gli esercizi che prima facevano troppo male."
+     ]
+    },
+    {
+     "titolo": "Come prepararsi alla seduta",
+     "paragrafi": [
+      "Non serve essere a digiuno: anzi, è meglio aver mangiato qualcosa di leggero. Metta vestiti comodi, che lascino scoprire la schiena o il ginocchio senza fatica. Se ha paura degli aghi lo dica subito, così si sta sdraiati e si va con calma.",
+      "Dopo la seduta può camminare e guidare, se si sente bene. Per quel giorno eviti sforzi pesanti e sport. Un po’ di indolenzimento fino al giorno dopo è normale. Un dolore che cresce, un rossore caldo o la febbre no: in quel caso chiami."
+     ]
+    },
+    {
+     "titolo": "Ozono, cortisone o acido ialuronico?",
+     "paragrafi": [
+      "Sono tre strumenti diversi. Il cortisone spegne l’infiammazione in fretta, ma non si può ripetere spesso. L’acido ialuronico si usa dentro l’articolazione, soprattutto nel ginocchio con artrosi, e il suo effetto arriva più lentamente. L’ozono si usa più spesso nei muscoli vicino alla colonna. Non ce n’è uno migliore in assoluto: dipende da dove nasce il dolore, da quanto dura e dalle altre malattie che ha."
+     ]
+    },
+    {
+     "titolo": "Prima, però, bisogna capire",
+     "paragrafi": [
+      "Un mal di schiena può venire da molte cose, e non tutte si curano con un’iniezione. In visita guardo come si muove, provo i riflessi e la forza, leggo gli esami che ha già. Se c’è una perdita di forza nella gamba, se non riesce a controllare la pipì, o se ha la febbre insieme al dolore, l’ozono non c’entra: serve un’altra strada, e in fretta.",
+      "Porti la risonanza, se l’ha fatta, anche se è vecchia. E porti l’elenco dei farmaci. Poi decidiamo insieme se ha senso provare."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  }
+ ]
+}
