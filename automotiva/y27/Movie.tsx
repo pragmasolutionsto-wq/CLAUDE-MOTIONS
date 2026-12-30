@@ -6,10 +6,10 @@ export const FPS = 24;
 // Piano sequenza: salgono in auto, sgommata, 2026 sfondato, strada verso il 2027,
 // poi sfrecciano all'orizzonte, la camera arretra e sparisce dietro le nuvole
 export const ONE_LEN = 368;
-export const END_LEN = 312;
+export const END_LEN = 325;
 const HOLD = 0;
 export const DUR = ONE_LEN + END_LEN + HOLD;
-const T_TIT = (ONE_LEN + 131 + 84) / FPS;
+const T_TIT = (ONE_LEN + 144 + 84) / FPS;
 
 const Clip: React.FC<{src: string; from?: number}> = ({src, from = 0}) => (
   <OffthreadVideo src={staticFile(`y27/${src}.mp4`)} startFrom={from} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
