@@ -1,0 +1,805 @@
+{
+ "slug": "leoni-yye8",
+ "layout": "discesa",
+ "sitoOrigine": "https://www.tommasoleonimedicofisiatra.it/",
+ "titolo": "Dott.",
+ "nome": "Enrico Tommaso Leoni",
+ "specialita": "Fisiatria e medicina dello sport",
+ "firma": "Fisiatra e medico dello sport",
+ "citta": "Torino",
+ "meta": {
+  "title": "Dott. Enrico Tommaso Leoni · Fisiatra e medico dello sport a Torino",
+  "description": "Fisiatra e medico dello sport a Torino, per 16 anni nel team medico della Nazionale di sci alpino. Traumi sportivi, infiltrazioni, mal di schiena, plantari, certificati."
+ },
+ "brand": {
+  "header": "testo",
+  "logo": null,
+  "logoChiaro": null,
+  "logoAlt": "Dott. Enrico Tommaso Leoni, fisiatra e medico dello sport"
+ },
+ "foto": {
+  "ritratto": "/leoni-yye8/img/studio.webp",
+  "neve": "/leoni-yye8/img/neve.webp",
+  "volto": "/leoni-yye8/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Enrico Tommaso Leoni in camice, a braccia conserte, seduto sul lettino del suo studio"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Sedici anni con la Nazionale di sci. Visito a Torino.",
+  "testo": "Sono fisiatra e medico dello sport. Seguo chi si è fatto male sciando, correndo o al lavoro, e chi ha dolore anche solo a fare le scale.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaChiama": "Chiami",
+  "box": {
+   "motivi": [
+    "Trauma sportivo",
+    "Dolore al ginocchio",
+    "Mal di schiena o sciatica",
+    "Spalla o anca",
+    "Dopo un intervento o una frattura",
+    "Infiltrazione",
+    "Mesoterapia o ozonoterapia",
+    "Studio del piede e plantari",
+    "Certificato non agonistico",
+    "Corso di primo soccorso",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Trauma sportivo": "un trauma sportivo",
+    "Dolore al ginocchio": "un dolore al ginocchio",
+    "Mal di schiena o sciatica": "mal di schiena o sciatica",
+    "Spalla o anca": "un dolore alla spalla o all’anca",
+    "Dopo un intervento o una frattura": "la riabilitazione dopo un intervento o una frattura",
+    "Infiltrazione": "un’infiltrazione",
+    "Mesoterapia o ozonoterapia": "mesoterapia o ozonoterapia",
+    "Studio del piede e plantari": "lo studio del piede e i plantari",
+    "Certificato non agonistico": "il certificato non agonistico",
+    "Corso di primo soccorso": "informazioni su un corso di primo soccorso",
+    "Altro": "un altro problema"
+   }
+  }
+ },
+ "passi": [
+  {
+   "br": "Partenza",
+   "km": 0,
+   "titolo": "Prima si scaldano le cosce",
+   "testo": "Il quadricipite tiene il ginocchio a ogni curva. Da freddo lavora male e in ritardo. Dieci minuti di piegamenti e passi laterali, prima del primo impianto, sono spesi bene."
+  },
+  {
+   "br": "Curva",
+   "km": 96,
+   "titolo": "In curva il corpo pesa il doppio",
+   "testo": "Quasi tutto finisce sulla gamba esterna: coscia, gluteo, ginocchio. Se la coscia cede, il ginocchio va verso l’interno. È lì che si comincia a farsi male."
+  },
+  {
+   "br": "Salto",
+   "km": 108,
+   "titolo": "L’atterraggio che rompe il crociato",
+   "testo": "Peso indietro, le code toccano per prime e lo scarpone spinge in avanti la tibia. Il legamento crociato la trattiene finché può. Succede in Coppa del Mondo e succede su una cunetta."
+  },
+  {
+   "br": "Schiena",
+   "km": 121,
+   "titolo": "A uovo lavora la schiena",
+   "testo": "Piegati in avanti, con la neve che vibra sotto, i muscoli lungo la colonna non riposano mai. Se il giorno dopo il dolore scende nella gamba, è il momento di farsi vedere."
+  },
+  {
+   "br": "Arrivo",
+   "km": 0,
+   "titolo": "Ci si fa male quando si è stanchi",
+   "testo": "L’ultima discesa è quella in cui le gambe rispondono tardi. Se qualcosa ha fatto male oggi e domani fa ancora male, non aspetti la prossima settimana bianca."
+  }
+ ],
+ "farmaci": [
+  {
+   "n": "Paracetamolo",
+   "s": "compresse",
+   "c": "#E9EEF6",
+   "t": "#0D1470",
+   "h": 62,
+   "w": 92,
+   "g": "si",
+   "f": "si",
+   "d": "Permesso, in gara e fuori. Attenzione alle confezioni «per il raffreddore» che lo uniscono ad altre sostanze."
+  },
+  {
+   "n": "Ibuprofene",
+   "s": "compresse",
+   "c": "#F6D7DA",
+   "t": "#8E1420",
+   "h": 70,
+   "w": 84,
+   "g": "si",
+   "f": "si",
+   "d": "Permesso. Non è una buona idea prenderlo prima di una gara per non sentire male: il dolore serve a fermarsi in tempo."
+  },
+  {
+   "n": "Pseudoefedrina",
+   "s": "per il naso chiuso",
+   "c": "#D9202E",
+   "t": "#ffffff",
+   "h": 82,
+   "w": 78,
+   "g": "no",
+   "f": "si",
+   "d": "In gara è vietata oltre una certa quantità nelle urine, e una dose normale può bastare. Si trova in molti prodotti da banco per il raffreddore. Va sospesa almeno un giorno prima."
+  },
+  {
+   "n": "Cortisone, iniezione",
+   "s": "infiltrazione",
+   "c": "#0D1470",
+   "t": "#ffffff",
+   "h": 96,
+   "w": 66,
+   "g": "no",
+   "f": "att",
+   "d": "In gara è vietato, anche dentro un’articolazione. Fuori gara si può fare, ma bisogna aspettare da 3 a 10 giorni prima di gareggiare, secondo il farmaco. Me lo dica prima della puntura."
+  },
+  {
+   "n": "Cortisone, spray",
+   "s": "nel naso",
+   "c": "#CFE3F5",
+   "t": "#0D1470",
+   "h": 88,
+   "w": 64,
+   "g": "si",
+   "f": "si",
+   "d": "Permesso alle dosi normali. Anche le creme sulla pelle lo sono."
+  },
+  {
+   "n": "Salbutamolo",
+   "s": "spray per l’asma",
+   "c": "#1F5FD0",
+   "t": "#ffffff",
+   "h": 80,
+   "w": 60,
+   "g": "att",
+   "f": "att",
+   "d": "Permesso per inalazione entro un limite: 1600 microgrammi in 24 ore e mai più di 600 in 8 ore. In compresse è vietato."
+  },
+  {
+   "n": "Tramadolo",
+   "s": "antidolorifico",
+   "c": "#F2F4F8",
+   "t": "#8E1420",
+   "h": 66,
+   "w": 88,
+   "g": "no",
+   "f": "si",
+   "d": "Vietato in gara dal 1º gennaio 2024. Molti non lo sanno perché prima era permesso."
+  },
+  {
+   "n": "Insulina",
+   "s": "diabete",
+   "c": "#FFFFFF",
+   "t": "#0D1470",
+   "h": 74,
+   "w": 96,
+   "g": "no",
+   "f": "no",
+   "d": "Sempre vietata senza un’esenzione. L’atleta con il diabete la chiede, porta la documentazione e gareggia regolarmente."
+  },
+  {
+   "n": "Diuretici",
+   "s": "pressione, gonfiore",
+   "c": "#F4C9CD",
+   "t": "#8E1420",
+   "h": 64,
+   "w": 80,
+   "g": "no",
+   "f": "no",
+   "d": "Sempre vietati, perché possono nascondere altre sostanze. Ce ne sono anche in alcuni farmaci per la pressione: serve un’esenzione o un’alternativa."
+  },
+  {
+   "n": "Flebo",
+   "s": "oltre 100 ml",
+   "c": "#DCEBF7",
+   "t": "#0D1470",
+   "h": 104,
+   "w": 70,
+   "g": "no",
+   "f": "no",
+   "d": "Vietata sopra i 100 ml in 12 ore, anche se contiene solo acqua e sali. Fanno eccezione il ricovero, l’intervento chirurgico e gli esami in ospedale."
+  },
+  {
+   "n": "Cannabis",
+   "s": "THC",
+   "c": "#2B3557",
+   "t": "#ffffff",
+   "h": 68,
+   "w": 72,
+   "g": "no",
+   "f": "si",
+   "d": "Il THC è vietato in gara e resta nelle urine per giorni, a volte settimane. Il cannabidiolo da solo è permesso, ma molti prodotti contengono anche tracce di THC."
+  },
+  {
+   "n": "Caffè",
+   "s": "anche doppio",
+   "c": "#8A5A3C",
+   "t": "#ffffff",
+   "h": 58,
+   "w": 64,
+   "g": "si",
+   "f": "si",
+   "d": "Permesso. La caffeina è tenuta sotto osservazione ma non è vietata."
+  }
+ ],
+ "aree": [
+  {
+   "n": "Traumi dello sportivo",
+   "t": "Visita dopo un infortunio o un intervento, e il piano per tornare in campo o in pista.",
+   "m": "Trauma sportivo",
+   "img": "/leoni-yye8/img/ginocchio.webp",
+   "a": "articolo"
+  },
+  {
+   "n": "Visita fisiatrica",
+   "t": "Fratture, tendini, lesioni muscolari, mal di schiena e sciatica, artrosi di ginocchio, anca e caviglia. Alla fine ha un programma di riabilitazione scritto.",
+   "m": "Mal di schiena o sciatica",
+   "img": "/leoni-yye8/img/schiena.webp"
+  },
+  {
+   "n": "Infiltrazioni",
+   "t": "Ginocchio, spalla, caviglia, piede, polso e mano. L’anca con la guida dell’ecografo.",
+   "m": "Infiltrazione",
+   "img": "/leoni-yye8/img/infiltrazioni.webp",
+   "a": "blog/infiltrazioni"
+  },
+  {
+   "n": "Mesoterapia e ozonoterapia",
+   "t": "Mesoterapia con aghi molto piccoli sotto la pelle. Ozono per ernie, protrusioni e tendiniti, quando la visita dice che può avere senso.",
+   "m": "Mesoterapia o ozonoterapia",
+   "img": "/leoni-yye8/img/schiena.webp"
+  },
+  {
+   "n": "Postura, piede e plantari",
+   "t": "Guardo come appoggia e come cammina. Se servono i plantari, li realizza un tecnico su misura.",
+   "m": "Studio del piede e plantari",
+   "img": "/leoni-yye8/img/piede.webp"
+  },
+  {
+   "n": "Certificato non agonistico",
+   "t": "Visita medico-sportiva con elettrocardiogramma a riposo.",
+   "m": "Certificato non agonistico",
+   "img": "/leoni-yye8/img/elettro.webp",
+   "a": "blog/certificato-non-agonistico"
+  },
+  {
+   "n": "Corsi di primo soccorso",
+   "t": "Per aziende e società sportive: primo soccorso, BLS e uso del defibrillatore.",
+   "m": "Corso di primo soccorso",
+   "img": "/leoni-yye8/img/corsi.webp"
+  }
+ ],
+ "po": [
+  [
+   295,
+   897
+  ],
+  [
+   309,
+   758
+  ],
+  [
+   368,
+   646
+  ],
+  [
+   359,
+   556
+  ],
+  [
+   388,
+   452
+  ],
+  [
+   447,
+   361
+  ],
+  [
+   483,
+   292
+  ],
+  [
+   555,
+   195
+  ],
+  [
+   624,
+   139
+  ],
+  [
+   693,
+   83
+  ],
+  [
+   806,
+   -35
+  ]
+ ],
+ "bio": {
+  "titolo": "In gara, in pista e in studio",
+  "paragrafi": [
+   "Sono medico chirurgo, specializzato in Medicina dello Sport e in Fisiatria. Mi occupo di traumatologia e riabilitazione. Sono stato direttore tecnico di centri di recupero e rieducazione funzionale e direttore sanitario di poliambulatori, a Torino e in Piemonte.",
+   "Per 16 anni, dalla stagione 2003/2004 alla 2019/2020, ho fatto parte del team medico della Nazionale italiana di sci alpino. Sono stato medico di squadra maschile e femminile, nelle discipline veloci di Coppa del Mondo: supergigante e discesa libera."
+  ],
+  "altri": [
+   {
+    "img": "/leoni-yye8/img/motoslitta.webp",
+    "alt": "Il Dott. Leoni con la giacca gialla sulla motoslitta del soccorso piste",
+    "t": "Soccorso piste",
+    "d": "Responsabile medico d’inverno in stazioni sciistiche del Piemonte e della Lombardia."
+   },
+   {
+    "img": "/leoni-yye8/img/stadio.webp",
+    "alt": "Il Dott. Leoni a bordo campo in uno stadio, di sera",
+    "t": "Antidoping",
+    "d": "Ispettore medico alle Olimpiadi di Torino 2006, alle Universiadi 2007, al Giro d’Italia, in Serie A e in Coppa Italia."
+   },
+   {
+    "img": "/leoni-yye8/img/squadra.webp",
+    "alt": "La squadra italiana di sci festeggia sul podio di Crans-Montana nel febbraio 2020",
+    "t": "Crans-Montana, 2020",
+    "d": "La squadra italiana sul podio, nel mio ultimo inverno con la Nazionale."
+   }
+  ]
+ },
+ "servizi": [],
+ "instagram": {
+  "handle": "Dott. Tommaso Leoni",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "immagine": "/leoni-yye8/img/t-2.webp",
+    "titolo": "L’atterraggio che rompe il crociato.",
+    "didascalia": "Peso indietro, code che toccano per prime. Provi a tenere le mani davanti e le ginocchia sopra le punte.",
+    "hashtag": "#sci #ginocchio #medicinadellosport"
+   },
+   {
+    "stile": "foto",
+    "immagine": "/leoni-yye8/img/motoslitta.webp",
+    "titolo": "Qualcuno è caduto davanti a Lei?",
+    "didascalia": "Sci incrociati più in alto, poi la telefonata. Nome della pista e numero del palo più vicino: così il soccorso arriva prima.",
+    "hashtag": "#soccorsopiste #sicurezza"
+   },
+   {
+    "stile": "numero",
+    "numero": "100-120",
+    "titolo": "Compressioni al minuto. Lo sa tenere, il ritmo?",
+    "didascalia": "Il massaggio cardiaco si impara in poche ore. Faccio corsi per aziende e società sportive.",
+    "hashtag": "#bls #torino #primosoccorso"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Tre studi, tutti a Torino",
+  "altreLabel": "",
+  "email": "info@tommasoleonimedicofisiatra.it",
+  "luoghi": [
+   {
+    "id": "crocetta",
+    "nome": "Studio Ferrari",
+    "tipo": "Torino, Crocetta",
+    "zona": "Crocetta",
+    "indirizzo": "Via Torricelli 29",
+    "cap": "",
+    "comune": "Torino",
+    "citta": "Torino",
+    "frase": "lo Studio Ferrari in Crocetta",
+    "scelta": "Crocetta",
+    "telefono": "+393473011747",
+    "telefonoLabel": "347 3011747",
+    "orari": "",
+    "x": 182,
+    "y": 310
+   },
+   {
+    "id": "granmadre",
+    "nome": "Studio medico",
+    "tipo": "Torino, Gran Madre",
+    "zona": "Gran Madre",
+    "indirizzo": "Via Asti 2",
+    "cap": "",
+    "comune": "Torino",
+    "citta": "Torino",
+    "frase": "lo studio di Via Asti",
+    "scelta": "Gran Madre",
+    "telefono": "+393473011747",
+    "telefonoLabel": "347 3011747",
+    "orari": "",
+    "x": 597,
+    "y": 214
+   },
+   {
+    "id": "borgopo",
+    "nome": "Studio medico",
+    "tipo": "Torino, Borgo Po",
+    "zona": "Borgo Po",
+    "indirizzo": "Piazza Freguglia 2",
+    "cap": "",
+    "comune": "Torino",
+    "citta": "Torino",
+    "frase": "lo studio di Piazza Freguglia",
+    "scelta": "Borgo Po",
+    "telefono": "+393473011747",
+    "telefonoLabel": "347 3011747",
+    "orari": "",
+    "x": 450,
+    "y": 656
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Mi racconti che cosa Le fa male.",
+  "testo": "Bastano due righe: dove, da quando, e se c’è stata una caduta.",
+  "whatsapp": "393473011747",
+  "telefono": "+393473011747",
+  "telefonoLabel": "347 3011747",
+  "chiamaLabel": "",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita",
+  "emailRichieste": "info@tommasoleonimedicofisiatra.it",
+  "notaRichieste": "",
+  "calendario": {
+   "titolo": "Scelga lo studio e il giorno",
+   "intro": "Preparo io il messaggio WhatsApp. Lei lo rilegge e lo invia.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Trauma sportivo",
+    "Dolore al ginocchio",
+    "Mal di schiena o sciatica",
+    "Spalla o anca",
+    "Dopo un intervento o una frattura",
+    "Infiltrazione",
+    "Mesoterapia o ozonoterapia",
+    "Studio del piede e plantari",
+    "Certificato non agonistico",
+    "Corso di primo soccorso",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Trauma sportivo": "un trauma sportivo",
+    "Dolore al ginocchio": "un dolore al ginocchio",
+    "Mal di schiena o sciatica": "mal di schiena o sciatica",
+    "Spalla o anca": "un dolore alla spalla o all’anca",
+    "Dopo un intervento o una frattura": "la riabilitazione dopo un intervento o una frattura",
+    "Infiltrazione": "un’infiltrazione",
+    "Mesoterapia o ozonoterapia": "mesoterapia o ozonoterapia",
+    "Studio del piede e plantari": "lo studio del piede e i plantari",
+    "Certificato non agonistico": "il certificato non agonistico",
+    "Corso di primo soccorso": "informazioni su un corso di primo soccorso",
+    "Altro": "un altro problema"
+   },
+   "luoghi": [
+    {
+     "nome": "Crocetta",
+     "frase": "lo Studio Ferrari in Crocetta"
+    },
+    {
+     "nome": "Gran Madre",
+     "frase": "lo studio di Via Asti"
+    },
+    {
+     "nome": "Borgo Po",
+     "frase": "lo studio di Piazza Freguglia"
+    }
+   ],
+   "notaOrari": "Giorni e orari sono una proposta: quelli veri li confermo io quando rispondo.",
+   "notePlaceholder": "Per esempio come è successo, da quanti giorni fa male, che esami ha già fatto",
+   "privacy": "",
+   "privacyTesto": "In questa anteprima i dati restano sul Suo dispositivo: servono solo a comporre il messaggio."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E8F0F8",
+   "ink": "#0B1033",
+   "muted": "#4C5675",
+   "line": "#CBD8E6",
+   "brand": "#0D1470",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#1F5FD0",
+   "deep": "#0B1033",
+   "deep-ink": "#C9D6EA",
+   "urgenza": "#D9202E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&family=Inclusive+Sans:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Titillium Web",
+  "fontTesti": "Inclusive Sans",
+  "fontUi": "Inclusive Sans",
+  "favicon": "/leoni-yye8/img/favicon.svg"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. La figura anatomica in 3D deriva da Z-Anatomy e BodyParts3D (CC BY-SA 4.0).",
+ "articolo": {
+  "id": "ginocchio-sci",
+  "categoria": "Ginocchio",
+  "titolo": "Ginocchio che fa male dopo una caduta sugli sci: i primi giorni",
+  "img": "/leoni-yye8/img/ginocchio.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+  "intro": "Lo sci si ferma, il corpo no, e in mezzo c’è il ginocchio. È la parte che si fa male più spesso sulla neve. Ecco che cosa controllare subito, quando serve il pronto soccorso e quando invece conviene aspettare qualche giorno e farsi visitare con calma.",
+  "sezioni": [
+   {
+    "titolo": "Perché proprio il ginocchio",
+    "paragrafi": [
+     "Lo scarpone tiene ferma la caviglia. Lo sci è lungo, e quando prende uno spigolo sbagliato diventa una leva: gira la gamba verso fuori mentre il resto del corpo va dall’altra parte. La torsione si scarica sull’unica articolazione rimasta libera.",
+     "Gli attacchi si aprono, ma non sempre. Sono fatti soprattutto per proteggere la tibia. In una caduta lenta, da fermi o quasi, la forza può non bastare a farli scattare e il ginocchio ruota lo stesso. Per questo ci si fa male anche sulla pista facile, a fine giornata."
+    ]
+   },
+   {
+    "titolo": "Tre domande da farsi in pista",
+    "paragrafi": [
+     "Prima di rimettersi gli sci, tre cose dicono molto. Ha sentito uno schiocco? Il ginocchio si è gonfiato nelle prime ore? Quando si appoggia, cede?",
+     "Lo schiocco con un gonfiore veloce fa pensare al legamento crociato anteriore. Un dolore preciso sul lato interno, senza molto gonfiore, è più tipico del legamento collaterale. Un ginocchio che resta bloccato e non si stende può avere un menisco che si è messo di traverso.",
+     "Sono indizi e non diagnosi. Ma servono a decidere quanto in fretta muoversi. Se ha risposto sì anche a una sola, la giornata finisce lì: scenda con il soccorso piste, non con gli sci."
+    ]
+   },
+   {
+    "titolo": "Quando serve una radiografia",
+    "paragrafi": [
+     "Per capire se c’è una frattura i medici usano da anni un elenco breve, le regole di Ottawa. La radiografia si fa se, dopo un trauma, è vera almeno una di queste cose:"
+    ],
+    "elenco": [
+     "Ha 55 anni o più",
+     "Fa male premendo la rotula, e solo quella",
+     "Fa male premendo la testa del perone, la sporgenza ossea sul lato esterno, poco sotto il ginocchio",
+     "Non riesce a piegare il ginocchio ad angolo retto",
+     "Non riesce a fare quattro passi, né subito né al pronto soccorso"
+    ],
+    "chiusura": "In questi casi vada al pronto soccorso il giorno stesso. Se il piede è freddo, pallido o insensibile, o se la gamba ha una forma strana, chiami il 112 e non provi a muoverla."
+   },
+   {
+    "titolo": "Le prime 48 ore",
+    "paragrafi": [
+     "Se non c’è nessuno di quei segnali, si può aspettare. Tenga la gamba sollevata e riduca il carico, anche con due stampelle se zoppica. Il ghiaccio aiuta contro il dolore: dieci o quindici minuti alla volta, con un panno in mezzo.",
+     "Muova la caviglia e provi a contrarre la coscia, da sdraiato, più volte al giorno. Il quadricipite si spegne in fretta quando il ginocchio è gonfio, e riaccenderlo dopo due settimane è molto più faticoso.",
+     "Eviti massaggi energici, calore e alcol nei primi giorni: possono far aumentare il gonfiore. Per gli antidolorifici senta il Suo medico o il farmacista, soprattutto se prende altri farmaci."
+    ]
+   },
+   {
+    "titolo": "Perché la visita dopo qualche giorno",
+    "paragrafi": [
+     "Un ginocchio gonfio e dolorante si difende. I muscoli si irrigidiscono e i test sui legamenti il primo giorno possono sembrare normali anche quando non lo sono. Dopo cinque o sette giorni si visita meglio.",
+     "Durante la visita guardo come cammina, misuro quanto si piega, controllo se c’è liquido e provo i legamenti uno alla volta, confrontandoli con l’altro ginocchio. Spesso questo basta a capire che cosa si è fatto male.",
+     "La risonanza serve quando può cambiare la cura: sospetto crociato, blocco, ginocchio che cede. Farla subito a tutti porta a trovare piccole cose che c’erano già prima, e a preoccuparsi per niente."
+    ]
+   },
+   {
+    "titolo": "Si opera sempre il crociato?",
+    "paragrafi": [
+     "No. Dipende dall’età, dal lavoro, dallo sport che vuole fare e soprattutto da quanto il ginocchio cede. Ci sono persone che tornano a una vita attiva con la sola riabilitazione, e altre a cui l’intervento conviene proporlo presto.",
+     "In tutti i casi si comincia allo stesso modo: togliere il gonfiore, recuperare l’estensione, ridare forza alla coscia. Chi arriva all’intervento con un ginocchio sgonfio e che si muove bene riparte meglio. La decisione si prende insieme al chirurgo, dopo questo primo lavoro.",
+     "Il collaterale interno, invece, nella maggior parte dei casi si cura senza operare, con un tutore e un programma di esercizi."
+    ]
+   },
+   {
+    "titolo": "Quando si torna sugli sci",
+    "paragrafi": [
+     "Il calendario da solo non basta. Contano le prove: il ginocchio si piega e si stende come l’altro, non si gonfia dopo lo sforzo, la gamba ha una forza vicina a quella sana e i salti su una gamba sola sono sicuri.",
+     "Dopo una distorsione leggera possono bastare poche settimane. Dopo una ricostruzione del crociato si parla di molti mesi, di solito almeno nove. Rientrare prima aumenta il rischio di farsi male di nuovo, anche all’altro ginocchio."
+    ]
+   },
+   {
+    "titolo": "Che cosa portare alla visita",
+    "paragrafi": [
+     "Porti le radiografie o le risonanze che ha già fatto, il verbale del pronto soccorso e l’elenco dei farmaci che prende. Venga con un paio di pantaloncini. E provi a ricordare come è caduto: da che parte girava, se l’attacco si è aperto, se è riuscito a rialzarsi. Quel racconto spesso vale quanto un esame."
+    ]
+   }
+  ],
+  "tempoLettura": "6 minuti"
+ },
+ "blog": [
+  {
+   "id": "infiltrazioni",
+   "categoria": "Infiltrazioni",
+   "titolo": "Infiltrazioni: quando servono e che cosa aspettarsi",
+   "img": "/leoni-yye8/img/infiltrazioni.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "Molti arrivano dicendo «mi faccia una puntura». A volte è la cosa giusta, a volte no. Le spiego che cosa si mette nell’articolazione, come si svolge la seduta e perché l’infiltrazione da sola quasi mai basta.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa vuol dire infiltrare",
+     "paragrafi": [
+      "Vuol dire portare un farmaco dove serve, invece di farlo passare da tutto il corpo. Con un ago sottile si arriva dentro l’articolazione o vicino a un tendine. Il farmaco agisce lì e il resto dell’organismo ne riceve poco.",
+      "Tratto sia le articolazioni grandi, cioè ginocchio, spalla e anca, sia quelle piccole: caviglia, piede, polso e mano."
+     ]
+    },
+    {
+     "titolo": "Prima viene la visita",
+     "paragrafi": [
+      "Un ginocchio può far male per l’artrosi, per un menisco, per un tendine o per un problema che parte dall’anca. L’ago non sa distinguere: se la diagnosi è sbagliata, l’infiltrazione non serve.",
+      "Per questo la visita viene prima. Guardo gli esami, provo il movimento, cerco il punto. Capita spesso che la cura giusta sia un’altra, per esempio un programma di esercizi o un paio di plantari."
+     ]
+    },
+    {
+     "titolo": "Che cosa si usa",
+     "paragrafi": [
+      "I farmaci principali sono due e fanno lavori diversi."
+     ],
+     "elenco": [
+      "Il cortisone spegne l’infiammazione. Agisce in pochi giorni e serve quando l’articolazione è calda e gonfia. Non si ripete troppo spesso nello stesso punto",
+      "L’acido ialuronico è un gel che fa parte anche del liquido naturale dell’articolazione. Agisce più lentamente e si usa soprattutto nell’artrosi",
+      "L’anestetico locale a volte si aggiunge per il fastidio della seduta, e aiuta anche a capire se il punto era quello giusto"
+     ],
+     "chiusura": "L’effetto cambia da persona a persona. Con l’acido ialuronico alcuni stanno meglio per mesi, altri sentono poco. Gliene parlo prima di cominciare."
+    },
+    {
+     "titolo": "L’anca si fa con l’ecografo",
+     "paragrafi": [
+      "Il ginocchio e la spalla si raggiungono bene partendo dai punti di riferimento che si sentono con le dita. L’anca no: è profonda, coperta dai muscoli, e davanti passano un’arteria, una vena e un nervo importanti.",
+      "Per questo l’infiltrazione dell’anca la faccio con la guida ecografica. Sullo schermo si vede l’ago mentre avanza e si controlla che il farmaco vada dentro la capsula."
+     ]
+    },
+    {
+     "titolo": "Come si svolge la seduta",
+     "paragrafi": [
+      "Si disinfetta la pelle con cura, si fa l’infiltrazione, si mette un cerotto. Dura pochi minuti. Il fastidio è simile a quello di un prelievo, un po’ di più se l’articolazione è molto gonfia. Quando c’è troppo liquido, prima lo tolgo.",
+      "Dopo si alza e cammina. Per un giorno o due conviene stare tranquilli: niente corsa, niente scale fatte di fretta, niente pesi. Nelle prime 24-48 ore il dolore può aumentare un po’, poi scende."
+     ]
+    },
+    {
+     "titolo": "Quando non si fa, o si rimanda",
+     "paragrafi": [
+      "Mi avverta sempre se ha una di queste situazioni:"
+     ],
+     "elenco": [
+      "Febbre o un’infezione in corso, anche ai denti o alla pelle",
+      "Una ferita o un’irritazione nel punto da pungere",
+      "Farmaci che fluidificano il sangue",
+      "Diabete: il cortisone può far salire la glicemia per qualche giorno",
+      "Allergie a farmaci, disinfettanti o cerotti",
+      "Una protesi in quell’articolazione, o un intervento già in programma",
+      "Gravidanza o allattamento"
+     ],
+     "chiusura": "Non sono sempre un divieto. Servono a scegliere il farmaco e il momento giusto."
+    },
+    {
+     "titolo": "I rischi, detti chiaramente",
+     "paragrafi": [
+      "L’infezione dell’articolazione è rara ma seria. Se nei giorni dopo il ginocchio diventa rosso, molto caldo e gonfio, o compare la febbre, non aspetti: mi chiami subito o vada al pronto soccorso.",
+      "Altri effetti possibili sono un rossore al viso il giorno dopo il cortisone, una piccola macchia chiara sulla pelle, un livido. Di solito passano da soli."
+     ]
+    },
+    {
+     "titolo": "Se fa sport, me lo dica prima",
+     "paragrafi": [
+      "Il cortisone iniettato è vietato in gara dalle regole antidoping, e dopo l’infiltrazione bisogna rispettare un periodo di attesa che cambia con il farmaco usato. Se è tesserato me lo dica alla visita, non dopo: si sceglie il farmaco e il momento guardando il calendario delle gare, e si lascia tutto scritto. Vale anche per chi gareggia tra gli amatori, perché i controlli possono riguardare tutti."
+     ]
+    },
+    {
+     "titolo": "Quante se ne fanno e ogni quanto",
+     "paragrafi": [
+      "Non c’è un numero fisso. Con il cortisone si resta prudenti, perché troppe dosi nella stessa articolazione possono rovinare la cartilagine e indebolire i tendini. Se dopo la prima non cambia niente, ripeterla uguale di solito non ha senso: conviene tornare sulla diagnosi.",
+      "Con l’acido ialuronico dipende dal prodotto. Alcuni si fanno in una volta sola, altri in tre sedute a distanza di una settimana. Se funziona e il dolore torna dopo molti mesi, si può rifare."
+     ]
+    },
+    {
+     "titolo": "L’artrosi resta, il dolore può scendere",
+     "paragrafi": [
+      "Nessuna infiltrazione fa ricrescere la cartilagine consumata. Lo dico subito perché è la domanda che arriva più spesso. L’obiettivo è diverso: avere meno dolore, camminare meglio, dormire, rimandare o evitare un intervento quando è possibile.",
+      "Se il ginocchio è molto consumato e la vita di tutti i giorni è diventata difficile, può essere il momento di sentire anche un chirurgo ortopedico."
+     ]
+    },
+    {
+     "titolo": "E dopo?",
+     "paragrafi": [
+      "L’infiltrazione apre una finestra: per qualche settimana fa meno male e si riesce a lavorare. È il momento per rinforzare la coscia, recuperare il movimento, correggere l’appoggio. Se si aspetta e basta, il dolore spesso torna.",
+      "Per questo Le lascio sempre un programma di riabilitazione. La puntura è la parte breve della cura, gli esercizi sono la parte che dura."
+     ]
+    }
+   ],
+   "tempoLettura": "6 minuti"
+  },
+  {
+   "id": "certificato-non-agonistico",
+   "categoria": "Certificati",
+   "titolo": "Certificato non agonistico: chi deve farlo e come si svolge",
+   "img": "/leoni-yye8/img/elettro.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "A settembre lo chiedono tutti insieme: la piscina, la scuola di danza, la squadra dei bambini. Vediamo quando il certificato è obbligatorio, che differenza c’è con quello agonistico e che cosa succede durante la visita.",
+   "sezioni": [
+    {
+     "titolo": "Agonistico e non agonistico",
+     "paragrafi": [
+      "Il certificato agonistico serve a chi gareggia in un’attività che la sua federazione considera agonistica, a partire dall’età che la federazione stabilisce. Si fa solo nei centri di medicina dello sport autorizzati e comprende altri esami, tra cui la prova sotto sforzo e la spirometria.",
+      "Il certificato non agonistico riguarda chi fa sport in modo organizzato senza essere agonista. È quello che rilascio io, con visita ed elettrocardiogramma a riposo. Se non è sicuro di quale Le serva, chieda alla società sportiva: di solito lo sa subito."
+     ]
+    },
+    {
+     "titolo": "Chi deve averlo",
+     "paragrafi": [
+      "La legge italiana indica tre gruppi:"
+     ],
+     "elenco": [
+      "Gli alunni che fanno attività sportive organizzate dalla scuola fuori dall’orario di lezione",
+      "I tesserati di società affiliate alle federazioni, alle discipline associate e agli enti di promozione sportiva del CONI, se non sono considerati agonisti",
+      "Chi partecipa ai giochi sportivi studenteschi nelle fasi precedenti a quella nazionale"
+     ],
+     "chiusura": "Per i bambini sotto i 6 anni il certificato di regola non è richiesto, salvo casi particolari indicati dal pediatra. Per la palestra o la corsa per conto proprio la legge nazionale non lo impone, ma molte palestre lo chiedono lo stesso per regolamento."
+    },
+    {
+     "titolo": "Come si svolge la visita",
+     "paragrafi": [
+      "Comincio dalle domande: malattie in famiglia, interventi, farmaci, svenimenti, dolori al petto durante lo sforzo, fiato corto. In famiglia c’è qualcuno morto all’improvviso da giovane? È la domanda più importante di tutte.",
+      "Poi misuro la pressione, ascolto il cuore e i polmoni, guardo la schiena e le articolazioni. Alla fine faccio l’elettrocardiogramma a riposo: dieci elettrodi sulla pelle, qualche minuto da sdraiati, nessun dolore."
+     ]
+    },
+    {
+     "titolo": "Perché serve l’elettrocardiogramma",
+     "paragrafi": [
+      "Alcune malattie del cuore non danno nessun segno finché non si fa uno sforzo. L’elettrocardiogramma a riposo ne può scoprire una parte: disturbi della conduzione elettrica, ritmi irregolari, segni di un muscolo cardiaco troppo spesso.",
+      "Non vede tutto, e un tracciato normale non è una garanzia assoluta. Ma è un esame semplice, e ogni tanto trova qualcosa che nessuno sospettava. Le regole ministeriali lo prevedono almeno una volta nella vita, e ogni anno dopo i 60 anni se c’è un rischio cardiovascolare o per chi ha una malattia cronica che aumenta quel rischio."
+     ]
+    },
+    {
+     "titolo": "Quando chiedo un altro esame",
+     "paragrafi": [
+      "Se trovo un soffio, una pressione alta, un tracciato dubbio o un racconto che non mi convince, il certificato aspetta. Posso chiedere una visita dal cardiologo, un ecocardiogramma o una prova da sforzo.",
+      "So che è una scocciatura, soprattutto se l’iscrizione scade domani. Nella maggior parte dei casi l’esame in più va bene e si firma pochi giorni dopo."
+     ]
+    },
+    {
+     "titolo": "Quanto dura",
+     "paragrafi": [
+      "Il certificato vale un anno dalla data della visita, non dalla stagione. Se lo fa a settembre scade a settembre. Conviene segnarsi la data e muoversi tre o quattro settimane prima, quando gli ambulatori non sono ancora pieni."
+     ]
+    },
+    {
+     "titolo": "Che cosa portare",
+     "paragrafi": [
+      "Un documento, il certificato dell’anno prima se ce l’ha, eventuali esami del cuore già fatti e l’elenco dei farmaci. Per i minorenni deve essere presente un genitore, con il modulo di richiesta della scuola quando la scuola lo prevede.",
+      "Eviti il caffè e lo sforzo intenso nell’ora prima, e la crema sul petto: gli elettrodi non si attaccano."
+     ]
+    },
+    {
+     "titolo": "E se il bambino cambia sport a metà anno?",
+     "paragrafi": [
+      "Il certificato riguarda la persona e non lo sport. Se a gennaio lascia il nuoto e comincia la pallavolo, di regola quello che ha già vale fino alla scadenza. Fa eccezione il passaggio a un’attività agonistica, che chiede l’altro certificato.",
+      "Tenga l’originale e consegni una copia alla società. Se si iscrive a due corsi diversi non serve rifare la visita. Se invece durante l’anno ha avuto un infortunio serio o un intervento, conviene farsi rivedere prima di ricominciare: non per il foglio, ma per sapere se la gamba o la spalla sono pronte."
+     ]
+    },
+    {
+     "titolo": "Ha avuto un’influenza o il Covid?",
+     "paragrafi": [
+      "Dopo una malattia con febbre alta conviene ricominciare piano, anche con un certificato ancora valido. Il cuore e i muscoli hanno bisogno di qualche giorno in più della testa. Dolore al petto, palpitazioni, svenimento o un fiato corto che prima non c’era sono motivi per fermarsi e farsi vedere prima di tornare in campo.",
+      "Lo stesso vale durante l’anno: se compare uno di questi segni sotto sforzo, il certificato in tasca non conta più. Si smette e si chiede una visita."
+     ]
+    },
+    {
+     "titolo": "Un’occasione, già che ci siamo",
+     "paragrafi": [
+      "Chi viene per il certificato spesso ha anche un dolore che si trascina. Il ginocchio che scricchiola, il tallone che tira al mattino, la schiena dopo la corsa. Me lo dica. Sono un fisiatra e medico dello sport: capire che cosa succede prima di ricominciare la stagione costa meno tempo che fermarsi a metà.",
+      "Vale anche per i ragazzi. Tra i 10 e i 15 anni i dolori al tallone e sotto il ginocchio sono comuni e di solito legati alla crescita. Si gestiscono bene, ma vanno riconosciuti."
+     ]
+    }
+   ],
+   "tempoLettura": "6 minuti"
+  }
+ ]
+}

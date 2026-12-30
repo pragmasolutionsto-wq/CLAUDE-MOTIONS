@@ -1,0 +1,145 @@
+---
+// Layout "discesa" (prima demo: Dott. Enrico Tommaso Leoni, fisiatra e medico dello sport, Torino, 16 anni con la Nazionale di sci).
+// La stessa persona in due foto vere, in camice e sulla neve, tagliate da una diagonale che si muove; allo scroll la diagonale apre una pista in 3D (scripts/pista.ts + atleta.ts) e si scende in cinque tappe.
+// Titillium Web + Inclusive Sans, blu notte, rosso delle porte, azzurro della tracciatura. Prefisso CSS di-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[]; const luoghi = x.sedi.luoghi as any[]; const farmaci = x.farmaci as any[]; const aree = x.aree as any[];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['La curva', '#curva'], ['Sono caduto', '#caduta'], ['Soccorso', '#soccorso'], ['Antidoping', '#antidoping'], ['Che cosa curo', '#aree'], ['Chi sono', '#chi-sono'], ['Studi', '#sedi']]; const h2 = 'di-h2 font-head';
+const zone = [['rotula', 'Sulla rotula'], ['perone', 'Fuori, sotto il ginocchio'], ['interno', 'Sul lato interno'], ['dentro', 'Dentro, non so dire dove']];
+const segni = [['eta', 'Ho 55 anni o più'], ['piega', 'Non riesco a piegarlo ad angolo retto'], ['passi', 'Non riesco a fare quattro passi'], ['croc', 'Ho sentito uno schiocco'], ['gonfio', 'Si è gonfiato in poche ore'], ['cede', 'Quando appoggio, cede'], ['blocco', 'È bloccato, non si stende'], ['piede', 'Il piede è freddo o insensibile']];
+const ordine = [[2, 'Lo chiamo: risponde? Respira?'], [4, 'Lo copro e resto con lui'], [1, 'Mi fermo più in alto e incrocio gli sci nella neve'], [3, 'Chiamo il soccorso piste, o il 112']];
+const Pd = (x.po as number[][]).map((p, i, a) => { if (!i) return `M${p[0]} ${p[1]}`; const o = a[i - 1]; const my = (o[1] + p[1]) / 2; return `C${o[0]} ${my} ${p[0]} ${my} ${p[0]} ${p[1]}`; }).join('');
+const ripiani = [farmaci.slice(0, 6), farmaci.slice(6)];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="di-head sticky z-40 h-16" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="di-nome font-head shrink-0" aria-label="Dott. Enrico Tommaso Leoni, inizio pagina">Enrico Tommaso Leoni<small>Fisiatra e medico dello sport</small></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16.5px] xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn di-rosso !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="di">
+    <section class="di-scena" data-scena id="come-lavoro"><div class="di-palco" data-palco>
+      <div class="di-vista" data-vista>
+        <img class="di-f di-f--a" src={foto.ritratto} alt={foto.ritrattoAlt} width="1217" height="1751" fetchpriority="high" />
+        <div class="di-taglio" data-taglio><img class="di-f di-f--b" src={foto.neve} alt="Il Dott. Leoni sulla neve con la giacca della Nazionale italiana di sci e il casco in mano" width="1920" height="1375" fetchpriority="high" /></div>
+        <i class="di-filo" data-filo aria-hidden="true"></i>
+        <canvas data-c-pista role="img" aria-label="Uno sciatore in 3D, con i muscoli in vista, scende lungo una pista di supergigante"></canvas>
+        <p class="di-vel font-head" data-vel aria-hidden="true"><b data-vel-n>0</b> km/h</p>
+        <label class="di-bordo" data-bordo><span>In studio</span><input type="range" min="0" max="100" value="36" aria-label="Passi dalla foto in studio a quella sulla neve" /><span>In Nazionale</span></label>
+      </div>
+      <div class="di-pann">
+        <div class="di-hero" data-hero-section data-pannello>
+          <h1 class="di-h1 font-head"><span class="di-riga"><span data-riga>Sedici anni</span></span> <span class="di-riga"><span data-riga>con la Nazionale</span></span> <span class="di-riga"><span data-riga>di sci. Visito</span></span> <span class="di-riga"><span data-riga>a Torino.</span></span></h1>
+          <p data-entra>{x.hero.testo}</p><div class="di-az" data-entra><a class="btn di-rosso" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="di-link" href="#sedi">I tre studi</a></div>
+        </div>
+        <div class="di-carta" data-carta>
+          <ol class="di-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}t-${i}.webp`} alt={t.titolo} width="1200" height="800" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+          <div class="di-linea">{passi.map((t, i) => <button type="button" data-vai={i}>{t.br}</button>)}</div>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- LA CURVA -->
+    <section class="di-curva" id="curva" aria-labelledby="t-cur" data-curva>
+      <div class="di-curva__v"><canvas data-c-curva role="img" aria-label="Lo sciatore in curva si inclina quanto serve alla velocità scelta"></canvas><img data-riserva hidden src={`${I}t-1.webp`} alt="Uno sciatore inclinato in curva" width="1200" height="800" loading="lazy" /></div>
+      <div class="di-curva__p"><h2 id="t-cur" class={h2}>Quanto pesa in curva?</h2>
+        <p class="di-grande font-head" aria-live="polite"><b data-cu-n>95</b> kg</p><p data-cu-t></p>
+        <div class="di-prese" role="group" aria-label="Come scia">{[['Piano, sulla blu', 25, 12], ['In conduzione', 50, 16], ['Supergigante', 95, 38]].map(([t, v, r], i) => <button type="button" data-pre={`${v},${r}`} aria-pressed={i === 1 ? 'true' : 'false'}>{t}</button>)}</div>
+        <label class="di-cur"><span>Velocità <b data-cu-v></b></span><input type="range" min="15" max="110" value="50" data-cu-vi /></label>
+        <label class="di-cur"><span>Raggio della curva <b data-cu-r></b></span><input type="range" min="8" max="60" value="16" data-cu-ri /></label>
+        <label class="di-cur"><span>Il Suo peso <b data-cu-p></b></span><input type="range" min="30" max="120" value="70" data-cu-pi /></label>
+        <p class="di-nota">Il conto vale per una curva pulita su neve compatta. Gobbe e colpi fanno salire il carico per un istante, anche di molto.</p></div>
+    </section>
+
+    <!-- CADUTA -->
+    <section class="di-cad" id="caduta" aria-labelledby="t-cad" data-caduta><div class="di-largo di-cad__g">
+      <div class="di-gin"><canvas data-c-gin role="img" aria-label="Il ginocchio destro visto di fronte, con i punti da toccare"></canvas><img data-riserva hidden src={`${I}g-0.webp`} alt="Il ginocchio destro visto di fronte" width="900" height="1000" loading="lazy" /><div data-gi-p></div></div>
+      <div><h2 id="t-cad" class={h2}>È caduto e Le fa male il ginocchio?</h2><p class="di-testo">Tocchi il punto e segni quello che è vero. Uso le stesse domande che servono in pronto soccorso per decidere se fare la radiografia.</p>
+        <div class="di-zone" role="group" aria-label="Dove fa male">{zone.map(([k, t]) => <button type="button" data-zo={k} aria-pressed="false">{t}</button>)}</div>
+        <fieldset class="di-segni"><legend class="sr-only">Che cosa succede</legend>{segni.map(([k, t]) => <label><input type="checkbox" data-se={k} /><span>{t}</span></label>)}</fieldset></div>
+      <div class="di-esito" data-es data-l="0"><p class="di-esito__t font-head" data-es-t aria-live="polite"></p><p data-es-d></p><div class="di-az"><a class="btn di-rosso" href="#prenota" data-motivo="Trauma sportivo" data-es-p>Prenoti la visita</a><a class="btn di-rosso" href="tel:112" data-es-112 hidden>Chiami il 112</a><a class="di-link" href={`/${m.slug}/articolo`}>I primi giorni, passo per passo</a></div></div>
+    </div></section>
+
+    <!-- SOCCORSO IN PISTA -->
+    <section class="di-soc" id="soccorso" aria-labelledby="t-soc" data-soccorso>
+      <figure><img src={`${I}motoslitta.webp`} alt="Il Dott. Leoni con la giacca gialla alla guida della motoslitta del soccorso piste, con le montagne dietro" width="1600" height="1200" loading="lazy" /></figure>
+      <div class="di-soc__p"><h2 id="t-soc" class={h2}>Uno sciatore è a terra. Lei che cosa fa?</h2><p class="di-testo">D’inverno sono stato responsabile medico del soccorso piste, in Piemonte e in Lombardia. Tocchi le quattro cose nell’ordine giusto.</p>
+        <ol class="di-ord" data-or-l>{[1, 2, 3, 4].map(() => <li></li>)}</ol>
+        <div class="di-ordb" data-or-b>{ordine.map(([n, t]) => <button type="button" data-or={n}>{t}</button>)}</div>
+        <p class="di-nota" data-or-t aria-live="polite">La prima è quella che quasi tutti dimenticano.</p></div>
+    </section>
+
+    <!-- RITMO -->
+    <section class="di-rit" id="ritmo" aria-labelledby="t-rit" data-ritmo><div class="di-largo di-rit__g">
+      <div><h2 id="t-rit" class={h2}>Se non respira, serve questo ritmo</h2><p class="di-testo">Trenta compressioni, poi due respiri. Tra 100 e 120 al minuto. Prema il cerchio trenta volte, o usi la barra spaziatrice.</p>
+        <p class="di-grande font-head"><b data-ri-n>0</b><small data-ri-u>al minuto</small></p><p class="di-rit__t" data-ri-t aria-live="polite">Il cerchio è il centro del petto.</p>
+        <div class="di-az"><button type="button" class="di-link" data-ri-s aria-pressed="false">Mi faccia sentire il ritmo</button><button type="button" class="di-link" data-ri-z hidden>Ricominci</button></div></div>
+      <button type="button" class="di-petto" data-ri-b aria-label="Compressione"><svg viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M200 96v150" stroke-width="22" />{[0, 1, 2, 3, 4].map((i) => <path d={`M190 ${118 + i * 30}C130 ${100 + i * 34} 84 ${130 + i * 38} 80 ${190 + i * 34}M210 ${118 + i * 30}C270 ${100 + i * 34} 316 ${130 + i * 38} 320 ${190 + i * 34}`} />)}</g><circle cx="200" cy="222" r="58" fill="#D9202E" /></svg><b class="font-head" data-ri-c>0</b></button>
+      <div class="di-graf" aria-hidden="true"><div class="di-graf__f"><span>120</span><span>100</span></div><div class="di-graf__p" data-ri-g></div></div>
+      <div class="di-rit__c"><p>Faccio corsi di primo soccorso, BLS e uso del defibrillatore per aziende e società sportive.</p><a class="btn di-bianco" href="#prenota" data-motivo="Corso di primo soccorso">Chieda un corso</a></div>
+    </div></section>
+
+    <!-- ANTIDOPING -->
+    <section class="di-dop" id="antidoping" aria-labelledby="t-dop" data-dop><div class="di-largo">
+      <div class="di-due"><h2 id="t-dop" class={h2}>Questo lo può prendere prima di una gara?</h2><p class="di-testo">Sono stato ispettore antidoping alle Olimpiadi di Torino 2006, al Giro d’Italia e in Serie A. Prenda una scatola dall’armadietto.</p></div>
+      <div class="di-arm">{ripiani.map((r, k) => <div class="di-rip">{r.map((f, i) => <button type="button" data-fa={k * 6 + i} aria-pressed="false" style={`--c:${f.c};--t:${f.t};--h:${f.h};--w:${f.w}`}><i></i><b class="font-head">{f.n}</b><small>{f.s}</small></button>)}</div>)}</div>
+      <div class="di-dop__r" aria-live="polite"><p class="di-h3 font-head" data-fa-n></p><dl><div><dt>In gara</dt><dd data-fa-g></dd></div><div><dt>Fuori gara</dt><dd data-fa-f></dd></div></dl><p data-fa-d></p></div>
+      <p class="di-nota">La lista mondiale cambia ogni 1º gennaio. Prima di una gara controlli sempre quella dell’anno in corso, o me lo chieda in visita.</p>
+    </div></section>
+
+    <!-- PREPARAZIONE -->
+    <section class="di-pre" id="preparazione" aria-labelledby="t-pre" data-prep><div class="di-largo di-pre__g">
+      <div><h2 id="t-pre" class={h2}>Quando parte per la neve?</h2><label class="di-data"><span>Primo giorno sugli sci</span><input type="date" data-pr-d /></label><p class="di-testo" data-pr-t aria-live="polite"></p><ol class="di-piano" data-pr-l></ol><div class="di-az"><button type="button" class="btn di-blu" data-pr-i><Icona nome="calendario" /> Lo metta in calendario</button></div></div>
+      <div class="di-muro"><canvas data-c-muro role="img" aria-label="Una figura seduta contro il muro, con le cosce che si accendono man mano che passa il tempo"></canvas><img data-riserva hidden src={`${I}m-0.webp`} alt="L’esercizio della sedia al muro" width="900" height="1000" loading="lazy" />
+        <div class="di-muro__t"><p class="di-grande font-head" aria-live="off"><b data-mu-n>0</b> s</p><button type="button" class="btn di-rosso" data-mu-b>Cominci</button><p class="di-nota" data-mu-t aria-live="polite">Schiena al muro, ginocchia ad angolo retto. Prema quando è in posizione.</p></div></div>
+    </div></section>
+
+    <!-- CHE COSA CURO -->
+    <section class="di-aree" id="aree" aria-labelledby="t-aree" data-aree><div class="di-largo"><h2 id="t-aree" class={h2}>Che cosa curo</h2><div class="di-aree__g">
+      <ul>{aree.map((a, i) => <li data-ar={i} data-on={i === 0 ? '' : undefined}><h3 class="font-head">{a.n}</h3><p>{a.t}</p><div class="di-az">{a.a && <a class="di-link" href={`/${m.slug}/${a.a}`}>Legga</a>}<a class="di-link" href="#prenota" data-motivo={a.m} aria-label={`Prenoti: ${a.n}`}>Prenoti</a></div></li>)}</ul>
+      <div class="di-aree__f" aria-hidden="true">{aree.map((a, i) => <img src={a.img} alt="" width="724" height="483" loading="lazy" data-af={i} data-on={i === 0 ? '' : undefined} />)}</div></div></div></section>
+
+    <!-- CHI SONO -->
+    <section class="di-chi" id="chi-sono" aria-labelledby="t-chi"><div class="di-chi__g">
+      <figure><img src={`${I}camice.webp`} alt="Il Dott. Enrico Tommaso Leoni in camice con lo stetoscopio al collo, sorridente" width="1100" height="1359" loading="lazy" /></figure>
+      <div class="di-chi__t"><h2 id="t-chi" class={h2}>{x.bio.titolo}</h2>{x.bio.paragrafi.map((p: string) => <p>{p}</p>)}<a class="di-link" href="https://www.linkedin.com/in/tommaso-leoni-a493a539" target="_blank" rel="noopener">Il mio profilo LinkedIn</a></div></div>
+      <div class="di-largo di-altri">{x.bio.altri.map((a: any) => <figure><span><img src={a.img} alt={a.alt} width="1200" height="900" loading="lazy" /></span><figcaption><b class="font-head">{a.t}</b>{a.d}</figcaption></figure>)}</div>
+    </section>
+
+    <!-- STUDI -->
+    <section class="di-sedi" id="sedi" aria-labelledby="t-sedi" data-sedi><div class="di-largo di-sedi__g">
+      <div><h2 id="t-sedi" class={h2}>Tre studi, tutti a Torino</h2>
+        {luoghi.map((l, i) => <div class="di-sede" data-scheda={l.id} data-on={i === 0 ? '' : undefined}><button type="button" class="font-head" data-luogo={l.id} aria-pressed={i === 0 ? 'true' : 'false'}>{l.zona}</button><div><p>{l.nome}<br /><b>{l.indirizzo}</b>, Torino</p><div class="di-az"><a class="btn di-rosso" href="#prenota" data-sede={l.scelta}>Prenoti qui</a><a class="di-link" href={mapsHref(l.indirizzo, l.comune)} target="_blank" rel="noopener">Come arrivare</a></div></div></div>)}
+        <p class="di-tel"><a class="font-head" href="tel:+393473011747">347 3011747</a><a class="font-head" href="tel:+393297669233">329 7669233</a><a class="di-link" href="mailto:info@tommasoleonimedicofisiatra.it">info@tommasoleonimedicofisiatra.it</a></p></div>
+      <div class="di-mappa"><svg viewBox="40 0 780 800" role="img" aria-label="Mappa di Torino con il Po e i tre studi: Crocetta a ovest, Gran Madre e Borgo Po oltre il fiume"><path d={`${Pd}L900 -40V900H295z`} fill="#D6E4F1" /><path d={Pd} fill="none" stroke="#1F5FD0" stroke-width="30" data-po /><g font-family="Inclusive Sans" font-size="20" fill="#4C5675"><text x="640" y="560">la collina</text><text x="352" y="196" text-anchor="middle">Porta Nuova</text><circle cx="359" cy="214" r="5" /><text x="505" y="86" text-anchor="middle">Mole</text><circle cx="505" cy="104" r="5" /><text x="372" y="352" text-anchor="middle">Valentino</text><text transform="translate(322 612) rotate(-62)" fill="#0D1470" font-weight="600">Po</text></g>
+        {luoghi.map((l) => <g class="di-pt" data-pt={l.id} style={`transform:translate(${l.x}px,${l.y}px)`}><g class="di-porta"><path d="M-22 0V-62M22 0V-62" stroke="#D9202E" stroke-width="5" stroke-linecap="round" /><path d="M-22 -62H22V-32H-22z" fill="#D9202E" /></g><circle r="7" fill="#0B1033" /><text x={l.id === 'crocetta' ? 0 : 20} y={l.id === 'crocetta' ? 34 : 9} text-anchor={l.id === 'crocetta' ? 'middle' : 'start'} font-family="Titillium Web" font-weight="700" font-size="27" fill="#0B1033">{l.zona}</text></g>)}</svg></div>
+    </div></section>
+
+    <div class="stile-di"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="di-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere prima della visita</h2>
+      <div class="di-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="724" height="483" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="di-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="di-ig"><img src={p.immagine} alt="" width="900" height="900" loading="lazy" /><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="di-ig di-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand2">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="di-fine" data-cta-finale><div class="di-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="di-az mt-7"><a href="#prenota" class="btn di-bianco"><Icona nome="calendario" /> Prenoti la visita</a><a href="tel:+393473011747" class="di-link">347 3011747</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="di-dati" set:html={JSON.stringify({ slug: m.slug, I, km: passi.map((p) => p.km), farmaci: farmaci.map((f) => ({ n: f.n, g: f.g, f: f.f, d: f.d })) })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/leoni.ts';</script>
+</Base>
