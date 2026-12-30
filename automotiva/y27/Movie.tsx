@@ -3,18 +3,11 @@ import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame
 import {BIANCO, BODY, DISPLAY, ORO, eBack, eO3, lerp, prog} from '../a1/lib';
 
 export const FPS = 24;
-// S1 i due salgono in auto, S2 sgommata e 2026 sfondato, S3 verso il 2027, fermo finale
-const S1_FROM = 4;
-const S1_LEN = 136;
-const S2_FROM = 12;
-const S2_LEN = 157;
-const S3_LEN = 168;
-const HOLD = 30;
-export const DUR = S1_LEN + S2_LEN + S3_LEN + HOLD;
-const T2 = S1_LEN;
-const T3 = T2 + S2_LEN;
-const H0 = T3 + S3_LEN;
-const T_TIT = T3 / FPS + 3.6;
+// Piano sequenza unico: salgono in auto, sgommata, 2026 sfondato, strada verso il 2027
+export const ONE_LEN = 368;
+const HOLD = 42;
+export const DUR = ONE_LEN + HOLD;
+const T_TIT = 13.3;
 
 const Clip: React.FC<{src: string; from?: number}> = ({src, from = 0}) => (
   <OffthreadVideo src={staticFile(`y27/${src}.mp4`)} startFrom={from} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
@@ -43,22 +36,13 @@ const Auguri: React.FC<{t: number}> = ({t}) => {
 
 export const Movie: React.FC = () => {
   const f = useCurrentFrame();
-  const t = f / FPS;
-  const flash = f >= T3 ? (1 - prog(f, T3, T3 + 7)) * 0.85 : prog(f, T3 - 5, T3) * 0.85;
   return (
     <AbsoluteFill style={{background: '#000'}}>
-      <Sequence from={0} durationInFrames={S1_LEN}>
-        <Clip src="S1" from={S1_FROM} />
+      <Sequence from={0} durationInFrames={ONE_LEN}>
+        <Clip src="ONE" />
       </Sequence>
-      <Sequence from={T2} durationInFrames={S2_LEN}>
-        <Clip src="S2" from={S2_FROM} />
-      </Sequence>
-      <Sequence from={T3} durationInFrames={S3_LEN}>
-        <Clip src="S3" />
-      </Sequence>
-      {f >= H0 ? <Img src={staticFile('y27/last.png')} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'}} /> : null}
-      <Auguri t={t} />
-      <AbsoluteFill style={{background: '#FFF8E6', opacity: flash}} />
+      {f >= ONE_LEN ? <Img src={staticFile('y27/last.png')} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'}} /> : null}
+      <Auguri t={f / FPS} />
     </AbsoluteFill>
   );
 };
