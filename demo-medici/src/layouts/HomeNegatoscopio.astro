@@ -1,0 +1,146 @@
+---
+// Layout "negatoscopio" (prima demo: Dr. Enricomaria Mattia, fisiatra, Caserta).
+// Nella sua foto vera indica due lastre della schiena sul negatoscopio: la hero è un negatoscopio acceso con lui davanti e due lastre vive; allo scroll una si apre e diventa la colonna intera (scripts/colonna.ts).
+// Bai Jamjuree + Anuphan, azzurro e blu del marchio EM. Prefisso CSS ne-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[]; const luoghi = x.sedi.luoghi as any[]; const mp = x.mappa;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Scoliosi', '#scoliosi'], ['Spalla', '#spalla'], ['Osteoporosi', '#ossa'], ['Mal di schiena', '#lombi'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'ne-h2 font-head';
+const vai = (h: string) => (h.startsWith('#') ? h : `/${m.slug}/${h}`); const mail = `mailto:${x.sedi.email}`;
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="ne-head sticky z-40 h-16" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="ne-nome shrink-0" aria-label="Dr. Enricomaria Mattia, inizio pagina"><svg viewBox="0 0 104 100" width="46" height="44" aria-hidden="true"><path fill="#1B5C8C" d="M19 3h53v8H24zM10 47h19l4 8H10zM48 47h22l-4 8H52zM8 91h65v8H8z" /><path fill="#3B99FC" d="M6 3h9l40 71L95 3h9v96h-8V18L58 86h-6L14 18v81H6z" /></svg><span class="font-head">Enricomaria Mattia<small>Medico fisiatra</small></span></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16.5px] xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="ne">
+    <section class="ne-scena" data-scena id="come-lavoro"><div class="ne-palco" data-palco>
+      <div class="ne-neg ne-hero" data-hero-section data-pannello>
+        <div class="ne-hero__t"><h1 class="ne-h1 font-head"><span class="ne-riga"><span data-riga>La Sua schiena,</span></span> <span class="ne-riga"><span data-riga>vertebra per vertebra</span></span></h1></div>
+        <div class="ne-hero__b"><p class="ne-hero__p" data-entra>{x.hero.testo}</p>
+          <div class="ne-az" data-entra><a class="btn btn-primary" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="ne-link" href={telHref(P.telefono)}>{P.telefonoLabel}</a></div></div>
+        <img class="ne-dott" data-dott src={foto.ritratto} alt={foto.ritrattoAlt} width="684" height="546" fetchpriority="high" />
+        <div class="ne-film ne-film--1" data-cella><img src={`${I}f-dietro.webp`} alt="Lastra della colonna vista da dietro" width="700" height="1000" /></div>
+        <div class="ne-film ne-film--2" data-lato><img src={`${I}f-lato.webp`} alt="Lastra della colonna vista di lato" width="700" height="1000" /><canvas data-c-lato aria-hidden="true"></canvas></div>
+      </div>
+      <canvas class="ne-tela" data-c-scena role="img" aria-label="Una colonna vertebrale intera che passa da lastra a osso"></canvas>
+      <div class="ne-carta" data-carta>
+        <ol class="ne-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}${t.img}.webp`} alt="" width="700" height="1000" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p>{t.link && <a class="ne-link" href={t.href} data-motivo={t.mot}>{t.link}</a>}</li>)}</ol>
+        <div class="ne-linea">{passi.map((t, i) => <button type="button" data-vai={i}><span>{t.breve}</span></button>)}</div>
+      </div>
+      <div class="ne-reg" data-reg aria-hidden="true">{[['Collo', '7'], ['Dorso', '12'], ['Lombi', '5']].map(([t, n]) => <p><b class="font-head">{n}</b>{t}</p>)}</div>
+    </div></section>
+
+    <!-- SCOLIOSI -->
+    <section class="ne-sco" id="scoliosi" aria-labelledby="t-sco"><div class="ne-largo ne-sco__g">
+      <div class="ne-sco__a"><h2 id="t-sco" class={h2}>Quanto è curva? La misuri Lei</h2><p class="ne-p">Sul referto c’è scritto «angolo di Cobb». È l’angolo tra le due vertebre più inclinate della curva. Trascini le due linee sulla lastra e cerchi il numero più grande.</p>
+        <div class="ne-scelte" role="group" aria-label="Quale lastra">{['Prima lastra', 'Seconda', 'Terza'].map((t, i) => <button type="button" data-las={i} aria-pressed={i === 1 ? 'true' : 'false'}>{t}</button>)}</div></div>
+      <div class="ne-neg ne-tav" data-neg><div class="ne-film" data-cobb><canvas data-c-cobb role="img" aria-label="Lastra di una colonna con scoliosi, vista da dietro, con due linee da spostare"></canvas><img data-riserva hidden src={`${I}f-curva.webp`} alt="Lastra di una colonna con scoliosi, vista da dietro" width="700" height="1000" loading="lazy" />
+        <svg class="ne-squadra" data-sq aria-hidden="true"><g data-l1><line /><circle r="13" /></g><g data-l2><line /><circle r="13" /></g></svg></div></div>
+      <div class="ne-sco__c">
+        <div class="ne-gonio"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" />{Array.from({ length: 36 }, (_, i) => <line x1="100" y1={i % 3 ? 14 : 8} x2="100" y2="22" transform={`rotate(${i * 10} 100 100)`} />)}<g data-br1><path d="M20 100h160" /></g><g data-br2><path d="M20 100h160" /></g></svg><p class="font-head" aria-live="polite"><span data-gradi>0</span>°</p></div>
+        <div aria-live="polite" class="ne-esito"><p class="ne-h3 font-head" data-co-t></p><p class="ne-p" data-co-d></p></div>
+        <label class="ne-rng">Linea in alto: <b data-n1></b><input type="range" min="11" max="18" value="17" data-r1 /></label>
+        <label class="ne-rng">Linea in basso: <b data-n2></b><input type="range" min="2" max="9" value="8" data-r2 /></label>
+        <div class="ne-az"><a class="btn btn-primary" href="#prenota" data-motivo="Scoliosi">Prenoti per la scoliosi</a><a class="ne-link" href={`/${m.slug}/articolo`}>Scoliosi: che cosa fare</a></div>
+      </div></div></section>
+
+    <!-- PROVA IN AVANTI -->
+    <section class="ne-pro" id="prova" aria-labelledby="t-pro"><div class="ne-largo ne-pro__g">
+      <div class="ne-pro__a"><h2 id="t-pro" class={h2}>La prova che si fa a casa, senza lastra</h2><p class="ne-p">Piedi uniti, ginocchia dritte, mani giunte. Suo figlio si piega piano in avanti, Lei guarda la schiena dalla parte della testa. I due lati devono essere alla stessa altezza.</p>
+        <div class="ne-scelte" role="group" aria-label="Posizione"><button type="button" data-pos="0" aria-pressed="true">In piedi</button><button type="button" data-pos="1" aria-pressed="false">Piegata in avanti</button></div>
+        <div class="ne-scelte" role="group" aria-label="Quale schiena">{['Dritta', 'Curva lieve', 'Più curva'].map((t, i) => <button type="button" data-sch={i} aria-pressed={i === 1 ? 'true' : 'false'}>{t}</button>)}</div>
+      </div>
+      <div class="ne-pro__v" data-prova-box><canvas data-c-prova role="img" aria-label="Una schiena da fuori, in piedi o piegata in avanti, con le curve di livello"></canvas><img data-riserva hidden src={`${I}f-prova.webp`} alt="Una schiena piegata in avanti, vista dalla testa: un lato è più alto dell’altro" width="1000" height="1000" loading="lazy" />
+        <svg class="ne-bolla" data-bolla aria-hidden="true"><line class="o" /><line class="s" /></svg><p class="ne-suggerisce" data-sug>Passi il dito: dentro si vede l’osso</p></div>
+      <div class="ne-pro__c">
+        <div aria-live="polite" class="ne-esito"><p class="ne-h3 font-head" data-pr-t></p><p class="ne-p" data-pr-d></p></div>
+        <div class="ne-telefono" data-telefono hidden><p><b>Il telefono fa da livella.</b> Mentre è piegato, appoggi il bordo lungo del telefono di traverso sulla schiena, dove un lato è più alto.</p><p class="ne-liv font-head" data-liv hidden aria-live="off">0°</p><button type="button" class="btn ne-chiaro" data-avvia-liv>Usi la livella</button><p class="ne-nota" data-liv-t>È una misura indicativa.</p></div>
+      </div></div></section>
+
+    <!-- SPALLA -->
+    <section class="ne-spa" id="spalla" aria-labelledby="t-spa"><div class="ne-largo ne-spa__g">
+      <div class="ne-neg ne-tav" data-neg><div class="ne-film"><canvas data-c-spalla role="img" aria-label="Lastra di lato: un braccio che si alza in avanti"></canvas><img data-riserva hidden src={`${I}f-spalla.webp`} alt="Lastra di lato, schiena curva e braccio alzato" width="700" height="1000" loading="lazy" /></div></div>
+      <div><h2 id="t-spa" class={h2}>La spalla comincia dalla schiena</h2><p class="ne-p">Lo provi adesso, sulla sedia. Si sieda curvo e alzi un braccio davanti a Sé. Poi si raddrizzi e lo rialzi. Arriva più in alto, vero?</p>
+        <div class="ne-scelte" role="group" aria-label="Come sta seduto"><button type="button" data-sed="1" aria-pressed="true">Schiena curva</button><button type="button" data-sed="0" aria-pressed="false">Schiena dritta</button></div>
+        <label class="ne-rng">Alzi il braccio<input type="range" min="0" max="180" value="70" data-brac aria-label="Quanto è alzato il braccio" /></label>
+        <p class="ne-num font-head" aria-live="polite"><span data-bg>70</span>°</p><p class="ne-p" data-bt></p>
+        <div class="ne-az"><a class="btn btn-primary" href="#prenota" data-motivo="Dolore alla spalla">Prenoti per la spalla</a><a class="ne-link" href={`/${m.slug}/blog/spalla-dolorosa`}>Spalla dolorosa: le cause</a></div>
+        <p class="ne-nota">Circa 24 gradi in meno con il busto curvo: Kebaetse e colleghi, Archives of Physical Medicine and Rehabilitation, 1999.</p></div>
+    </div></section>
+
+    <!-- OSSA -->
+    <section class="ne-oss" id="ossa" aria-labelledby="t-oss"><div class="ne-largo ne-oss__g">
+      <div class="ne-oss__a"><h2 id="t-oss" class={h2}>Perché ci si abbassa</h2><p class="ne-p">Con l’osteoporosi una vertebra può schiacciarsi anche senza una caduta, e spesso senza un dolore forte. Tocchi una vertebra e guardi che cosa succede a tutta la schiena.</p></div>
+      <div class="ne-neg ne-tav" data-neg><div class="ne-film" data-ossa-box><canvas data-c-ossa role="img" aria-label="Lastra di lato: le vertebre toccate si schiacciano e la schiena si piega in avanti"></canvas><img data-riserva hidden src={`${I}f-ossa.webp`} alt="Lastra di lato con tre vertebre schiacciate" width="700" height="1000" loading="lazy" /></div></div>
+      <div class="ne-oss__c">
+        <div class="ne-scelte ne-ver" role="group" aria-label="Vertebre da schiacciare">{[['11', 'T8'], ['8', 'T11'], ['7', 'T12'], ['6', 'L1'], ['4', 'L3']].map(([l, t]) => <button type="button" data-ver={l} aria-pressed="false">{t}</button>)}<button type="button" data-intera>Rimetta a posto</button></div>
+        <p class="ne-num font-head" aria-live="polite"><span data-cm>0</span> cm</p><p class="ne-p" data-ct></p>
+        <div class="ne-alt"><p class="ne-h3 font-head">E Lei, quanto si è abbassato?</p>
+          <div class="ne-campi"><label>Altezza a 25 anni<input type="number" inputmode="decimal" min="130" max="215" value="168" step="0.5" data-h1 /></label><label>Altezza di oggi<input type="number" inputmode="decimal" min="120" max="215" value="164" step="0.5" data-h2 /></label></div>
+          <p class="ne-p" data-ht aria-live="polite"></p></div>
+        <div class="ne-az"><a class="btn btn-primary" href="#prenota" data-motivo="Osteoporosi">Prenoti per l’osteoporosi</a><a class="ne-link" href={`/${m.slug}/blog/osteoporosi`}>Che cosa si fa</a></div></div>
+    </div></section>
+
+    <!-- LOMBI -->
+    <section class="ne-lom" id="lombi" aria-labelledby="t-lom"><div class="ne-largo ne-lom__g">
+      <div><h2 id="t-lom" class={h2}>Mal di schiena: aspetto o vengo?</h2><p class="ne-p">Quasi sempre migliora da solo in poche settimane. Segni quello che riconosce.</p>
+        <ul>{(x.segnali as any[]).map((s, i) => <li><label><input type="checkbox" data-seg={i} /><span>{s.nome}</span></label></li>)}</ul></div>
+      <div class="ne-lom__e" data-esito-l><div aria-live="polite"><p class="ne-h3 font-head" data-lo-t></p><p class="ne-p" data-lo-d></p></div><div class="ne-az"><a class="btn ne-chiaro" data-lo-b href="#prenota" data-motivo="Mal di schiena">Prenoti la visita</a><a class="ne-link" href={`/${m.slug}/blog/mal-di-schiena`}>Mal di schiena, spiegato</a></div></div>
+    </div></section>
+
+    <!-- AREE -->
+    <section class="ne-aree" id="aree" aria-labelledby="t-aree"><div class="ne-largo"><h2 id="t-aree" class={h2} data-reveal>Con che cosa curo</h2>
+      <div class="ne-aree__g"><ul>{(x.servizi as any[]).map((s) => <li><h3 class="font-head">{s.nome}</h3><p>{s.voci}</p><a href="#prenota" data-motivo={s.mot}>Ne parli in visita</a></li>)}</ul>
+        <figure><img src={`${I}polso.webp`} alt="Il Dr. Mattia mentre controlla il polso di una paziente, vista di spalle" width="1920" height="1129" loading="lazy" /></figure></div></div></section>
+
+    <!-- VIDEO -->
+    <section class="ne-vid" id="video" aria-labelledby="t-vid"><div class="ne-largo"><h2 id="t-vid" class={h2}>Lo sente dalla mia voce</h2>
+      <div class="ne-neg ne-muro" data-neg>{(x.video as any[]).map((v) => <div class="ne-film ne-v"><button type="button" data-yt={v.id} aria-label={`Guardi il video: ${v.titolo}`}><img src={`${I}v-${v.id}.webp`} alt="" width="800" height="450" loading="lazy" /><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z" /></svg>{v.titolo}</span></button></div>)}</div></div></section>
+
+    <!-- CHI SONO -->
+    <section class="ne-chi" id="chi-sono" aria-labelledby="t-chi"><div class="ne-largo ne-chi__g">
+      <figure><img src={`${I}lastra-in-mano.webp`} alt="Il Dr. Enricomaria Mattia guarda una lastra davanti al negatoscopio" width="800" height="710" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2}>{x.bio.titolo}</h2>{x.bio.paragrafi.map((p: string) => <p>{p}</p>)}<blockquote class="font-head">«{x.bio.frase}»</blockquote></div>
+      <dl>{(x.bio.tappe as any[]).map((t) => <div><dt class="font-head">{t.anno}</dt><dd>{t.testo}</dd></div>)}</dl>
+      <figure class="ne-chi__2"><img src={`${I}misura.webp`} alt="Il Dr. Mattia misura una curva della schiena con la squadra sulla lastra" width="800" height="533" loading="lazy" /></figure>
+    </div></section>
+
+    <section class="ne-rec" aria-label="Che cosa scrivono i pazienti"><div class="ne-largo">{(x.voci as any[]).map((v) => <figure><blockquote>{v.testo}</blockquote><figcaption>{v.nome}</figcaption></figure>)}<p class="ne-nota">Recensioni pubblicate sul sito del Dr. Mattia.</p></div></section>
+
+    <!-- SEDI -->
+    <section class="ne-sedi" id="sedi" aria-labelledby="t-sedi"><div class="ne-largo ne-sedi__g">
+      <div class="ne-sedi__a"><h2 id="t-sedi" class={h2}>Otto studi, da Roma a Cetraro</h2><label class="ne-da">Da dove viene?<select data-da><option value="">Scelga la città più vicina</option>{(x.citta_vicine as any[]).map((c) => <option value={`${c.x},${c.y}`}>{c.n}</option>)}</select></label></div>
+      <div class="ne-mappa" data-mappa><svg viewBox={`0 0 ${mp.W} ${mp.H}`} role="img" aria-label="Gli otto studi sulla cartina, tra Lazio, Campania e Calabria"><path class="t" d={mp.d} /><line data-strada x1="0" y1="0" x2="0" y2="0" /><circle data-qui r="6" cx="-20" cy="-20" />{luoghi.map((l, i) => <g data-pin={i} transform={`translate(${l.x} ${l.y})`}><circle class="h" r="22" /><circle class="p" r="9" /><text x={l.tx} y={l.ty} text-anchor={l.ta}>{l.citta}</text></g>)}</svg></div>
+      <ul class="ne-elenco">{luoghi.map((l, i) => <li data-luogo={i}><button type="button" data-apri={i} aria-expanded={i === 0 ? 'true' : 'false'}><b class="font-head">{l.citta}</b><span>{l.nome}</span></button><div hidden={i !== 0}><p>{l.indirizzo}<br />{l.cap} {l.comune}</p><p class="ne-az"><a class="ne-link" href={mapsHref(l.maps, '')} target="_blank" rel="noopener">Come arrivare</a><a class="ne-link" href="#prenota" data-sede={l.scelta}>Prenoti qui</a></p></div></li>)}</ul>
+      <p class="ne-p ne-sedi__t">Un numero solo per tutti gli studi: <a href={telHref(P.telefono)}>{P.telefonoLabel}</a>. Oppure scriva a <a href={mail}>{x.sedi.email}</a>.</p>
+    </div></section>
+
+    <div class="stile-ne"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="ne-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere con calma</h2>
+      <div class="ne-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="800" height="600" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="ne-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="ne-ig"><div><img src={p.immagine} alt="" width="800" height="800" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="ne-ig ne-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="ne-fine" data-cta-finale><div class="ne-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="ne-az mt-7"><a href={telHref(P.telefono)} class="btn ne-chiaro"><Icona nome="tel" /> {P.telefonoLabel}</a><a href="#prenota" class="ne-link">Scelga il giorno</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="ne-dati" set:html={JSON.stringify({ I, N: passi.length, segnali: x.segnali, luoghi: luoghi.map((l) => ({ x: l.x, y: l.y, citta: l.citta })), km: mp.km })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/mattia.ts';</script>
+</Base>

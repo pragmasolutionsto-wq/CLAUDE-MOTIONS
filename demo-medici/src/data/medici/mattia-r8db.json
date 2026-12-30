@@ -1,0 +1,952 @@
+{
+ "slug": "mattia-r8db",
+ "layout": "negatoscopio",
+ "sitoOrigine": "https://www.enricomariamattia.it/",
+ "titolo": "Dr.",
+ "nome": "Enricomaria Mattia",
+ "specialita": "Medicina Fisica e Riabilitazione",
+ "firma": "Medico chirurgo, fisiatra",
+ "citta": "Caserta",
+ "meta": {
+  "title": "Dr. Enricomaria Mattia · Fisiatra a Caserta",
+  "description": "Medico fisiatra a Caserta, Teverola, Napoli, Roma, Subiaco, Rende, Diamante e Cetraro: scoliosi, mal di schiena, spalla dolorosa, osteoporosi, infiltrazioni ecoguidate, onde d’urto."
+ },
+ "brand": {
+  "header": "testo",
+  "logo": null,
+  "logoChiaro": null,
+  "logoAlt": "Dr. Enricomaria Mattia, medico chirurgo fisiatra"
+ },
+ "foto": {
+  "ritratto": "/mattia-r8db/img/dottore.webp",
+  "volto": "/mattia-r8db/img/volto.webp",
+  "ritrattoAlt": "Il Dr. Enricomaria Mattia davanti al negatoscopio, mentre indica le lastre di una colonna"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "La Sua schiena, vertebra per vertebra",
+  "testo": "Sono medico fisiatra. Curo scoliosi, mal di schiena, spalla e osteoporosi, a Caserta e in altri sette studi tra Roma e la Calabria.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "passi": [
+  {
+   "breve": "Da dietro",
+   "titolo": "Da dietro deve essere dritta",
+   "testo": "È la prima lastra che si guarda. Le vertebre stanno una sopra l’altra, in fila dalla testa al bacino. Se la fila piega di lato, si misura di quanto.",
+   "img": "f-dietro",
+   "link": "Misuri una scoliosi",
+   "href": "#scoliosi",
+   "mot": null
+  },
+  {
+   "breve": "Di lato",
+   "titolo": "Di lato, invece, deve curvare",
+   "testo": "Una curva nel collo, una nel dorso, una nei lombi. Fanno da molla e scaricano il peso. Una curva troppo forte, o troppo piatta, fa lavorare male i muscoli.",
+   "img": "f-lato",
+   "link": "Che cosa c’entra la spalla",
+   "href": "#spalla",
+   "mot": null
+  },
+  {
+   "breve": "Le ossa",
+   "titolo": "Ventiquattro vertebre, una alla volta",
+   "testo": "Sette nel collo, dodici nel dorso, cinque nei lombi. Tra una e l’altra c’è un disco che ammortizza. Con gli anni i dischi si assottigliano e l’osso può diventare fragile.",
+   "img": "f-osso",
+   "link": "Quando una vertebra cede",
+   "href": "#ossa",
+   "mot": null
+  },
+  {
+   "breve": "Da fuori",
+   "titolo": "Poi c’è la persona",
+   "testo": "La lastra da sola non basta. In visita guardo come sta in piedi, come si piega, che cosa La ferma. Passi il dito sulla schiena: sotto c’è l’osso che ha appena visto.",
+   "img": "f-fuori",
+   "link": "Prenoti la visita",
+   "href": "#prenota",
+   "mot": "Visita fisiatrica"
+  }
+ ],
+ "segnali": [
+  {
+   "nome": "Mi capita spesso, o dura da più di sei settimane",
+   "g": 1
+  },
+  {
+   "nome": "Il dolore scende sotto il ginocchio",
+   "g": 1
+  },
+  {
+   "nome": "Ho la febbre, o ho perso peso senza motivo",
+   "g": 2
+  },
+  {
+   "nome": "È cominciato dopo una caduta, o prendo cortisone da mesi",
+   "g": 2
+  },
+  {
+   "nome": "Ho avuto un tumore",
+   "g": 2
+  },
+  {
+   "nome": "Una gamba ha perso forza, o il piede cede",
+   "g": 3
+  },
+  {
+   "nome": "Non riesco a fare pipì, o ho una zona addormentata tra le gambe",
+   "g": 3
+  }
+ ],
+ "citta_vicine": [
+  {
+   "n": "Aversa",
+   "x": 269.2,
+   "y": 270.2
+  },
+  {
+   "n": "Avellino",
+   "x": 325.1,
+   "y": 277.7
+  },
+  {
+   "n": "Benevento",
+   "x": 323.8,
+   "y": 250.3
+  },
+  {
+   "n": "Capua",
+   "x": 269.7,
+   "y": 253.2
+  },
+  {
+   "n": "Castrovillari",
+   "x": 460.5,
+   "y": 417.5
+  },
+  {
+   "n": "Cassino",
+   "x": 233.1,
+   "y": 204.7
+  },
+  {
+   "n": "Civitavecchia",
+   "x": 37.9,
+   "y": 128.1
+  },
+  {
+   "n": "Cosenza",
+   "x": 465.5,
+   "y": 483.1
+  },
+  {
+   "n": "Formia",
+   "x": 211.6,
+   "y": 234.3
+  },
+  {
+   "n": "Frosinone",
+   "x": 187.1,
+   "y": 185.5
+  },
+  {
+   "n": "Isernia",
+   "x": 271.7,
+   "y": 191.3
+  },
+  {
+   "n": "Lamezia Terme",
+   "x": 470.7,
+   "y": 525.4
+  },
+  {
+   "n": "L’Aquila",
+   "x": 191.8,
+   "y": 95.3
+  },
+  {
+   "n": "Latina",
+   "x": 144.2,
+   "y": 207.5
+  },
+  {
+   "n": "Maddaloni",
+   "x": 285.8,
+   "y": 262.0
+  },
+  {
+   "n": "Paola",
+   "x": 444.5,
+   "y": 475.1
+  },
+  {
+   "n": "Potenza",
+   "x": 422.4,
+   "y": 312.6
+  },
+  {
+   "n": "Pozzuoli",
+   "x": 261.0,
+   "y": 289.3
+  },
+  {
+   "n": "Praia a Mare",
+   "x": 420.0,
+   "y": 407.3
+  },
+  {
+   "n": "Rieti",
+   "x": 139.7,
+   "y": 88.4
+  },
+  {
+   "n": "Salerno",
+   "x": 323.0,
+   "y": 307.2
+  },
+  {
+   "n": "Sapri",
+   "x": 405.6,
+   "y": 384.3
+  },
+  {
+   "n": "Scalea",
+   "x": 421.2,
+   "y": 417.4
+  },
+  {
+   "n": "Sora",
+   "x": 212.2,
+   "y": 175.3
+  },
+  {
+   "n": "Tivoli",
+   "x": 134.1,
+   "y": 144.5
+  },
+  {
+   "n": "Velletri",
+   "x": 132.0,
+   "y": 179.5
+  },
+  {
+   "n": "Viterbo",
+   "x": 67.6,
+   "y": 86.4
+  }
+ ],
+ "mappa": {
+  "d": "M728.8 -38.1L728.8 609.9L728.8 609.9L728.8 119.6L728.7 119.3L728.3 118.9L727.7 118.9L727.0 118.5L725.6 115.9L724.2 114.4L720.4 111.6L719.4 109.7L718.7 105.4L718.0 103.6L716.6 102.8L714.9 102.8L713.2 103.4L712.5 104.5L712.1 103.9L711.4 103.4L711.4 102.8L709.7 103.6L709.0 104.1L708.7 104.7L708.3 104.9L707.6 105.4L706.9 104.5L705.9 102.8L702.8 100.2L701.4 98.5L701.4 96.8L700.7 96.4L700.0 95.3L699.3 94.9L699.3 94.0L699.7 92.3L698.0 90.8L695.9 90.6L695.5 93.1L694.9 93.1L694.2 92.7L692.1 92.9L691.8 92.7L691.1 91.8L690.0 91.0L688.6 90.1L687.6 89.9L688.0 89.5L688.0 89.3L688.0 89.1L688.3 88.8L685.9 87.1L685.2 85.8L685.5 84.6L686.9 84.1L694.9 86.7L695.9 86.9L698.7 88.4L700.0 89.9L700.7 87.8L700.7 86.3L698.3 81.6L698.3 80.3L698.7 78.3L695.5 82.4L691.4 83.3L681.1 81.8L681.1 82.8L682.8 84.1L682.1 87.8L683.8 88.8L681.7 88.2L680.4 86.9L678.3 83.7L676.9 82.8L673.8 82.0L672.4 81.1L672.4 79.2L655.9 68.7L654.1 66.1L654.1 65.0L654.1 63.3L654.5 61.6L653.8 61.0L648.9 60.1L644.8 58.0L643.4 57.5L641.7 57.3L640.3 57.1L638.9 56.2L638.2 54.9L640.3 54.9L638.2 53.0L637.6 51.9L636.9 50.7L635.5 51.9L633.1 50.7L629.3 47.0L623.4 44.2L621.3 42.1L622.7 39.3L619.9 39.5L617.2 37.1L614.4 36.5L613.7 36.7L613.0 36.9L612.4 37.4L611.7 38.4L611.3 38.2L610.6 37.8L610.3 37.6L609.6 37.1L607.5 35.4L606.1 34.8L607.9 36.5L608.9 37.8L609.9 40.8L609.9 41.4L609.2 41.9L608.9 41.6L608.9 40.8L608.9 39.9L608.9 39.3L606.8 38.0L602.0 36.1L597.9 35.2L592.7 32.9L587.5 32.0L579.2 28.8L579.6 25.6L577.1 24.1L570.6 22.6L563.0 17.4L559.9 16.3L558.2 15.3L557.5 14.8L556.4 14.6L546.1 14.6L543.0 14.0L541.2 13.3L539.5 12.3L538.8 11.0L539.5 9.7L539.5 8.8L538.8 8.4L538.1 7.7L537.8 6.9L537.1 6.2L539.2 6.5L542.3 9.0L544.0 9.7L552.3 8.8L559.9 9.9L574.4 15.5L577.8 17.6L580.6 20.0L580.6 20.6L580.6 21.3L580.9 21.9L581.3 22.6L581.6 22.8L582.7 22.6L583.0 22.6L584.7 23.8L585.8 24.3L586.8 24.5L587.2 24.1L587.2 23.0L587.5 22.6L587.8 22.8L588.9 23.4L589.2 23.6L590.6 23.8L591.3 24.3L593.0 25.3L596.8 26.4L598.5 27.5L599.6 28.8L600.3 28.8L601.7 28.6L605.8 32.4L608.2 33.1L605.1 30.9L604.4 29.4L605.4 27.9L604.8 27.1L602.0 28.1L599.6 26.6L590.3 21.1L592.0 21.1L594.7 22.1L596.1 22.6L594.7 21.3L592.7 20.0L589.6 18.5L588.2 18.9L586.5 17.8L584.7 16.3L583.7 14.8L582.7 12.5L582.0 11.0L583.0 9.9L585.1 8.8L583.7 8.2L582.3 8.8L580.6 9.9L578.5 10.5L579.2 10.1L581.3 8.8L580.2 8.8L579.2 8.6L578.5 8.2L577.8 7.1L578.5 6.2L577.8 5.0L577.8 4.5L575.8 6.2L572.7 3.2L567.5 -3.4L553.7 -10.5L550.2 -13.1L548.5 -13.9L547.8 -14.3L547.5 -16.1L546.8 -16.7L545.7 -17.1L544.7 -17.4L544.0 -17.6L543.3 -18.4L542.3 -19.9L542.3 -20.6L541.9 -22.1L541.6 -22.7L541.2 -22.9L540.2 -23.1L539.5 -23.4L530.5 -34.7L528.1 -36.4L527.1 -37.5L526.4 -38.1L219.4 -38.1L226.4 -20.8L227.8 -18.2L228.1 -17.4L228.8 -12.8L229.2 -11.8L230.6 -9.8L233.3 -3.4L234.7 1.1L236.4 11.8L240.2 25.1L244.0 38.4L247.5 47.0L249.5 51.1L255.4 60.3L255.8 62.2L256.4 63.7L270.6 80.0L276.5 85.4L283.4 89.9L286.5 92.3L290.6 98.9L303.0 111.2L306.5 113.3L312.0 115.4L315.8 116.3L317.2 117.4L318.2 119.5L318.6 124.7L319.3 127.2L320.3 129.0L322.0 129.8L322.4 129.8L324.1 130.3L326.2 131.3L329.3 134.1L332.7 135.6L340.7 137.1L344.5 138.4L345.9 139.7L348.6 142.9L349.7 143.8L351.4 144.2L355.2 147.2L356.9 148.1L359.0 148.5L361.0 148.9L372.1 148.9L383.5 151.5L388.0 151.5L403.8 148.9L419.4 149.8L443.5 146.8L451.8 148.9L451.8 149.1L454.6 150.0L456.7 153.4L458.4 153.4L458.0 155.4L458.7 157.7L459.4 162.4L459.8 164.2L459.4 166.3L458.7 167.8L457.0 169.7L454.9 171.7L453.2 172.5L451.5 173.2L449.8 174.7L447.0 177.7L443.9 180.5L433.9 185.4L431.5 188.8L430.8 193.5L431.1 198.7L432.5 203.0L434.6 206.0L437.3 208.3L443.2 212.4L449.4 214.4L450.8 215.6L452.2 216.9L470.1 225.1L485.3 233.4L491.2 235.0L492.9 236.5L494.3 238.0L498.1 240.5L520.9 248.3L522.6 250.0L523.3 250.0L523.3 248.9L524.0 248.9L526.1 251.0L542.6 256.4L556.4 264.1L563.3 269.3L566.8 272.5L570.2 278.1L571.6 278.7L573.3 279.1L576.8 281.9L582.7 288.4L584.0 289.0L586.1 289.7L589.6 292.0L597.9 294.2L598.9 294.8L608.9 298.9L617.9 305.8L625.5 307.0L628.6 308.8L628.6 311.8L629.6 311.8L632.0 310.9L633.4 311.1L634.1 312.0L634.1 313.3L634.4 314.5L636.5 316.7L636.9 317.3L636.5 323.1L644.5 329.8L653.1 334.9L655.2 335.4L655.9 335.8L657.6 339.2L659.0 340.3L662.1 343.1L664.5 347.4L665.9 349.3L667.6 349.9L668.3 350.8L674.8 359.8L680.7 374.4L681.4 375.3L681.7 375.9L682.4 376.1L681.7 377.6L682.1 378.5L682.4 379.3L682.4 380.6L681.7 381.9L680.0 383.2L679.3 386.8L677.9 388.3L674.5 390.9L672.4 396.5L672.1 397.8L671.7 400.6L670.7 403.4L670.7 404.4L671.0 407.9L671.4 409.4L670.0 416.0L670.3 417.1L669.7 417.5L668.6 419.2L668.3 419.7L666.2 419.5L665.2 419.2L664.5 418.8L660.0 415.2L658.3 414.5L654.5 414.5L653.1 414.3L650.7 412.6L648.3 411.5L645.5 408.7L642.0 406.2L640.7 405.7L639.6 405.1L633.4 395.6L632.4 394.6L632.4 393.5L634.1 393.5L634.8 392.6L635.1 391.1L634.4 389.2L633.4 388.1L630.7 387.3L629.6 386.6L633.1 384.5L634.1 381.7L632.7 378.5L629.6 375.3L627.2 373.1L625.8 371.4L625.1 369.7L625.1 367.1L624.8 365.0L624.4 363.2L623.4 362.2L624.4 362.2L624.4 361.5L619.6 357.7L618.2 357.0L586.1 355.3L584.4 354.9L579.2 351.9L578.2 351.7L576.1 351.9L575.4 351.9L574.7 351.2L573.0 349.5L572.3 349.3L570.6 348.9L565.4 345.7L559.9 343.7L557.5 342.2L556.1 340.5L558.5 339.4L560.2 337.7L560.9 335.8L558.8 333.6L560.6 332.8L565.4 333.9L567.5 332.6L567.8 330.6L566.1 330.4L562.0 331.7L562.3 331.5L562.6 330.9L560.6 330.0L558.8 330.6L557.1 331.9L555.0 332.6L554.4 332.1L554.0 331.3L553.3 330.0L553.0 329.1L551.9 328.7L549.9 328.7L548.8 328.5L541.6 327.8L534.7 331.3L528.5 337.3L524.0 344.2L516.0 355.5L514.0 359.6L511.9 367.1L511.2 368.4L509.8 369.3L506.4 375.3L502.6 378.7L500.9 380.2L499.1 383.2L498.4 387.9L498.4 389.6L499.8 394.4L501.5 398.2L500.9 399.7L499.1 401.2L497.7 404.0L493.3 408.5L489.8 414.5L488.1 418.6L488.1 422.5L489.1 426.1L491.9 429.3L491.9 430.2L490.5 433.4L493.6 437.1L497.7 440.1L500.9 441.6L512.9 442.2L516.0 443.3L517.8 444.3L519.5 445.8L520.9 447.8L521.2 449.7L522.3 450.8L528.1 453.6L532.6 457.4L534.3 458.1L536.4 458.3L538.1 459.1L539.2 460.4L540.6 462.4L542.6 464.7L545.4 467.3L548.8 469.0L552.3 469.2L548.8 478.0L548.1 484.9L547.8 486.6L548.1 488.3L548.8 489.8L550.6 492.6L550.9 494.1L550.6 498.2L548.8 505.5L548.8 509.4L551.3 514.1L551.6 515.1L552.3 515.8L555.4 517.1L556.8 517.3L555.0 518.6L554.0 519.4L553.7 520.3L553.3 525.2L553.7 525.9L550.2 528.9L549.9 529.5L549.2 529.9L548.5 531.2L547.1 533.8L546.1 531.2L543.7 530.8L540.9 531.7L539.2 533.0L536.8 529.9L535.0 528.9L533.0 528.4L530.9 528.7L521.6 531.2L510.9 536.4L507.1 539.2L506.4 540.2L505.3 541.1L499.8 544.3L497.4 546.7L496.0 548.2L495.0 551.8L493.9 553.8L492.9 556.1L492.2 559.1L493.6 560.0L493.6 560.4L493.6 562.6L494.6 572.2L496.4 580.8L496.4 584.0L495.7 593.5L495.0 595.2L491.2 598.8L489.8 600.7L488.8 601.0L486.0 603.8L482.9 604.8L473.6 609.8L473.5 609.9L423.1 609.9L423.2 609.8L423.5 609.1L424.9 603.3L431.8 587.9L433.2 582.3L433.2 578.0L431.5 574.6L428.7 571.1L428.0 570.7L426.6 570.1L426.3 569.4L425.3 568.1L425.3 567.5L425.3 566.9L425.6 565.6L426.3 564.1L428.0 563.0L431.8 561.7L438.0 557.4L441.5 555.9L445.6 555.5L452.5 556.3L454.2 556.1L455.6 555.1L458.4 552.9L460.5 549.3L461.8 544.5L462.2 539.2L462.2 533.8L461.8 531.2L460.8 529.3L459.4 528.0L457.4 527.6L456.0 526.7L454.6 524.2L449.1 511.3L445.3 481.5L444.2 477.2L440.8 465.2L437.0 460.2L434.6 455.7L431.8 452.9L429.4 450.8L428.4 449.3L427.7 446.1L426.6 442.8L425.6 437.9L423.5 434.7L422.5 432.5L420.8 419.7L420.8 420.5L420.4 418.0L419.7 416.7L419.0 416.2L419.0 415.4L420.1 410.7L419.4 407.7L416.3 402.7L415.6 401.0L414.9 398.4L413.5 396.3L410.4 392.9L407.6 388.3L405.6 386.6L405.2 385.6L405.2 384.1L403.8 384.5L396.6 384.1L394.5 385.3L392.8 387.9L389.3 390.1L386.2 393.9L384.5 394.6L379.7 393.9L378.0 393.3L375.2 389.6L374.2 389.2L373.5 389.9L372.4 390.1L371.4 390.3L370.4 390.1L370.4 389.2L372.1 387.9L370.4 384.5L367.6 381.3L365.2 379.6L363.5 378.7L357.2 372.3L355.9 371.6L354.5 371.8L351.4 372.7L349.7 372.5L348.6 371.6L347.2 369.0L345.5 367.1L342.7 366.0L342.1 365.4L341.0 364.5L339.3 365.0L337.6 363.7L336.5 363.2L336.2 361.1L338.6 357.7L339.3 354.9L338.6 352.7L338.6 351.4L339.6 351.0L340.7 350.6L341.7 349.9L342.7 349.1L344.8 348.2L345.2 346.9L345.2 343.3L342.7 339.0L334.5 321.0L332.0 316.7L329.3 313.5L326.9 310.9L324.4 308.8L321.3 307.9L318.2 309.2L315.5 311.3L314.4 311.8L309.3 311.3L308.2 311.8L304.1 315.4L301.7 315.8L298.9 315.2L296.1 313.5L294.4 314.5L289.9 315.6L287.9 317.3L283.4 319.7L282.3 321.4L281.0 319.7L280.6 316.9L281.6 314.5L283.7 313.5L285.8 313.3L286.5 313.0L287.5 312.0L288.2 310.5L292.0 306.6L295.1 305.5L295.5 303.4L294.8 301.2L293.4 299.3L291.7 298.0L289.6 298.5L288.2 297.8L287.2 297.2L286.1 295.7L284.4 294.8L282.7 292.7L279.2 288.6L277.5 287.3L275.8 287.1L273.0 287.5L270.6 288.2L269.6 289.7L268.9 292.0L266.8 292.0L265.1 290.3L262.3 289.9L259.9 288.4L258.5 287.9L257.1 288.2L256.8 289.4L256.8 290.9L257.1 292.7L257.1 294.4L256.4 294.0L254.0 293.5L253.3 292.7L254.4 287.5L253.7 282.8L251.3 276.8L246.1 267.3L242.6 265.0L241.6 263.9L241.3 262.6L240.9 259.8L240.9 258.6L238.1 253.4L235.0 248.0L229.2 240.7L222.6 234.7L221.2 234.3L218.5 235.0L217.1 235.0L216.4 233.9L210.5 234.7L207.4 236.7L208.5 240.3L205.7 240.5L204.7 240.3L203.6 239.5L203.3 238.2L202.6 237.7L201.9 238.6L201.2 238.6L199.5 236.5L184.6 229.4L180.8 229.2L172.9 230.7L171.5 231.5L168.1 233.7L164.3 235.0L162.2 238.0L160.1 238.6L157.7 238.0L157.0 236.2L156.7 234.1L155.6 232.2L154.6 230.4L152.9 226.8L151.5 224.9L146.0 218.6L143.2 216.1L140.1 214.4L138.4 213.7L130.8 213.3L129.4 213.1L122.5 208.6L120.1 207.7L119.1 208.6L118.4 210.1L117.0 208.6L109.7 197.6L100.4 186.7L90.4 177.7L89.0 176.4L86.3 175.7L84.9 174.4L84.2 174.2L81.1 173.6L80.4 173.4L79.0 171.4L78.3 169.3L78.0 166.7L77.6 164.2L77.3 161.8L76.2 159.2L73.8 155.1L71.8 151.9L62.4 144.8L61.4 144.2L60.4 143.1L60.0 141.6L59.3 140.6L56.9 140.3L55.9 139.7L54.5 138.4L53.1 136.9L51.4 135.8L49.7 135.0L42.1 135.2L41.0 135.4L40.3 133.9L39.3 131.3L37.6 129.0L36.5 128.1L35.5 126.2L33.4 123.6L33.1 122.3L32.7 120.4L32.4 118.2L27.2 107.7L24.8 104.3L13.4 95.5L8.6 94.2L2.0 90.6L-0.4 89.9L-0.4 88.8L-1.4 88.4L-2.1 88.0L-3.2 88.0L-4.2 88.0L-3.5 88.8L-6.3 88.8L-13.5 86.3L-14.9 86.1L-16.6 86.1L-18.0 86.5L-18.7 87.6L-19.0 89.5L-20.4 91.6L-20.8 93.1L-21.4 92.9L-22.5 92.9L-23.2 93.1L-23.5 93.1L-24.2 92.5L-25.6 91.0L-28.0 90.1L-28.8 89.3L-28.8 83.6L-28.7 83.5L-27.7 83.1L-24.9 83.9L-22.5 83.9L-21.1 81.8L-20.4 78.8L-20.1 75.5L-20.4 73.6L-22.5 70.4L-23.2 68.0L-24.2 68.2L-25.2 68.7L-25.9 68.9L-27.3 67.2L-28.0 64.6L-28.8 63.2L-28.8 -38.1ZM464.3 3.5L464.6 3.0L464.9 2.6L465.3 2.8L465.6 4.1L465.3 4.7L464.6 5.4L463.6 6.2L462.5 7.5L461.2 8.4L452.9 11.0L449.4 11.2L447.0 10.5L449.1 9.5L449.4 7.5L448.7 6.0L447.7 6.2L447.0 6.2L445.6 4.5L446.3 4.1L446.7 3.9L447.0 3.7L447.7 3.5L450.1 2.2L453.6 1.5L457.4 1.5L460.1 2.6L459.8 3.2L459.4 3.5L461.8 2.6L462.9 2.8L464.3 3.5ZM478.8 -31.3L477.0 -29.6L474.6 -30.2L468.1 -34.3L463.2 -36.2L460.8 -36.4L460.8 -37.1L461.2 -37.3L461.5 -37.3L460.5 -38.1L469.9 -38.1L470.1 -36.4L472.9 -36.9L474.6 -35.4L476.3 -33.2L478.8 -31.3ZM549.5 16.5L551.3 18.7L552.6 20.2L556.1 22.6L555.4 23.6L553.7 22.6L551.6 22.8L547.5 23.6L538.5 21.7L534.3 22.1L527.4 24.7L522.6 25.3L511.9 23.2L507.4 21.9L505.7 21.9L505.7 22.6L504.0 22.1L502.2 21.1L508.8 17.6L508.8 16.5L507.1 16.1L503.3 15.5L501.5 14.8L503.6 13.8L505.7 13.5L508.1 14.0L510.2 14.0L512.2 15.3L514.7 16.3L520.2 17.6L525.4 17.6L526.7 17.2L528.8 15.9L540.2 14.8L547.8 17.2L549.5 16.5ZM507.4 -3.4L505.3 -3.2L494.6 -5.6L486.7 -8.3L483.9 -9.0L482.2 -10.1L480.8 -10.5L476.7 -12.2L477.0 -12.6L477.7 -13.1L478.8 -13.1L479.8 -12.4L480.8 -12.4L483.2 -13.9L483.9 -13.1L484.3 -13.5L485.3 -14.8L485.3 -13.9L488.8 -15.0L491.5 -13.3L494.3 -11.1L497.1 -11.3L494.3 -13.9L491.9 -15.4L490.8 -16.5L492.6 -16.3L495.0 -16.5L497.1 -14.8L497.4 -14.8L498.4 -15.4L499.1 -15.6L500.2 -15.6L502.9 -15.2L504.3 -14.8L505.0 -14.1L505.7 -13.1L506.4 -12.0L507.4 -11.3L507.8 -10.7L507.4 -10.5L507.1 -10.5L508.8 -9.0L510.9 -8.1L513.3 -7.9L522.3 -7.9L524.0 -8.8L525.4 -7.5L527.1 -7.1L533.0 -6.6L538.8 -5.1L547.5 -5.6L551.9 -5.1L555.4 -3.4L531.6 -3.4L507.4 -3.4ZM489.1 -23.4L481.5 -27.7L480.1 -29.6L480.8 -29.2L481.2 -28.5L481.9 -28.5L481.9 -29.4L482.2 -29.6L482.9 -29.4L483.2 -29.6L482.9 -30.4L482.9 -31.3L483.6 -31.9L484.6 -32.2L483.2 -34.5L481.9 -37.3L483.9 -37.5L484.6 -37.3L488.4 -35.8L507.1 -35.2L518.8 -32.2L518.8 -31.3L517.4 -31.3L518.5 -30.9L519.5 -30.4L520.2 -30.7L520.9 -31.3L521.6 -30.7L523.3 -28.5L524.3 -28.3L525.4 -28.3L526.1 -28.3L526.7 -27.0L525.4 -24.6L524.7 -23.8L524.0 -24.4L522.3 -22.1L519.1 -21.2L501.2 -20.8L495.3 -21.6L489.1 -23.4ZM342.1 593.0L342.1 594.7L343.4 595.6L344.5 596.9L345.5 598.2L345.9 600.1L345.2 600.7L343.8 601.8L341.7 599.5L340.3 597.5L340.0 595.6L341.4 593.0L342.1 593.0ZM336.2 587.9L335.5 586.8L335.8 584.7L336.5 582.5L337.9 581.7L341.0 581.7L342.1 582.3L341.4 584.2L342.1 584.9L342.7 585.7L343.1 585.9L343.1 586.8L340.7 586.8L341.0 588.3L341.4 588.9L342.1 589.4L342.1 590.4L340.3 590.7L338.9 589.8L337.6 588.5L336.2 587.9ZM332.0 578.2L332.0 579.5L328.2 577.8L325.5 575.4L327.6 573.7L331.0 573.7L332.4 574.1L333.4 575.6L333.1 576.1L332.7 576.7L332.0 578.2ZM523.3 40.1L529.5 41.0L530.5 41.9L530.9 43.8L529.8 45.5L527.8 46.8L526.1 47.0L525.7 46.2L525.0 45.9L523.3 45.3L522.3 46.6L521.2 46.8L519.8 46.2L518.8 44.4L519.8 43.8L520.2 42.7L519.5 42.1L518.8 42.7L518.1 42.7L518.8 41.2L520.5 40.6L523.3 40.1ZM282.7 579.9L282.3 578.4L283.7 578.0L284.1 579.5L282.7 579.9ZM304.4 574.8L304.8 576.1L305.5 576.7L305.5 577.1L304.4 577.4L302.4 576.7L301.3 575.0L301.3 573.5L301.7 573.3L303.4 573.7L304.4 574.8ZM169.8 556.8L171.2 556.8L172.2 557.6L172.2 558.1L170.5 560.0L169.1 560.2L168.1 559.8L168.1 558.7L168.4 557.8L169.8 556.8ZM366.9 545.0L367.6 545.4L368.3 545.8L367.9 546.9L367.6 547.8L367.3 548.4L366.9 549.3L366.2 549.7L364.8 549.5L363.1 547.8L363.1 547.3L363.8 546.7L364.8 546.0L365.2 545.6L365.5 545.0L366.2 544.8L366.9 545.0ZM193.6 292.9L194.0 292.2L195.0 292.0L194.3 293.3L193.3 294.0L193.6 292.9ZM244.0 304.7L243.0 304.2L241.6 304.5L240.2 304.9L238.8 305.8L238.1 304.9L235.7 304.0L234.7 303.0L235.4 300.6L236.1 299.3L236.8 298.7L236.4 298.2L236.1 297.0L238.1 297.0L244.0 299.1L246.1 300.4L245.7 301.2L245.7 302.1L246.1 303.0L245.4 303.4L244.0 304.7ZM600.3 45.3L602.0 47.0L607.2 49.2L608.9 51.5L574.0 41.9L573.0 43.1L570.9 42.3L569.2 40.6L568.2 39.3L569.9 38.9L573.0 37.8L574.7 38.0L574.0 38.0L573.7 38.4L572.7 39.3L573.7 39.1L574.7 39.3L575.8 39.5L576.5 40.1L577.1 39.3L578.9 40.4L583.7 40.4L587.2 42.5L592.0 43.6L594.4 44.4L594.1 44.7L594.1 44.9L593.7 45.3L599.2 45.9L600.3 45.3ZM395.9 609.5L398.7 609.8L398.9 609.9L395.2 609.9L395.9 609.5Z",
+  "W": 700,
+  "H": 571.8,
+  "km": 0
+ },
+ "video": [
+  {
+   "id": "vxXMBca5bSg",
+   "titolo": "Artrosi"
+  },
+  {
+   "id": "EorYSfeBTpw",
+   "titolo": "Che cos’è la lombalgia"
+  },
+  {
+   "id": "zXTvixmDnGg",
+   "titolo": "La spalla dolorosa può tornare?"
+  },
+  {
+   "id": "SL7NF0cPfHY",
+   "titolo": "Osteoporosi"
+  }
+ ],
+ "voci": [
+  {
+   "testo": "Eccellente Fisiatra, super disponibile, professionale, scrupoloso e premuroso. Consigliatissimo",
+   "nome": "Irene R."
+  },
+  {
+   "testo": "Medico simpatico, gentile, attento, scrupoloso e molto professionale",
+   "nome": "Carmela C."
+  }
+ ],
+ "bio": {
+  "titolo": "Medico, fisiatra, a Caserta",
+  "frase": "Voglio che i miei pazienti si sentano accolti fin da subito",
+  "paragrafi": [
+   "Sono specialista in Medicina Fisica e Riabilitazione e da oltre vent’anni mi occupo di schiena, articolazioni e ossa fragili. Già la mia tesi di laurea era sull’osteoporosi e sulle vertebre che cedono.",
+   "Lavoro con le mani, con la terapia manuale e la posturologia, e con gli strumenti: ecografia, infiltrazioni, onde d’urto. Quale usare si decide dopo la visita.",
+   "Qui accanto sto misurando una curva sulla lastra, con la squadra. È lo stesso angolo che può provare a misurare Lei, in questa pagina."
+  ],
+  "tappe": [
+   {
+    "anno": "2004",
+    "testo": "Laurea in Medicina e Chirurgia alla Seconda Università di Napoli, iscrizione all’Ordine dei Medici di Caserta"
+   },
+   {
+    "anno": "2007",
+    "testo": "Specializzazione in Medicina Fisica e Riabilitazione"
+   },
+   {
+    "anno": "2008",
+    "testo": "Docente di terapia manuale all’Accademia AEMO, fino al 2010"
+   },
+   {
+    "anno": "2015",
+    "testo": "Presidente del convegno sulle alterazioni vascolari e posturali, Belvedere di San Leucio"
+   }
+  ],
+  "societaLabel": "Società scientifiche",
+  "societa": [
+   "SIMFER",
+   "SITOD",
+   "ARTOI"
+  ]
+ },
+ "servizi": [
+  {
+   "nome": "Terapia manuale",
+   "voci": "Manipolazioni e mobilizzazioni di schiena, collo e articolazioni, fatte con le mani.",
+   "mot": "Dolore al collo"
+  },
+  {
+   "nome": "Esercizi e postura",
+   "voci": "Posturologia clinica e riequilibrio posturale: come sta in piedi, come appoggia, quali muscoli tirano di più.",
+   "mot": "Postura"
+  },
+  {
+   "nome": "Infiltrazioni",
+   "voci": "Acido ialuronico e PRP, il plasma ricavato dal Suo sangue. L’ecografia mostra dove arriva l’ago.",
+   "mot": "Infiltrazioni"
+  },
+  {
+   "nome": "Onde d’urto focali",
+   "voci": "Impulsi concentrati in un punto. Si usano soprattutto per i tendini e le calcificazioni.",
+   "mot": "Onde d’urto"
+  },
+  {
+   "nome": "Ozonoterapia",
+   "voci": "Una miscela di ossigeno e ozono, con iniezioni vicino al punto che fa male. Prima si valuta se è adatta a Lei.",
+   "mot": "Ozonoterapia"
+  },
+  {
+   "nome": "Ecografia",
+   "voci": "Tendini, muscoli e borse visti in diretta, durante la visita, anche mentre si muove.",
+   "mot": "Dolore alla spalla"
+  }
+ ],
+ "instagram": {
+  "handle": "dott.enricomariamattia",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Una spalla più alta dell’altra? Lo faccia piegare in avanti.",
+    "immagine": "/mattia-r8db/img/q-prova.webp",
+    "didascalia": "Trenta secondi, a casa, ogni sei mesi. Tra 10 e 15 anni è la prova che vale di più.",
+    "hashtag": "#scoliosi #fisiatra #caserta"
+   },
+   {
+    "stile": "numero",
+    "numero": "4 cm",
+    "titolo": "in meno rispetto a quando aveva 25 anni? Conviene guardare la colonna.",
+    "didascalia": "Potrebbe esserci una vertebra schiacciata, anche se non ha mai fatto male.",
+    "hashtag": "#osteoporosi #prevenzione #caserta"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Alzi il braccio da curvo. Poi da dritto.",
+    "immagine": "/mattia-r8db/img/q-spalla.webp",
+    "didascalia": "La spalla comincia dalla schiena. Lo provi adesso e mi dica quanto cambia.",
+    "hashtag": "#spalla #postura #fisiatria"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "mattia.en@virgilio.it",
+  "luoghi": [
+   {
+    "id": "caserta",
+    "citta": "Caserta",
+    "nome": "Centro Morrone",
+    "tipo": "Centro Morrone",
+    "indirizzo": "Via Francesco Marchesiello 132",
+    "cap": "81100",
+    "comune": "Caserta",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+393514797797",
+    "telefonoLabel": "351 479 7797",
+    "maps": "Centro Morrone, Via Francesco Marchesiello 132, 81100 Caserta",
+    "frase": "lo studio di Caserta",
+    "scelta": "Caserta, Centro Morrone",
+    "x": 281.2,
+    "y": 257.4,
+    "tx": 18,
+    "ty": -4,
+    "ta": "start"
+   },
+   {
+    "id": "teverola",
+    "citta": "Teverola",
+    "nome": "Clinica della Colonna",
+    "tipo": "Clinica della Colonna",
+    "indirizzo": "Strada Consortile snc",
+    "cap": "81030",
+    "comune": "Teverola (CE)",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+393514797797",
+    "telefonoLabel": "351 479 7797",
+    "maps": "Clinica della Colonna, Strada Consortile snc, 81030 Teverola (CE)",
+    "frase": "lo studio di Teverola",
+    "scelta": "Teverola, Clinica della Colonna",
+    "x": 269.3,
+    "y": 267.5,
+    "tx": -18,
+    "ty": 2,
+    "ta": "end"
+   },
+   {
+    "id": "napoli",
+    "citta": "Napoli",
+    "nome": "N-Medica",
+    "tipo": "N-Medica",
+    "indirizzo": "Via Giulio Cesare Cortese 5",
+    "cap": "80133",
+    "comune": "Napoli",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+393514797797",
+    "telefonoLabel": "351 479 7797",
+    "maps": "N-Medica, Via Giulio Cesare Cortese 5, 80133 Napoli",
+    "frase": "lo studio di Napoli",
+    "scelta": "Napoli, N-Medica",
+    "x": 273.6,
+    "y": 286.9,
+    "tx": -14,
+    "ty": 26,
+    "ta": "end"
+   },
+   {
+    "id": "roma",
+    "citta": "Roma",
+    "nome": "Corpo 53",
+    "tipo": "Corpo 53",
+    "indirizzo": "Via Crescenzio 107",
+    "cap": "00193",
+    "comune": "Roma",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+393514797797",
+    "telefonoLabel": "351 479 7797",
+    "maps": "Corpo 53, Via Crescenzio 107, 00193 Roma",
+    "frase": "lo studio di Roma",
+    "scelta": "Roma, Corpo 53",
+    "x": 102.0,
+    "y": 151.6,
+    "tx": 18,
+    "ty": -10,
+    "ta": "start"
+   },
+   {
+    "id": "subiaco",
+    "citta": "Subiaco",
+    "nome": "Studio Fisioterapico Atlante",
+    "tipo": "Studio Fisioterapico Atlante",
+    "indirizzo": "Contrada Risano 17",
+    "cap": "00028",
+    "comune": "Subiaco (RM)",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+393514797797",
+    "telefonoLabel": "351 479 7797",
+    "maps": "Studio Fisioterapico Atlante, Contrada Risano 17, 00028 Subiaco (RM)",
+    "frase": "lo studio di Subiaco",
+    "scelta": "Subiaco, Studio Fisioterapico Atlante",
+    "x": 162.5,
+    "y": 149.3,
+    "tx": 18,
+    "ty": 6,
+    "ta": "start"
+   },
+   {
+    "id": "rende",
+    "citta": "Rende",
+    "nome": "Biosalus Center",
+    "tipo": "Biosalus Center",
+    "indirizzo": "Via Alessandro Manzoni 129",
+    "cap": "87036",
+    "comune": "Rende (CS)",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+393514797797",
+    "telefonoLabel": "351 479 7797",
+    "maps": "Biosalus Center, Via Alessandro Manzoni 129, 87036 Rende (CS)",
+    "frase": "lo studio di Rende",
+    "scelta": "Rende, Biosalus Center",
+    "x": 464.1,
+    "y": 476.0,
+    "tx": 18,
+    "ty": 10,
+    "ta": "start"
+   },
+   {
+    "id": "diamante",
+    "citta": "Diamante",
+    "nome": "Centro «La Palestra»",
+    "tipo": "Centro «La Palestra»",
+    "indirizzo": "Via Vittorio Veneto snc",
+    "cap": "87023",
+    "comune": "Diamante (CS)",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+393514797797",
+    "telefonoLabel": "351 479 7797",
+    "maps": "Centro «La Palestra», Via Vittorio Veneto snc, 87023 Diamante (CS)",
+    "frase": "lo studio di Diamante",
+    "scelta": "Diamante, Centro «La Palestra»",
+    "x": 423.8,
+    "y": 434.3,
+    "tx": -18,
+    "ty": 0,
+    "ta": "end"
+   },
+   {
+    "id": "cetraro",
+    "citta": "Cetraro",
+    "nome": "Sanitas Cetraro",
+    "tipo": "Sanitas Cetraro",
+    "indirizzo": "Traversa III Libertà",
+    "cap": "87022",
+    "comune": "Cetraro Marina (CS)",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+393514797797",
+    "telefonoLabel": "351 479 7797",
+    "maps": "Sanitas Cetraro, Traversa III Libertà, 87022 Cetraro Marina (CS)",
+    "frase": "lo studio di Cetraro",
+    "scelta": "Cetraro, Sanitas Cetraro",
+    "x": 435.3,
+    "y": 455.2,
+    "tx": -18,
+    "ty": 14,
+    "ta": "end"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Porti la lastra. La guardiamo insieme.",
+  "testo": "Vanno bene anche quelle vecchie, o su disco. Il confronto con quella di oggi dice più di un numero.",
+  "whatsapp": null,
+  "telefono": "+393514797797",
+  "telefonoLabel": "351 479 7797",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita fisiatrica",
+  "calendario": {
+   "titolo": "Scelga lo studio e il giorno",
+   "intro": "La richiesta parte con una mail già scritta. Riceve una risposta con il primo posto libero in quello studio.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "soloMattina": [],
+   "settimane": 6,
+   "notaOrari": "I giorni cambiano da studio a studio. Vale quello che Le confermiamo.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita fisiatrica",
+    "Scoliosi",
+    "Mal di schiena",
+    "Dolore alla spalla",
+    "Osteoporosi",
+    "Dolore al collo",
+    "Artrosi: ginocchio, anca, mano",
+    "Postura",
+    "Infiltrazioni",
+    "Onde d’urto",
+    "Ozonoterapia"
+   ],
+   "motiviFrase": {
+    "Visita fisiatrica": "un controllo fisiatrico",
+    "Scoliosi": "la scoliosi",
+    "Mal di schiena": "il mal di schiena",
+    "Dolore alla spalla": "un dolore alla spalla",
+    "Osteoporosi": "l’osteoporosi",
+    "Dolore al collo": "un dolore al collo",
+    "Artrosi: ginocchio, anca, mano": "l’artrosi",
+    "Postura": "la postura",
+    "Infiltrazioni": "un’infiltrazione",
+    "Onde d’urto": "le onde d’urto",
+    "Ozonoterapia": "l’ozonoterapia"
+   },
+   "luoghi": [
+    {
+     "nome": "Caserta, Centro Morrone",
+     "frase": "lo studio di Caserta"
+    },
+    {
+     "nome": "Teverola, Clinica della Colonna",
+     "frase": "lo studio di Teverola"
+    },
+    {
+     "nome": "Napoli, N-Medica",
+     "frase": "lo studio di Napoli"
+    },
+    {
+     "nome": "Roma, Corpo 53",
+     "frase": "lo studio di Roma"
+    },
+    {
+     "nome": "Subiaco, Studio Fisioterapico Atlante",
+     "frase": "lo studio di Subiaco"
+    },
+    {
+     "nome": "Rende, Biosalus Center",
+     "frase": "lo studio di Rende"
+    },
+    {
+     "nome": "Diamante, Centro «La Palestra»",
+     "frase": "lo studio di Diamante"
+    },
+    {
+     "nome": "Cetraro, Sanitas Cetraro",
+     "frase": "lo studio di Cetraro"
+    }
+   ],
+   "notePlaceholder": "Es. mia figlia ha 12 anni, la pediatra ha visto una spalla più alta",
+   "privacy": null,
+   "privacyTesto": "I dati servono solo a rispondere alla Sua richiesta di appuntamento."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#EAF0F5",
+   "ink": "#0C2233",
+   "muted": "#4E6373",
+   "line": "#D3DDE5",
+   "brand": "#1B5C8C",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#3B99FC",
+   "deep": "#071521",
+   "deep-ink": "#C9DBE8",
+   "urgenza": "#B3261E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600&family=Anuphan:wght@400;500;700&display=swap",
+  "fontTitoli": "Bai Jamjuree",
+  "fontTesti": "Anuphan",
+  "fontUi": "Anuphan",
+  "favicon": "/mattia-r8db/img/favicon.png"
+ },
+ "repertorio": "Le lastre e lo scheletro che si muovono non sono di un paziente: sono un modello 3D realizzato per questa anteprima da Z-Anatomy e BodyParts3D (© The Database Center for Life Science), licenza CC BY-SA 4.0.",
+ "fonti": [
+  "https://www.enricomariamattia.it/"
+ ],
+ "articolo": {
+  "id": "scoliosi",
+  "categoria": "Scoliosi",
+  "titolo": "Scoliosi: quando si controlla, quando serve il corsetto",
+  "img": "/mattia-r8db/img/f-osso.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita fisiatrica né le indicazioni del Suo medico.",
+  "intro": "Di solito comincia in spiaggia, o in piscina. Qualcuno nota che una spalla è più alta, o che una scapola sporge. Poi arriva la parola scoliosi, e con lei la paura del corsetto. La maggior parte delle curve è lieve e non ne avrà mai bisogno. Quelle poche che peggiorano, però, lo fanno in fretta, e quasi sempre negli stessi mesi: quelli in cui si cresce di più.",
+  "sezioni": [
+   {
+    "titolo": "Che cos’è davvero",
+    "paragrafi": [
+     "La scoliosi non è una schiena storta e basta. È una curva di lato in cui le vertebre, oltre a inclinarsi, girano su sé stesse. Le coste sono attaccate alle vertebre e girano con loro: per questo da un lato la schiena sporge, soprattutto quando ci si piega in avanti.",
+     "È qui la differenza con un atteggiamento scoliotico. In quel caso la schiena pende da un lato, ma le vertebre non sono ruotate. Se la persona si corregge o si sdraia, la curva sparisce. Può dipendere da una gamba un po’ più corta o da un dolore che fa stare storti, e si tratta in un altro modo.",
+     "Nella grande maggioranza dei ragazzi non si trova una causa precisa. Si chiama idiopatica, che vuol dire proprio questo. In famiglia spesso c’è qualcun altro. Lo zaino pesante e il modo di stare seduti non la provocano."
+    ]
+   },
+   {
+    "titolo": "La prova da fare a casa",
+    "paragrafi": [
+     "Si chiama test di Adams ed è la stessa cosa che faccio in visita. Suo figlio sta in piedi, scalzo, con la schiena nuda. Unisce i piedi, tiene le ginocchia dritte e le mani giunte, poi si piega piano in avanti. Lei guarda la schiena all’altezza degli occhi, dalla parte della testa.",
+     "I due lati devono salire insieme. Se uno è più alto dell’altro, quello è il gibbo. In visita lo misuro con uno strumento simile a una livella da muratore. In genere da 7 gradi in su si fa una lastra. Sotto, molto spesso, basta ricontrollare dopo qualche mese.",
+     "L’età giusta per guardare è tra i 10 e i 15 anni, ogni sei mesi. Le ragazze prima, perché crescono prima. Le curve importanti sono molto più frequenti nelle femmine."
+    ]
+   },
+   {
+    "titolo": "La lastra e l’angolo di Cobb",
+    "paragrafi": [
+     "La radiografia si fa in piedi e deve prendere tutta la colonna, dal collo al bacino. Su quella lastra si cercano le due vertebre più inclinate, una in cima alla curva e una in fondo. L’angolo tra loro è l’angolo di Cobb.",
+     "Sotto i 10 gradi non si parla di scoliosi. Tra due misure fatte in giorni diversi possono esserci fino a 5 gradi di differenza anche se la schiena non è cambiata: dipende da come ci si mette e da chi misura. Perciò un singolo numero va letto con calma, e due lastre vanno confrontate con la stessa squadra.",
+     "Sulla lastra guardo anche le ossa del bacino. Dicono quanto manca alla fine della crescita, e questo conta quanto i gradi. Una curva di 22 gradi a 11 anni e la stessa curva a 16 sono due storie diverse."
+    ]
+   },
+   {
+    "titolo": "Che cosa si fa, in base ai gradi",
+    "paragrafi": [
+     "Queste sono le fasce che si usano di solito durante la crescita. Non sono regole rigide: si decide guardando l’età, quanto la curva è cambiata e come sta la persona."
+    ],
+    "elenco": [
+     "Tra 10 e 20 gradi: controlli ogni quattro o sei mesi, ed esercizi specifici se servono.",
+     "Tra 20 e 25 gradi: controlli più stretti. Se la curva è salita rispetto a prima, si comincia a pensare al corsetto.",
+     "Tra 25 e 40 gradi, con la crescita ancora aperta: è la fascia del corsetto.",
+     "Oltre 45 o 50 gradi: si sente anche il parere di un chirurgo della colonna."
+    ],
+    "chiusura": "Gli esercizi specifici non sono una ginnastica generica. Insegnano a correggere la propria curva e a tenere la correzione mentre si fa altro. Il nuoto è un ottimo sport, ma da solo non cura la scoliosi. Lo sport in generale non è vietato, anzi."
+   },
+   {
+    "titolo": "Il corsetto, senza spaventarsi",
+    "paragrafi": [
+     "Il corsetto non serve a raddrizzare la schiena. Serve a non farla peggiorare finché si cresce. Uno studio importante pubblicato nel 2013 lo ha mostrato con chiarezza: i ragazzi che lo portavano arrivavano molto meno spesso alla soglia dell’intervento, e il risultato era migliore quante più ore al giorno lo tenevano.",
+     "È una richiesta pesante, a quell’età. Funziona se il ragazzo ha capito perché lo mette, e se in casa non diventa una lotta. Per questo la prima cosa è spiegarlo a lui, non solo ai genitori. Oggi molti modelli stanno sotto i vestiti e si tolgono per fare sport.",
+     "Si smette piano, quando la crescita è finita. Nel frattempo si controlla che la misura vada ancora bene, perché un corsetto diventato piccolo non lavora."
+    ]
+   },
+   {
+    "titolo": "E da adulti?",
+    "paragrafi": [
+     "Una curva piccola, a crescita finita, di solito resta com’è. Quelle sopra i 30 gradi possono aumentare piano negli anni, e quelle sopra i 50 vanno seguite. La scoliosi non è una condanna al mal di schiena: molte persone ce l’hanno e non lo sanno.",
+     "Se la schiena fa male si cura il dolore, con esercizi e terapie mirate. Dopo i 50 anni una curva può anche comparire da nuova, per l’usura dei dischi, o cambiare perché una vertebra si è schiacciata. Una differenza vista in poco tempo va controllata."
+    ]
+   },
+   {
+    "titolo": "Che cosa portare alla visita",
+    "paragrafi": [
+     "Porti tutte le lastre, anche quelle vecchie, e non solo i referti: il confronto si fa sulle immagini. Se le ha su un disco, vada bene lo stesso. Segni a che età è arrivato lo sviluppo e di quanto è cresciuto nell’ultimo anno. Se c’è già un corsetto o un plantare, lo porti.",
+     "Chi viene farà la visita con la schiena scoperta. Lo dica prima a Suo figlio, così arriva preparato."
+    ]
+   }
+  ],
+  "tempoLettura": "6 minuti"
+ },
+ "blog": [
+  {
+   "id": "osteoporosi",
+   "categoria": "Osteoporosi",
+   "titolo": "Osteoporosi: l’osso si perde in silenzio, ma si può fermare",
+   "img": "/mattia-r8db/img/f-ossa.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita fisiatrica né le indicazioni del Suo medico.",
+   "intro": "L’osteoporosi non fa male. È questo il problema. Lo scheletro perde sostanza per anni senza dare un segno, e la prima notizia può essere una frattura per una caduta da niente. O un vestito che all’improvviso è lungo. Saperlo prima cambia molto, perché oggi si può fare parecchio.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa succede dentro l’osso",
+     "paragrafi": [
+      "L’osso è vivo: si consuma e si ricostruisce di continuo. Fino ai 30 anni circa ne costruiamo più di quanto ne perdiamo. Poi il bilancio si inverte, piano. Nelle donne accelera nei primi anni dopo la menopausa, perché vengono a mancare gli estrogeni. Negli uomini succede più tardi, ma succede.",
+      "Dentro una vertebra ci sono sottili travi di osso, come un’impalcatura. Con l’osteoporosi alcune si assottigliano e altre si interrompono. Da fuori la vertebra sembra uguale, ma regge meno."
+     ]
+    },
+    {
+     "titolo": "Chi rischia di più",
+     "paragrafi": [
+      "Dopo i 65 anni per le donne, e dopo i 70 per gli uomini, l’esame dell’osso ha senso quasi sempre. Prima, dipende. Ne parli con il medico se si riconosce in uno di questi punti:"
+     ],
+     "elenco": [
+      "una frattura già avuta dopo i 50 anni, anche al polso, per una caduta da in piedi",
+      "un genitore che si è rotto il femore",
+      "la menopausa arrivata prima dei 45 anni",
+      "cortisone preso per più di tre mesi",
+      "fumo, molto alcol, peso molto basso",
+      "artrite reumatoide, celiachia, problemi alla tiroide o alle paratiroidi"
+     ],
+     "chiusura": "Alcuni di questi si possono cambiare. Gli altri servono a decidere quando guardare."
+    },
+    {
+     "titolo": "La MOC, e come si legge",
+     "paragrafi": [
+      "La densitometria, o MOC, misura quanto minerale c’è nell’osso, di solito al femore e nelle vertebre lombari. Dura pochi minuti, si resta vestiti e usa pochissimi raggi. Il risultato è un numero che si chiama T-score e confronta il Suo osso con quello di una persona giovane.",
+      "Sopra meno 1 è normale. Tra meno 1 e meno 2,5 si parla di osteopenia, cioè osso un po’ più povero. Da meno 2,5 in giù è osteoporosi. Il numero, però, non decide da solo. Chi ha già avuto una frattura vertebrale va curato anche con un valore non bassissimo.",
+      "L’artrosi può ingannare: sulla colonna lombare aggiunge osso dove non serve e fa sembrare il risultato migliore di quello che è. Per questo si guardano sempre tutti e due i punti."
+     ]
+    },
+    {
+     "titolo": "La frattura che non si sente",
+     "paragrafi": [
+      "Le vertebre si possono schiacciare tossendo, sollevando una busta, piegandosi. A volte il dolore è forte e resta fisso in un punto. Più spesso è un mal di schiena come tanti, che passa in qualche settimana, e nessuno pensa a una frattura.",
+      "I segni arrivano dopo: la schiena si curva, la statura scende, le coste si avvicinano al bacino. Chi ha perso 4 centimetri o più rispetto a quando era giovane dovrebbe fare una lastra della colonna, anche se non ha dolore. Trovare una frattura vecchia è importante, perché dopo la prima il rischio di una seconda sale parecchio, soprattutto nel primo anno."
+     ]
+    },
+    {
+     "titolo": "Le cure che funzionano",
+     "paragrafi": [
+      "Il calcio e la vitamina D sono la base, non la cura. Un adulto ha bisogno di circa 1.000 milligrammi di calcio al giorno, 1.200 dopo la menopausa. Se si riesce, meglio dal cibo: latte, yogurt, formaggio, ma anche acque ricche di calcio, mandorle, cavolo. La vitamina D si integra quando è bassa.",
+      "Se il rischio è alto servono i farmaci. Alcuni rallentano la perdita di osso, altri ne fanno costruire di nuovo. Si prendono per bocca o con un’iniezione, a seconda dei casi, e alcuni non vanno mai sospesi da soli: smettere all’improvviso può far perdere in pochi mesi quello che si è guadagnato. Prima di cominciare conviene avere i denti a posto e dirlo al dentista."
+     ]
+    },
+    {
+     "titolo": "Il movimento è una medicina",
+     "paragrafi": [
+      "L’osso si rinforza se lavora. Nuotare fa bene al cuore, ma per lo scheletro serve qualcosa che pesi: camminare a passo svelto, salire le scale, ballare, esercizi con piccoli pesi o elastici. Due o tre volte alla settimana, con costanza.",
+      "Contano altrettanto l’equilibrio e la forza delle gambe, perché la frattura del femore quasi sempre arriva con una caduta. Il programma si adatta alla persona. Chi ha già una vertebra schiacciata deve evitare di piegarsi in avanti con un peso e i classici addominali da sdraiato: ci sono esercizi più adatti, che lavorano sui muscoli che tengono dritti."
+     ]
+    },
+    {
+     "titolo": "La casa sicura",
+     "paragrafi": [
+      "Tolga i tappeti che scivolano. Metta una luce che si accende da sola tra il letto e il bagno. Un corrimano nella doccia, scarpe chiuse anche in casa. Faccia controllare la vista. E dica al medico se prende gocce per dormire o farmaci che danno capogiri.",
+      "Sono cose piccole, ma sono quelle che evitano il pronto soccorso."
+     ]
+    },
+    {
+     "titolo": "Quando venire",
+     "paragrafi": [
+      "Venga se ha più di 65 anni e non ha mai fatto una MOC, se si è abbassato, se ha avuto una frattura dopo i 50 anni, o se ha una MOC nel cassetto e non sa che cosa farne. Porti gli esami del sangue recenti, le lastre e l’elenco delle medicine. Si parte da lì."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "spalla-dolorosa",
+   "categoria": "Spalla",
+   "titolo": "Spalla dolorosa: perché fa male, e perché di notte di più",
+   "img": "/mattia-r8db/img/f-spalla.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita fisiatrica né le indicazioni del Suo medico.",
+   "intro": "Infilare una giacca. Prendere un piatto dal ripiano alto. Girarsi nel letto. Quando la spalla fa male ce se ne accorge cento volte al giorno. Sotto lo stesso dolore, però, ci sono problemi diversi, e la cura giusta per uno può essere sbagliata per l’altro.",
+   "sezioni": [
+    {
+     "titolo": "Un’articolazione costruita per muoversi",
+     "paragrafi": [
+      "La spalla è l’articolazione più mobile del corpo. La testa dell’omero appoggia su una superficie piccola, come una palla da golf sul suo sostegno. A tenerla al centro non sono le ossa ma quattro tendini, la cuffia dei rotatori, insieme ai muscoli che muovono la scapola.",
+      "E la scapola scivola sulle coste, quindi sulla schiena. Se il dorso è curvo la scapola si inclina in avanti e il braccio sale meno. Può provarlo subito: alzi il braccio da curvo, poi da dritto. È il motivo per cui, in visita, guardo anche come è messa la colonna."
+     ]
+    },
+    {
+     "titolo": "Le quattro cause più comuni",
+     "paragrafi": [
+      "Da come fa male si capisce già qualcosa."
+     ],
+     "elenco": [
+      "Tendini della cuffia irritati o consumati. Il dolore è di lato, sul braccio, e si sente alzandolo, spesso a metà strada. Di notte peggiora se ci si dorme sopra.",
+      "Calcificazione. Un deposito di calcio dentro il tendine. Può restare lì per anni senza farsi notare, poi in una notte dà un dolore fortissimo.",
+      "Spalla congelata, o capsulite adesiva. Prima fa male, poi si blocca: non si riesce a girare il braccio verso fuori nemmeno se lo muove un altro. È più frequente tra i 40 e i 60 anni, nelle donne e in chi ha il diabete.",
+      "Collo. Un nervo irritato nel collo può far male alla spalla e scendere lungo il braccio, con formicolii alle dita."
+     ],
+     "chiusura": "Poi ci sono i traumi. Dopo una caduta, se il braccio non si alza più, bisogna farsi vedere in pochi giorni."
+    },
+    {
+     "titolo": "Perché di notte",
+     "paragrafi": [
+      "Da sdraiati la spalla perde l’aiuto del peso del braccio, che di giorno la tiene un po’ aperta. La borsa e i tendini infiammati vengono schiacciati, e se si dorme su quel lato è peggio. In più, di notte non ci sono distrazioni.",
+      "Un cuscino piccolo sotto il braccio, quando dorme a pancia in su, o davanti al petto da abbracciare quando dorme sull’altro lato, spesso aiuta già dalla prima notte."
+     ]
+    },
+    {
+     "titolo": "Gli esami che servono",
+     "paragrafi": [
+      "Con la visita e pochi movimenti si arriva di solito a un’ipotesi precisa. L’ecografia mostra bene i tendini, la borsa e le calcificazioni, e si può fare mentre il braccio si muove. La lastra serve per vedere le ossa e il calcio. La risonanza si chiede quando si sospetta una rottura importante o quando qualcosa non torna.",
+      "Un’avvertenza: dopo i 60 anni molte persone hanno una piccola lesione della cuffia e non hanno alcun dolore. Trovarla sul referto non vuol dire che sia lei il problema, e non vuol dire operarsi."
+     ]
+    },
+    {
+     "titolo": "Come si cura",
+     "paragrafi": [
+      "Quasi sempre senza intervento. Il cuore della cura sono gli esercizi: prima per ridare movimento, poi per ridare forza alla cuffia e alla scapola. Servono in genere tre mesi fatti bene. La prima settimana può sembrare che non cambi niente.",
+      "Intorno agli esercizi ci sono gli aiuti, che si scelgono in base alla causa. Le onde d’urto hanno le prove migliori proprio nelle calcificazioni. Le infiltrazioni guidate con l’ecografia portano il farmaco nel punto giusto e possono calmare il dolore quanto basta per ricominciare a muoversi. La terapia manuale aiuta a recuperare gli ultimi gradi.",
+      "La spalla congelata ha tempi suoi: può volerci più di un anno. Si accompagna, non si forza, perché forzarla quando è infiammata la peggiora."
+     ]
+    },
+    {
+     "titolo": "Può tornare?",
+     "paragrafi": [
+      "È una domanda che mi hanno fatto anche in un’intervista: il video è nella pagina principale. Il dolore può ripresentarsi, soprattutto se si torna a fare gli stessi gesti con la stessa schiena e si smette ogni esercizio. Due o tre esercizi mantenuti nel tempo, pochi minuti, valgono più di un ciclo di terapie all’anno.",
+      "Chi lavora con le braccia in alto dovrebbe fare pause brevi e frequenti, e usare uno sgabello ogni volta che può. Chi sta al computer può cominciare dallo schermo: all’altezza degli occhi, così la testa non va avanti. E ogni tanto si raddrizzi, porti le scapole indietro e verso il basso, e resti lì il tempo di tre respiri."
+     ]
+    },
+    {
+     "titolo": "Quando non aspettare",
+     "paragrafi": [
+      "Chiami presto se dopo una caduta il braccio non si alza, se la spalla è gonfia, rossa e calda con la febbre, se perde forza nella mano. E se il dolore al braccio sinistro arriva con peso al petto, fiato corto o sudore freddo non è la spalla: chiami il 112.",
+      "Negli altri casi, se dopo due o tre settimane il dolore è uguale, o se La sveglia ogni notte, prenoti una visita. Prima si riprende a muovere il braccio, meno la spalla si irrigidisce."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "mal-di-schiena",
+   "categoria": "Lombalgia",
+   "titolo": "Mal di schiena: che cosa fare nei primi giorni",
+   "img": "/mattia-r8db/img/f-lato.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita fisiatrica né le indicazioni del Suo medico.",
+   "intro": "Un gesto qualunque, una scarpa da allacciare, e la schiena si blocca. Fa male e fa paura. Quattro persone su cinque ci passano almeno una volta nella vita, e quasi sempre il dolore se ne va nel giro di qualche settimana. Quello che si fa nei primi giorni, però, conta.",
+   "sezioni": [
+    {
+     "titolo": "Da dove viene il dolore",
+     "paragrafi": [
+      "Nella grande maggioranza dei casi non c’è una lesione precisa da indicare con il dito. Muscoli, legamenti, dischi e piccole articolazioni lavorano insieme, e quando qualcosa si irrita si contraggono tutti. Si chiama lombalgia aspecifica. Il nome suona vago, ma è una buona notizia: vuol dire che non c’è niente di rotto.",
+      "In una parte più piccola dei casi c’è di mezzo un nervo. Il dolore allora scende sotto il ginocchio, fino al piede, e può dare formicolio. È la sciatica. Spesso la causa è un’ernia del disco, e anche lì il più delle volte passa senza intervento, perché l’ernia con il tempo si riduce."
+     ]
+    },
+    {
+     "titolo": "Le prime quarantotto ore",
+     "paragrafi": [
+      "Si muova. È il consiglio più utile e quello che si segue meno. Stare a letto per giorni indebolisce i muscoli e allunga i tempi. Non deve fare sport: basta alzarsi spesso, camminare per casa, cambiare posizione.",
+      "Il calore di solito dà sollievo. Per riposare provi a pancia in su con le gambe su un cuscino alto, oppure di lato con un cuscino tra le ginocchia. Un antidolorifico per qualche giorno può servire a restare in movimento: chieda al medico o al farmacista quale va bene per Lei, soprattutto se ha problemi di stomaco, di reni o di pressione."
+     ]
+    },
+    {
+     "titolo": "Quando invece è un’urgenza",
+     "paragrafi": [
+      "Vada al pronto soccorso se con il mal di schiena compare uno di questi segni:"
+     ],
+     "elenco": [
+      "non riesce più a fare pipì, o la perde senza accorgersene",
+      "sente addormentata la zona tra le gambe, quella che tocca la sella della bicicletta",
+      "una gamba perde forza, il piede striscia o cede"
+     ],
+     "chiusura": "Mi chiami in pochi giorni, invece, se c’è febbre, se ha perso peso senza motivo, se ha avuto un tumore, se il dolore è venuto dopo una caduta, o se ha più di 70 anni o prende cortisone da tempo. In questi casi va esclusa una causa diversa."
+    },
+    {
+     "titolo": "Serve la risonanza?",
+     "paragrafi": [
+      "Quasi mai subito. Se non ci sono i segni di prima, nelle prime sei settimane una risonanza non cambia la cura. E può fare confusione: a 50 anni la maggior parte delle persone senza alcun dolore ha almeno un disco consumato o una protrusione. Leggerlo sul referto spaventa, e la paura fa muovere meno.",
+      "L’esame serve quando il dolore non passa, quando c’è un nervo che soffre, o quando si deve decidere un’infiltrazione o un intervento."
+     ]
+    },
+    {
+     "titolo": "Dopo le prime settimane",
+     "paragrafi": [
+      "Se dopo quattro o sei settimane il dolore è ancora lì, è il momento di una visita. Guardo come sta in piedi, come si piega, che cosa La ferma. Poi si costruisce un programma con esercizi scelti per la Sua schiena, perché sono la cosa che aiuta di più a non ricadere. Non ce n’è uno migliore di tutti: va bene quello che riesce a continuare.",
+      "Intorno agli esercizi si possono usare la terapia manuale, le terapie fisiche, a volte l’ozonoterapia o le infiltrazioni. Sono aiuti che si valutano caso per caso. Servono ad abbassare il dolore quanto basta per ricominciare a muoversi, non a sostituire il movimento."
+     ]
+    },
+    {
+     "titolo": "Come sollevare un peso senza pensarci troppo",
+     "paragrafi": [
+      "Non esiste un modo perfetto. Ci sono però tre cose che aiutano: tenere il peso vicino al corpo, piegare anche le ginocchia, e non girarsi con il busto mentre si solleva. Meglio due viaggi che uno solo. E dopo molte ore seduti in auto, cammini un paio di minuti prima di scaricare la spesa.",
+      "Una schiena sana può piegarsi. Chi evita per anni ogni movimento in avanti finisce per averne paura, e la schiena diventa più rigida e più debole."
+     ]
+    },
+    {
+     "titolo": "La sedia, il materasso, lo stress",
+     "paragrafi": [
+      "La posizione migliore è la prossima. Anche la sedia più costosa stanca se ci si resta tre ore: si alzi ogni mezz’ora. Per il materasso, quelli di media rigidità vanno bene a molte persone; quello troppo duro è un consiglio vecchio.",
+      "Dormire poco, un periodo pesante, la preoccupazione per il lavoro: il dolore cresce anche così. Non vuol dire che sia nella testa. Vuol dire che il sistema che lo regola è più sensibile, e che curare il sonno fa parte della cura."
+     ]
+    },
+    {
+     "titolo": "Per non ricadere",
+     "paragrafi": [
+      "Dopo un primo episodio, uno su due o anche di più ne ha un altro entro un anno o due. Il modo più efficace per ridurre le ricadute è muoversi con regolarità: camminare, nuotare, fare esercizi due volte alla settimana. Scelga quello che Le piace. Funziona se tra sei mesi lo fa ancora. Se non sa da dove cominciare, dieci minuti a piedi dopo pranzo vanno benissimo."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  }
+ ]
+}

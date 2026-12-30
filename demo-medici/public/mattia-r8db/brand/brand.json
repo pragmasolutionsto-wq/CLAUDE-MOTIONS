@@ -1,0 +1,17 @@
+{
+ "medico": "Dr. Enricomaria Mattia",
+ "sito": "https://www.enricomariamattia.it/",
+ "specialita": "Medicina Fisica e Riabilitazione (Caserta e altri sette studi)",
+ "logo": "monogramma EM, solo 323x115 px; ridisegnato in SVG nella testata",
+ "colori": {
+  "azzurro": "#3B99FC",
+  "blu": "#1B5C8C"
+ },
+ "font_sito": "Montserrat",
+ "foto_vere": "servizio in studio a 800 px; dati dei pazienti sulle lastre sfocati; escluse studio-1 e studio-2 (pazienti riconoscibili)",
+ "repertorio": "nessuna foto; modello 3D Z-Anatomy/BodyParts3D CC BY-SA",
+ "dati": {
+  "telefono": "+39 351 4797797",
+  "email": "mattia.en@virgilio.it"
+ }
+}
