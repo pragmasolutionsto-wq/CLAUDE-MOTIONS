@@ -6,8 +6,8 @@ export const FPS = 24;
 // montaggio in frame: A passaggio, B ricostruzione, C verso l'orizzonte, fermo finale
 const A_FROM = 30;
 const A_LEN = 68;
-const B_FROM = 46;
-const B_LEN = 230;
+const B_FROM = 0;
+const B_LEN = 201;
 const C_LEN = 144;
 const HOLD = 28;
 export const DUR = A_LEN + B_LEN + C_LEN + HOLD;

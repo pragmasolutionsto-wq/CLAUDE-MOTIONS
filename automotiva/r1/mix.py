@@ -5,10 +5,10 @@ import numpy as np, soundfile as sf
 W = 'automotiva/work/r1/'
 SR = 48000
 FPS = 24
-A_FROM, A_LEN, B_FROM, B_LEN, C_LEN, HOLD = 30, 68, 46, 230, 144, 28
+A_FROM, A_LEN, B_FROM, B_LEN, C_LEN, HOLD = 30, 68, 0, 201, 144, 28
 DUR = (A_LEN + B_LEN + C_LEN + HOLD) / FPS
 T_BOOM = 2.5  # l'auto esce di quadro: qui entra il drop
-DROP, LOOP = 12.80, 3.20  # drop nella traccia, 2 battute a 150 BPM
+DROP, LOOP = 12.80, 1.60  # drop nella traccia, 1 battuta a 150 BPM
 T_VO = (A_LEN + B_LEN) / FPS + 2.3 + 0.55
 
 subprocess.run(f'ffmpeg -v error -y -i {W}music2.mp3 -ar {SR} -ac 2 {W}music2.wav', shell=True, check=True)
@@ -47,5 +47,5 @@ fc = (
     f"[bed][sc]sidechaincompress=threshold=0.015:ratio=7:attack=15:release=300[duck];"
     f"[duck][vo]amix=inputs=2:normalize=0:weights=1 2.2,afade=t=out:st={DUR - 0.5}:d=0.5,loudnorm=I=-15.5:TP=-2:LRA=11[o]"
 )
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', video, '-i', W + 'music_edit.wav', '-i', W + 'A.wav', '-i', W + 'B.wav', '-i', W + 'C.wav', '-i', W + 'vo.mp3',
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', video, '-i', W + 'music_edit.wav', '-i', W + 'A.wav', '-i', W + 'B.wav', '-i', W + 'C.wav', '-i', W + 'vo2.mp3',
                 '-filter_complex', fc, '-map', '0:v', '-map', '[o]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-t', str(DUR), '-movflags', '+faststart', dst], check=True)
