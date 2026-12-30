@@ -1,4 +1,4 @@
-# Alfa MiTo Veloce 2018 — apertura sul furto (estratto telecamera, senza riferimenti) poi la presentazione
+# Alfa MiTo Veloce 2018 — apertura sul furto (estratto telecamera, senza riferimenti e senza grafiche sopra) poi la presentazione
 # (clip, in, out, testo, opzioni) — bw = momento in bianco e nero con la musica ferma; mute = solo immagine; nat = audio originale
 B = dict(bw=True)
 C = dict(mute=True, fix=True)
@@ -8,7 +8,6 @@ SEGS = [
     ('cctv', 0.0, 2.4, "", C),
     ('cctv', 2.4, 4.9667, "", C),
     ('cctv', 4.9667, 9.8333, "", C),
-    ('0232', 0.9, 3.25, "E poi dite che le nostre auto non vanno a ruba.", {}),
     ('0233', 0.5, 2.85, "Sono cose che capitano, speriamo non accadano più.", B),
     ('0234', 0.7, 3.68, "E noi ci riconcentriamo su questa Alfa MiTo.", {}),
     ('0234', 3.85, 5.6, "Se le volete grigio tappezzeria,", B),

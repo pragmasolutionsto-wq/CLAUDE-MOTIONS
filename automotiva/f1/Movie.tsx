@@ -399,7 +399,7 @@ export const Movie: React.FC = () => {
   const bwIn = bwr ? eO5(prog(t, bwr[0], bwr[0] + 0.18)) * (1 - eI3(prog(t, bwr[1] - 0.12, bwr[1]))) : 0;
   return (
     <AbsoluteFill style={{background: NERO}}>
-      <AbsoluteFill style={{filter: `${bwr ? 'grayscale(1) contrast(1.22) brightness(0.96)' : 'contrast(1.08) saturate(1.04) brightness(1.02)'}${k > 0.04 || jb > 0.5 ? ` blur(${k * 9 + jb}px)` : ''}`, transform: `translate(${sh.x + jx}px, ${sh.y + jy}px) scale(${1.02 + k * 0.12 + bwIn * 0.06 + js})`}}>
+      <AbsoluteFill style={{filter: `${bwr ? 'grayscale(1) contrast(1.06)' : ''}${k > 0.04 || jb > 0.5 ? ` blur(${k * 9 + jb}px)` : ''}`, transform: `translate(${sh.x + jx}px, ${sh.y + jy}px) scale(${1.02 + k * 0.12 + bwIn * 0.06 + js})`}}>
         {(T.segs as Any[]).map((s, i) => (
           <Sequence key={`s${i}`} from={fr(s.at)} durationInFrames={fr(s.at + s.d) - fr(s.at)}>
             <Clip src={s.clip} from={s.i} rate={s.rate} z0={s.z} z1={s.z + (s.fix ? 0 : s.mute ? 0.1 : 0.04)} />

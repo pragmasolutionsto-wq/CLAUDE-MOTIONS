@@ -1,4 +1,4 @@
-# Alfa MiTo Veloce 2018 — apertura sul furto (estratto telecamera con conteggio), poi stessa grammatica dei reel:
+# Alfa MiTo Veloce 2018 — apertura sul furto (estratto telecamera asciutto, nessuna grafica sopra), poi stessa grammatica dei reel:
 # parlato tagliato, dettagli sopra la voce, numeri e tag a tempo, momenti in bianco e nero con la musica ferma
 import json, os, re, sys
 R = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, R)
@@ -42,7 +42,7 @@ for k, c in enumerate(subs):
 
 cc = [i for i, s in enumerate(segs) if s['clip'] == 'cctv'][0]
 ex = [i for i, s in enumerate(segs) if s['clip'] == '0240'][0]
-dite, capi, ric, gri, ti, vel, cv, tct, km, anno, gua, det, spe, car, por, sed, tes, cvb, dna, din, nor, man, fin1, fin2, fin3 = (F(p) for p in ['E poi dite', 'Sono cose', 'E noi ci', 'Se le volete', 'Alfa Romeo MiTo', 'Veloce,', '170 cavalli,', 'cambio automatico', '43.000', "L'anno", 'Guardiamo', 'Dettagli con', 'specchietti', 'Il carbon', 'Anche qui', 'Sedili', 'Tessuto', 'I suoi 170', 'il mitico', 'una guida', 'normale e', 'Manu,', "Un'altra", 'come dice', 'non la trovi'])
+capi, ric, gri, ti, vel, cv, tct, km, anno, gua, det, spe, car, por, sed, tes, cvb, dna, din, nor, man, fin1, fin2, fin3 = (F(p) for p in ['Sono cose', 'E noi ci', 'Se le volete', 'Alfa Romeo MiTo', 'Veloce,', '170 cavalli,', 'cambio automatico', '43.000', "L'anno", 'Guardiamo', 'Dettagli con', 'specchietti', 'Il carbon', 'Anche qui', 'Sedili', 'Tessuto', 'I suoi 170', 'il mitico', 'una guida', 'normale e', 'Manu,', "Un'altra", 'come dice', 'non la trovi'])
 TR = ['whip', 'zoom', 'whipL', 'slide']
 P = lambda src, x0, x1, z0=1.0, z1=1.06: dict(kind='p', src=src, x0=x0, x1=x1, z0=z0, z1=z1)
 V = lambda src, frm, rate=1: dict(kind='v', src=src, frm=frm, rate=rate)
@@ -66,9 +66,7 @@ for k, b in enumerate(B):
 rets = [b['e'] for b in B if b['e'] < total - 0.05]
 
 c0 = S(cc)
-CARS = [c0 + 0.85, c0 + 3.45, c0 + 6.25, c0 + 8.15]
 fx = [
-    dict(k='cam', s=c0 + 0.02, e=E_(cc + 2), label='È SUCCESSO DAVVERO', items=[['E UNA…', CARS[0]], ['E DUE…', CARS[1]], ['E TRE…', CARS[2]], ['E QUATTRO.', CARS[3]]]),
     dict(k='title', s=S(ti) + 0.03, e=S(cv), a='ALFA MiTo', b='VELOCE', tags=[]),
     dict(k='num', s=S(cv) + 0.05, e=E_(cv), n=170, unit='CV', label='POTENZA', frm=60),
     dict(k='stack', s=S(tct) + 0.05, e=E_(tct), items=[['CAMBIO AUTOMATICO', S(tct) + 0.05], ['TCT', W(tct, 'TCT') - 0.05]]),
@@ -80,7 +78,7 @@ fx = [
     dict(k='title', s=W(dna, 'Alfa') - 0.05, e=E_(nor), a='ALFA DNA', b='', tags=[['DYNAMIC', W(din, 'dinamica') - 0.05], ['NORMAL', S(nor) + 0.05], ['ALL WEATHER', W(nor, 'fondi') - 0.05]]),
     dict(k='punch', s=S(ex) + 0.5, e=E_(ex), a='SENTI', b='CHE', c='VOCE'),
 ]
-slams = CARS
+slams = []
 for f in fx:
     f['s'], f['e'] = q(f['s']), q(f['e'])
     for it in f.get('items', []): it[1] = round(it[1], 3)
@@ -95,7 +93,7 @@ nat = [[S(ex), E_(ex)]]
 jump = dict(t=-10, pre=0.5, post=0.6)
 silence = sorted(bw + nat)
 bleeps = [s['bleep'] for s in segs if 'bleep' in s]
-sfx = [dict(t=max(0, c0 - 0.9), n='riser', db=-10), dict(t=c0, n='hit', db=-6)] + [dict(t=x, n='thud', db=-5) for x in CARS] + [dict(t=E_(cc + 2), n='hit', db=-8)]
+sfx = [dict(t=c0, n='hit', db=-10)]
 sfx += [dict(t=round(b['s'] - 0.1, 3), n='whoosh', db=-14) for b in B]
 sfx += [dict(t=f['s'], n='hit', db=-11) for f in fx if f['k'] in ('num', 'punch')]
 sfx += [dict(t=it[1], n='tick', db=-13) for f in fx for it in f.get('items', [])]
