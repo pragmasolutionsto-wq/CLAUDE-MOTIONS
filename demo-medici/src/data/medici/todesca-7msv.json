@@ -1,0 +1,703 @@
+{
+ "slug": "todesca-7msv",
+ "layout": "braccio",
+ "sitoOrigine": "https://www.alessandrotodesca.it/",
+ "titolo": "Dott.",
+ "nome": "Alessandro Todesca",
+ "specialita": "Ortopedia, chirurgia robotica del ginocchio",
+ "firma": "Chirurgo ortopedico, ginocchio e chirurgia robotica",
+ "citta": "Latina e Roma",
+ "meta": {
+  "title": "Dott. Alessandro Todesca · Chirurgia robotica del ginocchio, Latina e Roma",
+  "description": "Ortopedico a Latina e a Roma. Protesi di ginocchio totale e parziale con il robot, menischi, legamenti, artrosi. Visite alla Torre Pontina e a Villa Mafalda."
+ },
+ "brand": {
+  "header": "testo",
+  "logo": null,
+  "logoChiaro": null,
+  "logoAlt": "Dott. Alessandro Todesca, chirurgo ortopedico"
+ },
+ "foto": {
+  "ritratto": "/todesca-7msv/img/robot.webp",
+  "volto": "/todesca-7msv/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Alessandro Todesca in divisa blu, a braccia conserte, accanto al robot chirurgico in sala operatoria"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Il Suo ginocchio, misurato al millimetro.",
+  "testo": "Protesi di ginocchio con il robot, menischi e legamenti. Visito a Latina e a Roma.",
+  "ctaPrenota": "Prenoti una visita",
+  "ctaChiama": "Chiami",
+  "box": {
+   "motivi": [
+    "Artrosi del ginocchio",
+    "Protesi di ginocchio con il robot",
+    "Protesi parziale",
+    "Menisco",
+    "Legamento crociato",
+    "Rotula instabile o dolorosa",
+    "Gambe storte (ginocchio varo o valgo)",
+    "Un’altra opinione prima di operarmi",
+    "Controllo dopo un intervento",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Artrosi del ginocchio": "un’artrosi del ginocchio",
+    "Protesi di ginocchio con il robot": "una valutazione per la protesi di ginocchio con il robot",
+    "Protesi parziale": "capire se è possibile una protesi parziale",
+    "Menisco": "un problema al menisco",
+    "Legamento crociato": "una lesione del legamento crociato",
+    "Rotula instabile o dolorosa": "un problema alla rotula",
+    "Gambe storte (ginocchio varo o valgo)": "una deviazione dell’asse della gamba",
+    "Un’altra opinione prima di operarmi": "un’altra opinione prima di un intervento",
+    "Controllo dopo un intervento": "un controllo dopo un intervento",
+    "Altro": "un altro problema"
+   }
+  }
+ },
+ "passi": [
+  {
+   "br": "TAC",
+   "titolo": "Prima costruisco il Suo ginocchio",
+   "testo": "Una TAC, fetta dopo fetta, diventa un modello in tre dimensioni. Su quello scelgo la taglia e la posizione, giorni prima dell’intervento."
+  },
+  {
+   "br": "Antenne",
+   "titolo": "Poi il robot impara dov’è",
+   "testo": "Fisso due antenne, sul femore e sulla tibia, e tocco l’osso con un puntatore. Così il computer verifica che il modello combaci con la realtà."
+  },
+  {
+   "br": "Misure",
+   "titolo": "Misuro quello che non si vede",
+   "testo": "Piego e distendo. Il sistema legge lo spazio tra le ossa, ai due lati, in millimetri. È la tensione dei legamenti, che a occhio si può solo intuire."
+  },
+  {
+   "br": "Piano",
+   "titolo": "In verde, l’osso da togliere",
+   "testo": "Sposto i tagli di un millimetro alla volta finché i due lati si equilibrano. Vedo l’effetto prima di toccare l’osso."
+  },
+  {
+   "br": "Taglio",
+   "titolo": "La lama la guido io. Il braccio mette i confini",
+   "testo": "Sei tagli piani. Se esco dal verde, il braccio oppone resistenza e la lama si ferma. Legamenti e vasi restano fuori."
+  },
+  {
+   "br": "Protesi",
+   "titolo": "E il ginocchio torna a piegarsi",
+   "testo": "Metallo sul femore e sulla tibia, plastica in mezzo. Controllo di nuovo gli spazi, in tutto il movimento, prima di chiudere."
+  }
+ ],
+ "comp": {
+  "": {
+   "t": "Tocchi la zona che Le fa male",
+   "p": "Interna, esterna, sotto la rotula. Può sceglierne più di una."
+  },
+  "M": {
+   "t": "Parziale, solo all’interno",
+   "p": "È il caso più frequente, soprattutto con le gambe «a parentesi». I due crociati restano al loro posto."
+  },
+  "L": {
+   "t": "Parziale, solo all’esterno",
+   "p": "Più rara. Capita con le ginocchia «a X» o dopo un menisco esterno tolto da giovani. I due crociati restano."
+  },
+  "P": {
+   "t": "Parziale, tra rotula e femore",
+   "p": "Per chi ha male quasi solo sulle scale e alzandosi dalla sedia. Il resto del ginocchio non si tocca."
+  },
+  "T": {
+   "t": "Di solito, protesi totale",
+   "p": "Con due o tre zone consumate conviene rivestirle tutte. Il crociato anteriore si toglie: la stabilità la danno la protesi e gli altri legamenti."
+  }
+ },
+ "menisco": [
+  {
+   "k": "togli",
+   "t": "Tolgo solo la parte rotta",
+   "d": "Quando il pezzo non può guarire. Il recupero è rapido, ma il ginocchio perde un po’ del suo cuscinetto.",
+   "v": [
+    {
+     "g": 0,
+     "t": "Intervento in artroscopia"
+    },
+    {
+     "g": 2,
+     "t": "Cammina, di solito già dopo uno o due giorni"
+    },
+    {
+     "g": 14,
+     "t": "Le prime attività normali"
+    },
+    {
+     "g": 28,
+     "t": "Attività normali nella maggior parte dei casi"
+    }
+   ]
+  },
+  {
+   "k": "cucio",
+   "t": "Lo cucio",
+   "d": "Quando si può, soprattutto nei giovani e se la rottura è recente. Serve più pazienza, ma il menisco resta Suo.",
+   "v": [
+    {
+     "g": 0,
+     "t": "Intervento in artroscopia"
+    },
+    {
+     "g": 1,
+     "t": "Cammina con la ginocchiera, senza caricare tutto il peso"
+    },
+    {
+     "g": 30,
+     "t": "Non prima di questa data: carico completo"
+    },
+    {
+     "g": 42,
+     "t": "Controllo, e decidiamo insieme i passi dopo"
+    }
+   ]
+  }
+ ],
+ "conv": [
+  "Acea",
+  "Aglea Salus",
+  "Allianz",
+  "Allianz Worldwide Care",
+  "Aon Hewitt",
+  "Argos Assistance",
+  "Assidai",
+  "Assirecre Consulting",
+  "Assirete",
+  "Assocral Italia",
+  "AXA",
+  "Blue Assistance",
+  "Capaiap",
+  "Casagit Salute",
+  "Caspie",
+  "Cesare Pozzo",
+  "Cigna",
+  "Cooperazione Salute",
+  "Coopsalute",
+  "Faschim",
+  "Fasdac",
+  "Fasi",
+  "FasiOpen",
+  "Fisde",
+  "Fisde Gruppo Eni",
+  "Fondo Salute",
+  "Galeno",
+  "Generali Welion",
+  "HelpCard",
+  "Ipazia",
+  "IWS",
+  "Mapfre Assistance",
+  "Mapfre Warranty",
+  "MBA Mutua",
+  "Medic4all",
+  "Medicall",
+  "MigliorSalute",
+  "MyAssistance",
+  "MyRete",
+  "P4All Pro.Ge.Sa.",
+  "Poste Welfare Servizi",
+  "Previmedical",
+  "Pronto-Care",
+  "RBM Assicurazione Salute",
+  "SOS International",
+  "UniSalute",
+  "Unione europea"
+ ],
+ "aree": [
+  {
+   "n": "Protesi totale con il robot",
+   "t": "Quando il ginocchio è consumato in più punti. Pianificata sulla Sua TAC.",
+   "m": "Protesi di ginocchio con il robot",
+   "img": "/todesca-7msv/img/t-5.webp",
+   "a": "articolo",
+   "l": "Che cosa cambia davvero"
+  },
+  {
+   "n": "Protesi parziali",
+   "t": "Interna, esterna o della rotula. Si cambia solo la parte malata.",
+   "m": "Protesi parziale",
+   "img": "/todesca-7msv/img/c-1.webp",
+   "a": "blog/protesi-parziale-o-totale",
+   "l": "Parziale o totale"
+  },
+  {
+   "n": "Menischi",
+   "t": "In artroscopia. Se si può riparare, lo riparo.",
+   "m": "Menisco",
+   "img": "/todesca-7msv/img/a-men.webp"
+  },
+  {
+   "n": "Legamento crociato",
+   "t": "Ricostruzione dopo una rottura, non solo negli sportivi.",
+   "m": "Legamento crociato",
+   "img": "/todesca-7msv/img/a-leg.webp"
+  },
+  {
+   "n": "Asse della gamba e rotula",
+   "t": "Riallineamento di gambe «a parentesi» o «a X», e della rotula che esce.",
+   "m": "Gambe storte (ginocchio varo o valgo)",
+   "img": "/todesca-7msv/img/c-2.webp"
+  },
+  {
+   "n": "Artrosi e trattamenti biologici",
+   "t": "Prima della chirurgia: esercizio, farmaci, infiltrazioni. In casi scelti, fattori di crescita o cellule dal grasso.",
+   "m": "Artrosi del ginocchio",
+   "img": "/todesca-7msv/img/modello.webp",
+   "a": "blog/artrosi-prima-dell-intervento",
+   "l": "Che cosa provare prima"
+  }
+ ],
+ "storia": [
+  {
+   "a": "1991",
+   "t": "Università Cattolica, Roma. Mi formo sul ginocchio con il Prof. Carlo Fabbriciani e su anca e ginocchio con il Prof. Ernesto De Santis. Tesi di laurea sul trapianto di menisco."
+  },
+  {
+   "a": "2002",
+   "t": "ICOT di Latina. Lavoro con il Dott. Vincenzo De Cupis e il Prof. Marco Pasquali Lasagni, e uso i primi navigatori computerizzati per la protesi."
+  },
+  {
+   "a": "2008",
+   "t": "Tra Latina e Lione, con il Prof. Jacques Bejui Hugues, tra gli ideatori di un sistema di navigazione per anca e ginocchio."
+  },
+  {
+   "a": "2013",
+   "t": "Latina e Roma. Oltre 800 protesi totali con il navigatore e circa 150 impianti con il robot, totali e parziali, fino al 2020."
+  },
+  {
+   "a": "2017",
+   "t": "Su una rivista internazionale di chirurgia del ginocchio esce il nostro studio che confronta la protesi tradizionale con quella navigata."
+  },
+  {
+   "a": "2021",
+   "t": "Certificazione sul sistema robotico Mako per la protesi totale e parziale di ginocchio e per la protesi d’anca."
+  }
+ ],
+ "bio": {
+  "titolo": "Il ginocchio, fin dalla tesi",
+  "paragrafi": [
+   "Mi sono laureato con una tesi sul trapianto di menisco e da allora non ho più lasciato il ginocchio. La chirurgia assistita dal computer la seguo da quando sono arrivati i primi navigatori. Il robot, per me, è stato il passo dopo.",
+   "Oltre alle protesi, eseguo interventi in artroscopia e di ricostruzione: menischi, legamenti, asse della gamba, rotula."
+  ]
+ },
+ "servizi": [],
+ "instagram": {
+  "handle": "Dott. Alessandro Todesca",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "immagine": "/todesca-7msv/img/quadro.webp",
+    "titolo": "La lama la guido io. Lui mette i confini.",
+    "didascalia": "Il robot non opera da solo. Tiene lo strumento dentro la zona che ho deciso sulla Sua TAC.",
+    "hashtag": "#chirurgiarobotica #ginocchio #latina"
+   },
+   {
+    "stile": "foto",
+    "immagine": "/todesca-7msv/img/c-1.webp",
+    "titolo": "Se è consumata una parte sola, si cambia solo quella.",
+    "didascalia": "Con una protesi parziale i legamenti crociati restano al loro posto. Non va bene per tutti: si decide con la visita e le radiografie in piedi.",
+    "hashtag": "#protesiginocchio #artrosi"
+   },
+   {
+    "stile": "numero",
+    "numero": "In piedi",
+    "titolo": "Così va fatta la radiografia del ginocchio.",
+    "didascalia": "Da sdraiato lo spazio tra le ossa può sembrare normale anche quando la cartilagine è finita. Lo chieda quando prenota l’esame.",
+    "hashtag": "#ortopedia #ginocchio #roma"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Latina e Roma",
+  "altreLabel": "",
+  "email": "a.todesca@libero.it",
+  "luoghi": [
+   {
+    "id": "latina",
+    "nome": "Latina",
+    "tipo": "Studio",
+    "zona": "Latina",
+    "indirizzo": "Via Ufente 8",
+    "cap": "",
+    "comune": "Latina",
+    "citta": "Latina",
+    "frase": "il Suo studio di Latina",
+    "scelta": "Latina, Torre Pontina, 29º piano",
+    "telefono": "+393451264068",
+    "telefonoLabel": "345 126 4068",
+    "orari": ""
+   },
+   {
+    "id": "roma",
+    "nome": "Roma",
+    "tipo": "Casa di Cura Villa Mafalda",
+    "zona": "Roma",
+    "indirizzo": "Via Monte delle Gioie 5",
+    "cap": "",
+    "comune": "Roma",
+    "citta": "Roma",
+    "frase": "la Casa di Cura Villa Mafalda di Roma",
+    "scelta": "Roma, Casa di Cura Villa Mafalda",
+    "telefono": "+3906860941",
+    "telefonoLabel": "06 860941",
+    "orari": ""
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Porti le radiografie. Al resto pensiamo in visita.",
+  "testo": "Se deve ancora farle, le chieda in piedi, sotto carico.",
+  "whatsapp": null,
+  "telefono": "+393451264068",
+  "telefonoLabel": "345 126 4068",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dott. Todesca",
+  "oggettoMail": "Richiesta di visita",
+  "notaRichieste": "",
+  "calendario": {
+   "titolo": "Prenoti una visita",
+   "intro": "Scelga la città, il motivo e il giorno. Si apre una mail già scritta, da inviare allo studio.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Artrosi del ginocchio",
+    "Protesi di ginocchio con il robot",
+    "Protesi parziale",
+    "Menisco",
+    "Legamento crociato",
+    "Rotula instabile o dolorosa",
+    "Gambe storte (ginocchio varo o valgo)",
+    "Un’altra opinione prima di operarmi",
+    "Controllo dopo un intervento",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Artrosi del ginocchio": "un’artrosi del ginocchio",
+    "Protesi di ginocchio con il robot": "una valutazione per la protesi di ginocchio con il robot",
+    "Protesi parziale": "capire se è possibile una protesi parziale",
+    "Menisco": "un problema al menisco",
+    "Legamento crociato": "una lesione del legamento crociato",
+    "Rotula instabile o dolorosa": "un problema alla rotula",
+    "Gambe storte (ginocchio varo o valgo)": "una deviazione dell’asse della gamba",
+    "Un’altra opinione prima di operarmi": "un’altra opinione prima di un intervento",
+    "Controllo dopo un intervento": "un controllo dopo un intervento",
+    "Altro": "un altro problema"
+   },
+   "luoghi": [
+    {
+     "nome": "Latina, Torre Pontina, 29º piano",
+     "frase": "il Suo studio di Latina"
+    },
+    {
+     "nome": "Roma, Casa di Cura Villa Mafalda",
+     "frase": "la Casa di Cura Villa Mafalda di Roma"
+    }
+   ],
+   "notaOrari": "Giorni e orari sono una proposta: quelli veri li conferma lo studio.",
+   "notePlaceholder": "Per esempio quale ginocchio, da quanto tempo, che esami ha già fatto",
+   "privacy": "",
+   "privacyTesto": "In questa anteprima i dati restano sul Suo dispositivo: servono solo a scrivere la mail."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E9F0F6",
+   "ink": "#0F1E2E",
+   "muted": "#4B5B6B",
+   "line": "#C9D6E1",
+   "brand": "#0B559C",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#0B559C",
+   "deep": "#10273F",
+   "deep-ink": "#C9DAEA",
+   "urgenza": "#B3261E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Pathway+Extreme:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700&family=Mozilla+Text:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Pathway Extreme",
+  "fontTesti": "Mozilla Text",
+  "fontUi": "Mozilla Text",
+  "favicon": "/todesca-7msv/img/favicon.svg"
+ },
+ "repertorio": "Le ossa del ginocchio in 3D derivano da Z-Anatomy e BodyParts3D, © The Database Center for Life Science, CC BY-SA 4.0. Protesi, braccio e misure sono ricostruzioni dimostrative e non riproducono un intervento reale né un prodotto preciso.",
+ "articolo": {
+  "id": "protesi-con-il-robot",
+  "categoria": "Protesi di ginocchio",
+  "titolo": "Protesi di ginocchio con il robot: che cosa cambia davvero",
+  "img": "/todesca-7msv/img/t-4.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+  "intro": "La prima domanda che mi fanno è quasi sempre la stessa: «Ma mi opera Lei o la macchina?». Opero io. Il robot non prende decisioni e non si muove da solo sul paziente. È uno strumento di misura e una guida per la mano. Vediamo a che cosa serve, passo per passo, e che cosa invece non può fare.",
+  "sezioni": [
+   {
+    "titolo": "Il problema da cui si parte",
+    "paragrafi": [
+     "La protesi di ginocchio è un intervento con risultati solidi, e gli impianti durano a lungo. Eppure una parte dei pazienti, circa uno su quattro o cinque a seconda degli studi, non è del tutto soddisfatta. Cammina meglio, ma sente che il ginocchio «non è il suo».",
+     "Tra le cause ci sono la posizione dei componenti e la tensione dei legamenti. Se la protesi è inclinata di qualche grado, o se un lato è più teso dell’altro, il ginocchio può restare rigido, instabile o dolente. Con gli strumenti tradizionali il controllo di questi aspetti dipende molto dall’occhio e dalla mano di chi opera. È qui che la tecnologia può dare un aiuto concreto."
+    ]
+   },
+   {
+    "titolo": "Prima dell’intervento: la TAC",
+    "paragrafi": [
+     "Con il sistema che uso si comincia da una TAC. Le immagini servono a costruire un modello in tre dimensioni del Suo ginocchio, con le misure vere: larghezza dell’osso, inclinazione, eventuali deformità.",
+     "Su quel modello preparo un primo piano: quale taglia, in che posizione, con che orientamento. In sala non arrivo quindi con un’idea generica, ma con un progetto fatto sulla Sua anatomia. È un progetto provvisorio, però. Le ossa si vedono in una TAC, i legamenti no."
+    ]
+   },
+   {
+    "titolo": "In sala: le antenne e il puntatore",
+    "paragrafi": [
+     "Dopo l’accesso chirurgico fisso due piccole antenne, una sul femore e una sulla tibia. Una telecamera a infrarossi le segue e sa in ogni istante dove si trovano le due ossa, anche se la gamba si muove.",
+     "Poi, con un puntatore, tocco una serie di punti sulla superficie dell’osso. Il computer li confronta con il modello della TAC e controlla che tutto combaci. È un passaggio che richiede qualche minuto e che non si salta: se il modello non corrisponde alla realtà, il piano non vale niente."
+    ]
+   },
+   {
+    "titolo": "La parte più importante: l’equilibrio",
+    "paragrafi": [
+     "A questo punto piego e distendo il ginocchio, tenendo tesi i legamenti. Il sistema misura lo spazio tra femore e tibia, all’interno e all’esterno, con la gamba dritta e con la gamba piegata. Sono quattro numeri, in millimetri.",
+     "Se sono diversi tra loro, posso correggere il piano prima di tagliare: spostare un componente di un millimetro, inclinarlo di un grado, e vedere subito sullo schermo come cambiano gli spazi. L’obiettivo non è fare un ginocchio uguale per tutti. È arrivare a un equilibrio che vada bene per quella persona, con quelle ossa e quei legamenti."
+    ]
+   },
+   {
+    "titolo": "Il taglio: chi comanda",
+    "paragrafi": [
+     "Quando il piano mi convince, porto il braccio robotico sul ginocchio. La lama la guido io, con le mani sull’impugnatura. Il braccio fa una cosa sola: mi tiene dentro i confini che ho stabilito. Se provo a uscire, oppone resistenza e lo strumento si ferma.",
+     "Questo aiuta a togliere soltanto l’osso previsto e a proteggere quello che c’è intorno: i legamenti laterali, il crociato posteriore quando si conserva, i vasi che passano dietro il ginocchio."
+    ]
+   },
+   {
+    "titolo": "Che cosa il robot non fa",
+    "paragrafi": [
+     "Non cura tutto e non trasforma un’indicazione sbagliata in una giusta. Se il dolore viene dall’anca o dalla schiena, una protesi al ginocchio messa in modo perfetto non lo toglierà."
+    ],
+    "elenco": [
+     "Non decide se Lei deve operarsi",
+     "Non elimina i rischi di ogni intervento: infezione, trombosi, rigidità",
+     "Non sostituisce la riabilitazione",
+     "Non garantisce da solo un risultato migliore"
+    ],
+    "chiusura": "Gli studi mostrano una maggiore precisione nella posizione dei componenti. Sui vantaggi a molti anni di distanza la ricerca è ancora in corso, ed è giusto dirlo."
+   },
+   {
+    "titolo": "Perché aiuta soprattutto con le protesi parziali",
+    "paragrafi": [
+     "Quando è consumata una parte sola del ginocchio, si può sostituire solo quella. È un intervento che toglie meno osso e lascia al loro posto i legamenti crociati. Però perdona poco: un componente piccolo, messo male, si consuma o si stacca prima.",
+     "Per questo è uno dei casi in cui misurare al millimetro conta di più, e in cui una guida precisa permette di proporre la parziale a più persone."
+    ]
+   },
+   {
+    "titolo": "Dopo l’intervento",
+    "paragrafi": [
+     "Il recupero non lo fa la macchina, lo fa Lei con il fisioterapista. Ci si alza presto, di solito già nelle prime ore o il giorno dopo, con due stampelle. Nelle prime settimane il lavoro è soprattutto uno: tornare a distendere del tutto il ginocchio e a piegarlo bene.",
+     "Il gonfiore può durare a lungo ed è normale. Il ginocchio continua a cambiare per mesi. I tempi precisi dipendono dal tipo di protesi, dal muscolo che aveva prima e dalla Sua salute generale, quindi glieli dico in visita e non qui."
+    ]
+   },
+   {
+    "titolo": "Che cosa chiedere prima di decidere",
+    "paragrafi": [
+     "Porti alla visita le radiografie fatte in piedi, non da sdraiato, e l’elenco delle cure già provate. E faccia domande, a me o a chiunque La opererà: quale parte del mio ginocchio è consumata, esiste un’alternativa alla protesi, parziale o totale e perché, quanto dura il recupero nel mio caso, quali rischi ho io in particolare. Una risposta chiara a queste domande vale più del nome di una macchina."
+    ]
+   }
+  ],
+  "tempoLettura": "6 minuti"
+ },
+ "blog": [
+  {
+   "id": "protesi-parziale-o-totale",
+   "categoria": "Protesi di ginocchio",
+   "titolo": "Protesi parziale o totale: come si decide",
+   "img": "/todesca-7msv/img/c-1.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "Il ginocchio non è un blocco unico. È fatto di tre zone che lavorano insieme ma si consumano ciascuna per conto suo: quella interna, quella esterna e quella sotto la rotula. Quando se ne rovina una sola, cambiarle tutte può essere troppo. Quando se ne rovinano due o tre, cambiarne una può essere troppo poco. Ecco come ragiono.",
+   "sezioni": [
+    {
+     "titolo": "Le tre zone del ginocchio",
+     "paragrafi": [
+      "La zona interna è quella che si consuma più spesso, soprattutto in chi ha le gambe «a parentesi». La zona esterna si rovina di più in chi ha le ginocchia «a X». La terza, tra rotula e femore, fa male salendo e scendendo le scale, o quando ci si alza dopo essere stati seduti a lungo.",
+      "Capire quale delle tre è il problema è il primo passo. A volte lo dice già il paziente, indicando con un dito un punto preciso. Se invece passa tutta la mano intorno al ginocchio, di solito il danno è più diffuso."
+     ]
+    },
+    {
+     "titolo": "Che cosa si cambia con una parziale",
+     "paragrafi": [
+      "Si riveste solo la zona consumata: un piccolo componente di metallo sul femore, una base sulla tibia e un inserto di plastica in mezzo. Tutto il resto rimane. In particolare restano i due legamenti crociati, che danno al ginocchio la sua guida naturale.",
+      "L’incisione è più piccola, si toglie meno osso e il recupero nelle prime settimane è in genere più rapido. Molti pazienti descrivono un ginocchio più simile a quello di prima. Alcuni riprendono anche sport come lo sci o il tennis, ma questo dipende dalla persona e va deciso insieme."
+     ]
+    },
+    {
+     "titolo": "Quando la parziale è una buona scelta",
+     "paragrafi": [
+      "Non basta che faccia male da un lato solo. Servono diverse condizioni, e le controllo una per una."
+     ],
+     "elenco": [
+      "Il danno è in una zona sola, e lì la cartilagine è davvero finita",
+      "Le altre due zone sono in buono stato",
+      "I legamenti crociati funzionano",
+      "La deformità della gamba si corregge con la mano, non è fissa",
+      "Il ginocchio si distende e si piega abbastanza"
+     ],
+     "chiusura": "L’età, da sola, non decide. La parziale può avere senso in una persona giovane e attiva e anche in una persona anziana che ha bisogno di un intervento più leggero."
+    },
+    {
+     "titolo": "Quando serve la totale",
+     "paragrafi": [
+      "Se le zone rovinate sono due o tre, se i legamenti non tengono più, se la gamba è molto deformata o se c’è una malattia infiammatoria come l’artrite reumatoide, la totale è di solito la strada giusta. Si rivestono il femore e la tibia, e quando serve anche la rotula.",
+      "Non è un ripiego. È un intervento collaudato, che toglie il dolore alla maggior parte delle persone. Richiede più osso, più settimane di lavoro con il fisioterapista e un po’ di pazienza: il ginocchio continua a migliorare per molti mesi."
+     ]
+    },
+    {
+     "titolo": "Il rovescio della medaglia",
+     "paragrafi": [
+      "Una protesi parziale può dover essere rivista più spesso di una totale. Succede perché negli anni può consumarsi una delle zone lasciate intatte, o perché un componente non era nella posizione giusta. Quando capita, nella maggior parte dei casi si può passare a una totale.",
+      "È uno dei motivi per cui uso il robot in questi interventi. Il componente è piccolo e la posizione conta moltissimo: poter misurare gli spazi e l’allineamento prima di tagliare riduce il margine di errore. Non lo azzera."
+     ]
+    },
+    {
+     "titolo": "Gli esami che servono per decidere",
+     "paragrafi": [
+      "Quasi tutto si capisce dalla visita e dalle radiografie, purché siano fatte bene. Quelle che chiedo sono in piedi, sotto carico: da sdraiato lo spazio tra le ossa può sembrare normale anche quando la cartilagine non c’è più."
+     ],
+     "elenco": [
+      "Radiografia di fronte e di lato, in piedi",
+      "Radiografia di tutta la gamba in piedi, per misurare l’asse",
+      "Radiografia assiale della rotula"
+     ],
+     "chiusura": "La risonanza serve quando sospetto un problema ai menischi, ai legamenti o all’osso sotto la cartilagine. Non è il primo esame da fare."
+    },
+    {
+     "titolo": "E se il problema è l’asse della gamba?",
+     "paragrafi": [
+      "In una persona giovane con le gambe storte e il danno da un lato solo, a volte la protesi non è la prima scelta. Si può correggere l’asse dell’osso, per spostare il peso sulla parte sana, e nello stesso intervento trattare la cartilagine o il menisco. È chirurgia che conserva: rimanda la protesi e in alcuni casi la evita.",
+      "Funziona meglio se si arriva presto. Per questo un ginocchio che si sta deformando va visto prima che il dolore diventi insopportabile."
+     ]
+    },
+    {
+     "titolo": "Quanto dura il recupero",
+     "paragrafi": [
+      "Con una parziale si cammina senza stampelle, in genere, prima che con una totale. In entrambi i casi conta moltissimo come arriva all’intervento: chi ha rafforzato la coscia nelle settimane precedenti riparte meglio.",
+      "Per guidare, tornare al lavoro o riprendere uno sport i tempi cambiano da persona a persona. Chi sta alla scrivania rientra prima di chi solleva pesi. Mi dica in visita che cosa fa durante la giornata: serve a scegliere, non solo a programmare la data."
+     ]
+    },
+    {
+     "titolo": "La domanda da farsi",
+     "paragrafi": [
+      "Non «quale protesi è migliore», ma «quale parte del mio ginocchio è malata». Quando la risposta a questa domanda è chiara, la scelta viene quasi da sé. E se la risposta è che si può ancora aspettare, è una buona risposta anche quella, davvero."
+     ]
+    }
+   ],
+   "tempoLettura": "6 minuti"
+  },
+  {
+   "id": "artrosi-prima-dell-intervento",
+   "categoria": "Artrosi",
+   "titolo": "Artrosi del ginocchio: che cosa provare prima dell’intervento",
+   "img": "/todesca-7msv/img/studio.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "La chirurgia non è quasi mai la prima scelta per l’artrosi del ginocchio. Prima c’è molto da fare, e una parte dipende da Lei. Non sono rimedi che fanno ricrescere la cartilagine: servono a togliere dolore, a muoversi meglio e a guadagnare tempo. A volte anni.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa succede nel ginocchio",
+     "paragrafi": [
+      "La cartilagine è il rivestimento liscio che permette alle ossa di scorrere senza attrito. Con gli anni si assottiglia: è normale. In alcune persone però succede prima e più in fretta, per un vecchio trauma, per un menisco tolto, per il peso, per un lavoro pesante, o perché la gamba non è dritta e il carico finisce sempre dalla stessa parte.",
+      "Quando la cartilagine si consuma, piccoli frammenti irritano la membrana che avvolge l’articolazione. Il ginocchio produce liquido e si gonfia. Poi si piega meno, fa rumore, e a un certo punto cede sulle scale."
+     ]
+    },
+    {
+     "titolo": "Il peso: poco cambia molto",
+     "paragrafi": [
+      "A ogni passo il ginocchio porta più volte il peso del corpo. Per questo un chilo in meno sulla bilancia, per lui, vale molto più di un chilo.",
+      "Nelle persone con obesità e artrosi, perdere tra il 7 e il 10 per cento del peso riduce il dolore in modo concreto. Per chi pesa 95 chili vuol dire arrivare tra 88 e 85. Attenzione però a come lo si perde: deve calare il grasso, non il muscolo. Una dieta drastica senza movimento indebolisce la coscia, e un ginocchio senza muscolo fa più male di prima."
+     ]
+    },
+    {
+     "titolo": "Il movimento giusto",
+     "paragrafi": [
+      "È la cura che funziona di più e che si prescrive di meno. Il quadricipite, il muscolo davanti alla coscia, è l’ammortizzatore del ginocchio. Se è forte, assorbe parte del carico."
+     ],
+     "elenco": [
+      "Sollevare la gamba tesa da sdraiato, tenendola qualche secondo",
+      "Camminare in piano, con scarpe buone",
+      "Bicicletta con la sella alta, senza salite",
+      "Nuoto o esercizi in acqua",
+      "Allungamento dei muscoli dietro la coscia"
+     ],
+     "chiusura": "I primi benefici si sentono spesso dopo una dozzina di sedute. Un po’ di fastidio durante l’esercizio è accettabile. Se il giorno dopo il ginocchio è gonfio, ha fatto troppo."
+    },
+    {
+     "titolo": "I farmaci: con misura",
+     "paragrafi": [
+      "Gel e cerotti antinfiammatori sono il primo passo. Agiscono in zona e passano poco nel sangue, ma vanno usati con costanza per alcune settimane.",
+      "Gli antinfiammatori per bocca tolgono bene il dolore, però possono far male allo stomaco, ai reni e al cuore, soprattutto dopo i 65 anni o insieme ad altre medicine. Vanno presi per periodi brevi e con il parere del Suo medico. Prenderli tutti i giorni per mesi per poter camminare è un segnale: è il momento di rivedere la strategia."
+     ]
+    },
+    {
+     "titolo": "Le infiltrazioni",
+     "paragrafi": [
+      "Il cortisone può spegnere un ginocchio molto gonfio, ma l’effetto dura settimane e non si può ripetere troppo spesso. L’acido ialuronico può dare sollievo ad alcune persone, soprattutto nelle fasi iniziali; gli studi non sono tutti d’accordo su quanto.",
+      "Ci sono poi i trattamenti biologici, con fattori di crescita o con cellule prelevate dal grasso dell’addome. In casi scelti possono avere un ruolo, spesso insieme alla correzione della causa meccanica. Non sono una scorciatoia e non ricostruiscono un ginocchio consumato del tutto. Ne parliamo guardando le Sue radiografie, non prima."
+     ]
+    },
+    {
+     "titolo": "Tutore, bastone, scarpe",
+     "paragrafi": [
+      "Un bastone tenuto dalla parte opposta al ginocchio malato toglie una bella parte del carico. Molti lo rifiutano per orgoglio, ed è un peccato: per una passeggiata lunga può fare la differenza.",
+      "Un tutore può aiutare quando il ginocchio cede o quando il danno è da un lato solo. Le scarpe devono essere stabili, con una suola che ammortizza. Nessuna di queste cose cura l’artrosi, ma tutte insieme permettono di muoversi di più, e muoversi è metà della cura."
+     ]
+    },
+    {
+     "titolo": "Il caldo e il freddo",
+     "paragrafi": [
+      "Se il ginocchio è gonfio e caldo, meglio il ghiaccio: dieci o quindici minuti, con un panno in mezzo. Se è solo rigido, la mattina o dopo essere stato fermo, il caldo aiuta a ripartire. Sono piccoli rimedi, senza grandi rischi, e si possono usare insieme agli esercizi."
+     ]
+    },
+    {
+     "titolo": "La visita: come prepararsi",
+     "paragrafi": [
+      "Faccia una radiografia prima di venire, e la chieda in piedi. È il dettaglio che cambia tutto: da sdraiato, le ossa sembrano ancora distanti."
+     ],
+     "elenco": [
+      "Radiografia del ginocchio di fronte e di lato, sotto carico",
+      "Esami e referti precedenti, anche vecchi",
+      "Elenco delle medicine e delle cure già provate",
+      "Due righe su quando fa male: scale, notte, primi passi"
+     ],
+     "chiusura": "La risonanza non serve sempre. Se l’artrosi si vede già bene nella radiografia, spesso non aggiunge niente. Se serve, gliela chiedo io."
+    },
+    {
+     "titolo": "Quando è il momento di parlare di chirurgia",
+     "paragrafi": [
+      "Non c’è un numero sulla radiografia che lo decide. Lo decidono le Sue giornate. Se il dolore La sveglia di notte, se ha smesso di uscire, se cammina sempre meno, se le cure fatte bene per alcuni mesi non bastano più, allora vale la pena parlarne.",
+      "Aspettare troppo ha un prezzo: il ginocchio si irrigidisce, la gamba si storta, il muscolo si perde, e il recupero dopo diventa più lungo. Operarsi troppo presto ne ha un altro. La visita serve a capire a che punto è, e quali strade ha ancora davanti prima di quella."
+     ]
+    }
+   ],
+   "tempoLettura": "6 minuti"
+  }
+ ]
+}

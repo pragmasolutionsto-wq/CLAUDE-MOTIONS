@@ -1,0 +1,119 @@
+---
+// Layout "braccio" (prima demo: Dott. Alessandro Todesca, chirurgia robotica del ginocchio, Latina e Roma).
+// La camera entra nella sua foto vera sulla punta del robot, il braccio diventa 3D (scripts/robot.ts) e lavora su un ginocchio vero in sei tappe. Poi si prova: il confine della fresa, l'equilibrio degli spazi, quale parte cambiare, menisco, peso, assicurazioni.
+// Pathway Extreme + Mozilla Text, blu della sala operatoria e verde del piano di taglio. Prefisso CSS br-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[]; const aree = x.aree as any[]; const men = x.menisco as any[]; const [LT, RM] = x.sedi.luoghi;
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Con il robot', '#come-lavoro'], ['Parziale o totale', '#parti'], ['Menisco', '#menisco'], ['Interventi', '#aree'], ['Chi sono', '#chi-sono'], ['Sedi', '#sedi']]; const h2 = 'br-h2 font-head'; const tel = `tel:${LT.telefono}`;
+const zone = [['M', 'Interna'], ['L', 'Esterna'], ['P', 'Sotto la rotula']]; const cur = [['fT', 'Inclinazione del femore', 5, '°'], ['fR', 'Rotazione del femore', 5, '°'], ['fY', 'Osso tolto in fondo', 3, ' mm']] as [string, string, number, string][];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="br-head sticky z-40 h-16" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="br-nome font-head shrink-0" aria-label="Dott. Alessandro Todesca, inizio pagina">Alessandro Todesca<small>Chirurgo del ginocchio</small></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16px] xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href={tel} class="btn br-verde !min-h-[42px] !px-5 text-[16px]"><Icona nome="tel" /> {LT.telefonoLabel}</a>
+  </div></header>
+
+  <main class="br">
+    <section class="br-scena" data-scena id="come-lavoro"><div class="br-palco" data-palco>
+      <canvas data-c-sala role="img" aria-label="Un ginocchio in 3D e il braccio robotico che esegue i tagli per la protesi"></canvas>
+      <div class="br-foto" data-foto><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1367" height="1500" fetchpriority="high" /></div>
+      <div class="br-mm" data-mm aria-hidden="true"><span data-mm-m class="font-head"></span><span data-mm-l class="font-head"></span></div>
+      <div class="br-hero" data-hero-section data-pannello>
+        <h1 class="br-h1 font-head"><span class="br-riga"><span data-riga>Il Suo</span></span> <span class="br-riga"><span data-riga>ginocchio,</span></span> <span class="br-riga"><span data-riga>misurato al</span></span> <span class="br-riga"><span data-riga>millimetro.</span></span></h1>
+        <p data-entra>{x.hero.testo}</p>
+        <div class="br-az" data-entra><a class="btn br-verde" href="#prenota">Prenoti una visita</a><a class="br-link" href={tel}>Chiami</a></div>
+      </div>
+      <div class="br-lettura" data-lettura>
+        <ol class="br-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}t-${i}.webp`} alt={t.titolo} width="1200" height="900" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+        <div class="br-barra">{passi.map((t, i) => <button type="button" data-vai={i}>{t.br}</button>)}</div>
+      </div>
+    </div></section>
+
+    <!-- CONFINE -->
+    <section class="br-con" id="confine" aria-labelledby="t-con" data-confine>
+      <div class="br-con__c" data-con-c tabindex="0" role="application" aria-label="Fresa sulla tibia. Trascini, oppure usi le frecce della tastiera."><canvas data-c-con aria-hidden="true"></canvas><img data-riserva hidden src={`${I}q-0.webp`} alt="La fresa del robot sulla parte alta della tibia, in verde l’osso da togliere" width="1200" height="1000" loading="lazy" /></div>
+      <div class="br-con__t"><h2 id="t-con" class={h2}>Provi a uscire dal verde</h2><p class="br-testo">Trascini la fresa e tolga l’osso colorato. Prima con il braccio, poi senza.</p>
+        <div class="br-scelte" role="group" aria-label="Come vuole provare"><button type="button" data-modo="si" aria-pressed="true">Con il braccio</button><button type="button" data-modo="no" aria-pressed="false">A mano libera</button></div>
+        <dl class="br-dati"><div><dt>Osso tolto</dt><dd class="font-head"><span data-con-p>0</span>%</dd></div><div><dt>Fuori dal confine</dt><dd class="font-head" data-con-f>0,0 mm</dd></div></dl>
+        <p class="br-esito" data-con-t aria-live="polite">In fondo passano l’arteria e la vena, rossa e blu. Vada pure in quella direzione.</p><button type="button" class="br-link" data-con-z>Ricominci</button></div>
+    </section>
+
+    <!-- EQUILIBRIO -->
+    <section class="br-equ" id="equilibrio" aria-labelledby="t-equ" data-equ><div class="br-largo br-equ__g">
+      <div class="br-equ__t"><h2 id="t-equ" class={h2}>Adesso lo metta in equilibrio Lei</h2><p class="br-testo">Quattro spazi, da pareggiare. È quello che faccio sullo schermo prima di ogni taglio.</p>
+        {cur.map(([k, t, r, u]) => <label class="br-cur"><span>{t} <b data-eq-v={k}>0{u}</b></span><input type="range" min={-r} max={r} step="0.5" value="0" data-eq={k} data-u={u} /></label>)}
+        <p class="br-esito" data-eq-t aria-live="polite"></p><button type="button" class="br-link" data-eq-s>Mi mostri una soluzione</button></div>
+      <div class="br-equ__c"><canvas data-c-equ role="img" aria-label="La protesi del ginocchio che si inclina mentre sposta i comandi"></canvas><img data-riserva hidden src={`${I}q-1.webp`} alt="Ginocchio con la protesi montata" width="1000" height="1000" loading="lazy" />
+        <div class="br-spazi">{[['e', 'Gamba dritta'], ['f', 'Gamba piegata']].map(([k, t]) => <button type="button" data-eq-g={k} aria-pressed={k === 'e' ? 'true' : 'false'}><small>{t}</small><span><i><b data-sp={k + 'm'} class="font-head">0</b>interno</i><i><b data-sp={k + 'l'} class="font-head">0</b>esterno</i></span></button>)}</div></div>
+    </div></section>
+
+    <!-- PARTI -->
+    <section class="br-par" id="parti" aria-labelledby="t-par" data-parti><div class="br-largo br-par__g">
+      <div class="br-par__t"><h2 id="t-par" class={h2}>Si cambia solo quello che è consumato</h2>
+        <div class="br-scelte" role="group" aria-label="Zone consumate">{zone.map(([k, t]) => <button type="button" data-zo={k} aria-pressed="false">{t}</button>)}</div>
+        <div class="br-par__r" aria-live="polite"><h3 class="font-head" data-pa-t>{x.comp[''].t}</h3><p data-pa-p>{x.comp[''].p}</p></div>
+        <div class="br-az"><button type="button" class="btn br-blu" data-pa-v disabled>Mostri la protesi</button><a class="br-link" href="#prenota" data-motivo="Protesi parziale" data-pa-l>Prenoti</a></div>
+        <p class="br-nota">È un esempio. La scelta vera dipende dalla visita, dai legamenti e dalle radiografie in piedi.</p></div>
+      <div class="br-par__c"><canvas data-c-par role="img" aria-label="Ginocchio in 3D con le zone consumate e la protesi corrispondente"></canvas><img data-riserva hidden src={`${I}c-1.webp`} alt="Ginocchio con protesi parziale interna" width="1000" height="1000" loading="lazy" />{zone.map(([k, t]) => <button type="button" class="br-punto" data-zp={k} aria-label={`Zona ${t.toLowerCase()}`} aria-pressed="false"></button>)}</div>
+    </div></section>
+
+    <!-- MENISCO -->
+    <section class="br-men" id="menisco" aria-labelledby="t-men" data-men><div class="br-largo">
+      <div class="br-due"><h2 id="t-men" class={h2}>Menisco rotto: tolgo o cucio?</h2><p class="br-testo">Sposti il giorno e confronti. Sono tempi indicativi: li adatto a ogni persona.</p></div>
+      <label class="br-cur br-cur--g"><span><b class="font-head" data-me-g>Giorno 0</b></span><input type="range" min="0" max="42" value="0" data-me aria-label="Giorni dopo l’intervento" /></label>
+      <div class="br-men__g">{men.map((o) => <div data-me-c={o.k}><h3 class="font-head">{o.t}</h3><p>{o.d}</p><div class="br-linea"><i data-me-b></i>{o.v.map((v: any) => <u style={`left:${(v.g / 42) * 100}%`} data-g={v.g}></u>)}</div><p class="br-ora" data-me-t aria-live="polite">{o.v[0].t}</p></div>)}</div>
+      <div class="br-az mt-8"><a class="btn br-blu" href="#prenota" data-motivo="Menisco">Prenoti una visita</a></div>
+    </div></section>
+
+    <!-- PESO -->
+    <section class="br-pes" id="peso" aria-labelledby="t-pes" data-peso><div class="br-largo br-pes__g">
+      <div><h2 id="t-pes" class={h2}>Prima del robot c’è la bilancia</h2><p class="br-testo">Per chi ha l’artrosi e pesa troppo, è una delle cure che funzionano meglio.</p>
+        <label class="br-cur"><span>Peso <b><span data-pe-k>95</span> kg</b></span><input type="range" min="50" max="150" value="95" data-pe="k" /></label><label class="br-cur"><span>Altezza <b><span data-pe-h>170</span> cm</b></span><input type="range" min="145" max="200" value="170" data-pe="h" /></label></div>
+      <div class="br-pes__r"><div class="br-passo" aria-hidden="true"><i data-pe-b></i><i data-pe-c></i></div><p class="br-grande font-head" data-pe-n></p><p class="br-testo" data-pe-t aria-live="polite"></p><p class="br-nota">Calcolo sul 7% del peso. A ogni passo il ginocchio porta circa quattro volte i chili in più: è una media degli studi, non una misura Sua.</p></div>
+    </div></section>
+
+    <!-- INTERVENTI -->
+    <section class="br-aree" id="aree" aria-labelledby="t-aree"><div class="br-largo"><h2 id="t-aree" class={h2}>Di che cosa mi occupo</h2>
+      <div class="br-aree__g">{aree.map((a, i) => <article data-larga={i < 2 ? '' : undefined}><img src={a.img} alt="" width="900" height="700" loading="lazy" /><div><h3 class="font-head">{a.n}</h3><p>{a.t}</p><div class="br-az"><a class="br-link" href="#prenota" data-motivo={a.m} aria-label={`Prenoti: ${a.n}`}>Prenoti</a>{a.a && <a class="br-link" href={`/${m.slug}/${a.a}`}>{a.l}</a>}</div></div></article>)}</div></div></section>
+
+    <!-- CHI SONO -->
+    <section class="br-chi" id="chi-sono" aria-labelledby="t-chi"><div class="br-chi__f"><img src={`${I}studio.webp`} alt="Il Dott. Alessandro Todesca in camice alla scrivania, con un modello del ginocchio in mano" width="1080" height="1350" loading="lazy" /></div>
+      <div class="br-chi__t"><h2 id="t-chi" class={h2}>{x.bio.titolo}</h2>{x.bio.paragrafi.map((p: string) => <p class="br-testo">{p}</p>)}
+        <dl class="br-storia">{(x.storia as any[]).map((s) => <div data-anno><dt class="font-head">{s.a}</dt><dd>{s.t}</dd></div>)}</dl></div>
+    </section>
+
+    <!-- SEDI -->
+    <section class="br-sedi" id="sedi" aria-labelledby="t-sedi" data-sedi><h2 id="t-sedi" class="sr-only">Dove visito</h2>
+      <div class="br-lat"><div class="br-asc" aria-hidden="true"><i data-asc></i></div><div><p class="br-piano font-head"><b data-piano>29</b><span>º piano</span></p><h3 class="font-head">Latina, Torre Pontina</h3><p>{LT.indirizzo}</p><div class="br-az"><a class="btn br-verde" href="#prenota" data-sede={LT.scelta}>Prenoti a Latina</a><a class="br-link" href={mapsHref(LT.indirizzo, LT.comune)} target="_blank" rel="noopener">Come arrivare</a></div></div></div>
+      <div class="br-rom"><h3 class="font-head">Roma, Casa di Cura Villa Mafalda</h3><p>{RM.indirizzo}<br />Centralino <a class="underline underline-offset-4" href={`tel:${RM.telefono}`}>{RM.telefonoLabel}</a></p><div class="br-az"><a class="btn br-blu" href="#prenota" data-sede={RM.scelta}>Prenoti a Roma</a><a class="br-link" href={mapsHref(RM.indirizzo, RM.comune)} target="_blank" rel="noopener">Come arrivare</a></div>
+        <div class="br-ass" data-ass><label for="br-ass">La Sua assicurazione è convenzionata a Villa Mafalda?</label><input id="br-ass" type="search" autocomplete="off" placeholder="Per esempio UniSalute" /><ul data-ass-l></ul><p class="br-nota" data-ass-t aria-live="polite">{x.conv.length} tra fondi e assicurazioni. Le coperture cambiano: chieda conferma prima della visita.</p></div></div>
+    </section>
+
+    <div class="stile-br"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="br-largo">
+      <h2 id="t-art" class={h2} data-reveal>Per arrivare preparati</h2>
+      <div class="br-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="800" height="560" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="br-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-md border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="br-ig"><img src={p.immagine} alt="" width="900" height="900" loading="lazy" /><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="br-ig br-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand2">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="br-fine" data-cta-finale><div class="br-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="br-az mt-7"><a href="#prenota" class="btn br-verde">Prenoti una visita</a><a href={tel} class="br-link">{LT.telefonoLabel}</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="br-dati" set:html={JSON.stringify({ I, comp: x.comp, menisco: men, conv: x.conv })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/todesca.ts';</script>
+</Base>
