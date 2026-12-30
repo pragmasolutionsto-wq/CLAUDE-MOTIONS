@@ -1,0 +1,102 @@
+---
+// Layout "mongolfiera" (prima demo: Dott. Roberto Imparato, oculista, Aosta, Canavese e Vercelli).
+// Dal suo ritratto si passa alle sue mani sull'autorefrattometro; lo schermo acceso della foto si apre e dentro c'è la mongolfiera in fondo alla strada (scripts/volo.ts). Lo scroll fa la visita, vista da chi la riceve.
+// Prompt + Heebo, blu, rosso e giallo della mongolfiera. Prefisso CSS mo-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[]; const dist = x.disturbi as any[]; const luoghi = x.sedi.luoghi as any[];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['La visita', '#come-lavoro'], ['Le lenti', '#lenti'], ['Come vede', '#aree'], ['I controlli', '#controlli'], ['Chi sono', '#chi-sono'], ['I cinque studi', '#sedi']]; const h2 = 'mo-h2 font-head';
+const rischi = [['occhiali', 'Porto gli occhiali o le lenti'], ['diabete', 'Ho il diabete'], ['pressione', 'Ho la pressione alta'], ['famiglia', 'Glaucoma in famiglia'], ['cortisone', 'Prendo cortisone da tempo'], ['improvviso', 'La vista è cambiata all’improvviso']];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="mo-head sticky z-40 h-16" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="mo-nome font-head shrink-0" aria-label="Dott. Roberto Imparato, inizio pagina">Roberto Imparato<small>Oculista</small></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16.5px] xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="mo">
+    <section class="mo-scena" data-scena id="come-lavoro"><div class="mo-palco" data-palco>
+      <div class="mo-hero" data-hero-section data-pannello>
+        <div class="mo-hero__t"><h1 class="mo-h1 font-head"><span class="mo-riga"><span data-riga>Fissi la</span></span> <span class="mo-riga"><span data-riga>mongolfiera.</span></span></h1>
+          <p data-entra>{x.hero.testo}</p><div class="mo-az" data-entra><a class="btn btn-primary" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="mo-link" href="#sedi">I cinque studi</a></div></div>
+      </div>
+      <div class="mo-foto mo-foto--a" data-fa><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1350" height="1800" fetchpriority="high" /></div>
+      <div class="mo-foto mo-foto--b" data-fb><img src={foto.mani} alt="Le mani del Dott. Imparato sull’autorefrattometro, con lo schermo acceso" width="1800" height="2400" /></div>
+      <img class="mo-pallone" data-pallone src={`${I}pallone.webp`} alt="" width="469" height="712" />
+      <i class="mo-notte" data-notte></i>
+      <canvas class="mo-tela" data-c-scena role="img" aria-label="Una strada tra le montagne con una mongolfiera in fondo, come si vede dentro lo strumento durante la visita"></canvas>
+      <div class="mo-carta" data-carta>
+        <ol class="mo-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}v-${t.id}.webp`} alt="" width="900" height="900" loading="lazy" /><div><p class="mo-nm">{t.nm}</p><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p>{t.id === 'lenti' && <p class="mo-uno font-head" data-uno aria-hidden="true"><span>1</span><span>2</span></p>}</div></li>)}</ol>
+        <div class="mo-linea">{passi.map((t, i) => <button type="button" data-vai={i}>{t.br}</button>)}</div>
+      </div>
+    </div></section>
+
+    <!-- LENTI -->
+    <section class="mo-lenti" id="lenti" aria-labelledby="t-lenti" data-lenti><div class="mo-largo mo-lenti__a"><h2 id="t-lenti" class={h2}>Meglio la uno o la due?</h2><p>È la domanda che fa venire l’ansia a tutti. Provi qui, con calma: guardi con la lente 1, poi con la 2, e tenga quella con cui vede meglio.</p></div>
+      <div class="mo-lenti__v"><canvas data-c-lenti role="img" aria-label="La strada con la mongolfiera, sfocata. Al centro una lente rotonda che la corregge"></canvas><img data-riserva hidden src={`${I}v-lenti.webp`} alt="La mongolfiera vista attraverso una lente" width="900" height="900" loading="lazy" /></div>
+      <div class="mo-largo mo-lenti__b"><div class="mo-due" role="group" aria-label="Lente da provare"><button type="button" class="font-head" data-lente="0" aria-pressed="true">1</button><button type="button" class="font-head" data-lente="1" aria-pressed="false">2</button></div>
+        <div class="mo-lenti__t"><p data-le-t aria-live="polite">Prova 1 di 5. Ora guarda con la lente 1.</p><div class="mo-az"><button type="button" class="btn btn-primary" data-le-ok>Meglio la 1</button><button type="button" class="btn mo-bordo" data-le-ug>Sono uguali</button><button type="button" class="btn btn-primary" data-le-r hidden>Provi con un altro occhio</button><a class="mo-link" data-le-p hidden href="#prenota" data-motivo="Visita completa">Prenoti la prova vera</a></div></div>
+        <dl class="mo-ricetta">{[['Sfera', 's'], ['Cilindro', 'c'], ['Asse', 'a']].map(([n, k]) => <div><dt>{n}</dt><dd class="font-head" data-le={k}>0,00</dd></div>)}</dl></div>
+    </section>
+
+    <!-- COME VEDE -->
+    <section class="mo-vede" id="aree" aria-labelledby="t-aree" data-vede><div class="mo-largo">
+      <h2 id="t-aree" class={h2}>Com’è la Sua mongolfiera?</h2>
+      <div class="mo-vede__g"><div class="mo-scelte" role="group" aria-label="Come la vede">{dist.map((c, i) => <button type="button" data-dist={i} aria-pressed={i === 0 ? 'true' : 'false'}>{c.n}</button>)}</div>
+        <div class="mo-oblo"><canvas data-c-vede role="img" aria-label="La mongolfiera come la vede chi ha il disturbo scelto"></canvas><img data-riserva hidden src={`${I}d-0.webp`} alt="La mongolfiera come la vede chi ha il disturbo scelto" width="900" height="900" loading="lazy" /><button type="button" class="btn mo-bordo" data-sano aria-pressed="false">Mostri la vista sana</button></div>
+        <div class="mo-vede__t" aria-live="polite"><h3 class="mo-h3 font-head" data-di-t>{dist[0].t}</h3><p data-di-d>{dist[0].d}</p><p data-di-c>{dist[0].c}</p><div class="mo-az"><a class="btn btn-primary" href="#prenota" data-di-m data-motivo={dist[0].m}>Prenoti per questo</a><a class="mo-link" data-di-a href={`/${m.slug}/${dist[0].a}`}>{dist[0].l}</a></div></div></div>
+      <p class="mo-nota">Sono simulazioni e non fanno diagnosi. Lo stesso disturbo può avere cause diverse.</p>
+    </div></section>
+
+    <!-- CONTROLLI -->
+    <section class="mo-contr" id="controlli" aria-labelledby="t-contr" data-contr><div class="mo-largo mo-contr__g">
+      <div><h2 id="t-contr" class={h2}>Ogni quanto deve venire</h2>
+        <label class="mo-eta"><span>Età di chi viene in visita</span><b class="font-head"><output data-co-e>45</output> <small data-co-u>anni</small></b><input type="range" min="0" max="90" value="45" data-co-r aria-label="Età in anni" /></label>
+        <fieldset class="mo-rischi"><legend class="sr-only">Situazioni che cambiano la frequenza</legend>{rischi.map(([k, t]) => <label><input type="checkbox" data-ri={k} /><span>{t}</span></label>)}</fieldset></div>
+      <div class="mo-esito"><p class="mo-ogni font-head" data-co-q aria-live="polite">Ogni 1-2 anni</p><p data-co-t>Presbiopia, glaucoma e cataratta cominciano in questi anni.</p>
+        <div class="mo-anni" data-co-a aria-hidden="true">{Array.from({ length: 10 }, () => <span><svg viewBox="0 0 24 32"><path d="M12 1c6 0 10 4.200 10 9.500 0 5-4 8.500-6.500 12h-7C6 19 2 15.500 2 10.500 2 5.200 6 1 12 1z" fill="#FFC42E" /><path d="M12 1c2.600 0 4 4.500 4 9.500 0 4.500-1 8.500-2 12h-4c-1-3.500-2-7.500-2-12C8 5.500 9.400 1 12 1z" fill="#E4483B" /><path d="M8.600 24.500h6.800l-.8 5.500H9.400z" fill="#fff" /></svg><em></em></span>)}</div>
+        <div class="mo-az"><a class="btn mo-giallo" href="#prenota" data-motivo="Visita completa" data-co-m>Prenoti il controllo</a><a class="mo-link" href={`/${m.slug}/articolo`}>Come si svolge la visita</a></div></div>
+    </div></section>
+
+    <!-- CHI SONO -->
+    <section class="mo-chi" id="chi-sono" aria-labelledby="t-chi"><div class="mo-largo mo-chi__g">
+      <figure><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1350" height="1800" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2}>{x.bio.titolo}</h2>{x.bio.paragrafi.map((p: string) => <p>{p}</p>)}<p class="mo-az"><a class="mo-link" href="https://pubmed.ncbi.nlm.nih.gov/36296290/" target="_blank" rel="noopener">Legga l’articolo su PubMed</a></p></div>
+    </div></section>
+
+    <!-- STUDI -->
+    <section class="mo-sedi" id="sedi" aria-labelledby="t-sedi" data-sedi>
+      <div class="mo-largo"><h2 id="t-sedi" class={h2}>Dove ricevo</h2></div>
+      <div class="mo-mappa"><canvas data-c-valle role="img" aria-label="Le montagne della Valle d’Aosta e la pianura fino a Vercelli viste dall’alto, con i cinque studi"></canvas><img data-riserva hidden src={`${I}valle.webp`} alt="Le montagne e la pianura viste dall’alto" width="1600" height="900" loading="lazy" /><div class="mo-nomi" aria-hidden="true">{luoghi.map((l) => <span data-nome={l.id}>{l.comune}</span>)}</div></div>
+      <div class="mo-largo"><div class="mo-tappe" role="group" aria-label="Studio">{luoghi.map((l, i) => <button type="button" class="font-head" data-luogo={l.id} aria-pressed={i === 0 ? 'true' : 'false'}>{l.comune}</button>)}</div>
+        {luoghi.map((l, i) => <div class="mo-sede" data-scheda={l.id} hidden={i > 0}><div><h3 class="mo-h3 font-head">{l.nome}</h3><p>{l.indirizzo}, {l.cap} {l.comune}</p></div><a class="mo-tel font-head" href={telHref(l.telefono)}>{l.telefonoLabel}</a><div class="mo-az"><a class="btn btn-primary" href="#prenota" data-sede={l.scelta}>Prenoti qui</a><a class="mo-link" href={mapsHref(l.indirizzo, l.comune)} target="_blank" rel="noopener">Come arrivare</a></div></div>)}
+        <p class="mo-nota">I rilievi sono disegnati, le distanze tra i paesi sono quelle vere.</p></div>
+    </section>
+
+    <div class="stile-mo"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="mo-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere prima di venire</h2>
+      <div class="mo-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1200" height="800" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="mo-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="mo-ig"><img src={p.immagine} alt="" width="900" height="900" loading="lazy" /><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="mo-ig mo-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="mo-fine" data-cta-finale><div class="mo-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="mo-az mt-7"><a href="#prenota" class="btn mo-giallo"><Icona nome="calendario" /> Prepari la richiesta</a><a href={telHref(P.telefono)} class="mo-link">Chiami {P.telefonoLabel}</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="mo-dati" set:html={JSON.stringify({ slug: m.slug, disturbi: dist })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/imparato.ts';</script>
+</Base>

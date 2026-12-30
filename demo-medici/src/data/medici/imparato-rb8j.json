@@ -1,0 +1,653 @@
+{
+ "slug": "imparato-rb8j",
+ "layout": "mongolfiera",
+ "sitoOrigine": "https://www.robertoimparato.com/",
+ "titolo": "Dott.",
+ "nome": "Roberto Imparato",
+ "specialita": "Oftalmologia",
+ "firma": "Oculista",
+ "citta": "Aosta, Canavese e Vercelli",
+ "meta": {
+  "title": "Dott. Roberto Imparato · Oculista ad Aosta, Ivrea e Vercelli",
+  "description": "Oculista ad Aosta, Banchette d’Ivrea, Strambino, Rivarolo Canavese e Vercelli. Visita completa, cataratta, glaucoma, maculopatie, laser LASIK e PRK."
+ },
+ "brand": {
+  "header": "testo",
+  "logo": null,
+  "logoChiaro": null,
+  "logoAlt": "Dott. Roberto Imparato, oculista"
+ },
+ "foto": {
+  "ritratto": "/imparato-rb8j/img/foto.webp",
+  "volto": "/imparato-rb8j/img/volto.webp",
+  "mani": "/imparato-rb8j/img/mani.webp",
+  "ritrattoAlt": "Il Dott. Roberto Imparato in camice bianco e occhiali tondi, accanto alla lampada a fessura"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Fissi la mongolfiera.",
+  "testo": "È lì, in fondo alla strada, quando appoggia il mento allo strumento. Sono oculista ad Aosta, nel Canavese e a Vercelli. Scorra e provi la visita da qui.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaChiama": "Chiami",
+  "box": {
+   "motivi": [
+    "Visita completa",
+    "Cataratta",
+    "Glaucoma",
+    "Macula e retina",
+    "Diabete",
+    "Laser per gli occhiali",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Visita completa": "una visita completa",
+    "Cataratta": "una cataratta",
+    "Glaucoma": "il glaucoma",
+    "Macula e retina": "un problema della macula o della retina",
+    "Diabete": "il controllo della retina per il diabete",
+    "Laser per gli occhiali": "il laser per togliere gli occhiali",
+    "Altro": "un problema agli occhi"
+   }
+  }
+ },
+ "passi": [
+  {
+   "id": "autoref",
+   "br": "Mongolfiera",
+   "titolo": "La mongolfiera si mette a fuoco da sola",
+   "testo": "Lei la guarda, lo strumento misura l’occhio. In pochi secondi so se è miope, ipermetrope o astigmatico. È il punto di partenza per gli occhiali.",
+   "nm": "Autorefrattometro"
+  },
+  {
+   "id": "lenti",
+   "br": "Lenti",
+   "titolo": "Poi si provano le lenti",
+   "testo": "Le faccio provare lenti diverse e Lei mi dice con quale vede meglio. Non ci sono risposte sbagliate. Anche «sono uguali» mi serve.",
+   "nm": "Prova delle lenti"
+  },
+  {
+   "id": "fessura",
+   "br": "Fessura",
+   "titolo": "Passa una lama di luce",
+   "testo": "È la lampada a fessura, il microscopio che ho accanto nella foto. Illumina una fetta sottile dell’occhio: così vedo la cornea e capisco se il cristallino si sta opacizzando.",
+   "nm": "Lampada a fessura"
+  },
+  {
+   "id": "tono",
+   "br": "Pressione",
+   "titolo": "La luce diventa blu",
+   "testo": "Una goccia di anestetico, un contatto di un attimo e misuro la pressione dell’occhio. I due mezzi cerchi verdi li vedo io: quando si toccano, leggo il numero.",
+   "nm": "Pressione dell’occhio"
+  },
+  {
+   "id": "fondo",
+   "br": "Fondo",
+   "titolo": "Con le gocce la luce abbaglia",
+   "testo": "Allargo la pupilla per guardare la retina, la macula e il nervo ottico. Per qualche ora vedrà così: venga accompagnato e porti gli occhiali da sole.",
+   "nm": "Fondo oculare"
+  }
+ ],
+ "disturbi": [
+  {
+   "n": "Sfocata",
+   "t": "Miopia o ipermetropia",
+   "d": "L’immagine non cade nel punto giusto della retina. Il miope vede male da lontano. L’ipermetrope fatica soprattutto da vicino, e la sera ha mal di testa.",
+   "c": "Occhiali o lenti a contatto. Se l’occhio è adatto, il laser: LASIK o PRK.",
+   "m": "Laser per gli occhiali",
+   "a": "blog/lasik-o-prk",
+   "s": {
+    "sf": 0.022
+   },
+   "l": "Legga le due tecniche"
+  },
+  {
+   "n": "Allungata",
+   "t": "Astigmatismo",
+   "d": "La cornea è curva più da una parte che dall’altra. Tutto si allunga in una direzione, da vicino e da lontano.",
+   "c": "Occhiali con la correzione giusta, lenti a contatto toriche o laser. Con la topografia controllo che dietro non ci sia un cheratocono.",
+   "m": "Visita completa",
+   "s": {
+    "sf": 0.002,
+    "cil": 0.03,
+    "asse": 0.62
+   }
+  },
+  {
+   "n": "Giallina e velata",
+   "t": "Cataratta",
+   "d": "Il cristallino perde trasparenza. I colori si spengono e di notte i fari abbagliano.",
+   "c": "Quando Le toglie qualcosa, si opera: il cristallino opaco lascia il posto a una lente nuova.",
+   "m": "Cataratta",
+   "a": "blog/intervento-cataratta",
+   "s": {
+    "cat": 1
+   }
+  },
+  {
+   "n": "Mancano i lati",
+   "t": "Glaucoma",
+   "d": "Il nervo ottico si danneggia piano, partendo dai bordi. Il centro resta buono a lungo, per questo spesso non ce ne si accorge.",
+   "c": "Pressione, nervo ottico, campo visivo e OCT. Poi colliri, laser o chirurgia. Quello che si è perso non torna, quello che resta si può proteggere.",
+   "m": "Glaucoma",
+   "s": {
+    "glau": 1
+   }
+  },
+  {
+   "n": "Storta al centro",
+   "t": "Maculopatia",
+   "d": "La macula è il punto della retina con cui legge e riconosce i volti. Se si ammala, le righe dritte si piegano o al centro resta una macchia.",
+   "c": "Un OCT dice di che tipo è. Se le righe si sono piegate da pochi giorni non aspetti: alcune forme vanno curate presto.",
+   "m": "Macula e retina",
+   "s": {
+    "mac": 1
+   }
+  },
+  {
+   "n": "A macchie",
+   "t": "Retinopatia diabetica",
+   "d": "Il diabete rovina i piccoli vasi della retina. Le macchie arrivano tardi: all’inizio si vede bene.",
+   "c": "Fondo oculare almeno una volta all’anno, anche senza disturbi. Se serve, OCT e cure per la retina.",
+   "m": "Diabete",
+   "s": {
+    "dia": 1,
+    "sf": 0.003
+   }
+  },
+  {
+   "n": "Con dei fili che si muovono",
+   "t": "Corpi mobili",
+   "d": "Sono ombre dentro il gel che riempie l’occhio. Quasi sempre sono innocue e ci si abitua.",
+   "c": "Se sono nuove, una visita con il fondo oculare. Se arrivano tutte insieme, o con dei lampi, vada subito in pronto soccorso.",
+   "m": "Macula e retina",
+   "s": {
+    "mosche": 1
+   }
+  },
+  {
+   "n": "Coperta da una tenda",
+   "t": "Possibile distacco di retina",
+   "d": "Un’ombra scende da un lato e non se ne va. Non fa male, e proprio per questo si rischia di aspettare.",
+   "c": "Non prenoti: vada adesso in pronto soccorso oculistico. In queste ore il tempo conta.",
+   "m": "",
+   "u": 1,
+   "s": {
+    "tenda": 0.72,
+    "mosche": 0.6
+   }
+  }
+ ],
+ "bio": {
+  "titolo": "Lavoro in ospedale ad Aosta, e in cinque studi",
+  "paragrafi": [
+   "Sono dirigente medico all’ospedale Beauregard di Aosta e ricevo anche come libero professionista, tra la Valle d’Aosta e il Piemonte. Mi occupo di chirurgia della cataratta, glaucoma e maculopatie. Come primo operatore ho eseguito centinaia di interventi di cataratta.",
+   "Mi sono laureato in Medicina a Salerno nel 2017 e lì mi sono specializzato in Oftalmologia, con il massimo dei voti. Ho frequentato i reparti oculistici degli ospedali dell’università San Pablo di Madrid. Ad Aosta sono arrivato al penultimo anno di specializzazione, e sono rimasto.",
+   "La tesi è diventata un articolo sulla congiuntivite da adenovirus, quella che si attacca in famiglia e a scuola. È uscito nel 2022 sulla rivista Microorganisms."
+  ]
+ },
+ "servizi": [],
+ "instagram": {
+  "handle": "Dott. Roberto Imparato",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "immagine": "/imparato-rb8j/img/p-visita.webp",
+    "titolo": "Che ci fa una mongolfiera nella visita oculistica?",
+    "didascalia": "Serve a farLe guardare lontano. Così l’occhio si rilassa e la misura viene giusta.",
+    "hashtag": "#oculista #aosta #vista"
+   },
+   {
+    "stile": "numero",
+    "numero": "12 mesi",
+    "titolo": "Dopo i 60 anni, tra un controllo e l’altro non dovrebbe passare di più.",
+    "didascalia": "Anche se vede bene: glaucoma e maculopatia all’inizio non si fanno sentire.",
+    "hashtag": "#prevenzione #glaucoma"
+   },
+   {
+    "stile": "foto",
+    "immagine": "/imparato-rb8j/img/p-glaucoma.webp",
+    "titolo": "Il glaucoma comincia da qui: dai lati.",
+    "didascalia": "Il centro resta nitido a lungo. Per questo si scopre con la visita e non da soli.",
+    "hashtag": "#glaucoma #ivrea #vercelli"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "rimparato42@gmail.com",
+  "luoghi": [
+   {
+    "id": "aosta",
+    "nome": "IRV Plus",
+    "tipo": "Aosta",
+    "indirizzo": "Corso Lancieri di Aosta 17",
+    "cap": "11100",
+    "comune": "Aosta",
+    "citta": "Aosta",
+    "frase": "IRV Plus di Aosta",
+    "scelta": "Aosta",
+    "telefono": "+390165279800",
+    "telefonoLabel": "0165 279800",
+    "orari": ""
+   },
+   {
+    "id": "banchette",
+    "nome": "Centro Medico Aurora",
+    "tipo": "Banchette, vicino a Ivrea",
+    "indirizzo": "Via Circonvallazione 4",
+    "cap": "10010",
+    "comune": "Banchette",
+    "citta": "Banchette",
+    "frase": "il Centro Medico Aurora di Banchette",
+    "scelta": "Banchette, vicino a Ivrea",
+    "telefono": "+390125612400",
+    "telefonoLabel": "0125 612400",
+    "orari": ""
+   },
+   {
+    "id": "strambino",
+    "nome": "Centro Medico Artemisia",
+    "tipo": "Strambino",
+    "indirizzo": "Via Piemonte 32",
+    "cap": "10019",
+    "comune": "Strambino",
+    "citta": "Strambino",
+    "frase": "il Centro Medico Artemisia di Strambino",
+    "scelta": "Strambino",
+    "telefono": "+390125637172",
+    "telefonoLabel": "0125 637172",
+    "orari": ""
+   },
+   {
+    "id": "rivarolo",
+    "nome": "Centro Polispecialistico Canavesano",
+    "tipo": "Rivarolo Canavese",
+    "indirizzo": "Corso Italia 41",
+    "cap": "10086",
+    "comune": "Rivarolo Canavese",
+    "citta": "Rivarolo Canavese",
+    "frase": "il Centro Polispecialistico Canavesano di Rivarolo",
+    "scelta": "Rivarolo Canavese",
+    "telefono": "+39012428126",
+    "telefonoLabel": "0124 28126",
+    "orari": ""
+   },
+   {
+    "id": "vercelli",
+    "nome": "Casa della Salute",
+    "tipo": "Vercelli",
+    "indirizzo": "Via XX Settembre 20",
+    "cap": "13100",
+    "comune": "Vercelli",
+    "citta": "Vercelli",
+    "frase": "la Casa della Salute di Vercelli",
+    "scelta": "Vercelli",
+    "telefono": "+3901611828188",
+    "telefonoLabel": "0161 1828188",
+    "orari": ""
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Da quanto non fa un controllo?",
+  "testo": "Mi scriva che cosa ha notato e in quale studio preferisce venire.",
+  "whatsapp": "",
+  "telefono": "+393486288387",
+  "telefonoLabel": "348 628 8387",
+  "chiamaLabel": "il mio numero",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita oculistica",
+  "emailRichieste": "rimparato42@gmail.com",
+  "notaRichieste": "",
+  "calendario": {
+   "titolo": "Scelga lo studio e il giorno",
+   "intro": "Preparo io la mail con la Sua richiesta. Lei la rilegge e la invia.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita completa",
+    "Cataratta",
+    "Glaucoma",
+    "Macula e retina",
+    "Diabete",
+    "Laser per gli occhiali",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Visita completa": "una visita completa",
+    "Cataratta": "una cataratta",
+    "Glaucoma": "il glaucoma",
+    "Macula e retina": "un problema della macula o della retina",
+    "Diabete": "il controllo della retina per il diabete",
+    "Laser per gli occhiali": "il laser per togliere gli occhiali",
+    "Altro": "un problema agli occhi"
+   },
+   "luoghi": [
+    {
+     "nome": "Aosta",
+     "frase": "IRV Plus di Aosta"
+    },
+    {
+     "nome": "Banchette, vicino a Ivrea",
+     "frase": "il Centro Medico Aurora di Banchette"
+    },
+    {
+     "nome": "Strambino",
+     "frase": "il Centro Medico Artemisia di Strambino"
+    },
+    {
+     "nome": "Rivarolo Canavese",
+     "frase": "il Centro Polispecialistico Canavesano di Rivarolo"
+    },
+    {
+     "nome": "Vercelli",
+     "frase": "la Casa della Salute di Vercelli"
+    }
+   ],
+   "notaOrari": "Giorni e orari sono una proposta: quelli veri di ogni studio li conferma la segreteria.",
+   "notePlaceholder": "Per esempio da quando vede peggio, se porta occhiali o lenti, che farmaci prende",
+   "privacy": "",
+   "privacyTesto": "In questa anteprima i dati restano sul Suo dispositivo: servono solo a comporre la mail."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#EAF2FB",
+   "ink": "#0E1A2E",
+   "muted": "#4F6076",
+   "line": "#CFDCEA",
+   "brand": "#1F5FBF",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#FFC42E",
+   "deep": "#0E1A2E",
+   "deep-ink": "#C8D6E8",
+   "urgenza": "#D5352A"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&family=Heebo:wght@400;500;600&display=swap",
+  "fontTitoli": "Prompt",
+  "fontTesti": "Heebo",
+  "fontUi": "Heebo",
+  "favicon": "/imparato-rb8j/img/favicon.svg"
+ },
+ "repertorio": "La strada con la mongolfiera e la mappa con le montagne sono disegni realizzati per questa anteprima. I difetti della vista sono simulati.",
+ "articolo": {
+  "id": "visita-oculistica",
+  "categoria": "La visita",
+  "titolo": "Visita oculistica: che cosa succede, esame per esame",
+  "img": "/imparato-rb8j/img/q-visita.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+  "intro": "Appoggia il mento, guarda dentro lo strumento e in fondo a una strada c’è una mongolfiera. Prima è sfocata, poi diventa nitida da sola. Quasi tutte le visite cominciano così. Qui trova che cosa viene dopo, che cosa sentirà e come arrivare preparato.",
+  "sezioni": [
+   {
+    "titolo": "Prima degli strumenti, le domande",
+    "paragrafi": [
+     "Comincio sempre da quello che ha notato. Vede peggio da lontano o da vicino? Da un occhio solo o da tutti e due? È successo in mesi o da un giorno all’altro? La differenza conta: un calo lento fa pensare a una cosa, un calo improvviso a un’altra.",
+     "Poi le domande sulla salute. Il diabete e la pressione alta lasciano segni nella retina, spesso prima di dare disturbi. Alcune medicine, come il cortisone preso a lungo, possono alzare la pressione dell’occhio o favorire la cataratta. E se un genitore o un fratello ha il glaucoma, devo saperlo."
+    ]
+   },
+   {
+    "titolo": "La mongolfiera",
+    "paragrafi": [
+     "Lo strumento si chiama autorefrattometro. Manda nell’occhio una luce che non si vede, misura come torna indietro e calcola quanto l’occhio è miope, ipermetrope o astigmatico. L’immagine lontana serve a farLe rilassare la messa a fuoco: se guardasse qualcosa di vicino, la misura verrebbe sbagliata.",
+     "Dura pochi secondi per occhio e non fa niente. Lo stesso strumento misura anche la curva della cornea, un dato utile per le lenti a contatto e prima dell’intervento di cataratta.",
+     "Il numero che esce è un punto di partenza, non la ricetta degli occhiali. Quella si trova insieme."
+    ]
+   },
+   {
+    "titolo": "Meglio la uno o la due",
+    "paragrafi": [
+     "Si legge il tabellone con lenti diverse, un occhio alla volta. Io cambio lente e Lei mi dice quale va meglio. Molti hanno paura di sbagliare risposta. Non si può sbagliare, e «sono uguali» è una risposta utile: di solito vuol dire che ci siamo.",
+     "Se è stanco lo dica. Dopo molte lettere l’occhio si affatica e conviene fermarsi un momento. Meglio una pausa che un paio di occhiali con cui non si trova bene.",
+     "Per i bambini che non leggono ancora ci sono disegni al posto delle lettere, e gocce che bloccano per qualche ora la messa a fuoco. Senza quelle gocce un occhio giovane compensa da solo e nasconde il difetto."
+    ]
+   },
+   {
+    "titolo": "La lampada a fessura",
+    "paragrafi": [
+     "È il microscopio con cui guardo la parte davanti dell’occhio. Fa passare una lama di luce sottile, che taglia la cornea e il cristallino come una fetta. Così vedo se la superficie è secca o graffiata, se c’è un’infiammazione, e se il cristallino comincia a opacizzarsi, cioè se c’è una cataratta.",
+     "La luce è forte ma dura poco. A volte metto una goccia colorata di giallo: serve a far risaltare i punti in cui la superficie è rovinata. Se porta le lenti a contatto morbide le tolga prima, perché si macchiano."
+    ]
+   },
+   {
+    "titolo": "La pressione dell’occhio",
+    "paragrafi": [
+     "Si misura appoggiando per un istante un piccolo cono sulla cornea, dopo una goccia di anestetico. Lei vede una luce blu e non sente male. In altri strumenti c’è invece un soffio d’aria, che fa un po’ sobbalzare.",
+     "Sopra i 21 millimetri di mercurio il valore merita attenzione. Da solo però non basta a dire che c’è un glaucoma, e un valore normale non basta a escluderlo. Per questo guardo anche il nervo ottico e, quando serve, chiedo il campo visivo e l’OCT."
+    ]
+   },
+   {
+    "titolo": "Il fondo oculare",
+    "paragrafi": [
+     "È la parte in cui vedo la retina, i suoi vasi e il nervo ottico. Per guardarla bene spesso allargo la pupilla con delle gocce. Bruciano leggermente e fanno effetto in circa venti minuti.",
+     "Dopo, per alcune ore, la luce dà fastidio e da vicino si legge male. Non è il caso di mettersi alla guida. Venga accompagnato, oppure in treno o in autobus, e porti gli occhiali da sole.",
+     "Se ha il diabete questo esame non va saltato, anche se vede bene. La retinopatia diabetica all’inizio non dà nessun disturbo."
+    ]
+   },
+   {
+    "titolo": "Che cosa portare",
+    "paragrafi": [
+     "Non serve digiuno né altra preparazione. Queste cose, invece, fanno risparmiare tempo e a volte una seconda visita:"
+    ],
+    "elenco": [
+     "gli occhiali che usa, anche quelli vecchi o da lettura",
+     "la confezione delle lenti a contatto",
+     "l’elenco delle medicine, colliri compresi",
+     "le visite e gli esami degli occhi già fatti"
+    ],
+    "chiusura": "Se ha già un OCT o un campo visivo lo porti, anche se è di anni fa. Il confronto con il passato spesso dice più dell’esame di oggi."
+   },
+   {
+    "titolo": "Ogni quanto tornare",
+    "paragrafi": [
+     "Dipende dall’età. Fino a 40 anni, se vede bene, basta un controllo ogni 2-3 anni; se porta gli occhiali, uno all’anno. Dai 40 ogni 1-2 anni, dopo i 60 ogni anno. Con il diabete, la pressione alta o un glaucoma in famiglia gli intervalli si accorciano, di solito tra 6 e 12 mesi.",
+     "Ci sono però cose per cui non si aspetta nessun controllo: un calo improvviso della vista, lampi di luce, una pioggia di puntini neri, una tenda scura che scende, un occhio rosso che fa molto male. In questi casi si va subito in pronto soccorso."
+    ]
+   }
+  ],
+  "faq": [],
+  "cta": {
+   "titolo": "È il momento di un controllo?",
+   "testo": "Mi scriva da quanto tempo non fa una visita e se ha notato qualcosa.",
+   "bottone": "Prenoti la visita"
+  },
+  "tempoLettura": "5 minuti"
+ },
+ "blog": [
+  {
+   "id": "intervento-cataratta",
+   "categoria": "Cataratta",
+   "titolo": "Intervento di cataratta: le domande che mi fate più spesso",
+   "img": "/imparato-rb8j/img/q-cataratta.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "I colori si spengono, i fari di notte danno fastidio, gli occhiali nuovi non bastano più. La cataratta arriva piano, e spesso ci si abitua. Quando si comincia a parlare di intervento le domande sono quasi sempre le stesse. Ecco le mie risposte.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è la cataratta",
+     "paragrafi": [
+      "Dietro l’iride c’è una lente naturale, il cristallino. Con gli anni perde trasparenza: è un po’ come guardare da una finestra appannata. Non è una pellicola che cresce sull’occhio, e non si toglie con un collirio.",
+      "I segni più comuni sono la vista annebbiata, gli aloni attorno alle luci, i colori più gialli e spenti, la fatica a guidare di notte. A volte bisogna cambiare gli occhiali di continuo. In qualche caso si torna persino a leggere da vicino senza lenti, e sembra un miglioramento: spesso è la cataratta che avanza."
+     ]
+    },
+    {
+     "titolo": "Quando conviene operarsi",
+     "paragrafi": [
+      "Non quando la cataratta è «matura», come si diceva una volta. Conviene quando Le toglie qualcosa: guidare, leggere, lavorare, riconoscere le persone. Se la vede solo l’oculista e Lei sta bene, si può aspettare e ricontrollare.",
+      "Aspettare troppo, però, non aiuta. Una cataratta molto dura richiede più lavoro durante l’intervento e il recupero può essere più lento. Decidiamo insieme, dopo aver controllato anche la retina e il nervo ottico.",
+      "Se la cataratta è in tutti e due gli occhi si opera prima il peggiore, poi l’altro, di solito a distanza di qualche settimana. In mezzo gli occhi possono sembrare spaiati: uno vede i colori freddi e chiari, l’altro ancora giallini. È normale."
+     ]
+    },
+    {
+     "titolo": "Come si svolge",
+     "paragrafi": [
+      "L’intervento si chiama facoemulsificazione. Si fa un taglio piccolo sul bordo della cornea. Da lì passa uno strumento a ultrasuoni che frammenta il cristallino e lo aspira. Al suo posto si mette una lente artificiale, che resta lì.",
+      "Dura in genere tra i 15 e i 30 minuti. In ospedale però si resta qualche ora, per la preparazione e per il controllo prima di tornare a casa. Di solito non serve il ricovero. Si faccia accompagnare."
+     ]
+    },
+    {
+     "titolo": "Fa male?",
+     "paragrafi": [
+      "Di norma no. L’anestesia è locale: gocce, oppure in alcuni casi una puntura vicino all’occhio. Lei resta sveglio e può sentire una leggera pressione, vede luci e colori che si muovono. Se è molto agitato si può dare un calmante leggero.",
+      "Nei giorni dopo è normale un po’ di fastidio, come un granello di sabbia. Un dolore forte invece non è normale e va segnalato subito."
+     ]
+    },
+    {
+     "titolo": "Quale lente mettere",
+     "paragrafi": [
+      "Prima dell’intervento si misura l’occhio con la biometria, che serve a calcolare il potere della lente. Poi si sceglie il tipo. Le più usate sono queste:"
+     ],
+     "elenco": [
+      "monofocale, mette a fuoco a una sola distanza: di solito da lontano, e per leggere restano gli occhiali",
+      "torica, corregge anche l’astigmatismo",
+      "multifocale o a fuoco esteso, riduce l’uso degli occhiali ma di notte può dare aloni"
+     ],
+     "chiusura": "Non esiste la lente migliore per tutti. Dipende da com’è il Suo occhio, da che cosa fa durante il giorno e da quanto Le pesa un paio di occhiali."
+    },
+    {
+     "titolo": "Come vanno i giorni dopo",
+     "paragrafi": [
+      "La vista migliora in genere nel giro di alcuni giorni, e si assesta entro un mese. Gli occhiali nuovi si fanno alla fine, quando la misura è stabile.",
+      "Nelle prime settimane si mettono i colliri con regolarità, non ci si strofina l’occhio e si evitano sforzi intensi, piscina e polvere. Per la guida aspetti che glielo dica io al controllo.",
+      "Può farsi la doccia dal collo in giù da subito, e lavarsi i capelli all’indietro dopo qualche giorno, senza far entrare acqua e sapone. Leggere e guardare la televisione non fa danni."
+     ]
+    },
+    {
+     "titolo": "Quali sono i rischi",
+     "paragrafi": [
+      "È uno degli interventi più eseguiti e le complicazioni serie sono poco frequenti, ma esistono. Ci possono essere un’infezione, un aumento della pressione dell’occhio, un gonfiore della retina. Più di rado serve un secondo intervento.",
+      "Chiami subito, senza aspettare il controllo, se dopo l’operazione la vista peggiora, l’occhio diventa molto rosso o il dolore aumenta. Presi presto, questi problemi si curano molto meglio."
+     ]
+    },
+    {
+     "titolo": "Se ho anche un glaucoma o una maculopatia",
+     "paragrafi": [
+      "Con il glaucoma l’intervento si può fare, e a volte abbassa un poco la pressione dell’occhio. In certi casi si uniscono le due operazioni. La pressione va seguita con più attenzione nei giorni dopo.",
+      "Con la maculopatia bisogna essere onesti. Togliere la cataratta rende l’immagine più luminosa, ma non ripara la macula. Può valerne la pena lo stesso, purché le aspettative siano giuste. Prima si fa un OCT.",
+      "Lo stesso vale per il diabete: prima di operare controllo la retina, perché un gonfiore già presente può aumentare dopo l’intervento e va curato per tempo."
+     ]
+    },
+    {
+     "titolo": "La cataratta può tornare?",
+     "paragrafi": [
+      "La lente nuova non si opacizza. Dopo mesi o anni però può opacizzarsi la membrana sottile che la sostiene, e la vista torna annebbiata. Si chiama cataratta secondaria. Si risolve con un laser, in ambulatorio, in pochi minuti: la capsulotomia YAG.",
+      "Succede a molte persone, e non vuol dire che l’intervento sia andato male."
+     ]
+    }
+   ],
+   "faq": [],
+   "cta": {
+    "titolo": "Le hanno parlato di cataratta?",
+    "testo": "Mi scriva che cosa Le dà più fastidio e se ha già fatto degli esami.",
+    "bottone": "Prenoti una visita"
+   },
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "lasik-o-prk",
+   "categoria": "Laser",
+   "titolo": "Togliere gli occhiali con il laser: LASIK o PRK?",
+   "img": "/imparato-rb8j/img/q-laser.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "Due sigle, un solo scopo: cambiare la curva della cornea perché l’immagine cada nel punto giusto. Il laser è lo stesso. Cambia il modo in cui ci si arriva, e quindi i giorni dopo. Ma la prima domanda è un’altra: il Suo occhio è adatto?",
+   "sezioni": [
+    {
+     "titolo": "Che cosa fa il laser",
+     "paragrafi": [
+      "La cornea è la parte trasparente davanti all’occhio, e fa gran parte del lavoro di messa a fuoco. Il laser a eccimeri ne toglie uno strato di pochi millesimi di millimetro, nei punti calcolati. La miopia si corregge appiattendo il centro, l’ipermetropia curvandolo di più, l’astigmatismo rendendo la curva più regolare.",
+      "Si lavora solo sulla cornea. Tutto il resto dell’occhio rimane com’è: una persona molto miope resta a rischio per la retina anche dopo il laser, e i controlli del fondo oculare vanno fatti lo stesso.",
+      "È una correzione che non si annulla. Per questo gli esami prima dell’intervento sono la parte più importante, più del laser in sé. Se qualcuno Le propone una data senza averli fatti, si fermi."
+     ]
+    },
+    {
+     "titolo": "La LASIK",
+     "paragrafi": [
+      "Si crea un lembo sottile sulla cornea, come una piccola finestra. Si solleva, il laser lavora sotto, poi il lembo si riappoggia. Non servono punti. L’intervento dura circa 10-15 minuti per occhio, con anestesia in gocce.",
+      "Il recupero è rapido: spesso già il giorno dopo si vede bene. L’occhio può restare secco per settimane o mesi, a volte di più. E il lembo, anche guarito, resta un punto più delicato: chi fa sport di contatto deve saperlo.",
+      "Durante il laser deve solo fissare una luce. Lo strumento segue i piccoli movimenti dell’occhio e si ferma da solo se si sposta troppo. Per qualche secondo la vista si annebbia: è normale, succede quando si solleva il lembo."
+     ]
+    },
+    {
+     "titolo": "La PRK",
+     "paragrafi": [
+      "Qui non c’è nessun lembo. Si toglie lo strato più superficiale, l’epitelio, e il laser lavora subito sotto. Alla fine si mette una lente a contatto che protegge l’occhio per qualche giorno, finché l’epitelio ricresce.",
+      "I primi giorni sono più scomodi: da uno a tre giorni di bruciore, lacrime e fastidio alla luce. La vista torna più lentamente, di solito in una-tre settimane. In cambio si consuma meno tessuto, e per questo si preferisce spesso quando la cornea è sottile.",
+      "Conviene organizzarsi prima: qualche giorno senza computer e senza guida, gli occhiali da sole a portata di mano, qualcuno che accompagni ai controlli. Chi lavora al computer torna di solito dopo circa una settimana."
+     ]
+    },
+    {
+     "titolo": "Come si sceglie",
+     "paragrafi": [
+      "La scelta la fa soprattutto la Sua cornea, non la moda. Prima di decidere guardo queste cose:"
+     ],
+     "elenco": [
+      "lo spessore della cornea, con la pachimetria",
+      "la sua forma, davanti e dietro, con la topografia",
+      "la gradazione, che deve essere ferma da almeno un anno",
+      "quante lacrime ha l’occhio, con il test di Schirmer",
+      "la larghezza della pupilla al buio",
+      "la retina, con il fondo oculare"
+     ],
+     "chiusura": "Alla fine può uscire una delle due tecniche, oppure un no. Anche il no è un risultato utile."
+    },
+    {
+     "titolo": "Quando è meglio non farlo",
+     "paragrafi": [
+      "Ci sono situazioni in cui il laser è sconsigliato. La più importante è il cheratocono, una cornea che si assottiglia e si deforma: indebolirla ancora la peggiorerebbe. A volte è solo un sospetto nella topografia, ma basta per fermarsi.",
+      "Si rimanda in gravidanza e durante l’allattamento, se la gradazione cambia ancora e se c’è un’infezione dell’occhio. Alcune malattie autoimmuni e alcuni farmaci rallentano la guarigione. Anche un occhio molto secco va curato prima.",
+      "Sotto i vent’anni circa è quasi sempre presto, perché la miopia può ancora crescere."
+     ]
+    },
+    {
+     "titolo": "Che risultato aspettarsi",
+     "paragrafi": [
+      "La maggior parte delle persone vede bene senza occhiali nella vita di tutti i giorni. Non posso prometterlo a Lei prima di averLa visitata, e non posso escludere che resti un piccolo difetto. A volte si fa un ritocco.",
+      "Nei primi mesi di notte si possono vedere aloni attorno ai fari. Di solito si riducono, ma in qualcuno restano. Le complicazioni serie sono rare: infezioni, cicatrici, deformazione della cornea.",
+      "Dopo i 40-45 anni arriva la presbiopia, che non dipende dalla cornea. Chi si opera da giovane avrà comunque bisogno degli occhiali per leggere, come tutti."
+     ]
+    },
+    {
+     "titolo": "Prima e dopo",
+     "paragrafi": [
+      "Le lenti a contatto deformano leggermente la cornea. Vanno tolte prima degli esami: in genere alcuni giorni per le morbide, alcune settimane per le rigide. Glielo dico con precisione quando prenota.",
+      "Dopo l’intervento si usano colliri per settimane, occhiali da sole all’aperto e niente piscina finché non glielo dico io. I controlli dei primi giorni non si saltano, anche se Le sembra tutto a posto.",
+      "In montagna faccia attenzione doppia: la neve riflette molta luce ultravioletta. Dopo una PRK, soprattutto, nei primi mesi servono sempre occhiali buoni.",
+      "Tenga anche un paio di occhiali vecchi. Se dopo l’intervento resta un piccolo difetto possono servire per qualche settimana, soprattutto di notte. La misura definitiva si prende solo quando la cornea è ferma, dopo alcuni mesi."
+     ]
+    }
+   ],
+   "faq": [],
+   "cta": {
+    "titolo": "Vuole sapere se il Suo occhio è adatto?",
+    "testo": "Mi scriva la Sua gradazione e se porta le lenti a contatto.",
+    "bottone": "Prenoti una valutazione"
+   },
+   "tempoLettura": "5 minuti"
+  }
+ ]
+}
