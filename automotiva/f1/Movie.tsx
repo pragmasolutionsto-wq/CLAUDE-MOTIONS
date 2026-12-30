@@ -262,28 +262,13 @@ const Punch: React.FC<{f: Any}> = ({f}) => {
   );
 };
 
-// estratto telecamera: etichetta sopra il riquadro e conteggio delle auto che escono, sotto
+// estratto telecamera: una sola scritta sobria sotto il riquadro, ferma
 const Cam: React.FC<{f: Any}> = ({f}) => {
   const {lt, d} = useLT();
-  const a = eBack(prog(lt, 0.05, 0.3), 1.7);
-  const out = eI3(prog(lt, d - 0.14, d));
-  const k = (f.items as Any[]).reduce((q: number, it: Any[], i: number) => (lt >= it[1] - f.s ? i : q), -1);
-  const at = k >= 0 ? f.items[k][1] - f.s : 0;
-  const p = eBack(prog(lt, at, at + 0.2), 2.4);
-  const blink = Math.floor(lt * 2) % 2 === 0;
+  const o = prog(lt, 0.1, 0.35) * (1 - prog(lt, d - 0.15, d));
   return (
-    <AbsoluteFill style={{opacity: 1 - out}}>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 372, display: 'flex', justifyContent: 'center', opacity: a > 0 ? 1 : 0, transform: `scale(${lerp(1.6, 1, a)}) rotate(-2deg)`}}>
-        <div style={{transform: 'skewX(-12deg)', background: ORO, padding: '10px 34px 12px', boxShadow: '10px 10px 0 rgba(0,0,0,.55)'}}>
-          <div style={{transform: 'skewX(12deg)', display: 'flex', alignItems: 'center', gap: 18, fontFamily: DISPLAY, fontStretch: '112%', fontWeight: 900, fontSize: 62, color: NERO, whiteSpace: 'nowrap'}}>
-            <div style={{width: 26, height: 26, borderRadius: 13, background: '#C8102E', opacity: blink ? 1 : 0.25}} />
-            {f.label}
-          </div>
-        </div>
-      </div>
-      {k >= 0 ? (
-        <div style={{position: 'absolute', left: 0, right: 0, top: 1190, textAlign: 'center', transform: `rotate(-3deg) skewX(-6deg) scale(${lerp(2.2, 1, p)})`, fontFamily: DISPLAY, fontStretch: '114%', fontWeight: 900, fontSize: f.items[k][0].length > 8 ? 124 : 180, lineHeight: 1, letterSpacing: -4, color: k === f.items.length - 1 ? ORO_ACCESO : BIANCO, textShadow: k === f.items.length - 1 ? extrude(12) : OUT, whiteSpace: 'nowrap', filter: p < 0.9 ? `blur(${(1 - p) * 12}px)` : 'none'}}>{f.items[k][0]}</div>
-      ) : null}
+    <AbsoluteFill style={{opacity: o}}>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 1158, textAlign: 'center', fontFamily: DISPLAY, fontStretch: '112%', fontWeight: 900, fontSize: 64, letterSpacing: 6, color: BIANCO, textShadow: '0 4px 14px rgba(0,0,0,.9)', whiteSpace: 'nowrap'}}>{f.label}</div>
     </AbsoluteFill>
   );
 };

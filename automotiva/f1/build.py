@@ -67,6 +67,7 @@ rets = [b['e'] for b in B if b['e'] < total - 0.05]
 
 c0 = S(cc)
 fx = [
+    dict(k='cam', s=c0, e=E_(cc + 2), label='VIDEO VERO'),
     dict(k='title', s=S(ti) + 0.03, e=S(cv), a='ALFA MiTo', b='VELOCE', tags=[]),
     dict(k='num', s=S(cv) + 0.05, e=E_(cv), n=170, unit='CV', label='POTENZA', frm=60),
     dict(k='stack', s=S(tct) + 0.05, e=E_(tct), items=[['CAMBIO AUTOMATICO', S(tct) + 0.05], ['TCT', W(tct, 'TCT') - 0.05]]),
