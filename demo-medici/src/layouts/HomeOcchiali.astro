@@ -1,0 +1,134 @@
+---
+// Layout "occhiali" (prima demo: Dott. Gian Piero Lozzi, dermatologo, Viterbo, Montefiascone e Roma).
+// Il suo ritratto in bianco e nero sul verde del logo; gli occhiali tondi di tartaruga sono l'unica cosa a colori, si staccano dal viso (scripts/occhiali.ts) e nelle due lenti si vede la pelle (scripts/derma.ts).
+// Maven Pro + Fira Sans, verde acqua, nero e marrone tartaruga. Prefisso CSS oz-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[]; const luoghi = x.sedi.luoghi as any[];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Con la lente', '#come-lavoro'], ['Tre macchie', '#macchie'], ['Quanti nei', '#nei'], ['Bambini', '#bambini'], ['Laser', '#laser'], ['Chi sono', '#chi-sono'], ['Studi', '#sedi']]; const h2 = 'oz-h2 font-head';
+const rischi = [['chiara', 'Mi scotto facilmente'], ['bolle', 'Da piccolo ho preso scottature con le bolle'], ['famiglia', 'Un melanoma in famiglia'], ['mio', 'Ho già avuto un melanoma'], ['difese', 'Prendo farmaci che abbassano le difese'], ['cambia', 'Un neo è cambiato da poco']];
+const zone = [['viso', 'Viso e collo'], ['braccia', 'Braccia e mani'], ['gambe', 'Gambe e piedi'], ['davanti', 'Petto e pancia'], ['dietro', 'Schiena e sedere']];
+// nei sparsi sulla fascia color pelle, sempre gli stessi
+let s = 11; const r = () => ((s = (s * 16807) % 2147483647) / 2147483647); const nei = Array.from({ length: 130 }, () => ({ x: (r() * 100).toFixed(2), y: (r() * 100).toFixed(2), d: (6 + r() * r() * 18).toFixed(1), k: Math.floor(r() * 4), g: Math.floor(r() * 180), e: (0.72 + r() * 0.28).toFixed(2) }));
+const mappa: Record<string, [number, number]> = { montefiascone: [322, 163], viterbo: [374, 283], roma: [614, 763] };
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="oz-head sticky z-40 h-16" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="oz-nome font-head shrink-0" aria-label="Dott. Gian Piero Lozzi, inizio pagina">Gian Piero Lozzi<small>Dermatologo</small></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16.5px] xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn oz-nero !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="oz">
+    <section class="oz-scena" data-scena id="come-lavoro"><div class="oz-palco" data-palco>
+      <div class="oz-hero" data-hero-section data-pannello>
+        <h1 class="oz-h1 font-head"><span class="oz-riga"><span data-riga>Guardi la pelle</span></span> <span class="oz-riga"><span data-riga>con i miei</span></span> <span class="oz-riga"><span data-riga>occhiali.</span></span></h1>
+        <p data-entra>{x.hero.testo}</p><div class="oz-az" data-entra><a class="btn oz-nero" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="oz-link" href="#sedi">I tre studi</a></div>
+      </div>
+      <div class="oz-foto" data-foto><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1047" height="1368" fetchpriority="high" /><img class="oz-sopra" data-sopra src={`${I}occhiali.webp`} alt="" width="1047" height="1368" /></div>
+      <canvas class="oz-pelle" data-c-pelle role="img" aria-label="La pelle vista attraverso le due lenti degli occhiali"></canvas><canvas class="oz-tre" data-c-occhiali aria-hidden="true"></canvas>
+      <p class="oz-et" data-et="0" aria-hidden="true"></p><p class="oz-et" data-et="1" aria-hidden="true"></p>
+      <div class="oz-carta" data-carta>
+        <ol class="oz-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}v-${i}.webp`} alt={`${t.sx}, ${t.dx}`} width="1200" height="600" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+        <div class="oz-linea">{passi.map((t, i) => <button type="button" data-vai={i}>{t.br}</button>)}</div>
+      </div>
+    </div></section>
+
+    <!-- TRE MACCHIE -->
+    <section class="oz-macchie" id="macchie" aria-labelledby="t-mac" data-macchie>
+      <div class="oz-largo oz-due"><h2 id="t-mac" class={h2}>Quale toglierei?</h2><p>Trascini la lente sopra le macchie e scelga. A volte la risposta è nessuna.</p></div>
+      <div class="oz-pelle3" data-campo><canvas data-c-mac role="img" aria-label="Tre macchie sulla pelle. La lente mostra come appaiono al dermatoscopio"></canvas><img data-riserva hidden src={`${I}m-0.webp`} alt="Tre macchie viste con il dermatoscopio" width="1500" height="560" loading="lazy" /><i class="oz-lente" data-lente></i></div>
+      <div class="oz-largo oz-gioco"><div class="oz-scelte" role="group" aria-label="Quale toglierei">{['La prima', 'La seconda', 'La terza', 'Nessuna'].map((t, i) => <button type="button" class="font-head" data-sc={i} aria-pressed="false">{t}</button>)}</div>
+        <div><p class="oz-esito" data-ma-t aria-live="polite">Prova 1 di 4. Le guardi tutte e tre, prima di decidere.</p><div class="oz-az"><button type="button" class="btn oz-nero" data-ma-n hidden>Altre tre macchie</button><a class="oz-link" data-ma-p hidden href="#prenota" data-motivo="Neo da far vedere">Ho un neo da far vedere</a></div></div></div>
+      <p class="oz-largo oz-nota">Qui le macchie sono da manuale. Quelle vere spesso lasciano un dubbio, e il dubbio si toglie con la visita.</p>
+    </section>
+
+    <!-- QUANTI NEI -->
+    <section class="oz-nei" id="nei" aria-labelledby="t-nei" data-nei><div class="oz-sparsi" aria-hidden="true">{nei.map((n) => <i data-k={n.k} style={`left:${n.x}%;top:${n.y}%;width:${n.d}px;height:${(+n.d * +n.e).toFixed(1)}px;rotate:${n.g}deg`}></i>)}</div>
+      <div class="oz-largo oz-nei__g"><div class="oz-foglio"><h2 id="t-nei" class={h2}>Conti i nei sul braccio destro</h2>
+        <label class="oz-conta"><b class="font-head"><output data-ne-n>9</output></b><span>nei sul braccio destro, dalla spalla al polso</span><input type="range" min="0" max="20" value="9" data-ne-r aria-label="Nei sul braccio destro" /></label>
+        <fieldset class="oz-rischi"><legend class="sr-only">Altre cose che contano</legend>{rischi.map(([k, t]) => <label><input type="checkbox" data-ri={k} /><span>{t}</span></label>)}</fieldset></div>
+        <div class="oz-foglio oz-foglio--n"><p class="oz-ogni font-head" data-ne-q aria-live="polite"></p><p data-ne-t></p><p data-ne-d></p><div class="oz-az"><a class="btn oz-verde" href="#prenota" data-motivo="Mappatura dei nei" data-ne-m>Prenoti la mappatura</a><a class="oz-link" href={`/${m.slug}/articolo`}>Come si svolge</a></div>
+          <p class="oz-fonte">La scorciatoia del braccio viene da uno studio inglese su 3.594 gemelle, uscito nel 2015 sul British Journal of Dermatology. È un’indicazione e non sostituisce la visita.</p></div></div>
+    </section>
+
+    <!-- FOTO COL TELEFONO -->
+    <section class="oz-tel" id="foto" aria-labelledby="t-tel" data-telefono><div class="oz-largo oz-tel__g">
+      <div><h2 id="t-tel" class={h2}>Come si fotografa un neo</h2><p>Nel 2005, con i colleghi di Graz, ho provato a capire se le foto dei primi telefonini bastassero per una visita a distanza. Oggi i telefoni sono migliori, gli errori sono gli stessi. Provi.</p>
+        <label class="oz-cursore"><span>Distanza <b data-te-c>30 cm</b></span><input type="range" min="4" max="45" value="30" data-te-d aria-label="Distanza del telefono in centimetri" /></label>
+        <div class="oz-luci" role="group" aria-label="Luce">{[['finestra', 'Vicino a una finestra'], ['lampada', 'Sotto una lampada'], ['flash', 'Con il flash']].map(([k, t], i) => <button type="button" data-luce={k} aria-pressed={i === 1 ? 'true' : 'false'}>{t}</button>)}</div>
+        <div class="oz-spunte"><label><input type="checkbox" data-te-m /><span>Metto una moneta accanto</span></label><label><input type="checkbox" data-te-g /><span>Appoggio i gomiti</span></label></div></div>
+      <div class="oz-cell"><div class="oz-cell__s"><canvas data-c-tel role="img" aria-label="Il neo come lo vede il telefono"></canvas><img data-riserva hidden src={`${I}f-0.webp`} alt="Un neo fotografato bene, con una moneta accanto" width="600" height="960" loading="lazy" /><i data-lampo></i></div><button type="button" class="oz-scatto" data-te-s aria-label="Scatti la foto"></button></div>
+      <div class="oz-tel__r" aria-live="polite"><p class="oz-h3 font-head" data-te-t>Regoli e scatti.</p><ul data-te-l></ul><p class="oz-nota">Una foto serve a confrontare nel tempo o a decidere se anticipare la visita. Una macchia che cambia va vista dal vivo.</p></div>
+    </div></section>
+
+    <!-- BAMBINI: QUANTA CREMA -->
+    <section class="oz-crema" id="bambini" aria-labelledby="t-cre" data-crema><div class="oz-largo oz-crema__g">
+      <div class="oz-crema__t"><h2 id="t-cre" class={h2}>Quanta crema serve davvero</h2><p>Con la dermatite atopica quasi tutti ne mettono troppo poca. La misura è una striscia lunga come la punta del Suo dito indice.</p>
+        <div class="oz-eta" role="group" aria-label="Età">{x.eta.map((e: any, i: number) => <button type="button" data-eta={i} aria-pressed={i === 1 ? 'true' : 'false'}>{e.n}</button>)}</div>
+        <div class="oz-zone" role="group" aria-label="Zone da trattare">{zone.map(([k, t], i) => <button type="button" data-zona={k} aria-pressed={i === 1 ? 'true' : 'false'}>{t}</button>)}</div></div>
+      <div class="oz-figura"><canvas data-c-fig role="img" aria-label="Figura del corpo con le zone scelte colorate"></canvas><img data-riserva hidden src={`${I}b-0.webp`} alt="Figura di un bambino con le braccia colorate" width="700" height="1000" loading="lazy" /></div>
+      <div class="oz-crema__r"><p class="oz-ogni font-head" aria-live="polite" data-cr-n></p><p data-cr-t></p><div class="oz-dita" data-cr-d aria-hidden="true"></div><div class="oz-az"><a class="btn oz-nero" href="#prenota" data-motivo="Pelle dei bambini">Prenoti per un bambino</a><a class="oz-link" href={`/${m.slug}/blog/dermatite-bambino`}>Legga l’articolo</a></div><p class="oz-nota">Vale per le creme al cortisone prescritte dal medico. Quale crema e per quanti giorni lo decide la visita.</p></div>
+    </div></section>
+
+    <!-- LASER -->
+    <section class="oz-laser" id="laser" aria-labelledby="t-las" data-laser><div class="oz-largo oz-laser__g">
+      <div class="oz-tatto"><canvas data-c-tat role="img" aria-label="Un tatuaggio con nero, rosso, verde e giallo, che schiarisce seduta dopo seduta"></canvas><img data-riserva hidden src={`${I}t-0.webp`} alt="Un tatuaggio a colori" width="900" height="900" loading="lazy" /></div>
+      <div><h2 id="t-las" class={h2}>Il verde è l’ultimo ad andarsene</h2><p data-la-t aria-live="polite">Cuore rosso, foglie verdi, nastro giallo, contorno nero. Ogni colore risponde al laser a modo suo. Cominci dalla prima seduta.</p>
+        <p class="oz-mese font-head"><span data-la-s>Prima di cominciare</span><small data-la-m></small></p>
+        <div class="oz-az"><button type="button" class="btn oz-verde" data-la-b>Faccia una seduta</button><button type="button" class="oz-link" data-la-z hidden>Ricominci</button></div>
+        <ul class="oz-inchiostri">{[['r', 'Nero', '#12181B'], ['g', 'Rosso', '#C32028'], ['b', 'Verde', '#2C6F57'], ['a', 'Giallo', '#E8A93C']].map(([k, t, c]) => <li><span>{t}</span><i><b data-ink={k} style={`background:${c}`}></b></i></li>)}</ul>
+        <p class="oz-nota">È un esempio. Il numero di sedute cambia con la profondità dell’inchiostro, la zona e la pelle, e a volte resta un’ombra. Non si fa sulla pelle abbronzata.</p><a class="oz-link inline-block mt-4" href="#prenota" data-motivo="Tatuaggi e macchie con il laser">Mi faccia vedere il Suo</a></div>
+    </div></section>
+
+    <!-- DI CHE COSA MI OCCUPO -->
+    <section class="oz-aree" id="aree" aria-labelledby="t-aree"><div class="oz-largo"><h2 id="t-aree" class={h2}>Di che cosa mi occupo</h2>
+      <ul>{x.aree.map((a: any) => <li><h3 class="font-head">{a.n}</h3><p>{a.t}</p><div class="oz-az">{a.a && <a class="oz-link" href={`/${m.slug}/${a.a}`}>Legga</a>}<a class="oz-link" href="#prenota" data-motivo={a.m} aria-label={`Prenoti: ${a.n}`}>Prenoti</a></div></li>)}</ul></div></section>
+
+    <!-- CHI SONO -->
+    <section class="oz-chi" id="chi-sono" aria-labelledby="t-chi"><div class="oz-largo oz-chi__g">
+      <figure><img src={foto.colore} alt="Il Dott. Gian Piero Lozzi con camicia azzurra e cardigan marrone, a braccia conserte" width="1078" height="1228" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2}>{x.bio.titolo}</h2>{x.bio.paragrafi.map((p: string) => <p>{p}</p>)}
+        <h3 class="oz-h3 font-head">Quattro lavori che ho firmato</h3><ul>{x.bio.pub.map((p: any) => <li><b>{p.a}</b><span>{p.t}<small>{p.r}</small></span></li>)}</ul></div>
+    </div></section>
+
+    <!-- STUDI -->
+    <section class="oz-sedi" id="sedi" aria-labelledby="t-sedi" data-sedi><div class="oz-largo oz-sedi__g">
+      <div><h2 id="t-sedi" class={h2}>Tre studi, lungo la Cassia</h2>
+        {luoghi.map((l, i) => <div class="oz-sede" data-scheda={l.id} data-on={i === 1 ? '' : undefined}><button type="button" class="font-head" data-luogo={l.id} aria-pressed={i === 1 ? 'true' : 'false'}>{l.comune}</button>
+          <div><p><b>{l.nome}</b><br />{l.indirizzo}, {l.cap} {l.comune}{l.dettaglio && <><br />{l.dettaglio}</>}</p><a class="oz-num font-head" href={telHref(l.telefono)}>{l.telefonoLabel}</a><div class="oz-az"><a class="btn oz-nero" href="#prenota" data-sede={l.scelta}>Prenoti qui</a><a class="oz-link" href={mapsHref(l.indirizzo, l.comune)} target="_blank" rel="noopener">Come arrivare</a></div></div></div>)}</div>
+      <div class="oz-carta2"><svg viewBox="60 0 740 850" role="img" aria-label="Mappa da Montefiascone a Roma, con il lago di Bolsena, il lago di Vico, il lago di Bracciano e la via Cassia">
+        <path d="M0 400L40 430 74 480 100 545 140 610 172 672 240 700 300 728 348 750 400 800 444 860H0z" fill="#BFE6DF" /><g fill="#5CC6B6"><path d="M244 42c34 2 56 26 56 58s-20 58-54 60-58-24-58-60 22-60 56-58z" /><path d="M422 360c12 0 20 8 20 20s-9 20-21 19-18-9-18-20 8-19 19-19z" /><path d="M468 540c26-2 44 14 46 38s-16 42-42 43-46-14-46-39 18-40 42-42z" /></g>
+        <path d="M577 240C600 300 640 330 660 400S720 500 716 560 700 640 680 700 640 740 646 780 620 830 600 860" fill="none" stroke="#5CC6B6" stroke-width="7" /><path d="M655 716c46 0 84 38 84 84v60H571v-60c0-46 38-84 84-84z" fill="#D5E3E0" />
+        <path data-strada d="M285 -10C284 30 296 60 304 90S314 140 322 163 352 240 374 283 340 340 340 380 420 420 457 453 500 480 525 503 560 620 585 700 604 740 614 763" fill="none" stroke="#0E1F1D" stroke-width="5" stroke-linecap="round" />
+        <g font-family="Fira Sans" font-size="21" fill="#2F5F57"><text x="244" y="108" text-anchor="middle" fill="#0E1F1D">Bolsena</text><text x="452" y="384">Lago di Vico</text><text x="470" y="650" text-anchor="middle">Bracciano</text><text x="94" y="760">Tirreno</text><text x="560" y="566" fill="#0E1F1D">via Cassia</text></g>
+        {luoghi.map((l) => { const [X, Y] = mappa[l.id]; return <g class="oz-pt" data-pt={l.id}><circle cx={X} cy={Y} r="9" fill="#0E1F1D" /><text x={X + 62} y={Y + 9} font-family="Maven Pro" font-weight="700" font-size="29" fill="#0E1F1D">{l.comune}</text></g>; })}
+        <g data-occhio style="transform:translate(374px,283px)"><circle r="42" fill="none" stroke="#7A3C14" stroke-width="11" /><circle r="48" fill="none" stroke="#2B1107" stroke-width="2.500" /><path d="M-32 32L-74 76" stroke="#7A3C14" stroke-width="13" stroke-linecap="round" /></g></svg></div>
+    </div></section>
+
+    <div class="stile-oz"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="oz-largo">
+      <h2 id="t-art" class={h2} data-reveal>Tre cose che spiego spesso</h2>
+      <div class="oz-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1200" height="800" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="oz-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="oz-ig"><img src={p.immagine} alt="" width="900" height="900" loading="lazy" /><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="oz-ig oz-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="oz-fine" data-cta-finale><div class="oz-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="oz-az mt-7"><a href="#prenota" class="btn oz-nero"><Icona nome="calendario" /> Prepari la telefonata</a><a href="#sedi" class="oz-link">I numeri dei tre studi</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="oz-dati" set:html={JSON.stringify({ slug: m.slug, passi: passi.map((p) => [p.sx, p.dx]), giri: x.giri, eta: x.eta })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/lozzi.ts';</script>
+</Base>

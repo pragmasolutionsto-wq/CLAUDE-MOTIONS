@@ -87,8 +87,8 @@ void main(){vec2 x=vec2(gl_FragCoord.x-R.x*.5,R.y-gl_FragCoord.y)/R.y;float H=78
   b*=mix(1.12,.74,(r-r0)/(r1-r0));b*=ss(.66,.645,abs(th))*ss(r1,r1-1.5,r)*ss(r0,r0+.8,r);b=pow(clamp(b,0.,1.),.94);b=b/(b+.42)*1.42;o=vec4(b*vec3(.93,.97,1.)+vec3(.012,.018,.04),1.);}`;
 export class Ottica {
   ok = false; scala = 1; private gl!: WebGL2RenderingContext; private pr!: WebGLProgram; private U = new Map<string, WebGLUniformLocation | null>(); private t0 = performance.now(); private lento = 0; private tx: WebGLTexture | null = null;
-  constructor(public canvas: HTMLCanvasElement, fs: string, private lato = 620) {
-    const gl = canvas.getContext('webgl2', { alpha: false, antialias: false, powerPreference: 'high-performance' }); if (!gl) return; this.gl = gl;
+  constructor(public canvas: HTMLCanvasElement, fs: string, private lato = 620, trasparente = false) {
+    const gl = canvas.getContext('webgl2', { alpha: trasparente, antialias: false, powerPreference: 'high-performance' }); if (!gl) return; this.gl = gl;
     const s = (t: number, c: string) => { const h = gl.createShader(t)!; gl.shaderSource(h, c); gl.compileShader(h); if (!gl.getShaderParameter(h, gl.COMPILE_STATUS)) console.warn(gl.getShaderInfoLog(h)); return h; };
     const p = (this.pr = gl.createProgram()!); gl.attachShader(p, s(gl.VERTEX_SHADER, VS)); gl.attachShader(p, s(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) return; gl.useProgram(p);
     gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW); const a = gl.getAttribLocation(p, 'a'); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0); this.ok = true; this.misura();
@@ -97,6 +97,8 @@ export class Ottica {
   set(n: string, ...v: number[]) { if (!this.ok) return; const { gl } = this, l = this.u(n); if (v.length === 1) gl.uniform1f(l, v[0]); else if (v.length === 2) gl.uniform2f(l, v[0], v[1]); else gl.uniform3f(l, v[0], v[1], v[2]); }
   /** Carica una maschera quadrata RGBA (usata dal colposcopio). */
   maschera(c: HTMLCanvasElement) { if (!this.ok) return; const { gl } = this; if (!this.tx) { this.tx = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, this.tx); for (const k of [gl.TEXTURE_MIN_FILTER, gl.TEXTURE_MAG_FILTER]) gl.texParameteri(gl.TEXTURE_2D, k, gl.LINEAR); for (const k of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, k, gl.CLAMP_TO_EDGE); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true); } gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, c); }
+  /** Come maschera(), ma da un array RGBA gia' con la prima riga in basso: i quattro canali restano indipendenti (niente alfa premoltiplicato). */
+  dati(d: Uint8Array, n: number) { if (!this.ok) return; const { gl } = this; if (!this.tx) { this.tx = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, this.tx); for (const k of [gl.TEXTURE_MIN_FILTER, gl.TEXTURE_MAG_FILTER]) gl.texParameteri(gl.TEXTURE_2D, k, gl.LINEAR); for (const k of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, k, gl.CLAMP_TO_EDGE); } gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, n, n, 0, gl.RGBA, gl.UNSIGNED_BYTE, d); }
   misura() { if (!this.ok) return; const c = this.canvas, r = { width: c.clientWidth, height: c.clientHeight }; if (!r.width) return; const h = Math.min(this.lato, r.height * Math.min(1.5, devicePixelRatio)) * this.scala; c.height = Math.round(h); c.width = Math.round((h * r.width) / r.height); this.gl.viewport(0, 0, c.width, c.height); }
   disegna(ms = 16) { if (!this.ok) return; if (ms > 48) this.lento++; else this.lento = Math.max(0, this.lento - 1); if (this.lento > 8 && this.scala > 0.45) { this.scala *= 0.8; this.lento = 0; this.misura(); } this.set('R', this.canvas.width, this.canvas.height); this.set('T', ((performance.now() - this.t0) / 1000) % 600); this.gl.drawArrays(this.gl.TRIANGLES, 0, 3); }
 }

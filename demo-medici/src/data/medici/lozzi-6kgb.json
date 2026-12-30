@@ -1,0 +1,696 @@
+{
+ "slug": "lozzi-6kgb",
+ "layout": "occhiali",
+ "sitoOrigine": "https://gplozzi.it/new/",
+ "titolo": "Dott.",
+ "nome": "Gian Piero Lozzi",
+ "specialita": "Dermatologia",
+ "firma": "Dermatologo",
+ "citta": "Viterbo, Montefiascone e Roma",
+ "meta": {
+  "title": "Dott. Gian Piero Lozzi · Dermatologo a Viterbo, Montefiascone e Roma",
+  "description": "Dermatologo a Viterbo, Montefiascone e Roma. Mappatura dei nei con videodermatoscopia, chirurgia dermatologica, pelle dei bambini, laser per tatuaggi e macchie."
+ },
+ "brand": {
+  "header": "testo",
+  "logo": null,
+  "logoChiaro": null,
+  "logoAlt": "Dott. Gian Piero Lozzi, dermatologo"
+ },
+ "foto": {
+  "ritratto": "/lozzi-6kgb/img/lozzi.webp",
+  "colore": "/lozzi-6kgb/img/lozzi-colore.webp",
+  "volto": "/lozzi-6kgb/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Gian Piero Lozzi con gli occhiali tondi di tartaruga, la testa inclinata"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Guardi la pelle con i miei occhiali.",
+  "testo": "Sono dermatologo a Viterbo, Montefiascone e Roma. Scorra: Le faccio vedere quello che cerco io in un neo.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaChiama": "Chiami",
+  "box": {
+   "motivi": [
+    "Mappatura dei nei",
+    "Neo da far vedere",
+    "Neo da togliere",
+    "Pelle dei bambini",
+    "Dermatite o prurito",
+    "Unghie e capelli",
+    "Tatuaggi e macchie con il laser",
+    "Medicina estetica",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Mappatura dei nei": "la mappatura dei nei",
+    "Neo da far vedere": "un neo da far vedere",
+    "Neo da togliere": "un neo da togliere",
+    "Pelle dei bambini": "un problema di pelle di un bambino",
+    "Dermatite o prurito": "una dermatite",
+    "Unghie e capelli": "un problema di unghie o capelli",
+    "Tatuaggi e macchie con il laser": "il laser per un tatuaggio o delle macchie",
+    "Medicina estetica": "un trattamento di medicina estetica",
+    "Altro": "un problema della pelle"
+   }
+  }
+ },
+ "passi": [
+  {
+   "br": "Occhio nudo",
+   "titolo": "Sette macchie, tutte marroni",
+   "testo": "A occhio nudo si assomigliano. Una di queste però va tolta, e da qui non si capisce quale.",
+   "sx": "A occhio nudo",
+   "dx": "A occhio nudo"
+  },
+  {
+   "br": "La lente",
+   "titolo": "Appoggio la lente e il riflesso sparisce",
+   "testo": "La stessa macchia, due volte. Con il dermatoscopio compaiono puntini chiari e tappi scuri: è una cheratosi seborroica. Brutta da vedere, ma innocua.",
+   "sx": "A occhio nudo",
+   "dx": "Con il dermatoscopio"
+  },
+  {
+   "br": "L’ordine",
+   "titolo": "Cerco l’ordine",
+   "testo": "Un neo tranquillo ha una rete regolare. Nell’altra macchia la rete si spezza, i colori sono tanti e c’è un’area grigio-azzurra. Può essere un melanoma: si toglie.",
+   "sx": "Neo",
+   "dx": "Sospetto melanoma"
+  },
+  {
+   "br": "Il colore",
+   "titolo": "Il colore dice quanto è profondo",
+   "testo": "Il pigmento è sempre marrone. In superficie sembra nero, più giù marrone, in fondo diventa azzurro. Scorra e lo guardi scendere.",
+   "sx": "Vista da sopra",
+   "dx": "La pelle di taglio"
+  },
+  {
+   "br": "La memoria",
+   "titolo": "Il computer si ricorda",
+   "testo": "Segna i punti scuri e quelli azzurri, misura e conserva l’immagine. Al controllo dopo le metto una accanto all’altra: un millimetro in più si vede.",
+   "sx": "Neo",
+   "dx": "Sospetto melanoma"
+  }
+ ],
+ "giri": [
+  {
+   "k": [
+    0,
+    5,
+    1
+   ],
+   "e": 1,
+   "ok": "Sì. Rete spezzata, tanti colori, un’area grigio-azzurra. Va tolta e analizzata.",
+   "no": "Questa era la seconda: rete spezzata, tanti colori, un’area grigio-azzurra. Le altre sono un neo e una cheratosi, innocui."
+  },
+  {
+   "k": [
+    2,
+    3,
+    4
+   ],
+   "e": 2,
+   "ok": "Sì. È rosa e sembra poca cosa, ma ha piccoli vasi a ramo: è il carcinoma basocellulare, il tumore della pelle più comune. Quasi mai va lontano, ma va curato.",
+   "no": "È la terza. Rosa, quasi niente, ma con piccoli vasi a ramo: è il carcinoma basocellulare. La macchia rossa è un angioma, l’altra un dermatofibroma."
+  },
+  {
+   "k": [
+    7,
+    0,
+    6
+   ],
+   "e": 3,
+   "ok": "Giusto, nessuna. L’azzurra fa paura, ma se è lì uguale da anni è di solito un neo blu, benigno. Se è comparsa da poco, invece, si toglie.",
+   "no": "Nessuna delle tre. Quella azzurra fa paura, ma se è lì uguale da anni è di solito un neo blu. Le altre sono una lentigo e un neo."
+  },
+  {
+   "k": [
+    5,
+    6,
+    1
+   ],
+   "e": 0,
+   "ok": "Sì. A occhio nudo somiglia alla terza, che è una cheratosi. Con la lente non si confondono più.",
+   "no": "Era la prima. A occhio nudo somiglia alla terza, che è una cheratosi innocua. Con la lente non si confondono più."
+  }
+ ],
+ "eta": [
+  {
+   "n": "3-6 mesi",
+   "a": 0.4,
+   "f": [
+    1,
+    1,
+    1.5,
+    1,
+    1.5
+   ]
+  },
+  {
+   "n": "1-2 anni",
+   "a": 1.5,
+   "f": [
+    1.5,
+    1.5,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "n": "3-5 anni",
+   "a": 4,
+   "f": [
+    1.5,
+    2,
+    3,
+    3,
+    3.5
+   ]
+  },
+  {
+   "n": "6-10 anni",
+   "a": 8,
+   "f": [
+    2,
+    2.5,
+    4.5,
+    3.5,
+    5
+   ]
+  },
+  {
+   "n": "Adulto",
+   "a": 24,
+   "f": [
+    2.5,
+    4,
+    8,
+    7,
+    7
+   ]
+  }
+ ],
+ "aree": [
+  {
+   "n": "Nei e melanoma",
+   "t": "Mappatura con videodermatoscopia digitale, immagini conservate per i controlli successivi.",
+   "m": "Mappatura dei nei",
+   "a": "articolo"
+  },
+  {
+   "n": "Chirurgia dermatologica",
+   "t": "Asportazione di nei, carcinomi e altre lesioni, con esame istologico.",
+   "m": "Neo da togliere",
+   "a": "blog/togliere-un-neo"
+  },
+  {
+   "n": "Pelle dei bambini",
+   "t": "Dermatite atopica, nei dalla nascita, verruche, macchie.",
+   "m": "Pelle dei bambini",
+   "a": "blog/dermatite-bambino"
+  },
+  {
+   "n": "Dermatologia generale",
+   "t": "Eczemi, psoriasi, acne, infezioni, prurito che non passa.",
+   "m": "Dermatite o prurito"
+  },
+  {
+   "n": "Unghie e capelli",
+   "t": "Unghie che cambiano colore o si sfaldano, capelli che cadono.",
+   "m": "Unghie e capelli"
+  },
+  {
+   "n": "Laser",
+   "t": "Q-switched per tatuaggi e macchie scure.",
+   "m": "Tatuaggi e macchie con il laser"
+  },
+  {
+   "n": "Medicina estetica",
+   "t": "Filler e tossina botulinica, dopo una visita.",
+   "m": "Medicina estetica"
+  }
+ ],
+ "bio": {
+  "titolo": "Dalla tesi sul melanoma alla clinica di Graz",
+  "paragrafi": [
+   "Mi sono laureato in Medicina all’Aquila nel 2002, con una tesi sulle alterazioni genetiche nel melanoma multiplo. Lì mi sono specializzato in Dermatologia nel 2006, con 50 su 50, lode ed encomio.",
+   "In mezzo ci sono quasi tre anni a Graz, in Austria. All’università, con i professori Kerl, Cerroni e Soyer, ho lavorato sulla dermatoscopia, sulla pelle dei bambini e sulle visite a distanza.",
+   "Dal 2007 lavoro a Roma, a Villa Stuart, dove dal 2009 sono il referente del servizio di Dermatologia e Dermochirurgia. Sono iscritto all’AIDA, l’associazione dei dermatologi ambulatoriali, dal 2010, e dal 2017 ne sono il coordinatore per il Lazio."
+  ],
+  "pub": [
+   {
+    "a": "2005",
+    "t": "Il telefonino per le visite dermatologiche a distanza",
+    "r": "Archives of Dermatology"
+   },
+   {
+    "a": "2006",
+    "t": "Il velo grigio-azzurro in un neo combinato",
+    "r": "Dermatologic Surgery"
+   },
+   {
+    "a": "2007",
+    "t": "Melanomi iniziali che si schiariscono al centro della rete",
+    "r": "Archives of Dermatology"
+   },
+   {
+    "a": "2008",
+    "t": "Teledermatologia mobile: 58 persone",
+    "r": "Journal of Telemedicine and Telecare"
+   }
+  ]
+ },
+ "servizi": [],
+ "instagram": {
+  "handle": "Dott. Gian Piero Lozzi",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "immagine": "/lozzi-6kgb/img/p-lente.webp",
+    "titolo": "Stessa macchia, due sguardi.",
+    "didascalia": "Senza lente sembra brutta. Con il dermatoscopio si riconosce: è una cheratosi seborroica, innocua.",
+    "hashtag": "#dermatologo #viterbo #nei"
+   },
+   {
+    "stile": "numero",
+    "numero": "11",
+    "titolo": "Più di undici nei sul braccio destro? Li faccia controllare.",
+    "didascalia": "Chi ne ha tanti sul braccio ne ha spesso tanti dappertutto. Li conti stasera, ci vuole un minuto.",
+    "hashtag": "#prevenzione #melanoma"
+   },
+   {
+    "stile": "foto",
+    "immagine": "/lozzi-6kgb/img/p-profondo.webp",
+    "titolo": "Perché certi nei sono azzurri?",
+    "didascalia": "Il pigmento è marrone. È la profondità che lo fa sembrare azzurro.",
+    "hashtag": "#dermatologia #montefiascone #roma"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Tre studi, lungo la Cassia",
+  "altreLabel": "",
+  "email": "",
+  "luoghi": [
+   {
+    "id": "montefiascone",
+    "nome": "LB Medical",
+    "tipo": "Montefiascone",
+    "indirizzo": "Via Aldo Moro 15",
+    "cap": "01027",
+    "comune": "Montefiascone",
+    "citta": "Montefiascone",
+    "frase": "LB Medical di Montefiascone",
+    "scelta": "Montefiascone",
+    "telefono": "+393484312994",
+    "telefonoLabel": "348 431 2994",
+    "dettaglio": "",
+    "orari": ""
+   },
+   {
+    "id": "viterbo",
+    "nome": "Centro Medico Pegasus",
+    "tipo": "Viterbo",
+    "indirizzo": "Via Enrico Fermi",
+    "cap": "01100",
+    "comune": "Viterbo",
+    "citta": "Viterbo",
+    "frase": "il Centro Medico Pegasus di Viterbo",
+    "scelta": "Viterbo",
+    "telefono": "+390761333068",
+    "telefonoLabel": "0761 333068",
+    "dettaglio": "Di fronte alla Cittadella della Salute",
+    "orari": ""
+   },
+   {
+    "id": "roma",
+    "nome": "Casa di Cura Villa Stuart",
+    "tipo": "Roma",
+    "indirizzo": "Via Trionfale 5952",
+    "cap": "00136",
+    "comune": "Roma",
+    "citta": "Roma",
+    "frase": "la Casa di Cura Villa Stuart di Roma",
+    "scelta": "Roma",
+    "telefono": "+390635528324",
+    "telefonoLabel": "06 3552 8324",
+    "dettaglio": "Studi medici 3",
+    "orari": ""
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Ha una macchia in mente?",
+  "testo": "Prepari la richiesta qui e chiami lo studio più vicino. Se è cambiata da poco, lo dica subito al telefono.",
+  "whatsapp": null,
+  "leggi": true,
+  "telefono": "+390761333068",
+  "telefonoLabel": "0761 333068",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita",
+  "notaRichieste": "",
+  "calendario": {
+   "titolo": "Scelga lo studio e il giorno",
+   "intro": "Le preparo una frase già pronta da leggere al telefono, con il numero dello studio che ha scelto.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Mappatura dei nei",
+    "Neo da far vedere",
+    "Neo da togliere",
+    "Pelle dei bambini",
+    "Dermatite o prurito",
+    "Unghie e capelli",
+    "Tatuaggi e macchie con il laser",
+    "Medicina estetica",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Mappatura dei nei": "la mappatura dei nei",
+    "Neo da far vedere": "un neo da far vedere",
+    "Neo da togliere": "un neo da togliere",
+    "Pelle dei bambini": "un problema di pelle di un bambino",
+    "Dermatite o prurito": "una dermatite",
+    "Unghie e capelli": "un problema di unghie o capelli",
+    "Tatuaggi e macchie con il laser": "il laser per un tatuaggio o delle macchie",
+    "Medicina estetica": "un trattamento di medicina estetica",
+    "Altro": "un problema della pelle"
+   },
+   "luoghi": [
+    {
+     "nome": "Montefiascone",
+     "frase": "LB Medical di Montefiascone"
+    },
+    {
+     "nome": "Viterbo",
+     "frase": "il Centro Medico Pegasus di Viterbo"
+    },
+    {
+     "nome": "Roma",
+     "frase": "la Casa di Cura Villa Stuart di Roma"
+    }
+   ],
+   "notaOrari": "Giorni e orari sono una proposta: quelli veri li conferma la segreteria di ogni studio.",
+   "notePlaceholder": "Per esempio dove si trova la macchia e da quanto tempo è cambiata",
+   "privacy": "",
+   "privacyTesto": "In questa anteprima i dati restano sul Suo dispositivo: servono solo a comporre il testo da leggere al telefono."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E4F4F1",
+   "ink": "#0E1F1D",
+   "muted": "#4A605C",
+   "line": "#C9DEDA",
+   "brand": "#A34613",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#5CC6B6",
+   "deep": "#0E1F1D",
+   "deep-ink": "#C6D9D5",
+   "urgenza": "#C62F22"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Maven+Pro:wght@500;600;700;800&family=Fira+Sans:wght@400;500;600&display=swap",
+  "fontTitoli": "Maven Pro",
+  "fontTesti": "Fira Sans",
+  "fontUi": "Fira Sans",
+  "favicon": "/lozzi-6kgb/img/favicon.svg"
+ },
+ "repertorio": "La pelle, le macchie, gli occhiali e la figura sono disegni realizzati per questa anteprima, non fotografie di pazienti.",
+ "articolo": {
+  "id": "mappatura-nei",
+  "categoria": "Nei",
+  "titolo": "Mappatura dei nei: che cosa guardo e ogni quanto farla",
+  "img": "/lozzi-6kgb/img/q-nei.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+  "intro": "Molti arrivano con un neo in mente: quello sulla schiena, quello che la moglie dice sia cambiato. Io però guardo tutta la pelle, anche dove nessuno guarda mai. Ecco come si svolge la visita, che cosa cerco con la lente e quando conviene tornare.",
+  "sezioni": [
+   {
+    "titolo": "Prima si guarda tutto, senza strumenti",
+    "paragrafi": [
+     "Le chiedo di spogliarsi e resto a un passo di distanza. I nei di una persona si assomigliano tra loro, un po’ come i fratelli. Quello che non assomiglia a nessuno si nota subito, ed è il primo che vado a vedere da vicino.",
+     "Guardo anche i posti dimenticati: il cuoio capelluto, dietro le orecchie, tra le dita dei piedi, le piante, le unghie. Il melanoma non nasce soltanto dove batte il sole. Negli uomini compare spesso sul tronco, nelle donne spesso sulle gambe.",
+     "Le farò qualche domanda. Ci sono stati melanomi in famiglia? Da bambino si è scottato fino a fare le bolle? Prende farmaci che abbassano le difese? Ha visto un neo cambiare negli ultimi mesi? Una risposta sola può spostare la visita successiva di un anno."
+    ]
+   },
+   {
+    "titolo": "Poi la lente",
+    "paragrafi": [
+     "Il dermatoscopio ingrandisce circa dieci volte e soprattutto toglie il riflesso della superficie. A occhio nudo la pelle è un vetro che luccica. Con la lente il vetro sparisce, e si vede come è distribuito il pigmento sotto.",
+     "Non fa male e non buca niente. A volte metto una goccia di gel o di alcol, appoggio lo strumento e guardo. Bastano pochi secondi per macchia.",
+     "Quello che cerco è l’ordine. Un neo tranquillo ha una rete regolare, uno o due colori, e finisce allo stesso modo su tutti i lati. Quando la rete si spezza, i colori diventano tanti o compare un’area grigio-azzurra, mi fermo."
+    ]
+   },
+   {
+    "titolo": "Il computer serve a ricordare",
+    "paragrafi": [
+     "Con la videodermatoscopia fotografo i nei che meritano attenzione e li conservo. La volta dopo rimetto la nuova immagine accanto alla vecchia. Un cambiamento di un millimetro a memoria non si vede, a schermo sì.",
+     "Il programma può anche misurare la macchia e contare i colori. È un aiuto, ma non decide. La decisione la prendo io guardando la macchia, la persona e la sua storia.",
+     "Non serve fotografarli tutti. Un neo piatto, chiaro e uguale ai vicini può restare dov’è, e le immagini servono per quelli da seguire."
+    ]
+   },
+   {
+    "titolo": "A, B, C, D, E",
+    "paragrafi": [
+     "Tra una visita e l’altra il controllo lo fa Lei. Una volta al mese basta uno specchio grande, uno piccolo e una buona luce. Si faccia aiutare per la schiena. Le lettere da ricordare sono cinque:"
+    ],
+    "elenco": [
+     "A, asimmetria: una metà diversa dall’altra",
+     "B, bordi irregolari, come una costa frastagliata",
+     "C, colore: più tinte nella stessa macchia, oppure molto scuro",
+     "D, dimensione oltre i 6 millimetri, la gomma di una matita",
+     "E, evoluzione: cambia in settimane o mesi"
+    ],
+    "chiusura": "La E è quella che conta di più. Alcuni melanomi sono piccoli, rotondi e di un solo colore. Ma crescono."
+   },
+   {
+    "titolo": "Ogni quanto tornare",
+    "paragrafi": [
+     "Non c’è una regola uguale per tutti. A chi ha pochi nei e nessun caso in famiglia spesso basta un controllo ogni uno o due anni. Chi ha molti nei, la pelle che si scotta facilmente o un parente stretto con un melanoma di solito viene una volta all’anno. Chi ha già avuto un melanoma segue un calendario più fitto, che decidiamo insieme.",
+     "Non serve aspettare l’inverno. L’abbronzatura forte però cambia un po’ l’aspetto dei nei, quindi se può scegliere eviti le settimane subito dopo il mare."
+    ]
+   },
+   {
+    "titolo": "Quanti nei ha? Provi con un braccio",
+    "paragrafi": [
+     "Contarli tutti è noioso. Uno studio inglese su più di tremila gemelle ha trovato una scorciatoia: il numero di nei sul braccio destro dà un’idea del totale. Chi ne ha più di 11 ha molte più probabilità di averne oltre cento in tutto, e questo è uno dei fattori di rischio più importanti.",
+     "È un’indicazione, non una diagnosi. Se ne conta tanti, non si spaventi: venga a farli vedere con calma."
+    ]
+   },
+   {
+    "titolo": "Quando invece non si aspetta",
+    "paragrafi": [
+     "Mi chiami senza aspettare il controllo se un neo cambia forma o colore in poche settimane, se ne compare uno nuovo dopo i 40 anni che cresce, se una macchia sanguina senza che l’abbia toccata, se una crosta sul viso non guarisce da più di un mese, o se sotto un’unghia compare una riga scura che si allarga.",
+     "Quasi sempre è una cosa da poco. Ma sono quei casi in cui arrivare prima fa una grande differenza: un melanoma tolto quando è sottile, nella maggior parte dei casi, guarisce con il solo intervento."
+    ]
+   },
+   {
+    "titolo": "Come prepararsi",
+    "paragrafi": [
+     "Venga senza trucco sul viso e senza smalto, anche sui piedi. Se ha già immagini o referti di vecchie mappature li porti, anche se sono di un altro medico. Se ha tolto dei nei, porti gli esami istologici: quel foglio vale più di qualunque racconto.",
+     "Per la prima visita serve un po’ più di tempo, perché vanno guardati tutti i nei e raccolte le immagini di partenza. Dalla seconda in poi si va più veloci, e il confronto diventa la parte più utile. Se c’è un neo che La preoccupa me lo indichi subito: partiamo da quello."
+    ]
+   }
+  ],
+  "faq": [],
+  "cta": {
+   "titolo": "Da quanto non fa vedere i nei?",
+   "testo": "Mi dica se ce n’è uno che L’ha preoccupata, e dove Le è più comodo venire.",
+   "bottone": "Prenoti la mappatura"
+  },
+  "tempoLettura": "5 minuti"
+ },
+ "blog": [
+  {
+   "id": "togliere-un-neo",
+   "categoria": "Chirurgia dermatologica",
+   "titolo": "Togliere un neo: quando serve, come si fa, che segno resta",
+   "img": "/lozzi-6kgb/img/q-togliere.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "«Me lo toglie?» è una delle domande che sento più spesso. A volte la risposta è sì, subito. A volte è no, non ce n’è motivo. Qui spiego come decido, che cosa succede in quella mezz’ora e che cicatrice aspettarsi.",
+   "sezioni": [
+    {
+     "titolo": "I motivi veri per toglierlo",
+     "paragrafi": [
+      "Il primo è il dubbio. Se con il dermatoscopio vedo qualcosa che non mi convince, il neo va tolto e fatto analizzare. Non si tiene sotto osservazione una macchia sospetta: si toglie e si guarda al microscopio.",
+      "Il secondo è il fastidio. Un neo sporgente sotto il reggiseno, sul collo dove passa la catenina, sul viso dove passa il rasoio. Non è pericoloso, ma si irrita di continuo.",
+      "Il terzo è l’aspetto. È un motivo legittimo, a patto di sapere che al posto del neo resterà una cicatrice. Certe volte il neo si vede meno del segno che lascia."
+     ]
+    },
+    {
+     "titolo": "Toccarlo o tagliarlo non lo fa diventare maligno",
+     "paragrafi": [
+      "È una paura antica e infondata. Strappare per sbaglio un neo con il pettine o il rasoio non lo trasforma in un melanoma. Sanguina, fa male, poi guarisce. Se però sanguina da solo, senza che nessuno l’abbia toccato, allora voglio vederlo.",
+      "È vero invece il contrario: se un neo viene bruciato o tolto con il laser senza essere analizzato, non sapremo mai che cos’era. Per questo ogni lesione con pigmento che lascia un dubbio si toglie con il bisturi e si manda in laboratorio."
+     ]
+    },
+    {
+     "titolo": "Come si svolge l’intervento",
+     "paragrafi": [
+      "Si fa in ambulatorio, da sdraiati e da svegli. Disinfetto e faccio una puntura di anestetico: brucia per qualche secondo, poi la zona si addormenta. Da quel momento sente toccare e tirare, ma non dolore. Se sente male me lo dice e aggiungo anestetico.",
+      "Tolgo il neo con un taglio a forma di foglia, lungo circa tre volte la larghezza della macchia. Sembra esagerato, ma è quella forma che permette alla pelle di chiudersi piatta, senza gobbe ai lati. Poi metto i punti. In genere tutto dura tra i venti e i quaranta minuti."
+     ]
+    },
+    {
+     "titolo": "La biopsia non è una brutta notizia",
+     "paragrafi": [
+      "Quello che tolgo va a un laboratorio, che lo guarda al microscopio. Lo si fa per prudenza, anche quando sono tranquillo. Il risultato arriva di solito in due o tre settimane.",
+      "Se il referto dice che era un neo benigno, abbiamo finito. Se dice altro, la chiamo io e decidiamo il passo successivo. A volte basta allargare un po’ il margine, con un secondo piccolo intervento.",
+      "Conservi il referto. Serve alle visite successive, anche con un altro medico e anche dopo molti anni."
+     ]
+    },
+    {
+     "titolo": "I giorni dopo",
+     "paragrafi": [
+      "Torni a casa con un cerotto. Nelle prime 24-48 ore la ferita va tenuta asciutta, poi Le dico io come lavarla. Le altre indicazioni sono semplici:"
+     ],
+     "elenco": [
+      "niente palestra, corsa o pesi finché ci sono i punti, soprattutto se sono sulla schiena o sulle gambe",
+      "niente piscina e niente mare fino a guarigione",
+      "non tiri le crosticine",
+      "se la zona diventa calda, gonfia e fa più male del giorno prima, mi chiami"
+     ],
+     "chiusura": "I punti si tolgono dopo circa una settimana sul viso e dopo due sulla schiena e sulle gambe, dove la pelle tira di più."
+    },
+    {
+     "titolo": "Che cicatrice resta",
+     "paragrafi": [
+      "Una riga. All’inizio è rossa e un po’ dura, e per qualche mese si vede più di quanto Lei vorrebbe. Poi schiarisce. Per giudicarla serve un anno.",
+      "Conta molto il posto. Sul viso guarisce quasi sempre bene. Sulle spalle, sul petto e sulla schiena la pelle è sempre in movimento, e la riga tende ad allargarsi. C’è anche chi forma cheloidi, cioè cicatrici spesse e in rilievo: se Le è già successo, me lo dica prima.",
+      "Per i primi mesi copra la cicatrice dal sole o usi una protezione 50+. Una cicatrice abbronzata resta scura a lungo."
+     ]
+    },
+    {
+     "titolo": "E le altre macchie?",
+     "paragrafi": [
+      "Non tutto quello che cresce sulla pelle è un neo. Le cheratosi seborroiche, ruvide e marroni, che dopo i 50 anni arrivano a decine, si possono togliere con il freddo o grattandole via, senza punti. I fibromi del collo e delle ascelle si eliminano in pochi secondi. Gli angiomi, i puntini rosso ciliegia, si trattano con il laser.",
+      "Prima però bisogna essere sicuri di che cosa sono. Per questo la prima cosa è sempre la lente, e lo strumento per togliere viene dopo."
+     ]
+    },
+    {
+     "titolo": "Prima di venire",
+     "paragrafi": [
+      "Non serve digiuno, anzi mangi qualcosa. Mi dica se prende farmaci che rendono il sangue più fluido, ma non li sospenda da solo. Mi dica se ha un pacemaker, se è allergico agli anestetici o ai cerotti, e se ha in programma un viaggio al mare o una gara nelle settimane successive. A volte conviene spostare di qualche giorno, e la cicatrice ringrazia.",
+      "Il giorno dell’intervento venga con vestiti comodi, che non stringano sulla zona. Se il neo è sul viso non si trucchi. Per un piccolo intervento può tornare a casa da solo, ma se è sul piede o vicino a un occhio è meglio farsi accompagnare. Il giorno dopo di solito si torna al lavoro."
+     ]
+    }
+   ],
+   "faq": [],
+   "cta": {
+    "titolo": "Ha un neo che Le dà fastidio?",
+    "testo": "Prima lo guardo con la lente, poi decidiamo se toglierlo.",
+    "bottone": "Prenoti la visita"
+   },
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "dermatite-bambino",
+   "categoria": "Pelle dei bambini",
+   "titolo": "Dermatite atopica del bambino: quanta crema, e senza paura del cortisone",
+   "img": "/lozzi-6kgb/img/q-bambino.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "Il bambino si gratta di notte, le pieghe dei gomiti sono rosse e la crema data dal pediatra funziona tre giorni, poi tutto ricomincia. Quasi sempre il problema non è la crema. È che se ne mette troppo poca, e si smette troppo presto.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è",
+     "paragrafi": [
+      "La dermatite atopica è una pelle che non tiene bene l’acqua. La barriera ha delle fessure: l’umidità esce, le sostanze irritanti entrano, e la pelle si infiamma. Colpisce tra il dieci e il venti per cento dei bambini. Spesso in famiglia c’è chi ha avuto asma, raffreddore da fieno o la stessa dermatite.",
+      "Nel lattante compare sulle guance e sulla fronte. Dopo i due anni si sposta nelle pieghe, dietro le ginocchia e davanti ai gomiti, sui polsi e sul collo. Il segno che la distingue è il prurito. Se non prude, di solito è un’altra cosa.",
+      "Non si attacca, e non è colpa di qualcuno. In molti bambini migliora con la crescita."
+     ]
+    },
+    {
+     "titolo": "Ogni giorno: la crema idratante",
+     "paragrafi": [
+      "È la base, e va messa anche quando la pelle sta bene. Una o due volte al giorno su tutto il corpo, non solo sulle macchie. Il momento migliore è entro pochi minuti dal bagno, sulla pelle ancora un po’ umida.",
+      "Serve una crema densa o un unguento, senza profumo. Un bambino con la dermatite ne consuma facilmente un paio di etti alla settimana. Se il tubetto dura due mesi, ne sta usando troppo poca."
+     ]
+    },
+    {
+     "titolo": "Il bagno si può fare",
+     "paragrafi": [
+      "Anche tutti i giorni, se è breve. Cinque o dieci minuti, acqua tiepida e un detergente delicato senza sapone. Niente spugna. Si asciuga tamponando, e subito dopo si mette la crema.",
+      "D’estate il mare spesso aiuta. Il sale all’inizio può bruciare sulle ferite aperte: sciacqui con acqua dolce e rimetta la crema."
+     ]
+    },
+    {
+     "titolo": "Quando si infiamma: il cortisone",
+     "paragrafi": [
+      "Le macchie rosse che prudono non passano con l’idratante. Serve una crema antinfiammatoria, e quella che si usa per prima di solito è a base di cortisone. So che la parola spaventa molti genitori. Quasi tutte le conseguenze di cui si parla nascono dall’uso sbagliato: una crema troppo forte, sul viso, per mesi, senza controllo.",
+      "Usata bene, cioè della forza giusta per l’età e per la zona, una volta al giorno, per il tempo che indica il medico, è una cura che si usa da decenni. La si mette fino a quando la pelle torna liscia al tatto, non solo fino a quando sbiadisce. Se si smette prima, la macchia torna.",
+      "Per il viso, le palpebre e le pieghe, dove la pelle è sottile, ci sono anche creme senza cortisone."
+     ]
+    },
+    {
+     "titolo": "Quanta: la misura è il Suo dito",
+     "paragrafi": [
+      "La quantità giusta si misura con la punta di un dito di adulto. Si schiaccia il tubo e si fa una striscia dall’ultima piega dell’indice fino alla punta. È circa mezzo grammo e copre due mani di adulto, dita comprese.",
+      "Qualche esempio, con le misure usate dai dermatologi. A un bambino di un anno servono circa una striscia e mezza per ogni braccio, mano compresa, e due per ogni gamba. A uno di quattro anni ne servono due per braccio e tre per gamba. In questa pagina c’è una figura che fa il conto per età e per zona.",
+      "Molti genitori scoprono che ne mettevano un quarto. Si stenda in uno strato sottile, senza strofinare forte."
+     ]
+    },
+    {
+     "titolo": "Che cosa la fa peggiorare",
+     "paragrafi": [
+      "Non sempre c’è un colpevole, ma alcune cose tornano spesso:"
+     ],
+     "elenco": [
+      "lana e tessuti ruvidi a contatto con la pelle",
+      "il caldo e il sudore, soprattutto di notte",
+      "l’aria secca del riscaldamento",
+      "saponi, bagnoschiuma profumati, ammorbidente",
+      "le infezioni e i periodi di stanchezza"
+     ],
+     "chiusura": "Il cibo c’entra meno di quanto si pensi. Togliere latte o uova senza una vera allergia accertata non cura la pelle e può far male alla crescita. Prima di togliere un alimento ne parli con il pediatra."
+    },
+    {
+     "titolo": "I segni di un’infezione",
+     "paragrafi": [
+      "La pelle graffiata si infetta facilmente. Mi chiami, o chiami il pediatra, se compaiono croste gialle come miele, pus, macchie che si allargano in fretta o febbre. C’è poi un caso da non rimandare: tante vescichette tutte uguali, dolorose, con il bambino abbattuto. Può essere un’infezione da herpes e va vista in giornata, anche in pronto soccorso."
+     ]
+    },
+    {
+     "titolo": "Come si vive nel frattempo",
+     "paragrafi": [
+      "Unghie corte, pigiama di cotone, camera fresca. Se si gratta di notte provi a tenere la crema idratante in frigorifero: il freddo calma il prurito. Dopo la piscina una doccia veloce e subito la crema.",
+      "Se nonostante tutto il bambino dorme male o la dermatite prende gran parte del corpo, oggi esistono altre cure, comprese alcune per bocca o per iniezione. Si decidono caso per caso, dopo una visita. Porti i tubetti che ha usato, anche quelli finiti: mi dicono molto.",
+      "Se va all’asilo o a scuola, lasci alle maestre un tubetto di crema idratante e due righe di istruzioni. Spieghi che non si attacca: molti bambini smettono di nascondersi quando lo sanno anche i compagni."
+     ]
+    }
+   ],
+   "faq": [],
+   "cta": {
+    "titolo": "Il bambino si gratta?",
+    "testo": "Porti i tubetti che ha in casa. Ripartiamo da quelli.",
+    "bottone": "Prenoti la visita"
+   },
+   "tempoLettura": "5 minuti"
+  }
+ ]
+}
