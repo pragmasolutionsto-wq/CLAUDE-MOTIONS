@@ -6,10 +6,10 @@ export const FPS = 24;
 // Piano sequenza: salgono in auto, sgommata, 2026 sfondato, strada verso il 2027,
 // poi sfrecciano all'orizzonte, la camera arretra e sparisce dietro le nuvole
 export const ONE_LEN = 368;
-export const END_LEN = 175;
-const HOLD = 60;
+export const END_LEN = 312;
+const HOLD = 0;
 export const DUR = ONE_LEN + END_LEN + HOLD;
-const T_TIT = (ONE_LEN + 152) / FPS;
+const T_TIT = (ONE_LEN + 131 + 84) / FPS;
 
 const Clip: React.FC<{src: string; from?: number}> = ({src, from = 0}) => (
   <OffthreadVideo src={staticFile(`y27/${src}.mp4`)} startFrom={from} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
@@ -25,7 +25,7 @@ const Auguri: React.FC<{t: number}> = ({t}) => {
   const OUT = '0 6px 0 rgba(0,0,0,.55), 0 10px 30px rgba(0,0,0,.8)';
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 50%, rgba(0,0,0,.6) 0%, rgba(0,0,0,.35) 50%, rgba(0,0,0,.15) 100%)', opacity: prog(lt, 0, 0.6)}} />
+      <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 50%, rgba(0,0,0,.55) 0%, rgba(0,0,0,.35) 50%, rgba(0,0,0,.2) 100%)', opacity: prog(lt, 0, 0.6)}} />
       <div style={{position: 'absolute', left: 0, right: 0, top: 470, textAlign: 'center', fontFamily: DISPLAY, fontStretch: '118%', fontWeight: 900, fontSize: 200, lineHeight: 1, letterSpacing: 8, color: BIANCO, textShadow: OUT, opacity: p1 > 0 ? 1 : 0, transform: `scale(${lerp(1.9, 1, eBack(p1, 1.4))})`}}>BUON</div>
       <div style={{position: 'absolute', left: 0, right: 0, top: 660, textAlign: 'center', fontFamily: DISPLAY, fontStretch: '110%', fontWeight: 900, fontSize: 350, lineHeight: 1, letterSpacing: 4, color: ORO, textShadow: '0 4px 0 #8a6a1c, 0 8px 0 #6e5416, 0 12px 0 #4f3c10, 0 20px 40px rgba(0,0,0,.85)', opacity: p2 > 0 ? 1 : 0, transform: `scale(${lerp(2.2, 1, eBack(p2, 1.6))})`}}>2027</div>
       <div style={{position: 'absolute', left: 0, right: 0, top: 1075, textAlign: 'center', fontFamily: BODY, fontStyle: 'italic', fontWeight: 400, fontSize: 62, color: BIANCO, textShadow: OUT, opacity: p3, transform: `translateY(${(1 - eO3(p3)) * 30}px)`}}>da</div>
