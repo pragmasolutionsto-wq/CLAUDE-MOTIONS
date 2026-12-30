@@ -1,0 +1,116 @@
+---
+// Layout "lacrima" (prima demo: Dott. Francesco Pistocchi, oculista e chirurgo di palpebre e vie lacrimali, Ferrara).
+// Nella sua foto vera al microscopio la luce sul campo operatorio è bianca: allo scroll si entra in quel bianco, si apre un occhio e si segue una lacrima (scripts/palpebra.ts).
+// Afacad Flux + Gothic A1, blu notte e celeste del suo sito. Prefisso CSS vl-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['La lacrima', '#come-lavoro'], ['Le palpebre', '#palpebre'], ['Perché lacrima', '#lacrimazione'], ['Dopo l’intervento', '#dopo'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'vl-h2 font-head';
+const vai = (h: string) => (h.startsWith('#') ? h : `/${m.slug}/${h}`); const wa = `https://wa.me/${P.whatsapp}?text=${encodeURIComponent('Buongiorno Dottore, le scrivo dal sito per un’urgenza agli occhi: ')}`;
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="vl-head sticky z-40 h-16" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="vl-nome font-head shrink-0" aria-label="Dott. Francesco Pistocchi, inizio pagina">Francesco Pistocchi<small>Medico oculista</small></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16.5px] xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="vl">
+    <section class="vl-scena" data-scena id="come-lavoro"><div class="vl-palco" data-palco>
+      <canvas class="vl-tela" data-c-scena role="img" aria-label="Un occhio visto da vicino, con la strada delle lacrime"></canvas>
+      <div class="vl-foto" data-foto><img src={`${I}sala.webp`} alt="Il Dott. Francesco Pistocchi al microscopio operatorio" width="960" height="1280" fetchpriority="high" /><i data-bianco></i></div>
+      <div class="vl-hero" data-hero-section data-pannello>
+        <h1 class="vl-h1 font-head"><span class="vl-riga"><span data-riga>Prima di tutto,</span></span> <span class="vl-riga"><span data-riga>le palpebre</span></span></h1>
+        <p class="vl-hero__p" data-entra>{x.hero.testo}</p>
+        <div class="vl-az" data-entra><a class="btn btn-primary" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="vl-link" href={telHref(P.telefono)}>{P.telefonoLabel}</a></div></div>
+      <div class="vl-carta" data-carta>
+        <ol class="vl-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="900" height="640" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+        <div class="vl-torre">{passi.map((t, i) => <button type="button" data-vai={i}><span>{t.nome}</span></button>)}</div>
+      </div>
+    </div></section>
+
+    <!-- PALPEBRE -->
+    <section class="vl-pal" id="palpebre" aria-labelledby="t-pal"><div class="vl-largo">
+      <div class="vl-testa"><h2 id="t-pal" class={h2}>Quale di queste assomiglia alla Sua?</h2><p>Scelga il problema e sposti il cursore. L’occhio cambia davanti a Lei, e accanto trova che cosa vede chi ce l’ha.</p></div>
+      <div class="vl-sc" role="group" aria-label="Il problema della palpebra">{(x.palpebre as any[]).map((s, i) => <button type="button" data-pal={i} aria-pressed={i === 0 ? 'true' : 'false'}>{s.bottone}</button>)}</div>
+      <div class="vl-pal__g">
+        <div class="vl-occhio" data-pal-box><canvas data-c-pal role="img" aria-label="L’occhio con il problema scelto"></canvas><img data-pal-img hidden src={`${I}p-pelle.webp`} alt="L’occhio con il problema scelto" width="900" height="640" loading="lazy" /></div>
+        <figure class="vl-cam"><div data-cam><img src={`${I}ferrara.webp`} alt="Il campanile del duomo di Ferrara" width="1400" height="929" loading="lazy" /><i></i></div><figcaption data-pa-v aria-live="polite"></figcaption></figure>
+        <label class="vl-rng"><span class="vl-rng__e"><b>Lieve</b><b>Marcata</b></span><input type="range" min="0" max="100" value="70" data-grado aria-label="Quanto è marcata" /></label>
+        <div class="vl-pal__t" aria-live="polite"><p class="vl-h3 font-head" data-pa-t></p><p data-pa-d></p><p data-pa-c></p><div class="vl-az"><a class="btn btn-primary" href="#prenota" data-pa-p data-motivo="">Prenoti per questo</a><a class="vl-link" data-pa-a href={`/${m.slug}/articolo`}></a></div></div>
+      </div></div></section>
+
+    <!-- COLORANTE -->
+    <section class="vl-prova" id="lacrimazione" aria-labelledby="t-pro"><div class="vl-largo vl-prova__g">
+      <div class="vl-prova__a"><h2 id="t-pro" class={h2}>Una goccia verde dice dove si ferma la lacrima</h2><p class="vl-p">In visita si mette un colorante nell’occhio e si aspettano cinque minuti. Se sparisce, la strada è aperta. Se resta, da qualche parte è chiusa.</p></div>
+      <div class="vl-prova__v" data-pro-box><canvas data-c-pro role="img" aria-label="L’occhio con il colorante"></canvas><img data-pro-img hidden src={`${I}c-chiuso.webp`} alt="L’occhio con il colorante verde" width="900" height="760" loading="lazy" /><p class="vl-min font-head" data-pr-m aria-hidden="true"></p></div>
+      <div class="vl-prova__c">
+        <h3>Che cosa Le succede</h3>
+        <div class="vl-cau" role="group" aria-label="Che cosa Le succede">{(x.prova as any[]).map((s, i) => <button type="button" data-cau={i} aria-pressed={i === 3 ? 'true' : 'false'}>{s.bottone}</button>)}</div>
+        <div class="vl-tempo"><button type="button" class="btn btn-primary" data-parti>Metta la goccia</button><label><input type="range" min="0" max="50" value="0" data-minuti aria-label="Minuti passati" /></label></div>
+        <button type="button" class="vl-pelle" data-pelle aria-pressed="false"><i></i><span>Guardi sotto la pelle</span></button>
+        <div class="vl-ref" aria-live="polite"><p class="vl-h3 font-head" data-pr-t></p><p data-pr-d></p><p class="vl-rosso" data-pr-u hidden></p><div class="vl-az" data-pr-az><a class="btn btn-primary" href="#prenota" data-motivo="Occhio che lacrima">Prenoti per la lacrimazione</a><a class="vl-link" data-pr-w href={wa} target="_blank" rel="noopener">Mi scriva ora su WhatsApp</a></div></div>
+      </div></div></section>
+
+    <!-- DOPO -->
+    <section class="vl-dopo" id="dopo" aria-labelledby="t-dopo">
+      <div class="vl-dopo__v" data-dopo-box><canvas data-c-dopo role="img" aria-label="La palpebra nei giorni dopo l’intervento"></canvas><img data-dopo-img hidden src={`${I}d-2.webp`} alt="La palpebra due giorni dopo l’intervento" width="900" height="760" loading="lazy" /></div>
+      <div class="vl-dopo__t"><h2 id="t-dopo" class={h2}>Un mese, giorno per giorno</h2><p class="vl-p">È la domanda che viene prima di tutte: quando potrò uscire senza che si veda. Sposti il cursore.</p>
+        <p class="vl-gio font-head" data-do-g></p><input type="range" min="-1" max="30" step="1" value="2" data-giorno aria-label="Giorni dall’intervento alla palpebra" />
+        <div class="vl-tac" role="group" aria-label="Vada al giorno">{[[-1, 'Prima'], [0, 'La sera'], [2, '2 giorni'], [7, '7'], [14, '14'], [30, '30']].map(([g, t]) => <button type="button" data-vaig={g}>{t}</button>)}</div>
+        <div class="vl-dopo__d" aria-live="polite"><p data-do-t></p><ul data-do-l></ul></div>
+        <p class="vl-nota">Tempi indicativi per la pelle in eccesso della palpebra superiore. I Suoi dipendono dalla pelle, dalle medicine che prende e dall’intervento: li vediamo in visita.</p></div></section>
+
+    <!-- CHI SONO -->
+    <section class="vl-chi" id="chi-sono" aria-labelledby="t-chi"><div class="vl-largo vl-chi__g">
+      <div class="vl-chi__a"><h2 id="t-chi" class={h2}>{x.bio.titolo}</h2>{x.bio.paragrafi.map((p: string) => <p>{p}</p>)}</div>
+      <figure class="vl-chi__f"><img src={foto.ritratto} alt={foto.ritrattoAlt} width="960" height="1130" loading="lazy" /></figure>
+      <div class="vl-mappa" data-mappa-box><canvas data-c-mappa role="img" aria-label="Mappa di Europa, Africa e Medio Oriente con i luoghi in cui ho lavorato"></canvas><div class="vl-tappa" aria-live="polite"><b class="font-head" data-ma-a></b><span data-ma-t></span></div></div>
+      <ol class="vl-luoghi">{(x.viaggio as any[]).map((v, i) => <li><button type="button" data-luogo={i} aria-pressed={i === 0 ? 'true' : 'false'}><b class="font-head">{v.anni}</b><span>{v.dove}</span></button></li>)}</ol>
+    </div></section>
+
+    <!-- STUDIO -->
+    <section class="vl-stu" id="esami" aria-labelledby="t-stu"><div class="vl-largo">
+      <div class="vl-testa"><h2 id="t-stu" class={h2} data-reveal>Gli strumenti li ho in studio</h2><p>A Ferrara gli esami si fanno in via Borgovado, senza andare altrove. Prima di un intervento sono loro a dire se si può fare.</p></div>
+      <div class="vl-stu__g">{(x.esami as any[]).map((e) => <figure class={`vl-stu--${e.id}`}><div><img src={`${I}${e.id}.webp`} alt={e.alt} width={e.w} height={e.h} loading="lazy" /></div><figcaption><b class="font-head">{e.nome}</b><span>{e.testo}</span></figcaption></figure>)}</div>
+      <p class="vl-altri"><b>Faccio anche</b> {x.altriEsami}</p></div></section>
+
+    <!-- AREE -->
+    <section class="vl-aree" id="aree" aria-labelledby="t-aree"><div class="vl-largo"><h2 id="t-aree" class={h2} data-reveal>Di che cosa mi occupo</h2>
+      <ul>{(x.servizi as any[]).map((s) => <li><h3 class="font-head">{s.nome}</h3><p>{s.voci}</p><p class="vl-aree__l"><a href="#prenota" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={vai(s.href)}>{s.link}</a>}</p></li>)}</ul></div></section>
+
+    <!-- RECENSIONI -->
+    <section class="vl-rec" aria-labelledby="t-rec"><div class="vl-largo"><h2 id="t-rec" class="vl-h3 font-head" data-reveal>Che cosa scrivono su Google</h2>
+      <div class="vl-rec__g" data-stagger>{(x.recensioni as any[]).map((r) => <blockquote><p>{r.testo}</p><cite>{r.nome}</cite></blockquote>)}</div></div></section>
+
+    <!-- SEDI -->
+    <section class="vl-sedi" id="sedi" aria-labelledby="t-sedi"><div class="vl-largo"><h2 id="t-sedi" class={h2} data-reveal>Tre studi, e la sala operatoria</h2>
+      <div class="vl-sedi__g">{(x.sedi.luoghi as any[]).map((l, i) => <div><h3 class="font-head">{l.citta}</h3><p>{l.indirizzo}</p><p><a class="vl-num" href={telHref(l.telefono)}>{l.telefonoLabel}</a></p><p class="vl-aree__l"><a href="#prenota" data-sede-vai={i}>Prenoti qui</a><a href={mapsHref(l.maps, '')} target="_blank" rel="noopener">Come arrivare</a></p></div>)}</div>
+      <div class="vl-op"><h3 class="font-head">Dove opero</h3><ul>{(x.sale as string[][]).map(([a, b]) => <li><b>{a}</b><span>{b}</span></li>)}</ul></div></div></section>
+
+    <div class="stile-vl bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="vl-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere con calma</h2>
+      <div class="vl-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="900" height="640" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="vl-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="vl-ig"><div><img src={p.immagine} alt="" width="900" height="640" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="vl-ig vl-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="vl-fine" data-cta-finale><div class="vl-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="vl-az mt-7"><a href={wa} target="_blank" rel="noopener" class="btn vl-cel"><Icona nome="commento" /> Urgenze su WhatsApp</a><a href={telHref(P.telefono)} class="vl-link">Studio {P.telefonoLabel}</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="vl-dati" set:html={JSON.stringify({ I, base: `/${m.slug}/`, palpebre: x.palpebre, prova: x.prova, dopo: x.dopo, viaggio: x.viaggio })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/pistocchi.ts';</script>
+</Base>

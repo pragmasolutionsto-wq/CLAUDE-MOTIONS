@@ -1,0 +1,947 @@
+{
+ "slug": "pistocchi-rekg",
+ "layout": "lacrima",
+ "sitoOrigine": "https://www.pistocchifrancesco.com/",
+ "titolo": "Dott.",
+ "nome": "Francesco Pistocchi",
+ "specialita": "Oculistica",
+ "firma": "Medico oculista",
+ "citta": "Ferrara",
+ "meta": {
+  "title": "Dott. Francesco Pistocchi · Oculista a Ferrara, Este e Migliarino",
+  "description": "Medico chirurgo oculista a Ferrara, Este e Migliarino: palpebre e vie lacrimali, cataratta, glaucoma, laser per la vista, strabismo ed esami in studio."
+ },
+ "brand": {
+  "header": "testo",
+  "logo": null,
+  "logoChiaro": null,
+  "logoAlt": "Dott. Francesco Pistocchi, medico oculista"
+ },
+ "foto": {
+  "ritratto": "/pistocchi-rekg/img/in-piedi.webp",
+  "volto": "/pistocchi-rekg/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Francesco Pistocchi in sala operatoria"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Prima di tutto, le palpebre",
+  "testo": "Sono oculista a Ferrara, Este e Migliarino. Opero cataratta e glaucoma, e curo quello che sta intorno all’occhio: le palpebre e le vie lacrimali. Scorra, e segua una lacrima.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "passi": [
+  {
+   "id": "battito",
+   "nome": "Il battito",
+   "titolo": "Un battito stende un velo",
+   "testo": "La palpebra scende e passa la lacrima sulla cornea, come un tergicristallo. Se non chiude bene, l’occhio si asciuga e brucia."
+  },
+  {
+   "id": "ghiandola",
+   "nome": "La ghiandola",
+   "titolo": "La lacrima nasce quassù",
+   "testo": "Sotto la pelle, verso la tempia, c’è la ghiandola che la produce. Lavora sempre, anche quando non piange."
+  },
+  {
+   "id": "buchini",
+   "nome": "I due buchini",
+   "titolo": "Esce da un foro grande come una punta di spillo",
+   "testo": "Ce n’è uno sopra e uno sotto, vicino al naso. Devono toccare l’occhio: se la palpebra si gira in fuori, non pescano più."
+  },
+  {
+   "id": "canale",
+   "nome": "Il canale",
+   "titolo": "Poi scende nel naso",
+   "testo": "Due canalini, un piccolo sacco, un canale dentro l’osso. Per questo quando si piange cola anche il naso."
+  },
+  {
+   "id": "chiusa",
+   "nome": "La strada chiusa",
+   "titolo": "Se il canale si chiude, trabocca",
+   "testo": "La lacrima ristagna e cola sulla guancia. Il sacco si può infettare: se accanto al naso compare un gonfiore rosso e doloroso, mi chiami subito."
+  },
+  {
+   "id": "nuova",
+   "nome": "La strada nuova",
+   "titolo": "L’intervento apre un passaggio più in alto",
+   "testo": "Il tratto chiuso resta dov’è. Si collega il sacco al naso poco sopra, e la lacrima torna a scendere da lì."
+  }
+ ],
+ "palpebre": [
+  {
+   "id": "pelle",
+   "bottone": "Pelle in eccesso",
+   "mot": "Palpebre pesanti o cadenti",
+   "titolo": "La pelle si appoggia sulle ciglia",
+   "testo": "Con gli anni si allenta e scende, di più verso l’esterno. Si alzano le sopracciglia senza accorgersene, e la sera la fronte è stanca. Il nome medico è blefarocalasi.",
+   "cura": "Si toglie la pelle di troppo seguendo la piega naturale. Prima misuro il campo visivo, per sapere quanto spazio copre.",
+   "href": "blog/palpebre-cadenti",
+   "link": "Estetica o vista?",
+   "vista": [
+    "Vede tutto, sente solo peso.",
+    "Comincia a mancare la parte alta, di lato.",
+    "La parte alta è coperta: semafori, insegne, ripiani."
+   ]
+  },
+  {
+   "id": "ptosi",
+   "bottone": "Palpebra che cade",
+   "mot": "Palpebre pesanti o cadenti",
+   "titolo": "Il bordo è troppo basso",
+   "testo": "Qui la pelle non c’entra: il muscolo che solleva la palpebra tira poco. Si chiama ptosi. Se è comparsa da un giorno all’altro, con mal di testa o vista doppia, vada al pronto soccorso.",
+   "cura": "Si accorcia il muscolo o il suo tendine. Nei bambini va vista presto, se copre la pupilla.",
+   "href": "blog/palpebre-cadenti",
+   "link": "Come si distingue dalla pelle",
+   "vista": [
+    "La pupilla è libera, si vede bene.",
+    "Il bordo sfiora la pupilla e taglia l’alto.",
+    "Per vedere davanti si alza il mento."
+   ]
+  },
+  {
+   "id": "dentro",
+   "bottone": "Girata in dentro",
+   "mot": "Palpebra girata in dentro o in fuori",
+   "titolo": "Le ciglia graffiano l’occhio",
+   "testo": "Il bordo si arriccia e le ciglia strofinano sulla cornea a ogni battito. Sembra sabbia che non esce mai. Si chiama entropion.",
+   "cura": "Si ridà tensione alla palpebra. Nell’attesa, un cerottino di carta che la tira verso la guancia e gocce lubrificanti.",
+   "href": "blog/palpebra-girata",
+   "link": "Che cosa fare intanto",
+   "vista": [
+    "Qualche fastidio, la vista tiene.",
+    "L’occhio lacrima e appanna.",
+    "Rosso, appannato, e la luce dà fastidio."
+   ]
+  },
+  {
+   "id": "fuori",
+   "bottone": "Girata in fuori",
+   "mot": "Palpebra girata in dentro o in fuori",
+   "titolo": "L’occhio resta scoperto",
+   "testo": "Il bordo si stacca e si vede il rosso dell’interno. La lacrima non trova il buchino e cola, e intanto l’occhio si asciuga. Si chiama ectropion.",
+   "cura": "Si accorcia e si fissa la palpebra verso la tempia. Si asciughi tamponando dal basso in alto, mai tirando giù.",
+   "href": "blog/palpebra-girata",
+   "link": "Perché succede",
+   "vista": [
+    "Lacrima un po’ all’aperto.",
+    "Le lacrime fanno velo e bisogna asciugarsi.",
+    "Lacrima sempre, e la vista va e viene."
+   ]
+  },
+  {
+   "id": "gialle",
+   "bottone": "Macchie gialle",
+   "mot": "Macchie gialle sulle palpebre",
+   "titolo": "Piccoli depositi di grasso",
+   "testo": "Sono piatte, morbide, vicino al naso. Si chiamano xantelasmi. Non fanno male e non toccano la vista.",
+   "cura": "Si possono togliere. Prima conviene controllare colesterolo e trigliceridi, perché a volte sono un segnale. Con il tempo possono tornare.",
+   "href": "blog/palpebre-cadenti",
+   "link": "Leggere delle palpebre",
+   "vista": [
+    "La vista non cambia.",
+    "La vista non cambia.",
+    "La vista non cambia."
+   ]
+  }
+ ],
+ "prova": [
+  {
+   "id": "niente",
+   "bottone": "Niente, voglio vedere come funziona",
+   "prima": "Una strada aperta",
+   "inizio": "Metta la goccia e guardi dove va il verde.",
+   "durante": "Il verde scivola verso il naso, battito dopo battito.",
+   "titolo": "Il verde è sparito",
+   "testo": "La lacrima è uscita dai due buchini ed è scesa nel naso. La strada è libera."
+  },
+  {
+   "id": "vento",
+   "bottone": "Lacrimo con il vento e davanti al computer",
+   "prima": "Tutti e due gli occhi, e bruciano",
+   "inizio": "Sembra un canale chiuso. Metta la goccia.",
+   "durante": "Il verde se ne va in fretta. La strada funziona.",
+   "titolo": "Passa tutto: l’occhio è secco",
+   "testo": "Il velo di lacrima si rompe, la cornea si irrita e la ghiandola risponde con un’ondata. Si cura la secchezza, non il canale."
+  },
+  {
+   "id": "fuori",
+   "bottone": "La palpebra di sotto si è staccata",
+   "prima": "Il buchino guarda in su",
+   "inizio": "La lacrima è lì, ma non trova l’ingresso.",
+   "durante": "Il verde resta sul bordo e comincia a colare.",
+   "titolo": "Non è mai entrato",
+   "testo": "I canali sono aperti. È la palpebra girata che non porta la lacrima al buchino: si rimette in posizione quella."
+  },
+  {
+   "id": "canale",
+   "bottone": "Lacrimo sempre, da un occhio solo",
+   "prima": "Anche in casa, senza vento",
+   "inizio": "È il racconto più tipico di un canale chiuso. Metta la goccia.",
+   "durante": "Il verde entra nel sacco e si ferma. Sopra, l’occhio si riempie.",
+   "titolo": "Il verde è ancora tutto lì",
+   "testo": "La lacrima arriva al sacco e non va oltre. Le gocce non riaprono il canale: se dà problemi, si crea un passaggio nuovo.",
+   "urg": "Se accanto al naso compare un gonfiore rosso, caldo e doloroso, il sacco è infetto. Mi scriva o mi chiami subito."
+  },
+  {
+   "id": "canalicolo",
+   "bottone": "Lacrimo dopo un’infezione o una ferita",
+   "prima": "Un canalino può essersi ristretto",
+   "inizio": "È il tratto più sottile di tutta la strada.",
+   "durante": "Il verde entra nel buchino e si blocca dopo pochi millimetri.",
+   "titolo": "Si ferma prima del sacco",
+   "testo": "È ristretto uno dei canalini. Si controlla con un lavaggio e si decide caso per caso, a volte con un tubicino sottile lasciato dentro per un po’."
+  }
+ ],
+ "dopo": [
+  {
+   "da": -1,
+   "img": "prima",
+   "testo": "Il disegno si fa con il pennarello, da seduti e a occhi aperti. Decide quanta pelle togliere, e deve restarne abbastanza per chiudere l’occhio.",
+   "cose": [
+    "Mi dica se prende aspirina o anticoagulanti",
+    "Venga senza trucco e accompagnato"
+   ]
+  },
+  {
+   "da": 0,
+   "img": "2",
+   "testo": "Si torna a casa in giornata. La palpebra è pesante e la vista un po’ appannata per la pomata.",
+   "cose": [
+    "Ghiaccio in un panno, dieci minuti alla volta",
+    "Testa sollevata per dormire",
+    "Non guidi"
+   ]
+  },
+  {
+   "da": 1,
+   "img": "2",
+   "testo": "I primi due o tre giorni sono i peggiori da vedere, non da sentire. Il livido può scendere fino alla guancia.",
+   "cose": [
+    "Niente sforzi e niente testa in giù",
+    "Se il dolore cresce o la vista cala, mi chiami subito"
+   ]
+  },
+  {
+   "da": 4,
+   "img": "2",
+   "testo": "Il gonfiore cala e il livido comincia a cambiare colore.",
+   "cose": [
+    "Leggere e guardare lo schermo va bene, a piccole dosi",
+    "Occhiali da sole all’aperto"
+   ]
+  },
+  {
+   "da": 7,
+   "img": "7",
+   "testo": "In genere si tolgono i punti. La riga si vede ancora, dentro la piega.",
+   "cose": [
+    "Viso lavato con delicatezza, senza strofinare",
+    "Per il trucco aspetti il mio via libera"
+   ]
+  },
+  {
+   "da": 10,
+   "img": "7",
+   "testo": "Resta un’ombra gialla. Con gli occhiali, molti non se ne accorgono.",
+   "cose": [
+    "Si riprende quasi tutto",
+    "Palestra e piscina più avanti"
+   ]
+  },
+  {
+   "da": 18,
+   "img": "30",
+   "testo": "A occhi aperti di solito non si nota più. A occhi chiusi la riga è ancora rosa.",
+   "cose": [
+    "Protezione solare sulla cicatrice"
+   ]
+  },
+  {
+   "da": 28,
+   "img": "30",
+   "testo": "La cicatrice continua a schiarirsi per mesi. A questo punto si guarda il risultato insieme.",
+   "cose": [
+    "Controllo in studio",
+    "Se il campo visivo era ridotto, lo rimisuriamo"
+   ]
+  }
+ ],
+ "bio": {
+  "titolo": "Ho lavorato in tre continenti. Lo studio è a Ferrara",
+  "paragrafi": [
+   "Mi sono laureato in Medicina a Ferrara nel 1977 e specializzato in Oculistica nella stessa Università nel 1981. Ho l’idoneità nazionale a primario dal 1990.",
+   "Per vent’anni sono stato dirigente medico negli ospedali di Legnago e di Este. In mezzo, quattro anni in Etiopia per il Ministero degli Affari Esteri, e un diploma a Londra in salute degli occhi delle comunità.",
+   "Dal 1993 lavoro anche con organizzazioni umanitarie in Africa e in Medio Oriente."
+  ],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "viaggio": [
+  {
+   "anni": "1977",
+   "dove": "Ferrara",
+   "testo": "Laurea in Medicina. Nel 1981, sempre qui, la specializzazione in Oculistica.",
+   "lo": 11.62,
+   "la": 43.5,
+   "z": 40,
+   "zona": false
+  },
+  {
+   "anni": "1980",
+   "dove": "Johannesburg",
+   "testo": "Borsa di studio al St. John’s Eye Hospital, Università del Witwatersrand.",
+   "lo": 28.05,
+   "la": -26.2,
+   "z": 44,
+   "zona": false
+  },
+  {
+   "anni": "1980–2000",
+   "dove": "Legnago ed Este",
+   "testo": "Dirigente medico nelle divisioni oculistiche dei due ospedali.",
+   "lo": 11.5,
+   "la": 44,
+   "z": 34,
+   "zona": false
+  },
+  {
+   "anni": "1986–1990",
+   "dove": "Etiopia",
+   "testo": "Esperto del Ministero degli Affari Esteri per l’oftalmologia preventiva e chirurgo oculista.",
+   "lo": 39.5,
+   "la": 9,
+   "z": 42,
+   "zona": false
+  },
+  {
+   "anni": "1994",
+   "dove": "Londra",
+   "testo": "Diploma in Community Eye Health, London University e Moorfields Eye Hospital.",
+   "lo": -0.1,
+   "la": 50,
+   "z": 40,
+   "zona": false
+  },
+  {
+   "anni": "Dal 1993",
+   "dove": "Africa e Medio Oriente",
+   "testo": "Consulente e chirurgo per ONG e ONLUS.",
+   "lo": 22,
+   "la": 8,
+   "z": 98,
+   "zona": true
+  }
+ ],
+ "esami": [
+  {
+   "id": "topografo",
+   "nome": "Topografia della cornea",
+   "testo": "Forma e spessore, punto per punto, davanti e dietro. Dice se il laser si può fare.",
+   "alt": "Il topografo corneale dello studio con le mappe a colori sullo schermo",
+   "w": 1200,
+   "h": 1100
+  },
+  {
+   "id": "studio",
+   "nome": "Uno accanto all’altro",
+   "testo": "Lampada a fessura, biometria e gli altri strumenti che servono prima di un intervento.",
+   "alt": "Gli strumenti nello studio oculistico di Ferrara",
+   "w": 738,
+   "h": 420
+  },
+  {
+   "id": "endotelio",
+   "nome": "Microscopia endoteliale",
+   "testo": "Conta le cellule che tengono trasparente la cornea. Si fa prima della cataratta.",
+   "alt": "Il microscopio endoteliale dello studio",
+   "w": 714,
+   "h": 418
+  },
+  {
+   "id": "retinografo",
+   "nome": "Foto della retina",
+   "testo": "Qui sono accanto al retinografo, che la fotografa.",
+   "alt": "Il Dott. Francesco Pistocchi accanto al retinografo",
+   "w": 300,
+   "h": 288
+  }
+ ],
+ "altriEsami": "OCT di macula, nervo ottico e parte anteriore dell’occhio, campo visivo di uno o di tutti e due gli occhi, biometria ottica, ecografia dell’occhio e pachimetria.",
+ "servizi": [
+  {
+   "nome": "Palpebre",
+   "voci": "Pelle in eccesso, palpebra che cade, entropion, ectropion, xantelasmi.",
+   "mot": "Palpebre pesanti o cadenti",
+   "href": "blog/palpebre-cadenti",
+   "link": "Estetica o vista?"
+  },
+  {
+   "nome": "Vie lacrimali",
+   "voci": "Lacrimazione continua, canali ristretti o chiusi, infezioni del sacco lacrimale.",
+   "mot": "Occhio che lacrima",
+   "href": "articolo",
+   "link": "Perché un occhio lacrima"
+  },
+  {
+   "nome": "Cataratta",
+   "voci": "Microchirurgia ambulatoriale senza punti, con lente intraoculare scelta sulla biometria.",
+   "mot": "Cataratta",
+   "href": "blog/esami-cornea-intervento",
+   "link": "Gli esami prima"
+  },
+  {
+   "nome": "Glaucoma",
+   "voci": "Cronico e ad angolo stretto. Laser in studio, iridotomia YAG, chirurgia.",
+   "mot": "Glaucoma",
+   "href": null,
+   "link": null
+  },
+  {
+   "nome": "Laser per la vista",
+   "voci": "Miopia, astigmatismo, ipermetropia: femtosecondi ed eccimeri, a Bologna, dopo gli esami in studio.",
+   "mot": "Miopia, astigmatismo, ipermetropia",
+   "href": "blog/esami-cornea-intervento",
+   "link": "La cornea è adatta?"
+  },
+  {
+   "nome": "Retina e macula",
+   "voci": "Laser in studio per rotture, diabete, trombosi, edema. Le iniezioni si fanno in ospedale.",
+   "mot": "Retina e macula",
+   "href": null,
+   "link": null
+  },
+  {
+   "nome": "Strabismo",
+   "voci": "Correzione chirurgica degli strabismi.",
+   "mot": "Strabismo",
+   "href": null,
+   "link": null
+  },
+  {
+   "nome": "Cornea",
+   "voci": "Trapianto di cornea, chirurgia di cornea e congiuntiva.",
+   "mot": "Visita oculistica completa",
+   "href": null,
+   "link": null
+  }
+ ],
+ "recensioni": [
+  {
+   "nome": "Raffaele Tromboni",
+   "testo": "Molto professionale, opera nel centro migliore di bologna con strumentazione all’avanguardia. Son andato su consiglio di un amico su cui ha eseguito la femto-lasik ed era venuta benissimo e ancora dopo 10 anni non ha avuto nessun problema. Io ho eseguito la prk e gia dopo qualche giorno sto vedendo molto meglio e mi sta seguendo molto bene. Consiglio vivamente"
+  },
+  {
+   "nome": "Eugenia Neri",
+   "testo": "Ho fatto una visita molto accurata qualche anno fa, per questo motivo sono tornata per un controllo di recente e ho trovato sempre la professionalità che ricordavo. Consigliato."
+  },
+  {
+   "nome": "Davide Brugnati",
+   "testo": "Ottimo professionista. Disponibile al confronto con il paziente e preparato."
+  }
+ ],
+ "sale": [
+  [
+   "Centro di Medicina Ferrara",
+   "Via Verga 17, Ferrara. Chirurgia dell’occhio e delle palpebre"
+  ],
+  [
+   "Vista Vision Bologna",
+   "Via delle Lame 109, Bologna. Laser per la vista e chirurgia oculistica"
+  ],
+  [
+   "Ospedale Privato Accreditato di Suzzara",
+   "Suzzara (MN). Strabismo, palpebre e vie lacrimali"
+  ]
+ ],
+ "instagram": {
+  "handle": "dott.francescopistocchi",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Il Suo occhio lacrima perché è secco?",
+    "immagine": "/pistocchi-rekg/img/t-battito.webp",
+    "didascalia": "Sembra un controsenso. Se il velo si rompe, la cornea si irrita e la ghiandola risponde con un’ondata di lacrime.",
+    "hashtag": "#occhiosecco #oculista #ferrara"
+   },
+   {
+    "stile": "numero",
+    "numero": "5",
+    "titolo": "minuti. È quanto dura la prova che dice se il canale delle lacrime è aperto.",
+    "didascalia": "Una goccia di colorante, e si guarda se sparisce. Senza aghi.",
+    "hashtag": "#vielacrimali #ferrara #este"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Alzi la pelle con un dito. Vede di più?",
+    "immagine": "/pistocchi-rekg/img/p-pelle.webp",
+    "didascalia": "Allora quella palpebra non è solo una questione di aspetto. Si misura con il campo visivo.",
+    "hashtag": "#palpebre #blefaroplastica #ferrara"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "f.pistocchi@libero.it",
+  "luoghi": [
+   {
+    "id": "ferrara",
+    "citta": "Ferrara",
+    "nome": "Studio di Ferrara",
+    "tipo": "Studio",
+    "indirizzo": "Via Borgovado 9",
+    "cap": "",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+39053265123",
+    "telefonoLabel": "0532 65123",
+    "maps": "Via Borgovado 9, Ferrara",
+    "frase": "lo studio di Ferrara"
+   },
+   {
+    "id": "este",
+    "citta": "Este",
+    "nome": "Studio di Este",
+    "tipo": "Studio",
+    "indirizzo": "Via Matteotti 33",
+    "cap": "",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+390429603111",
+    "telefonoLabel": "0429 603111",
+    "maps": "Via Matteotti 33, Este",
+    "frase": "lo studio di Este"
+   },
+   {
+    "id": "migliarino",
+    "citta": "Migliarino",
+    "nome": "Studio di Migliarino",
+    "tipo": "Studio",
+    "indirizzo": "Corso Vittorio Emanuele III 7",
+    "cap": "",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+390533654235",
+    "telefonoLabel": "0533 654235",
+    "maps": "Corso Vittorio Emanuele III 7, Migliarino",
+    "frase": "lo studio di Migliarino"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Un occhio che fa male non aspetta il primo giorno libero.",
+  "testo": "Per le urgenze mi scriva su WhatsApp. Per tutto il resto scelga il giorno qui sopra.",
+  "whatsapp": "393473640889",
+  "telefono": "+39053265123",
+  "telefonoLabel": "0532 65123",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita oculistica",
+  "calendario": {
+   "titolo": "Scelga il giorno",
+   "intro": "La richiesta parte su WhatsApp, già scritta. Riceve una risposta con il primo posto libero.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:30",
+    "10:30",
+    "11:30"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "notaOrari": "Ricevo su appuntamento. Giorni e orari qui sono indicativi: vale quello che Le confermo.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita oculistica completa",
+    "Palpebre pesanti o cadenti",
+    "Palpebra girata in dentro o in fuori",
+    "Macchie gialle sulle palpebre",
+    "Occhio che lacrima",
+    "Cataratta",
+    "Glaucoma",
+    "Miopia, astigmatismo, ipermetropia",
+    "Strabismo",
+    "Retina e macula",
+    "Esame strumentale"
+   ],
+   "motiviFrase": {
+    "Visita oculistica completa": "una valutazione completa degli occhi",
+    "Palpebre pesanti o cadenti": "le palpebre cadenti",
+    "Palpebra girata in dentro o in fuori": "una palpebra che si è girata",
+    "Macchie gialle sulle palpebre": "delle macchie gialle sulle palpebre",
+    "Occhio che lacrima": "un occhio che lacrima",
+    "Cataratta": "la cataratta",
+    "Glaucoma": "il glaucoma",
+    "Miopia, astigmatismo, ipermetropia": "la correzione laser della vista",
+    "Strabismo": "lo strabismo",
+    "Retina e macula": "un controllo della retina",
+    "Esame strumentale": "un esame strumentale"
+   },
+   "luoghi": [
+    {
+     "nome": "Ferrara, Via Borgovado 9",
+     "frase": "lo studio di Ferrara"
+    },
+    {
+     "nome": "Este, Via Matteotti 33",
+     "frase": "lo studio di Este"
+    },
+    {
+     "nome": "Migliarino, Corso Vittorio Emanuele III 7",
+     "frase": "lo studio di Migliarino"
+    }
+   ],
+   "notePlaceholder": "Es. l’occhio destro lacrima da sei mesi, uso già delle gocce",
+   "privacy": null,
+   "privacyTesto": "I dati servono solo a rispondere alla Sua richiesta di appuntamento."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#DDF3FC",
+   "ink": "#0A222E",
+   "muted": "#456270",
+   "line": "#BFDCE8",
+   "brand": "#00618A",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#82E0FF",
+   "deep": "#0B2E40",
+   "deep-ink": "#CFE4EC",
+   "urgenza": "#B92B1E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;500;600;700&family=Gothic+A1:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Afacad Flux",
+  "fontTesti": "Gothic A1",
+  "fontUi": "Gothic A1",
+  "favicon": "/pistocchi-rekg/img/favicon.png"
+ },
+ "repertorio": "Le ricostruzioni dell’occhio sono generate al computer per questa anteprima. Alcune immagini sono foto di repertorio.",
+ "fonti": [
+  "https://www.pistocchifrancesco.com/"
+ ],
+ "articolo": {
+  "id": "occhio-che-lacrima",
+  "categoria": "Vie lacrimali",
+  "titolo": "Occhio che lacrima sempre: perché succede e come si cura",
+  "img": "/pistocchi-rekg/img/t-chiusa.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+  "tempoLettura": "6 minuti",
+  "intro": "Il fazzoletto sempre in tasca, la guancia bagnata al primo freddo, gli altri che chiedono se va tutto bene. Un occhio che lacrima in continuazione sembra una sciocchezza e invece stanca. La buona notizia è che la causa si trova quasi sempre in visita, con un esame che dura cinque minuti.",
+  "sezioni": [
+   {
+    "titolo": "Da dove vengono le lacrime, e dove vanno",
+    "paragrafi": [
+     "Le lacrime nascono soprattutto in una ghiandola nascosta sopra l’occhio, verso l’esterno. A ogni battito la palpebra le stende sulla cornea come un tergicristallo. Poi scivolano verso il naso ed entrano in due buchini, uno sulla palpebra di sopra e uno su quella di sotto. Se tira appena in fuori la palpebra inferiore davanti allo specchio, vicino all’angolo interno, il buchino si vede.",
+     "Da lì passano in due canalini, arrivano in un piccolo sacco accanto al naso e scendono in un canale che finisce dentro la narice. È per questo che quando si piange cola anche il naso. Una parte delle lacrime evapora prima di arrivarci.",
+     "L’occhio lacrima quando questo equilibrio si rompe: o se ne producono troppe, o la strada per farle uscire non funziona."
+    ]
+   },
+   {
+    "titolo": "Quando le lacrime sono troppe",
+    "paragrafi": [
+     "Il caso più frequente è anche il più strano da spiegare: l’occhio lacrima perché è secco. Se il velo sulla cornea è di cattiva qualità, si rompe tra un battito e l’altro. La cornea se ne accorge, brucia, e la ghiandola risponde con un’ondata di lacrime. Troppe tutte insieme, e finiscono sulla guancia.",
+     "Ci sono poi le irritazioni. Un’allergia, una congiuntivite, il bordo delle palpebre infiammato, un granello rimasto sotto, le ciglia che toccano l’occhio. In questi casi la strada è aperta: si cura quello che irrita e le lacrime tornano al loro posto."
+    ],
+    "elenco": [
+     "Lacrima di più all’aperto, con il vento e il freddo",
+     "Brucia o dà la sensazione di sabbia",
+     "Peggiora leggendo o davanti al computer, perché si battono meno le palpebre",
+     "Di solito riguarda tutti e due gli occhi"
+    ]
+   },
+   {
+    "titolo": "Quando la strada è chiusa",
+    "paragrafi": [
+     "Se la lacrima non trova l’uscita resta nell’occhio, sale fino al bordo e trabocca. Succede anche in casa, seduti in poltrona, senza vento. Spesso da un occhio solo.",
+     "La chiusura può stare in punti diversi. A volte il buchino è troppo stretto, oppure la palpebra si è girata in fuori e il buchino guarda il soffitto invece di pescare nella lacrima. A volte è ristretto uno dei canalini. Più spesso, con l’età, si chiude il canale che scende nel naso.",
+     "In quest’ultimo caso la lacrima ristagna nel sacco, che può infettarsi. Compare un gonfiore rosso e doloroso tra l’occhio e il naso, a volte con la febbre. Si chiama dacriocistite acuta e va vista subito."
+    ]
+   },
+   {
+    "titolo": "Che cosa si fa in visita",
+    "paragrafi": [
+     "Prima di tutto guardo le palpebre: se sono al loro posto, se si chiudono bene, dove puntano le ciglia. Poi la superficie dell’occhio, per capire se è secca o irritata.",
+     "Per la strada delle lacrime c’è una prova semplice. Si mette nell’occhio una goccia di colorante giallo-verde e si aspettano cinque minuti. Se il colorante sparisce, la lacrima passa. Se resta sul bordo, da qualche parte c’è un ostacolo. A quel punto si può fare un lavaggio: con una cannula sottile si fa passare dell’acqua dal buchino e si sente se arriva in gola. Dà fastidio, non è un intervento.",
+     "Quando serve si chiedono altri esami, per esempio una TAC o una visita dall’otorino, perché il canale finisce nel naso e a volte il problema parte da lì."
+    ]
+   },
+   {
+    "titolo": "Come si cura",
+    "paragrafi": [
+     "Dipende dal punto, e per questo la diagnosi viene prima di tutto.",
+     "Se l’occhio è secco si lavora sul velo di lacrima, con sostituti lacrimali e pulizia delle palpebre. Se la palpebra è girata in fuori si rimette in posizione con un intervento in anestesia locale. Se il buchino è stretto si può allargare. Se è ristretto un canalino si valuta caso per caso, anche con un tubicino sottile lasciato dentro per qualche tempo.",
+     "Se è chiuso il canale che va nel naso, le gocce non lo riaprono. L’intervento crea un passaggio nuovo tra il sacco e il naso, poco sopra il tratto chiuso. Si chiama dacriocistorinostomia. Non tutti hanno bisogno di farlo: se la lacrimazione è poca e non ci sono infezioni, si può anche decidere di tenerla così."
+    ]
+   },
+   {
+    "titolo": "Nei bambini piccoli è un’altra storia",
+    "paragrafi": [
+     "Molti neonati hanno un occhio che lacrima e che al mattino si incolla. In fondo al canale c’è una membrana sottile che di solito si apre prima della nascita, e a volte ci mette qualche mese in più. Nella maggior parte dei casi si apre da sola nel primo anno, con un massaggio che si impara in visita.",
+     "Va controllato comunque, perché un occhio che lacrima e teme la luce in un neonato può avere cause più serie."
+    ]
+   },
+   {
+    "titolo": "Quando chiamare, e quanto in fretta",
+    "paragrafi": [
+     "Per una lacrimazione che dura da mesi basta una visita programmata. Venga senza trucco sugli occhi e porti l’elenco delle medicine che usa, colliri compresi."
+    ],
+    "elenco": [
+     "Chiami subito se compare un gonfiore rosso e caldo tra occhio e naso",
+     "Chiami subito se l’occhio è rosso, fa male e vede peggio",
+     "Prenda appuntamento presto se esce pus premendo vicino al naso"
+    ],
+    "chiusura": "Intanto non prema con forza e non usi antibiotici rimasti da un’altra volta: possono coprire i segni e rendere più difficile capire dov’è il problema."
+   }
+  ]
+ },
+ "blog": [
+  {
+   "id": "palpebre-cadenti",
+   "categoria": "Palpebre",
+   "titolo": "Palpebre cadenti: quando sono estetica e quando tolgono vista",
+   "img": "/pistocchi-rekg/img/p-pelle.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "tempoLettura": "6 minuti",
+   "intro": "«Mi dicono che ho sempre l’aria stanca.» In tanti arrivano in visita con questa frase, e qualche volta scoprono che quella pelle copre anche un pezzo di mondo. Vediamo come si distinguono le due cose e che cosa si può fare.",
+   "sezioni": [
+    {
+     "titolo": "Due problemi diversi che si somigliano",
+     "paragrafi": [
+      "Quando la palpebra di sopra scende, le possibilità sono due. Nella prima c’è troppa pelle: si è allentata con gli anni, si piega e si appoggia sulle ciglia. La palpebra sotto è al suo posto e si apre bene. Si chiama blefarocalasi, o dermatocalasi.",
+      "Nella seconda è il bordo della palpebra a stare troppo in basso, perché il muscolo che la solleva tira poco o si è allungato il suo tendine. Si chiama ptosi. La pelle può anche essere perfetta.",
+      "La differenza conta, perché l’intervento non è lo stesso. Togliere pelle a chi ha una ptosi non risolve, e chi ha tutti e due i problemi deve saperlo prima."
+     ]
+    },
+    {
+     "titolo": "Una prova da fare allo specchio",
+     "paragrafi": [
+      "Si metta davanti allo specchio con la luce di fronte e guardi dritto, senza alzare le sopracciglia. Osservi dove arriva il bordo della palpebra rispetto alla pupilla. Se la sfiora o la copre, è probabile che ci sia una ptosi. Se il bordo è alto ma la pelle ci cade sopra, soprattutto verso l’esterno, è pelle in eccesso.",
+      "Poi sollevi piano la pelle con un dito. Se il campo si apre, verso l’alto o di lato, quella pelle Le sta togliendo vista."
+     ],
+     "elenco": [
+      "Alza spesso le sopracciglia per vedere meglio, e la sera ha la fronte stanca",
+      "Tiene il mento sollevato quando legge o guida",
+      "Sente le palpebre pesanti nel pomeriggio",
+      "Non vede i semafori alti o i ripiani della cucina"
+     ]
+    },
+    {
+     "titolo": "Come si misura se toglie vista",
+     "paragrafi": [
+      "Non basta guardare. In studio faccio il campo visivo, l’esame in cui si fissa un punto e si preme un pulsante quando si vede una lucina. Ripetendolo con la palpebra sollevata si capisce quanto spazio si perde per colpa della pelle e quanto, eventualmente, per altri motivi come il glaucoma.",
+      "È un passaggio importante anche per un’altra ragione: se l’intervento serve a vedere meglio e non solo a sembrare più riposati, questo va documentato."
+     ]
+    },
+    {
+     "titolo": "Prima di pensare all’intervento",
+     "paragrafi": [
+      "Alcune palpebre scendono per cause che non si operano, o non subito. Una palpebra che cade all’improvviso, da un giorno all’altro, è un’urgenza: soprattutto se c’è mal di testa, se si vede doppio o se una pupilla è diversa dall’altra. In quel caso si va al pronto soccorso.",
+      "Se invece la palpebra va su e giù durante la giornata e peggiora con la stanchezza, può esserci una malattia dei muscoli che va cercata con esami del sangue. E nei bambini una ptosi che copre la pupilla va vista presto, perché l’occhio coperto può non imparare a vedere.",
+      "Controllo sempre anche la lacrima. Un occhio secco dopo l’intervento può dare più fastidio, e conviene curarlo prima."
+     ]
+    },
+    {
+     "titolo": "Come si svolge",
+     "paragrafi": [
+      "Per la pelle in eccesso si disegna con il pennarello, da seduti, quanta toglierne. Il disegno si fa a occhi aperti e chiusi, perché la palpebra deve potersi chiudere del tutto. L’incisione segue la piega naturale, dove la cicatrice si nasconde meglio.",
+      "Per la ptosi si lavora sul muscolo o sul suo tendine, accorciandolo. Durante l’intervento può capitare di dover aprire e chiudere gli occhi, per controllare l’altezza.",
+      "Di solito si fa in anestesia locale. Nei casi più complessi si valuta la generale. Si torna a casa in giornata, accompagnati."
+     ]
+    },
+    {
+     "titolo": "I giorni dopo",
+     "paragrafi": [
+      "Aspetti lividi e gonfiore: arrivano al massimo intorno al secondo giorno e poi calano. Ghiaccio avvolto in un panno, testa un po’ sollevata la notte, niente sforzi. I punti si tolgono in genere dopo circa una settimana. Per due settimane di solito si vede ancora qualcosa, poi sempre meno. La cicatrice continua a schiarirsi per mesi."
+     ],
+     "elenco": [
+      "Chiami subito se il dolore è forte o cresce",
+      "Chiami subito se la vista cala",
+      "Chiami subito se l’occhio diventa teso e sporge"
+     ],
+     "chiusura": "Sono complicazioni rare, ma vanno viste in poche ore, non il lunedì dopo."
+    },
+    {
+     "titolo": "Che cosa aspettarsi davvero",
+     "paragrafi": [
+      "L’intervento toglie peso e apre lo sguardo. Non cancella le rughe ai lati, non alza le sopracciglia e non ferma il tempo: la pelle continua a cambiare, più lentamente di quanto si tema. Le due palpebre possono restare un po’ diverse, come lo erano prima.",
+      "Se prende anticoagulanti o aspirina me lo dica alla prima visita. Non li sospenda da solo: si decide insieme a chi glieli ha prescritti."
+     ]
+    },
+    {
+     "titolo": "Che cosa portare alla visita",
+     "paragrafi": [
+      "Una foto di dieci anni fa, per capire quanto è cambiata la palpebra e in quanto tempo. L’elenco delle medicine, integratori compresi. Gli occhiali che usa di più. Venga senza trucco: devo vedere bene la pelle e il bordo delle ciglia. Se ha già fatto un campo visivo, porti anche quello."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palpebra-girata",
+   "categoria": "Palpebre",
+   "titolo": "Palpebra girata in dentro o in fuori: perché dà fastidio e come si rimette a posto",
+   "img": "/pistocchi-rekg/img/p-fuori.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "tempoLettura": "6 minuti",
+   "intro": "A volte non è l’occhio a stare male, è la palpebra che non fa più il suo mestiere. Se si gira in dentro le ciglia graffiano. Se si gira in fuori l’occhio resta scoperto. In tutti e due i casi le gocce aiutano, ma non risolvono.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa tiene ferma una palpebra",
+     "paragrafi": [
+      "La palpebra inferiore è come un’amaca. È tesa tra due attacchi, uno verso il naso e uno verso la tempia, e la tengono in piano piccoli muscoli e tendini. Il suo bordo deve toccare l’occhio, né premere né staccarsi.",
+      "Con gli anni gli attacchi si allungano e l’amaca si allenta. A quel punto basta poco perché il bordo ruoti: verso l’interno se vince un muscolo, verso l’esterno se vince il peso. È il motivo per cui questi disturbi sono più frequenti dopo i sessant’anni."
+     ]
+    },
+    {
+     "titolo": "Girata in dentro: l’entropion",
+     "paragrafi": [
+      "Il bordo si arriccia verso l’occhio e porta con sé le ciglia, che strofinano sulla cornea a ogni battito. Chi ce l’ha racconta di avere sempre un granello di sabbia che non esce mai. L’occhio è rosso, lacrima, teme la luce.",
+      "Può andare e venire. A volte al mattino la palpebra è dritta e si gira quando si strizzano gli occhi. Se in visita non si vede, lo dica: basta chiudere forte gli occhi un paio di volte e di solito si ripresenta.",
+      "Il rischio è per la cornea. Le ciglia possono graffiarla, e un graffio può infettarsi."
+     ],
+     "elenco": [
+      "Un trucco per arrivare alla visita: un cerottino di carta che tira la palpebra in basso, verso la guancia",
+      "Gocce o gel lubrificanti, da usare spesso",
+      "Niente pinzette fai da te: le ciglia ricrescono più corte e più dure"
+     ]
+    },
+    {
+     "titolo": "Girata in fuori: l’ectropion",
+     "paragrafi": [
+      "Qui il bordo si stacca dall’occhio e si vede il rosso dell’interno. La lacrima non trova più il buchino da cui uscire, perché anche quello si è girato, e cola sulla guancia. Allo stesso tempo l’occhio resta scoperto e si asciuga. Così si può avere un occhio che lacrima e brucia insieme.",
+      "C’è poi un circolo da spezzare: asciugandosi continuamente dal naso verso l’esterno e tirando in basso, la palpebra si allenta ancora di più. Meglio tamponare, dal basso verso l’alto.",
+      "Oltre all’età può dipendere da una cicatrice, da una scottatura, dalla pelle molto rovinata dal sole o da una paralisi del nervo della faccia. Se la palpebra cede insieme a un angolo della bocca, si va subito al pronto soccorso."
+     ]
+    },
+    {
+     "titolo": "Le lesioni che tirano la palpebra",
+     "paragrafi": [
+      "Quando una palpebra si gira in fuori senza un motivo chiaro, guardo con attenzione la pelle. Una crosticina che non guarisce, un nodulino lucido, un punto dove mancano le ciglia possono essere un tumore della pelle. Sulle palpebre non è raro, e trovato presto si toglie con un intervento piccolo.",
+      "Per questo non conviene aspettare anni prima di farsi vedere, nemmeno se il fastidio è poco."
+     ]
+    },
+    {
+     "titolo": "Come si opera",
+     "paragrafi": [
+      "L’idea è la stessa per i due problemi: ridare tensione all’amaca. Si accorcia la palpebra verso la tempia, dove la cicatrice si perde tra le rughe, e si fissa di nuovo all’osso. Se è girata in dentro si rinforza anche il tendine che la tiene in piano. Se c’è una cicatrice che tira può servire un piccolo innesto di pelle.",
+      "Si fa di solito in anestesia locale e si torna a casa lo stesso giorno. Nei casi complessi si valuta la generale. Prima dell’intervento si controlla la vista, la cornea e lo stato delle lacrime."
+     ],
+     "chiusura": "Come dopo ogni intervento la palpebra può ricadere con il tempo, soprattutto se i tessuti sono molto deboli."
+    },
+    {
+     "titolo": "I primi giorni",
+     "paragrafi": [
+      "Per una notte può servire una benda. Poi pomata, ghiaccio avvolto in un panno e niente strofinamenti. Lividi e gonfiore durano in genere una o due settimane. All’inizio la palpebra può sembrare troppo tirata: è voluto, si assesta nelle settimane dopo."
+     ],
+     "elenco": [
+      "Non si trucchi finché non lo diciamo insieme",
+      "Dorma con la testa un po’ sollevata",
+      "Chiami subito se il dolore cresce o la vista cala"
+     ]
+    },
+    {
+     "titolo": "Prima della visita",
+     "paragrafi": [
+      "Porti una foto di qualche anno fa in cui si vedono bene gli occhi. Sembra una curiosità e invece aiuta a capire quanto è cambiata la palpebra e in quanto tempo.",
+      "Porti anche i colliri che usa. Alcuni, usati per anni, irritano la pelle e fanno accorciare la palpebra. Cambiarli a volte è la prima cura.",
+      "Infine mi racconti quando dà più fastidio: al mattino, all’aperto, leggendo, la sera. Sono dettagli che sembrano piccoli e che spesso indicano già da che parte cercare. Se il fastidio c’è solo in certi momenti, provi a fotografare la palpebra con il telefono proprio in quel momento: una foto fatta in casa, anche mossa, può valere più di una lunga descrizione a voce, e mi aiuta a capire da dove partire."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esami-cornea-intervento",
+   "categoria": "Esami",
+   "titolo": "Topografia e microscopia endoteliale: due esami che decidono se si può operare",
+   "img": "/pistocchi-rekg/img/topografo.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "tempoLettura": "6 minuti",
+   "intro": "Prima di un laser per la miopia o di un intervento di cataratta si fanno esami che non servono a vedere quanti gradi mancano. Servono a capire se la cornea può sopportare l’intervento. Li faccio nello studio di Ferrara, durano pochi minuti e non fanno male.",
+   "sezioni": [
+    {
+     "titolo": "La cornea in due parole",
+     "paragrafi": [
+      "La cornea è la parte trasparente davanti all’iride, quella su cui si appoggia una lente a contatto. È spessa circa mezzo millimetro e fa la maggior parte del lavoro di messa a fuoco. La sua forma decide se le immagini arrivano nitide. Il suo strato più interno decide se resta trasparente.",
+      "I due esami guardano proprio queste due cose: la forma e lo strato interno."
+     ]
+    },
+    {
+     "titolo": "La topografia: la mappa della cornea",
+     "paragrafi": [
+      "Si appoggia il mento, si fissa un punto luminoso e lo strumento fa una serie di foto. Dopo pochi secondi compare una mappa a colori, come quelle delle montagne: i colori caldi dove la cornea è più curva, quelli freddi dove è più piatta.",
+      "Lo strumento che uso legge anche la faccia posteriore e lo spessore, punto per punto. Usa una fessura di luce che gira e fotografa la cornea in sezione. In questo modo si vedono iride e cristallino oltre alla cornea."
+     ],
+     "elenco": [
+      "Mostra l’astigmatismo e il suo orientamento",
+      "Mostra lo spessore nel punto più sottile, che non è sempre al centro",
+      "Trova le cornee che si stanno deformando, come nel cheratocono"
+     ]
+    },
+    {
+     "titolo": "Perché conta prima del laser",
+     "paragrafi": [
+      "Il laser per la miopia toglie una piccola quantità di tessuto. Se la cornea è sottile, o se la mappa mostra i primi segni di un cheratocono, toglierne altra può indebolirla. A volte la persona vede benissimo con gli occhiali e non sospetta nulla: è la mappa a dirlo.",
+      "In questi casi il laser si sconsiglia, anche a chi ci teneva tanto. Ci sono altre strade, e qualche volta la più sensata è tenere gli occhiali.",
+      "Per avere una misura affidabile bisogna sospendere le lenti a contatto, perché modificano la forma della cornea. Quanto prima dipende dal tipo di lente: me lo chieda quando prenota."
+     ]
+    },
+    {
+     "titolo": "La microscopia endoteliale: contare le cellule",
+     "paragrafi": [
+      "L’endotelio è lo strato più profondo della cornea: una sola fila di cellule, incastrate come piastrelle esagonali. Il loro compito è pompare via l’acqua. Se smettono di farlo la cornea si gonfia, diventa opaca e la vista si annebbia.",
+      "Queste cellule hanno un limite: non si riproducono. Nasciamo con una scorta e la consumiamo piano piano. Quando qualcuna manca, le vicine si allargano per coprire il buco. Il microscopio le fotografa, le conta e misura quanto sono regolari."
+     ],
+     "elenco": [
+      "Quante cellule ci sono in un millimetro quadrato",
+      "Quanto sono diverse tra loro per grandezza",
+      "Quante hanno ancora la forma esagonale"
+     ]
+    },
+    {
+     "titolo": "Perché conta prima della cataratta",
+     "paragrafi": [
+      "Ogni intervento dentro l’occhio costa un po’ di queste cellule. Con una buona scorta non cambia nulla. Con una scorta ridotta bisogna saperlo prima: si scelgono i passaggi più delicati per la cornea, si proteggono le cellule durante l’intervento e si parla con chiarezza del rischio che la cornea non regga.",
+      "L’esame serve anche a chi porta lenti a contatto da molti anni, a chi ha avuto traumi o altri interventi agli occhi, e a chi ha in famiglia malattie della cornea."
+     ]
+    },
+    {
+     "titolo": "Come si svolgono",
+     "paragrafi": [
+      "Sono esami senza contatto o quasi, senza punture e senza attese. Si può guidare subito dopo, a meno che nella stessa visita non si dilati la pupilla. Quello che conta è stare fermi un paio di secondi e non strizzare gli occhi.",
+      "Se la lacrima è scarsa la mappa può venire male: si batte qualche volta la palpebra, si mette una goccia e si ripete."
+     ],
+     "elenco": [
+      "Porti gli esami già fatti, anche vecchi: il confronto vale più del numero",
+      "Porti gli occhiali che usa e la data delle ultime lenti a contatto",
+      "Venga senza trucco sulle ciglia"
+     ]
+    },
+    {
+     "titolo": "Un numero da solo non basta",
+     "paragrafi": [
+      "Capita di leggere il referto a casa e spaventarsi per una parola in inglese o per un valore in rosso. I colori della mappa dipendono anche dalla scala usata, e un occhio può essere fuori media e stare benissimo.",
+      "Per questo il risultato lo guardiamo insieme, sullo schermo, accanto alle altre misure. L’esame dice com’è la cornea oggi. Che cosa farne si decide parlandone.",
+      "Se l’intervento si può fare, i numeri servono anche a sceglierlo bene: quale laser, quale lente, quale asse. Se è meglio rimandare, servono come punto di partenza. Si ripete l’esame dopo qualche mese, con lo stesso strumento, e si guarda se la cornea è ferma o si sta muovendo. Una cornea ferma da anni racconta una storia molto diversa da una che cambia in sei mesi, anche se oggi le due mappe si somigliano molto. Per questo conviene fare il primo esame per tempo, e conservarlo."
+     ]
+    }
+   ]
+  }
+ ]
+}

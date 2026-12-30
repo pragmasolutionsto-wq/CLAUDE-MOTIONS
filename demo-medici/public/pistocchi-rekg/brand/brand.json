@@ -1,0 +1,32 @@
+{
+ "medico": "Dott. Francesco Pistocchi",
+ "sito": "https://www.pistocchifrancesco.com/",
+ "specialita": "Oculistica (Ferrara, Este, Migliarino)",
+ "logo": "nessun file: sul sito il nome è testo",
+ "colori": {
+  "celeste": "#82E0FF",
+  "blu notte": "#0B2E40"
+ },
+ "foto_vere": [
+  "sala.jpg (960x1280)",
+  "sala-in-piedi.jpg (960x1280)",
+  "topografo.jpg (1200x1600, dati del paziente sullo schermo e biglietto sfocati)",
+  "microscopio-endoteliale.jpg (750x418)",
+  "studio.jpg (738x420)",
+  "dott.jpg (384x288)",
+  "occhiale-di-prova.jpg"
+ ],
+ "contatti": {
+  "ferrara": "0532 65123",
+  "whatsapp": "347 3640889",
+  "email": "f.pistocchi@libero.it"
+ },
+ "da_confermare": [
+  "giorni e orari per studio",
+  "Centro di Medicina o Ferrara Day Surgery",
+  "Vista Vision o Villa Chiara",
+  "dacriocistorinostomia tra i suoi interventi",
+  "ritratto recente a viso scoperto"
+ ],
+ "repertorio": "campanile di Ferrara da Unsplash, licenza gratuita"
+}
