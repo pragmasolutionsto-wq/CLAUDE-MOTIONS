@@ -1,0 +1,657 @@
+{
+ "slug": "lunardon-tv2z",
+ "layout": "prisma",
+ "sitoOrigine": "https://www.lorenzolunardon.com/",
+ "titolo": "Dott.",
+ "nome": "Lorenzo Lunardon",
+ "specialita": "Dermatologia",
+ "firma": "Dermatologo",
+ "citta": "Padova",
+ "meta": {
+  "title": "Dott. Lorenzo Lunardon · Dermatologo a Padova",
+  "description": "Dermatologo a Padova dal 1981: controllo dei nei, psoriasi, vitiligine, acne, capillari, cheratosi. Laser, fototerapia UVB e terapia fotodinamica in studio."
+ },
+ "brand": {
+  "header": "testo",
+  "logo": null,
+  "logoChiaro": null,
+  "logoAlt": "Dott. Lorenzo Lunardon, dermatologo a Padova"
+ },
+ "foto": {
+  "ritratto": "/lunardon-tv2z/img/foto.webp",
+  "volto": "/lunardon-tv2z/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Lorenzo Lunardon in camice bianco, con gli occhiali blu, davanti a una parete chiara"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Dal 1990 curo la pelle anche con la luce",
+  "testo": "Sono dermatologo a Padova dal 1981. Ogni luce ha un colore, e ogni colore arriva in un punto diverso della pelle. Scorra: glielo faccio vedere.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaChiama": "Chiami",
+  "box": {
+   "motivi": [
+    "Controllo dei nei",
+    "Psoriasi o vitiligine",
+    "Acne o cicatrici",
+    "Capillari o macchie",
+    "Cheratosi o verruche",
+    "Epilazione laser",
+    "Capelli",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Controllo dei nei": "il controllo dei nei",
+    "Psoriasi o vitiligine": "psoriasi o vitiligine",
+    "Acne o cicatrici": "acne o cicatrici da acne",
+    "Capillari o macchie": "capillari o macchie",
+    "Cheratosi o verruche": "cheratosi o verruche",
+    "Epilazione laser": "l’epilazione laser",
+    "Capelli": "un problema di capelli",
+    "Altro": "un problema della pelle"
+   }
+  }
+ },
+ "luci": [
+  {
+   "id": "uvb",
+   "br": "UVB",
+   "n": "Raggi UVB",
+   "titolo": "L’ultravioletto si ferma in superficie",
+   "testo": "Non passa l’epidermide, ed è lì che nasce la psoriasi. Uso una fascia molto stretta, che resta sotto la soglia dell’arrossamento. Serve anche per vitiligine, eczema e lichen.",
+   "mot": "Psoriasi o vitiligine"
+  },
+  {
+   "id": "blu",
+   "br": "Blu",
+   "n": "Luce blu, 415 nanometri",
+   "titolo": "Il blu arriva dove nasce l’acne",
+   "testo": "Scende poco sotto la superficie, nel punto in cui il poro si chiude e si infiamma. È una luce a LED: non scalda e non taglia. Di solito accompagna le altre cure.",
+   "mot": "Acne o cicatrici"
+  },
+  {
+   "id": "verde",
+   "br": "Verde",
+   "n": "Laser verde, 532 nanometri",
+   "titolo": "Il verde lo ferma il sangue",
+   "testo": "Attraversa la pelle chiara e si fa assorbire da ciò che è rosso o bruno. Per questo lo uso su capillari, couperose e macchie.",
+   "mot": "Capillari o macchie"
+  },
+  {
+   "id": "rosso",
+   "br": "Rosso",
+   "n": "Luce rossa, 570-670 nanometri",
+   "titolo": "Il rosso accende una crema",
+   "testo": "Da solo non farebbe niente. Prima stendo una crema che le cellule malate assorbono di più, dopo tre ore accendo la lampada. È la terapia fotodinamica per le cheratosi da sole.",
+   "mot": "Cheratosi o verruche"
+  },
+  {
+   "id": "infra",
+   "br": "Infrarosso",
+   "n": "Laser a diodo",
+   "titolo": "L’infrarosso scende fino alla radice",
+   "testo": "L’occhio non lo vede, qui ha un colore solo per capirci. Attraversa tutta la pelle e lo assorbe il pelo, che porta il calore fino al bulbo.",
+   "mot": "Epilazione laser"
+  },
+  {
+   "id": "co2",
+   "br": "CO₂",
+   "n": "Laser CO₂",
+   "titolo": "Il laser CO₂ lavora a filo di pelle",
+   "testo": "Lo ferma l’acqua delle cellule, quindi non va in profondità: vaporizza uno strato sottile alla volta. È stato il mio primo laser, nel 1990. Lo uso su verruche, condilomi e cheratosi.",
+   "mot": "Cheratosi o verruche"
+  }
+ ],
+ "cure": [
+  {
+   "n": "Psoriasi",
+   "l": "psoriasi",
+   "k": 0,
+   "d": "La pelle si rinnova troppo in fretta: si ispessisce, si arrossa e si squama.",
+   "c": "Fototerapia UVB a banda stretta in cabina. Se le chiazze sono poche, laser a eccimeri solo lì.",
+   "m": "Psoriasi o vitiligine",
+   "a": "articolo"
+  },
+  {
+   "n": "Vitiligine",
+   "l": "vitiligine",
+   "k": 0,
+   "d": "In alcune zone mancano le cellule che danno il colore. In basso la fila scura si interrompe.",
+   "c": "UVB a banda stretta oppure laser a eccimeri, per stimolare quelle rimaste. Servono mesi e costanza.",
+   "m": "Psoriasi o vitiligine",
+   "a": "articolo"
+  },
+  {
+   "n": "Acne",
+   "l": "acne",
+   "k": 1,
+   "d": "Il poro si chiude, dentro si accumula sebo e intorno la pelle si infiamma.",
+   "c": "Prima la cura adatta all’età e al tipo di acne, a cui posso aggiungere la luce blu. Sulle cicatrici uso micro-aghi con radiofrequenza, laser frazionato e peeling.",
+   "m": "Acne o cicatrici"
+  },
+  {
+   "n": "Capillari e couperose",
+   "l": "capillari",
+   "k": 2,
+   "d": "Piccoli vasi restano dilatati appena sotto la superficie e si vedono dal di fuori.",
+   "c": "Laser verde o laser a diodo: scelgo in base al colore e alla dimensione dei vasi.",
+   "m": "Capillari o macchie"
+  },
+  {
+   "n": "Macchie",
+   "l": "macchia",
+   "k": 2,
+   "d": "In un punto il pigmento si è accumulato, spesso per il sole.",
+   "c": "Prima la guardo con il dermatoscopio, per essere sicuro che sia solo una macchia. Poi decidiamo se trattarla con il laser.",
+   "m": "Capillari o macchie"
+  },
+  {
+   "n": "Cheratosi da sole",
+   "l": "cheratosi",
+   "k": 3,
+   "d": "Una chiazza ruvida, con cellule alterate in basso nell’epidermide. Va curata prima che peggiori.",
+   "c": "Terapia fotodinamica quando sono tante, crioterapia o laser CO₂ quando sono poche.",
+   "m": "Cheratosi o verruche",
+   "a": "blog/cheratosi-attinica"
+  },
+  {
+   "n": "Verruche",
+   "l": "verruca",
+   "k": 5,
+   "d": "Un virus fa crescere la pelle verso l’alto. Lo strato è spesso, ma non va in profondità.",
+   "c": "Laser CO₂ o crioterapia. A volte serve più di una seduta, perché il virus può tornare.",
+   "m": "Cheratosi o verruche"
+  },
+  {
+   "n": "Peli superflui",
+   "l": "pelo",
+   "k": 4,
+   "d": "La radice del pelo sta in fondo alla pelle, dentro il bulbo.",
+   "c": "Laser a diodo, a più sedute: agisce solo sui peli che in quel momento crescono.",
+   "m": "Epilazione laser",
+   "s": "#peli"
+  },
+  {
+   "n": "Nei",
+   "l": "neo",
+   "k": -1,
+   "d": "Gruppi di cellule scure, quasi sempre innocui. Qui il laser non si usa.",
+   "c": "Li guardo e li registro con il videodermatoscopio. Se uno non convince lo tolgo e lo mando all’esame istologico.",
+   "m": "Controllo dei nei",
+   "s": "#nei"
+  },
+  {
+   "n": "Capelli che cadono",
+   "l": "pelo",
+   "k": -1,
+   "f": 0.4,
+   "d": "Il capello diventa più sottile a ogni ciclo, oppure entra in riposo prima del tempo.",
+   "c": "Cerco prima la causa: ormoni, farmaci, stress, malattie del cuoio capelluto. Fra le cure ci sono anche le iniezioni locali.",
+   "m": "Capelli"
+  },
+  {
+   "n": "Rughe",
+   "l": "ruga",
+   "k": -1,
+   "d": "Dove il viso si piega ogni giorno, con gli anni la piega resta.",
+   "c": "Tossina botulinica per le rughe di espressione, acido ialuronico, micro-aghi o laser frazionato. Prima ne parliamo con calma.",
+   "m": "Altro"
+  }
+ ],
+ "anni": [
+  {
+   "a": "1976",
+   "t": "Mi laureo in Medicina a Padova, con il massimo dei voti e una tesi in dermatologia sperimentale."
+  },
+  {
+   "a": "1980",
+   "t": "Mi specializzo in Clinica Dermosifilopatica, la dermatologia di oggi."
+  },
+  {
+   "a": "1981",
+   "t": "Apro lo studio a Padova insieme al professor Calogero Rabito."
+  },
+  {
+   "a": "1990",
+   "t": "In studio arriva il primo laser: un CO₂ chirurgico."
+  },
+  {
+   "a": "1992",
+   "t": "Arriva il secondo, un laser ad argon."
+  },
+  {
+   "a": "2005",
+   "t": "Lo studio diventa Poliambulatorio di Dermatologia Integrata."
+  },
+  {
+   "a": "Oggi",
+   "t": "Visite, videodermatoscopio, cabina UVB, fotodinamica, LED, laser e piccola chirurgia nello stesso posto."
+  }
+ ],
+ "box": [
+  [
+   548,
+   353,
+   587,
+   170
+  ],
+  [
+   675,
+   410,
+   144,
+   187
+  ],
+  [
+   791,
+   401,
+   290,
+   189
+  ],
+  [
+   684,
+   260,
+   136,
+   190
+  ],
+  [
+   861,
+   253,
+   221,
+   168
+  ],
+  [
+   1085,
+   231,
+   156,
+   361
+  ],
+  [
+   813,
+   89,
+   264,
+   188
+  ]
+ ],
+ "bio": {
+  "titolo": "Ho acceso una luce alla volta",
+  "paragrafi": [
+   "Faccio il dermatologo da quasi mezzo secolo. Mi occupo delle malattie della pelle, soprattutto di quelle più rare e complesse. Visito, controllo i nei, uso il laser CO₂ e faccio piccoli interventi in ambulatorio.",
+   "In studio non lavoro da solo. Quando un caso è dubbio o serio ne parliamo tra colleghi, e Lei può scegliere da quale medico farsi visitare."
+  ]
+ },
+ "servizi": [],
+ "instagram": {
+  "handle": "Dott. Lorenzo Lunardon",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "immagine": "/lunardon-tv2z/img/p-verde.webp",
+    "titolo": "Il verde lo ferma il sangue.",
+    "didascalia": "Per questo un laser verde vede i capillari e lascia passare il resto.",
+    "hashtag": "#couperose #laser #dermatologia"
+   },
+   {
+    "stile": "numero",
+    "numero": "1990",
+    "titolo": "L’anno del primo laser in studio, a Padova.",
+    "didascalia": "Era un CO₂. È una luce che uso ancora, su verruche e cheratosi.",
+    "hashtag": "#padova #dermatologo"
+   },
+   {
+    "stile": "foto",
+    "immagine": "/lunardon-tv2z/img/p-nei.webp",
+    "titolo": "A sinistra un anno fa, a destra oggi. Qual è cambiato?",
+    "didascalia": "Il controllo dei nei serve a questo: confrontare. Un neo che cambia va fatto vedere.",
+    "hashtag": "#nei #prevenzione #melanoma"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "lorenzolunardon@gmail.com",
+  "luoghi": [
+   {
+    "nome": "Studio Lunardon",
+    "tipo": "Padova",
+    "indirizzo": "Via Gattamelata 2, interno 1",
+    "cap": "35128",
+    "comune": "Padova",
+    "citta": "Padova",
+    "frase": "lo studio di Via Gattamelata",
+    "scelta": "Padova, Via Gattamelata",
+    "telefono": "+39049850336",
+    "telefonoLabel": "049 850336",
+    "orari": "Lunedì-venerdì, 9:00-19:00"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Mi scriva che cosa vede sulla Sua pelle.",
+  "testo": "Bastano due righe: dov’è, da quanto tempo c’è, se è cambiato.",
+  "whatsapp": "393404010339",
+  "telefono": "+39049850336",
+  "telefonoLabel": "049 850336",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita",
+  "emailRichieste": "lorenzolunardon@gmail.com",
+  "notaRichieste": "",
+  "calendario": {
+   "titolo": "Scelga il giorno che preferisce",
+   "intro": "Preparo io il messaggio WhatsApp per lo studio. Lei lo rilegge e lo invia.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Controllo dei nei",
+    "Psoriasi o vitiligine",
+    "Acne o cicatrici",
+    "Capillari o macchie",
+    "Cheratosi o verruche",
+    "Epilazione laser",
+    "Capelli",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Controllo dei nei": "il controllo dei nei",
+    "Psoriasi o vitiligine": "psoriasi o vitiligine",
+    "Acne o cicatrici": "acne o cicatrici da acne",
+    "Capillari o macchie": "capillari o macchie",
+    "Cheratosi o verruche": "cheratosi o verruche",
+    "Epilazione laser": "l’epilazione laser",
+    "Capelli": "un problema di capelli",
+    "Altro": "un problema della pelle"
+   },
+   "luoghi": [
+    {
+     "nome": "Padova, Via Gattamelata",
+     "frase": "lo studio di Via Gattamelata"
+    }
+   ],
+   "notaOrari": "Giorni e orari sono una proposta: il posto libero lo conferma lo studio.",
+   "notePlaceholder": "Per esempio dove si trova, da quanto tempo c’è, che farmaci prende",
+   "privacy": "",
+   "privacyTesto": "In questa anteprima i dati restano sul Suo dispositivo: servono solo a comporre il messaggio."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#EEF3F7",
+   "ink": "#0F1C2B",
+   "muted": "#53636F",
+   "line": "#D3DDE5",
+   "brand": "#1F6FA8",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#5AABDB",
+   "deep": "#0B1626",
+   "deep-ink": "#C9D6E2",
+   "urgenza": "#E1141E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Sen:wght@500;600;700&family=Rubik:ital,wght@0,400;0,500;0,600;1,400&display=swap",
+  "fontTitoli": "Sen",
+  "fontTesti": "Rubik",
+  "fontUi": "Rubik",
+  "favicon": "/lunardon-tv2z/img/favicon.svg"
+ },
+ "repertorio": "La sezione di pelle, i nei e la villa di sera sono illustrazioni realizzate per questa anteprima: non sono immagini di pazienti.",
+ "articolo": {
+  "id": "fototerapia-uvb",
+  "categoria": "Fototerapia",
+  "titolo": "Fototerapia UVB: a chi serve e come si svolge",
+  "img": "/lunardon-tv2z/img/q-uvb.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+  "intro": "Chi ha la psoriasi lo sa: d’estate, spesso, le chiazze migliorano. La fototerapia parte da qui. Prende dal sole la parte utile, lascia fuori il resto e la dà in dosi misurate, in ambulatorio, tutto l’anno.",
+  "sezioni": [
+   {
+    "titolo": "Non tutta la luce ultravioletta è uguale",
+    "paragrafi": [
+     "Il sole manda sulla pelle raggi ultravioletti diversi. Gli UVA vanno più in profondità, gli UVB si fermano quasi tutti nello strato di sopra, l’epidermide. È proprio lì che nascono la psoriasi e molti eczemi.",
+     "Per anni si sono usate lampade che emettevano tutta la fascia degli UVB, oppure gli UVA insieme a un farmaco che rende la pelle più sensibile. Oggi si preferisce una fascia molto stretta, intorno ai 311 nanometri. È la parte che lavora meglio con meno arrossamento.",
+     "Per questo si parla di UVB a banda stretta. Il vantaggio pratico è semplice: si può restare sotto la dose che scotta e avere comunque un effetto sulla malattia."
+    ]
+   },
+   {
+    "titolo": "Per quali malattie si usa",
+    "paragrafi": [
+     "La fototerapia non è una cura per tutto. Ci sono però alcune malattie della pelle in cui è una scelta solida, da sola o insieme alle creme:"
+    ],
+    "elenco": [
+     "psoriasi, soprattutto quando le chiazze sono molte e le creme non bastano più",
+     "vitiligine, per stimolare le cellule che producono il colore",
+     "dermatite atopica ed eczemi che durano da tempo",
+     "lichen, quando prude molto ed è esteso"
+    ],
+    "chiusura": "Se la chiazza è una sola, o sono poche, si può usare il laser a eccimeri. Lavora con una luce molto vicina a questa, ma la concentra sulla zona malata e lascia stare la pelle intorno."
+   },
+   {
+    "titolo": "Prima di cominciare",
+    "paragrafi": [
+     "La prima cosa è la diagnosi. Una chiazza che si squama non è sempre psoriasi: può essere un fungo, un eczema, più di rado qualcosa che va tolto. Se c’è un dubbio si fa un piccolo prelievo.",
+     "Poi guardo la Sua pelle nel complesso. Conta il fototipo, cioè quanto facilmente si scotta. Contano i nei, i tumori della pelle avuti in passato, le malattie che peggiorano con il sole. E contano i farmaci: alcuni antibiotici, diuretici e antinfiammatori rendono la pelle più sensibile alla luce.",
+     "Porti quindi l’elenco completo di quello che prende, comprese le creme e gli integratori. L’iperico, per esempio, è un prodotto da banco ma con la luce non va d’accordo."
+    ]
+   },
+   {
+    "titolo": "Come si svolge una seduta",
+    "paragrafi": [
+     "Si entra in una cabina con le lampade tutto intorno, alte circa due metri. Si resta in piedi, con gli occhialini scuri. Le zone che non hanno bisogno di luce si coprono. Gli uomini proteggono sempre i genitali.",
+     "Le prime sedute durano pochissimo, a volte meno di un minuto. La dose parte bassa e cresce un poco alla volta, seguendo come risponde la pelle. Non si sente quasi nulla, solo un po’ di calore.",
+     "Di solito si fanno due o tre sedute alla settimana. La costanza conta più della durata: saltare spesso significa dover tornare indietro con la dose."
+    ]
+   },
+   {
+    "titolo": "Quanto tempo ci vuole",
+    "paragrafi": [
+     "La pelle non cambia in una settimana. Nella psoriasi i primi segni si vedono in genere dopo alcune settimane di sedute regolari. Nella vitiligine i tempi sono più lunghi, si ragiona in mesi, e il viso di solito risponde meglio delle mani.",
+     "Non tutti rispondono allo stesso modo. Dopo un certo numero di sedute ci si ferma, si guarda e si decide se continuare, cambiare o aggiungere un’altra cura. È una valutazione onesta che va fatta insieme.",
+     "Va detto anche questo: psoriasi e vitiligine sono malattie croniche. La luce può farle tacere a lungo, ma possono tornare.",
+     "Quando le cose vanno bene si riduce piano, invece di smettere di colpo. In alcuni casi si tiene una seduta ogni tanto per mantenere il risultato, in altri si fa una pausa e si riprende solo se serve."
+    ]
+   },
+   {
+    "titolo": "I possibili effetti indesiderati",
+    "paragrafi": [
+     "Il più comune è un arrossamento simile a una leggera scottatura. Compare qualche ora dopo la seduta e passa in un giorno o due. Se succede, lo dica prima della seduta successiva: la dose va corretta.",
+     "La pelle può diventare secca e prudere. Una crema idratante semplice, messa la sera, di solito basta. Nei giorni di seduta è meglio evitare altro sole e lettini abbronzanti.",
+     "Le radiazioni ultraviolette, sommate negli anni, invecchiano la pelle e possono aumentare il rischio di tumori cutanei. Con la banda stretta i dati disponibili sono rassicuranti, ma il numero di sedute si annota sempre e la pelle si ricontrolla nel tempo."
+    ]
+   },
+   {
+    "titolo": "Che cosa può fare Lei",
+    "paragrafi": [
+     "Si presenti in studio senza creme sulla pelle, salvo indicazioni diverse. Alcuni prodotti fanno da schermo, altri aumentano l’effetto della luce. Tolga anche il profumo.",
+     "Fotografi le chiazze una volta al mese, sempre nello stesso posto e con la stessa luce. È il modo più semplice per capire se qualcosa sta cambiando, perché giorno per giorno non ci si accorge di niente.",
+     "Se durante il ciclo Le prescrivono un farmaco nuovo, avvisi prima di rientrare in cabina. Basta una telefonata.",
+     "Se ha la pelle delicata, tenga un piccolo diario: il giorno della seduta, quanto è durata, se la sera la pelle era rossa. Sono tre righe, e mi aiutano a scegliere la dose giusta la volta dopo."
+    ]
+   }
+  ],
+  "faq": [],
+  "cta": {
+   "titolo": "Vuole capire se la fototerapia fa per Lei?",
+   "testo": "Mi dica da quanto tempo ha il problema e quali cure ha già provato.",
+   "bottone": "Prenoti una visita"
+  },
+  "tempoLettura": "5 minuti"
+ },
+ "blog": [
+  {
+   "id": "mappatura-nei",
+   "categoria": "Nei",
+   "titolo": "Controllo dei nei: quando farlo e che cosa si guarda",
+   "img": "/lunardon-tv2z/img/q-nei.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "Quasi tutti abbiamo dei nei, spesso qualche decina. La grande maggioranza resta tranquilla per tutta la vita. Il controllo serve a trovare in tempo l’eccezione, e a non togliere quelli che non danno alcun problema.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa si intende per mappatura",
+     "paragrafi": [
+      "La parola fa pensare a una mappa, e in fondo è così. Si guarda tutta la pelle, si scelgono i nei che meritano attenzione e se ne registrano posizione, forma, dimensione e colore. La volta dopo si riparte da lì.",
+      "Lo strumento è il videodermatoscopio: una telecamera con una lente e una luce, che si appoggia sulla pelle. Ingrandisce decine di volte e mostra quello che a occhio nudo non si vede, cioè il disegno del pigmento sotto la superficie.",
+      "Le immagini restano salvate. Al controllo successivo si mettono su due schermi, quella vecchia e quella nuova, e si confrontano. È la parte più utile dell’esame, perché un neo che cambia dice molto più di un neo strano ma sempre uguale."
+     ]
+    },
+    {
+     "titolo": "Chi dovrebbe farlo, e ogni quanto",
+     "paragrafi": [
+      "Non esiste una regola valida per tutti. Dipende dalla Sua pelle e dalla Sua storia. In generale il controllo è più importante se si riconosce in una di queste situazioni:",
+      "L’età conta meno di quanto si pensi. Nei bambini i nei compaiono e crescono insieme a loro, ed è normale. In un adulto, invece, un neo che spunta e cresce in fretta è un fatto meno comune e va guardato."
+     ],
+     "elenco": [
+      "ha molti nei, oppure alcuni grandi e irregolari",
+      "ha la pelle chiara, si scotta facilmente, ha capelli rossi o biondi",
+      "ha avuto scottature serie da bambino o da ragazzo",
+      "un genitore, un fratello o un figlio ha avuto un melanoma",
+      "ha già tolto un melanoma o un altro tumore della pelle",
+      "prende farmaci che abbassano le difese"
+     ],
+     "chiusura": "Per molte persone basta una visita ogni anno o due. Per altre serve un controllo più vicino. Lo decidiamo dopo il primo esame."
+    },
+    {
+     "titolo": "Le quattro cose che può guardare a casa",
+     "paragrafi": [
+      "Tra una visita e l’altra gli occhi più utili sono i Suoi. Una volta al mese, con buona luce e uno specchio, guardi quattro cose: la forma, il bordo, il colore e la dimensione.",
+      "Un neo tranquillo di solito è simmetrico: se lo immagina diviso a metà, le due parti si somigliano. Il bordo è regolare. Il colore è uno solo, o quasi. La dimensione resta la stessa.",
+      "C’è poi un quinto criterio, il più importante: il cambiamento. Un neo che in pochi mesi cresce, cambia colore, prude o sanguina va fatto vedere, anche se è piccolo.",
+      "E guardi se ce n’è uno diverso da tutti gli altri. I nei della stessa persona tendono a somigliarsi. Quello fuori dal coro merita attenzione."
+     ]
+    },
+    {
+     "titolo": "Come si svolge la visita",
+     "paragrafi": [
+      "Ci si spoglia, perché i nei stanno anche dove non batte il sole: sul cuoio capelluto, tra le dita dei piedi, sotto le unghie. L’esame non fa male e non usa raggi.",
+      "Venga senza trucco e senza smalto. Se un neo L’ha preoccupata, lo dica subito: da quanto tempo c’è, che cosa ha notato. Le Sue foto sul telefono, anche vecchie, possono aiutare.",
+      "Alla fine Le dico che cosa ho visto e quando tornare. Se tutto è regolare, il discorso si chiude lì fino al controllo successivo.",
+      "Non serve arrivare con la pelle bianca: d’inverno o d’estate cambia poco. È meglio però non venire subito dopo una settimana di mare. L’abbronzatura scurisce un po’ i nei e li rende più difficili da leggere.",
+      "In gravidanza alcuni nei, soprattutto sulla pancia e sul seno, si allargano insieme alla pelle. Quasi sempre è solo questo, ma se uno cambia colore o forma non aspetti il parto per farlo vedere."
+     ]
+    },
+    {
+     "titolo": "Se un neo non convince",
+     "paragrafi": [
+      "Quando un neo ha un aspetto sospetto si toglie. È un piccolo intervento in ambulatorio, con anestesia locale, e di solito dura meno di mezz’ora. Quello che è stato tolto va sempre all’esame istologico.",
+      "A volte invece l’aspetto è solo un po’ insolito. In quel caso si può scegliere di rivederlo dopo qualche mese con lo stesso strumento. Se è fermo si lascia stare, se è cambiato si toglie.",
+      "Un neo sospetto non si brucia e non si tratta con il laser. Se si distrugge il tessuto, nessuno potrà più dire che cos’era.",
+      "L’esito dell’esame istologico arriva di solito in un paio di settimane. Dopo, resta una piccola cicatrice, che dipende dal punto e dalla Sua pelle. Sul torace e sulle spalle tende a essere più visibile."
+     ]
+    },
+    {
+     "titolo": "Alcune cose che si sentono dire",
+     "paragrafi": [
+      "Non è vero che togliere un neo sia pericoloso, né che un neo colpito per sbaglio diventi maligno. È vero invece che un neo che sanguina da solo, senza che Lei lo abbia urtato, va controllato.",
+      "Non è vero nemmeno che il melanoma nasca sempre da un neo. Spesso compare dove prima non c’era niente. Per questo una macchia scura nuova, dopo i quarant’anni, vale una visita.",
+      "E il sole: la crema serve, ma prima vengono l’ombra, il cappello e la maglietta. Soprattutto per i bambini."
+     ]
+    }
+   ],
+   "faq": [],
+   "cta": {
+    "titolo": "Vuole controllare i Suoi nei?",
+    "testo": "Mi scriva se ce n’è uno che Le sembra cambiato: lo guardiamo per primo.",
+    "bottone": "Prenoti il controllo"
+   },
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "cheratosi-attinica",
+   "categoria": "Pelle e sole",
+   "titolo": "Cheratosi attinica: la macchia ruvida che non va via",
+   "img": "/lunardon-tv2z/img/q-rosso.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "È una chiazza piccola, ruvida al tatto, sulla fronte, sul naso o sul dorso delle mani. Si stacca una crosticina, sembra guarita, poi torna. Molti la scambiano per pelle secca. Si chiama cheratosi attinica ed è bene farla vedere.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è",
+     "paragrafi": [
+      "È un danno da sole accumulato in tanti anni. Alcune cellule dell’epidermide si sono alterate e non maturano più come dovrebbero. In superficie si forma una squama dura, che si sente con il dito prima ancora di vederla.",
+      "Compare soprattutto dopo i cinquant’anni, nelle persone di pelle chiara e in chi ha lavorato all’aperto: agricoltori, muratori, marinai, ma anche chi ha giocato a tennis o sciato per una vita.",
+      "I posti tipici sono quelli sempre scoperti: fronte, tempie, naso, orecchie, labbro inferiore, dorso delle mani, e la testa di chi ha perso i capelli.",
+      "Spesso non ce n’è una sola. Passando un dito sulla fronte se ne sentono altre, come granelli di sabbia sotto la pelle. A volte non si vedono affatto: si sentono e basta."
+     ]
+    },
+    {
+     "titolo": "Perché non va ignorata",
+     "paragrafi": [
+      "La singola cheratosi, nella maggior parte dei casi, resta com’è, e qualcuna sparisce da sola. Una piccola parte però, con il tempo, può trasformarsi in un tumore della pelle chiamato carcinoma squamoso.",
+      "Nessuno può dire in anticipo quale lo farà. Per questo si preferisce trattarle, soprattutto se sono molte. Averne parecchie è anche un segnale: quella pelle ha preso molto sole e va controllata tutta.",
+      "Ci sono segni che chiedono una visita senza aspettare: se la chiazza si ispessisce, diventa dolente, sanguina o cresce in poche settimane.",
+      "Va guardato con più attenzione chi prende farmaci che abbassano le difese, per esempio dopo un trapianto. In queste persone le cheratosi sono più numerose e cambiano più in fretta."
+     ]
+    },
+    {
+     "titolo": "Come si riconosce in visita",
+     "paragrafi": [
+      "Spesso bastano gli occhi e un dito. Il dermatoscopio aiuta nei casi incerti e serve a distinguerla da altre macchie che le somigliano, per esempio una cheratosi seborroica, che è del tutto innocua.",
+      "Se c’è il sospetto che non sia più una semplice cheratosi, si preleva un frammento e lo si manda all’esame istologico. Prima si sa che cos’è, poi si sceglie la cura.",
+      "Porti con sé l’elenco dei farmaci, e mi dica se in passato ha già tolto qualcosa dalla pelle. Se ha ancora il referto di allora, è utile vederlo.",
+      "Un consiglio pratico: non la gratti e non la copra con il trucco nei giorni prima. Una crosta appena staccata lascia una superficie rossa che si legge male."
+     ]
+    },
+    {
+     "titolo": "Le cure possibili",
+     "paragrafi": [
+      "Se le lesioni sono poche si trattano una per una. Se sono tante, nella stessa zona, conviene curare tutta l’area, perché intorno a quelle visibili ce ne sono altre che ancora non si vedono. Le strade più usate sono queste:"
+     ],
+     "elenco": [
+      "il freddo, cioè la crioterapia con azoto liquido, per una lesione alla volta",
+      "il laser CO2, che toglie lo strato malato con precisione",
+      "le creme da mettere a casa, per alcune settimane",
+      "la terapia fotodinamica, che usa una crema e una luce"
+     ],
+     "chiusura": "La scelta dipende da quante sono, da dove si trovano e da quanto sono spesse."
+    },
+    {
+     "titolo": "La terapia fotodinamica, passo per passo",
+     "paragrafi": [
+      "Prima si tolgono delicatamente le croste. Poi si stende una crema che le cellule malate assorbono più di quelle sane. La zona si copre e si aspettano circa tre ore. In quel tempo la sostanza si accumula dove serve.",
+      "A quel punto si toglie la crema e si accende una luce rossa per sette-dieci minuti. La luce, da sola, non farebbe nulla. È l’incontro con la sostanza a danneggiare le cellule malate.",
+      "Durante la luce si può sentire bruciore, a volte intenso: si usa aria fresca e, se serve, si fa una pausa. Nei giorni dopo la pelle è rossa e si spella, come dopo una scottatura.",
+      "Nei casi più lievi si può usare la luce del giorno al posto della lampada. Si mette prima un filtro solare, poi la crema, e si resta all’aperto per due ore. Di solito fa meno male, ma dipende dalla stagione e dal tempo."
+     ]
+    },
+    {
+     "titolo": "Dopo la cura",
+     "paragrafi": [
+      "Il controllo si fa dopo qualche mese. Una parte delle cheratosi può tornare, oppure ne compaiono di nuove accanto. Non vuol dire che la cura sia sbagliata: è la pelle che ha memoria del sole preso.",
+      "Da lì in poi la protezione diventa un’abitudine: cappello con la tesa, crema a protezione alta sulle zone scoperte, anche d’inverno in montagna. È utile anche se il danno è già fatto, perché riduce le lesioni nuove.",
+      "E una volta l’anno conviene far guardare tutta la pelle, non solo il punto già trattato.",
+      "Se lavora all’aperto, il cappello con la visiera non basta: lascia scoperte le orecchie e il collo. Meglio una tesa larga tutto intorno, e una maglia a maniche lunghe leggera.",
+      "Le labbra si dimenticano quasi sempre. Esistono stick con filtro solare che costano poco e si tengono in tasca."
+     ]
+    }
+   ],
+   "faq": [],
+   "cta": {
+    "titolo": "Ha una macchia ruvida che torna sempre?",
+    "testo": "Mi scriva dove si trova e da quanto tempo c’è.",
+    "bottone": "Prenoti una visita"
+   },
+   "tempoLettura": "5 minuti"
+  }
+ ]
+}

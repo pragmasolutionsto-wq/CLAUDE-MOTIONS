@@ -1,0 +1,98 @@
+---
+// Layout "prisma" (prima demo: Dott. Lorenzo Lunardon, dermatologo, Padova).
+// La parete chiara della sua foto vera riempie lo schermo: un prisma di vetro scompone un raggio e i colori cadono sul camice. Scorrendo si fa buio e ogni colore entra in una sezione di pelle, fin dove arriva davvero (scripts/luce.ts, Monte Carlo).
+// Sen + Rubik, azzurro e rosso del suo logo. Prefisso CSS lx-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const luci = x.luci as any[]; const cure = x.cure as any[]; const anni = x.anni as any[]; const l = x.sedi.luoghi[0];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Di cosa mi occupo', '#aree'], ['I nei', '#nei'], ['Epilazione laser', '#peli'], ['Chi sono', '#chi-sono'], ['Lo studio', '#sedi']]; const h2 = 'lx-h2 font-head';
+const VW = 1920, VH = 801;
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="lx-head sticky z-40 h-16" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="lx-nome font-head shrink-0" aria-label="Dott. Lorenzo Lunardon, inizio pagina"><b>L</b>orenzo <b>L</b>unardon<small>Dermatologo a Padova</small></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16.5px] xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="lx">
+    <section class="lx-scena" data-scena id="come-lavoro"><div class="lx-palco" data-palco>
+      <canvas class="lx-tela" data-c-scena role="img" aria-label="Il Dott. Lunardon in camice. Davanti a lui un prisma di vetro scompone un raggio di luce in sei colori"></canvas><canvas class="lx-tela" data-c-fotoni aria-hidden="true"></canvas>
+      <div class="lx-hero" data-hero-section data-pannello>
+        <h1 class="lx-h1 font-head"><span class="lx-riga"><span data-riga>Dal 1990 curo</span></span> <span class="lx-riga"><span data-riga>la pelle anche</span></span> <span class="lx-riga"><span data-riga>con la luce</span></span></h1>
+        <div class="lx-hero__t"><p data-entra>{x.hero.testo}</p><div class="lx-az" data-entra><a class="btn btn-primary" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="lx-link" href="#aree">Trovi il Suo problema</a></div></div>
+        <img class="lx-foto" src={foto.ritratto} alt={foto.ritrattoAlt} width="1200" height="1200" fetchpriority="high" />
+      </div>
+      <div class="lx-carta" data-carta>
+        <ol class="lx-luci">{luci.map((t, i) => <li data-tappa={i}><img src={`${I}q-${t.id}.webp`} alt="" width="1200" height="800" loading="lazy" /><div><p class="lx-nm">{t.n}</p><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p><a class="lx-link" href="#prenota" data-motivo={t.mot}>Prenoti per questo</a></div></li>)}</ol>
+        <div class="lx-linea">{luci.map((t, i) => <button type="button" data-vai={i} data-l={t.id}><span>{t.br}</span></button>)}</div>
+      </div>
+      <p class="lx-schema" data-schema>Disegno non in scala. Raggi UVB, infrarosso e CO₂ in realtà non si vedono.</p>
+    </div></section>
+
+    <!-- PROBLEMI -->
+    <section class="lx-cure" id="aree" aria-labelledby="t-aree"><div class="lx-largo" data-cure>
+      <h2 id="t-aree" class={h2}>Che problema ha la Sua pelle?</h2>
+      <div class="lx-scelte" role="group" aria-label="Problema">{cure.map((c, i) => <button type="button" data-cura={i} aria-pressed={i === 0 ? 'true' : 'false'}>{c.n}</button>)}</div>
+      <div class="lx-cure__g"><div class="lx-vetro"><canvas data-c-cura role="img" aria-label="Sezione di pelle con il problema scelto"></canvas><img data-riserva hidden src={`${I}q-uvb.webp`} alt="Sezione di pelle colpita dalla luce" width="1200" height="800" loading="lazy" /><button type="button" class="btn lx-lampada" data-lampada>Accenda la luce</button></div>
+        <div class="lx-cure__t" aria-live="polite"><h3 class="lx-h3 font-head" data-cu-n>{cure[0].n}</h3><p data-cu-d>{cure[0].d}</p><p data-cu-c>{cure[0].c}</p><div class="lx-az"><a class="btn btn-primary" href="#prenota" data-cu-m data-motivo={cure[0].m}>Prenoti per questo</a><a class="lx-link" data-cu-a href={`/${m.slug}/articolo`}>Legga l’articolo</a></div></div></div>
+    </div></section>
+
+    <!-- NEI -->
+    <section class="lx-nei" id="nei" aria-labelledby="t-nei"><div class="lx-largo" data-nei>
+      <div class="lx-nei__a"><h2 id="t-nei" class={h2}>Uno di questi nei è cambiato. Quale?</h2><p>È quello che faccio al controllo: su uno schermo la Sua pelle un anno fa, sull’altro quella di oggi. Provi Lei, tocchi il neo diverso.</p></div>
+      <div class="lx-schermi"><p aria-hidden="true"><span>Un anno fa</span><span>Oggi</span></p><div class="lx-due"><canvas data-c-nei role="img" aria-label="Due schermi con la stessa zona di pelle: un anno fa e oggi"></canvas><img data-riserva hidden src={`${I}q-nei.webp`} alt="Lo stesso neo un anno fa e oggi: ora è più grande, irregolare e di più colori" width="1440" height="800" loading="lazy" /><i data-cerchio0></i><i data-cerchio1></i></div></div>
+      <div class="lx-nei__b"><p data-nei-t aria-live="polite">Tocchi il neo che Le sembra diverso.</p><div class="lx-az"><button type="button" class="btn lx-chiaro" data-nei-ok>Me lo mostri</button><button type="button" class="lx-link" data-nei-r>Un’altra pelle</button></div></div>
+      <dl class="lx-abcd">{[['Forma', 'Le due metà non si somigliano più.'], ['Bordo', 'Da liscio è diventato frastagliato.'], ['Colore', 'Prima uno solo, ora ce ne sono diversi.'], ['Dimensione', 'In un anno è cresciuto.']].map(([a, b]) => <div><dt class="font-head">{a}</dt><dd>{b}</dd></div>)}</dl>
+      <div class="lx-nei__c"><p>Un neo così va visto presto, e di solito si toglie. Quello che tolgo va sempre all’esame istologico.</p><a class="btn lx-chiaro" href="#prenota" data-motivo="Controllo dei nei">Prenoti il controllo dei nei</a></div>
+    </div></section>
+
+    <!-- PELI -->
+    <section class="lx-peli" id="peli" aria-labelledby="t-peli"><div class="lx-largo lx-peli__g" data-peli>
+      <div class="lx-peli__a"><h2 id="t-peli" class={h2}>Perché non basta una seduta</h2><p>Il laser agisce solo sui peli che in quel momento stanno crescendo. Passi la luce sulla pelle e guardi quali restano.</p></div>
+      <div class="lx-pelle"><canvas data-c-peli role="img" aria-label="Una zona di pelle con i peli. Trascinando si passa il laser"></canvas></div>
+      <div class="lx-peli__b"><p class="lx-num font-head" aria-live="polite"><b data-pe-n>100</b> peli su 100</p><p data-pe-t>Prima seduta. Trascini il dito o il mouse sulla pelle.</p>
+        <div class="lx-az"><button type="button" class="btn btn-primary" data-pe-ok>Passi il laser ovunque</button><button type="button" class="lx-link" data-pe-r hidden>Ricominci da capo</button></div>
+        <ol class="lx-sed" data-pe-s aria-hidden="true">{Array.from({ length: 6 }, () => <li></li>)}</ol><p class="lx-nota">È un esempio. Quante sedute servono dipende dalla zona, dal colore del pelo e dagli ormoni, e qualche pelo di solito resta.</p><a class="lx-link" href="#prenota" data-motivo="Epilazione laser">Chieda quante ne servono a Lei</a></div>
+    </div></section>
+
+    <!-- CHI SONO -->
+    <section class="lx-chi" id="chi-sono" aria-labelledby="t-chi">
+      <div class="lx-largo lx-chi__g"><h2 id="t-chi" class={h2}>{x.bio.titolo}</h2><div>{x.bio.paragrafi.map((p: string) => <p>{p}</p>)}</div></div>
+      <div class="lx-villa" data-villa><div class="lx-villa__v"><div class="lx-villa__i"><img src={`${I}villa.webp`} alt="La villa bianca di Via Gattamelata, con la scalinata e le palme" width={VW} height={VH} loading="lazy" /><img class="lx-sera" src={`${I}sera.webp`} alt="" width={VW} height={VH} loading="lazy" />{(x.box as number[][]).map(([a, b, w, h], i) => <img class="lx-luce" data-luce={i} src={`${I}luce-${i}.webp`} alt="" width={w} height={h} loading="lazy" style={`left:${(a / VW) * 100}%;top:${(b / VH) * 100}%;width:${(w / VW) * 100}%;height:${(h / VH) * 100}%`} />)}</div></div>
+        <div class="lx-anni"><div class="lx-largo"><div class="lx-anni__b" role="group" aria-label="Anno">{anni.map((a, i) => <button type="button" class="font-head" data-anno={i}>{a.a}</button>)}</div><p data-anno-t aria-live="polite">{anni[0].t}</p></div></div></div>
+    </section>
+
+    <!-- STUDIO -->
+    <section class="lx-sede" id="sedi" aria-labelledby="t-sedi"><div class="lx-largo lx-sede__g">
+      <figure><img src={`${I}ingresso.webp`} alt="L’ingresso dello studio, con la rampa e la vetrata" width="1152" height="768" loading="lazy" /></figure>
+      <div><h2 id="t-sedi" class={h2}>Vicino alla Basilica del Santo</h2><p>{l.indirizzo}<br />{l.cap} {l.comune}</p><p>{l.orari}. All’ingresso c’è una rampa.</p><a class="lx-tel font-head" href={telHref(l.telefono)}>{l.telefonoLabel}</a>
+        <p class="lx-az"><a class="lx-link" href={mapsHref('Via Gattamelata 2', l.comune)} target="_blank" rel="noopener">Come arrivare</a><a class="lx-link" href={`mailto:${x.sedi.email}`}>Scriva una mail</a></p></div>
+    </div></section>
+
+    <div class="stile-lx"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="lx-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere prima della visita</h2>
+      <div class="lx-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="1200" height="800" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="lx-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="lx-ig"><img src={p.immagine} alt="" width="900" height="900" loading="lazy" /><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="lx-ig lx-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="lx-fine" data-cta-finale><div class="lx-spettro" aria-hidden="true">{luci.map((t) => <i data-l={t.id}></i>)}</div><div class="lx-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="lx-az mt-7"><a href="#prenota" class="btn lx-chiaro"><Icona nome="commento" /> Prepari il messaggio</a><a href={telHref(l.telefono)} class="lx-link">Chiami {l.telefonoLabel}</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="lx-dati" set:html={JSON.stringify({ foto: foto.ritratto, slug: m.slug, cure, anni })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/lunardon.ts';</script>
+</Base>

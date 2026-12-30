@@ -1,0 +1,10 @@
+{
+ "medico": "Dott. Lorenzo Lunardon",
+ "sito": "https://www.lorenzolunardon.com/",
+ "specialita": "Dermatologia (Padova)",
+ "logo": "logo.jpg: scritta con le due L rosse, ricomposta in testo",
+ "colori": "azzurro #5AABDB e rosso #E1141E dal logo",
+ "foto": "ritratto.jpg (500x500), villa-giardino.jpeg, villa-strada.png, ingresso-rampa.jpg, laser-in-studio.jpg",
+ "scartate": "foto prima/dopo di pazienti, immagini dei produttori (LightSheer, Healite, Metvix, Vistabex, Vidix)",
+ "font_sito": "Lato, Playfair, Muli"
+}
