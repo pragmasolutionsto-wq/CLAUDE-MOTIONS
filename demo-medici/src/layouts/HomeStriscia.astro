@@ -1,0 +1,129 @@
+---
+// Layout "striscia" (prima demo: Dott. Claudio Bonadiman, cardiologo, Verona).
+// Dalla sua foto vera accanto all'ecografo esce una striscia di carta da elettrocardiogramma in 3D (scripts/carta.ts): allo scroll la camera la segue e si leggono cinque tracciati. Tutta la pagina è fatta di cose che il cuore scrive: compasso sul tracciato, M-mode dell'eco, misuratore della pressione, prova da sforzo pedalando.
+// Signika + Merriweather Sans, blu e rosso del suo logo, carta millimetrata. Prefisso CSS st-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[]; const errori = x.errori as any[]; const linee = x.linee as any[]; const chi = x.chi as any[]; const aree = x.aree as any[]; const L = x.sedi.luoghi[0];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['La frequenza', '#compasso'], ['Ecocardiogramma', '#eco'], ['Pressione', '#pressione'], ['Prova da sforzo', '#sforzo'], ['Certificato', '#certificato'], ['Chi sono', '#chi-sono']]; const h2 = 'st-h2 font-head';
+const tr = [['a', 'Primo tracciato'], ['b', 'Secondo'], ['c', 'Terzo'], ['d', 'Quarto']];
+const giorni = ['lun', 'mar', 'mer', 'gio', 'ven', 'sab', 'dom'];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="st-head sticky z-40 h-16" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="st-nome font-head shrink-0" aria-label="Dott. Claudio Bonadiman, inizio pagina">Claudio Bonadiman<small>Cardiologo a Verona</small></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16px] xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="tel:+39045562400" class="btn st-blu !min-h-[42px] !px-5 text-[16px]"><Icona nome="tel" /> 045 562400</a>
+  </div></header>
+
+  <main class="st">
+    <section class="st-scena" data-scena id="come-lavoro"><div class="st-palco" data-palco>
+      <div class="st-foto" data-foto><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1800" height="891" fetchpriority="high" /></div>
+      <img class="st-ferma" src={`${I}hero-striscia.webp`} alt="" width="1440" height="796" />
+      <canvas data-c-carta role="img" aria-label="Una striscia di carta da elettrocardiogramma in 3D"></canvas>
+      <div class="st-segni" data-segni aria-hidden="true"><span data-sg="p">gli atri</span><span data-sg="q">i ventricoli</span><span data-sg="t">si ricarica</span><span data-sg="k">0,2 secondi</span></div>
+      <div class="st-hero" data-hero-section data-pannello>
+        <h1 class="st-h1 font-head"><span class="st-riga"><span data-riga>Cardiologo</span></span> <span class="st-riga"><span data-riga>a Verona da oltre</span></span> <span class="st-riga"><span data-riga>vent’anni.</span></span></h1>
+        <p data-entra>{x.hero.testo}</p>
+        <div class="st-az" data-entra><a class="btn st-rosso" href="#prenota">Prepari la telefonata</a><a class="st-link" href="tel:+39045562400">Chiami lo studio</a></div>
+      </div>
+      <div class="st-lettura" data-lettura>
+        <ol class="st-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}t-${i}.webp`} alt={t.titolo} width="1200" height="640" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+        <div class="st-righello">{passi.map((t, i) => <button type="button" data-vai={i}>{t.br}</button>)}</div>
+      </div>
+    </div></section>
+
+    <!-- COMPASSO -->
+    <section class="st-com" id="compasso" aria-labelledby="t-com" data-compasso>
+      <div class="st-largo st-due"><h2 id="t-com" class={h2}>Provi Lei: a quanto batte questo cuore?</h2><p class="st-testo">Si fa così da più di cent’anni, con un compasso. Porti la punta mobile da un picco a quello dopo. Vale anche per il tracciato del Suo orologio.</p></div>
+      <div class="st-com__c"><canvas data-c-com aria-hidden="true"></canvas>
+        <button type="button" class="st-punta" data-punta="0" role="slider" aria-label="Prima punta del compasso" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></button><button type="button" class="st-punta" data-punta="1" role="slider" aria-label="Seconda punta del compasso" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></button></div>
+      <div class="st-largo st-com__r"><p class="st-grande font-head"><b data-co-n>–</b><small>battiti al minuto</small></p><p class="st-testo" data-co-t aria-live="polite"></p>
+        <div class="st-scelte" role="group" aria-label="Tracciato">{tr.map(([k, t], i) => <button type="button" data-tr={k} aria-pressed={i ? 'false' : 'true'}>{t}</button>)}</div></div>
+    </section>
+
+    <!-- ECO -->
+    <section class="st-eco" id="eco" aria-labelledby="t-eco" data-eco-s><div class="st-largo">
+      <div class="st-due"><h2 id="t-eco" class={h2}>Anche l’ecografo scrive</h2><p class="st-testo">Questo è un cuore visto dal petto, come sullo schermo accanto a me nella foto. Sposti la linea: tutto quello che attraversa diventa una riga che scorre.</p></div>
+      <div class="st-eco__g"><div class="st-eco__s"><canvas data-c-eco role="img" aria-label="Ecocardiogramma animato di un cuore che batte, asse lungo"></canvas><i data-linea aria-hidden="true"></i><img data-riserva hidden src={`${I}eco-0.webp`} alt="Ecocardiogramma di un cuore, asse lungo, con la linea sulla valvola mitrale" width="900" height="800" loading="lazy" /></div>
+        <div class="st-eco__m"><canvas data-c-mm role="img" aria-label="La riga che scorre: movimento delle pareti e delle valvole nel tempo"></canvas><img data-riserva hidden src={`${I}eco-1.webp`} alt="Tracciato M-mode delle pareti e della valvola" width="900" height="800" loading="lazy" /></div></div>
+      <div class="st-eco__p"><div class="st-scelte" role="group" aria-label="Dove passa la linea">{linee.map((l, i) => <button type="button" data-li={i} aria-pressed={i ? 'false' : 'true'}>{l.t}</button>)}</div>
+        <label class="st-cur"><span>Oppure la inclini Lei</span><input type="range" min="-30" max="30" step="0.5" value={linee[0].a} data-li-a /></label>
+        <div aria-live="polite"><p class="st-h3 font-head" data-li-n>{linee[0].n}</p><p data-li-d>{linee[0].d}</p></div></div>
+    </div></section>
+
+    <!-- PRESSIONE -->
+    <section class="st-pre" id="pressione" aria-labelledby="t-pre" data-pressione>
+      <div class="st-pre__f"><div data-pre-f><img src={`${I}bracciale.webp`} alt="Un misuratore di pressione con il suo bracciale blu su una scrivania" width="1800" height="900" loading="lazy" /><p class="st-lcd font-head" aria-hidden="true"><b data-lcd>--</b></p></div></div>
+      <div class="st-pre__p"><h2 id="t-pre" class={h2}>Se la misura così, il numero mente</h2><p class="st-testo">Stessa persona, stesso minuto. Segni che cosa sta succedendo e misuri di nuovo.</p>
+        <fieldset class="st-err"><legend class="sr-only">Errori durante la misura</legend>{errori.map((e) => <label><input type="checkbox" data-er={e.k} /><span>{e.t}</span></label>)}</fieldset>
+        <div class="st-pre__n"><p class="st-grande font-head"><b data-pr-s>128</b><i>/</i><b data-pr-d>78</b></p><button type="button" class="btn st-blu" data-pr-b>Misuri</button></div>
+        <p class="st-testo" data-pr-t aria-live="polite">Seduto, schiena appoggiata, braccio sul tavolo, in silenzio da cinque minuti.</p></div>
+    </section>
+    <section class="st-dia" id="diario" aria-labelledby="t-dia" data-diario><div class="st-largo">
+      <div class="st-due"><h2 id="t-dia" class={h2}>Una settimana di misure vale più di una</h2><p class="st-testo">Scriva i valori così: 130/80. La media la faccio io, senza contare il primo giorno. Restano su questo dispositivo.</p></div>
+      <div class="st-tab" role="group" aria-label="Diario della pressione"><span></span><b>Mattina</b><b>Sera</b>{giorni.map((g, i) => <><span class="font-head">{g}</span>{['m', 's'].map((k) => <input type="text" inputmode="text" autocomplete="off" placeholder="–" data-di={`${i}${k}`} aria-label={`${g}, ${k === 'm' ? 'mattina' : 'sera'}`} />)}</>)}</div>
+      <div class="st-dia__g"><svg viewBox="0 0 700 300" data-di-g role="img" aria-label="Grafico delle misure della settimana"></svg><div><p class="st-grande font-head"><b data-di-n>–</b></p><p class="st-testo" data-di-t aria-live="polite"></p><div class="st-az"><button type="button" class="btn st-blu" data-di-c>Copi il diario</button><button type="button" class="st-link" data-di-e>Mi mostri un esempio</button></div></div></div>
+    </div></section>
+
+    <!-- SFORZO -->
+    <section class="st-sfo" id="sforzo" aria-labelledby="t-sfo" data-sforzo><div class="st-largo st-sfo__g">
+      <div class="st-sfo__t"><h2 id="t-sfo" class={h2}>La prova da sforzo, con un dito</h2><p class="st-testo">Giri i pedali in tondo e tenga il passo: 60 giri al minuto. Ogni due minuti, qui ogni otto secondi, i pedali diventano più duri.</p>
+        <label class="st-cur"><span>La Sua età <b data-sf-e>55</b></span><input type="range" min="18" max="85" value="55" data-sf-ei /></label>
+        <dl class="st-dati"><div><dt>Giri al minuto</dt><dd class="font-head" data-sf-g>0</dd></div><div><dt>Fatica</dt><dd class="font-head"><span data-sf-w>25</span> W</dd></div><div><dt>Battiti</dt><dd class="font-head" data-sf-b>74</dd></div></dl>
+        <p class="st-testo" data-sf-t aria-live="polite"></p><div class="st-az"><button type="button" class="st-link" data-sf-a aria-pressed="false">Pedali Lei per me</button><button type="button" class="st-link" data-sf-z hidden>Ricominci</button></div></div>
+      <div class="st-bici" data-bici><svg viewBox="0 0 640 640" aria-hidden="true"><circle cx="320" cy="320" r="292" fill="#fff" /><circle cx="320" cy="320" r="292" fill="none" stroke="#C6D5E1" stroke-width="14" /><circle cx="320" cy="320" r="292" fill="none" stroke="#D5122A" stroke-width="14" stroke-dasharray="1835" stroke-dashoffset="1835" transform="rotate(-90 320 320)" data-sf-arco /><g data-corona><circle cx="320" cy="320" r="150" fill="none" stroke="#101A2B" stroke-width="16" stroke-dasharray="10.5 9.12" /><circle cx="320" cy="320" r="138" fill="none" stroke="#101A2B" stroke-width="16" />{[0, 72, 144, 216, 288].map((a) => <path d="M320 320V190" stroke="#101A2B" stroke-width="20" transform={`rotate(${a} 320 320)`} />)}<circle cx="320" cy="320" r="44" fill="#101A2B" /><path d="M320 320V108M320 320V532" stroke="#00699F" stroke-width="30" stroke-linecap="round" /><circle cx="320" cy="320" r="15" fill="#fff" /></g>{[0, 1].map((i) => <g data-ped={i}><rect x="-66" y="-20" width="132" height="40" rx="8" fill={i ? '#101A2B' : '#D5122A'} /><path d="M-48 -8H48M-48 8H48" stroke="#fff" stroke-width="4" stroke-dasharray="12 8" /></g>)}</svg></div>
+      <div class="st-sfo__c"><canvas data-c-sfo role="img" aria-label="L’elettrocardiogramma che scorre mentre si pedala"></canvas></div>
+      <p class="st-nota">La frequenza da raggiungere è l’85% di 220 meno l’età: è una stima, non un limite. In studio la prova si fa con me presente, e ci si può fermare quando si vuole.</p>
+    </div></section>
+
+    <!-- CERTIFICATO -->
+    <section class="st-cer" id="certificato" aria-labelledby="t-cer" data-certificato><div class="st-largo st-cer__g">
+      <div><h2 id="t-cer" class={h2}>Le serve il certificato?</h2><div class="st-chi" role="group" aria-label="Che attività fa">{chi.map((c, i) => <button type="button" data-ch={i} aria-pressed={i ? 'false' : 'true'}>{c.t}</button>)}</div></div>
+      <div class="st-foglio" data-foglio><p class="st-h3 font-head" data-ch-r aria-live="polite">{chi[0].r}</p><p data-ch-d>{chi[0].d}</p>
+        <div data-ch-s><label class="st-data"><span>Data dell’ultimo certificato</span><input type="date" data-ce-d /></label><p class="st-anno" data-ce-t aria-live="polite">Vale un anno dal giorno in cui è stato fatto.</p><i class="st-barra"><i data-ce-b></i></i><div class="st-az"><a class="btn st-rosso" href="#prenota" data-motivo="Certificato non agonistico">Prepari la telefonata</a><button type="button" class="st-link" data-ce-i hidden>Me lo ricordi un mese prima</button></div></div></div>
+    </div></section>
+
+    <!-- ESAMI -->
+    <section class="st-aree" id="aree" aria-labelledby="t-aree" data-aree><div class="st-largo"><h2 id="t-aree" class={h2}>Che cosa faccio in studio</h2><div class="st-aree__g">
+      <ul>{aree.map((a, i) => <li data-ar={i} data-on={i === 0 ? '' : undefined}><h3 class="font-head">{a.n}</h3><p>{a.t}</p><div class="st-az"><a class="st-link" href="#prenota" data-motivo={a.m} aria-label={`Prenoti: ${a.n}`}>Prenoti</a>{a.a && <a class="st-link" href={`/${m.slug}/${a.a}`}>{a.l}</a>}</div></li>)}</ul>
+      <div class="st-aree__f" aria-hidden="true">{aree.map((a, i) => <img src={a.img} alt="" width="800" height="600" loading="lazy" data-af={i} data-on={i === 0 ? '' : undefined} />)}</div></div></div></section>
+
+    <!-- CHI SONO -->
+    <section class="st-chis" id="chi-sono" aria-labelledby="t-chi">
+      <figure><img src={`${I}vicino.webp`} alt="Il Dott. Claudio Bonadiman in camice bianco nel suo studio di Verona" width="1040" height="891" loading="lazy" /></figure>
+      <div class="st-chis__t"><h2 id="t-chi" class={h2}>{x.bio.titolo}</h2>{x.bio.paragrafi.map((p: string) => <p>{p}</p>)}</div>
+    </section>
+
+    <!-- STUDIO -->
+    <section class="st-sede" id="sedi" aria-labelledby="t-sedi"><div class="st-largo st-sede__g">
+      <div><h2 id="t-sedi" class="st-via font-head">Via Molise 4</h2><p class="st-testo">37138 Verona</p></div>
+      <div><a class="st-via st-via--t font-head" href="tel:+39045562400">045 562400</a><div class="st-az mt-5"><a class="btn st-blu" href="tel:+39045562400"><Icona nome="tel" /> Chiami lo studio</a><a class="st-link" href={mapsHref(L.indirizzo, L.comune)} target="_blank" rel="noopener">Come arrivare</a></div></div>
+    </div></section>
+
+    <div class="stile-st"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="st-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere prima della visita</h2>
+      <div class="st-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="800" height="560" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="st-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-lg border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="st-ig"><img src={p.immagine} alt="" width="900" height="900" loading="lazy" /><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="st-ig st-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand2">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="st-fine" data-cta-finale><div class="st-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="st-az mt-7"><a href="tel:+39045562400" class="btn st-bianco"><Icona nome="tel" /> 045 562400</a><a href="#prenota" class="st-link">Prepari la telefonata</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="st-dati" set:html={JSON.stringify({ slug: m.slug, I, errori, linee, chi })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/bonadiman.ts';</script>
+</Base>

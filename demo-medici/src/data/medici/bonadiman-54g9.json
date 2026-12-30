@@ -1,0 +1,581 @@
+{
+ "slug": "bonadiman-54g9",
+ "layout": "striscia",
+ "sitoOrigine": "https://www.cardiologodrbonadiman.it/",
+ "titolo": "Dott.",
+ "nome": "Claudio Bonadiman",
+ "specialita": "Cardiologia e medicina dello sport",
+ "firma": "Cardiologo e medico dello sport",
+ "citta": "Verona",
+ "meta": {
+  "title": "Dott. Claudio Bonadiman · Cardiologo a Verona",
+  "description": "Cardiologo e medico dello sport a Verona, in Via Molise 4. Visita cardiologica, elettrocardiogramma, prova da sforzo, ecocardiogramma Color Doppler, certificato non agonistico."
+ },
+ "brand": {
+  "header": "testo",
+  "logo": null,
+  "logoChiaro": null,
+  "logoAlt": "Dott. Claudio Bonadiman, cardiologo"
+ },
+ "foto": {
+  "ritratto": "/bonadiman-54g9/img/studio.webp",
+  "volto": "/bonadiman-54g9/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Claudio Bonadiman in camice bianco nel suo studio, accanto all’ecografo acceso"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Cardiologo a Verona da oltre vent’anni.",
+  "testo": "Visita, elettrocardiogramma, ecocardiogramma e prova da sforzo, nel mio studio di Via Molise.",
+  "ctaPrenota": "Prepari la telefonata",
+  "ctaChiama": "Chiami",
+  "box": {
+   "motivi": [
+    "Visita cardiologica",
+    "Elettrocardiogramma",
+    "Ecocardiogramma Color Doppler",
+    "Prova da sforzo in bicicletta",
+    "Certificato non agonistico",
+    "Pressione alta",
+    "Palpitazioni",
+    "Dolore al petto o affanno",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Visita cardiologica": "un controllo cardiologico",
+    "Elettrocardiogramma": "un elettrocardiogramma",
+    "Ecocardiogramma Color Doppler": "un ecocardiogramma Color Doppler",
+    "Prova da sforzo in bicicletta": "una prova da sforzo al cicloergometro",
+    "Certificato non agonistico": "il certificato non agonistico",
+    "Pressione alta": "la pressione alta",
+    "Palpitazioni": "le palpitazioni",
+    "Dolore al petto o affanno": "un dolore al petto o un affanno sotto sforzo",
+    "Altro": "un altro problema"
+   }
+  }
+ },
+ "passi": [
+  {
+   "br": "I quadretti",
+   "titolo": "Ogni quadretto è un tempo",
+   "testo": "La carta corre a 25 millimetri al secondo. Un quadrato grande vale due decimi di secondo. Tra un picco e l’altro qui ce ne sono quasi cinque: 62 battiti al minuto, a riposo."
+  },
+  {
+   "br": "Il battito",
+   "titolo": "In ogni battito guardo tre cose",
+   "testo": "La prima onda è degli atri, che si contraggono. Il picco è dei ventricoli, che spingono il sangue. L’ultima è il muscolo che si ricarica. Se una manca o cambia forma, so dove cercare."
+  },
+  {
+   "br": "L’anticipo",
+   "titolo": "Il battito che arriva prima",
+   "testo": "È un’extrasistole: quel colpo in gola, seguito da una pausa. Le hanno quasi tutti. Guardo quante sono, da dove partono e se aumentano con lo sforzo."
+  },
+  {
+   "br": "Il disordine",
+   "titolo": "Qui il ritmo non c’è più",
+   "testo": "I picchi cadono a caso e la prima onda è sparita. È la fibrillazione atriale. Si può averla senza accorgersene, e va trovata perché può far partire un coagulo."
+  },
+  {
+   "br": "Lo sforzo",
+   "titolo": "A riposo questo non si vedeva",
+   "testo": "Stesso cuore, 140 battiti al minuto. Il tratto dopo il picco è sceso: il muscolo chiede più sangue di quanto ne arrivi. Per vederlo bisogna pedalare."
+  }
+ ],
+ "errori": [
+  {
+   "k": "gambe",
+   "t": "Gambe accavallate",
+   "s": 5,
+   "d": 3
+  },
+  {
+   "k": "parla",
+   "t": "Sto parlando",
+   "s": 10,
+   "d": 7
+  },
+  {
+   "k": "braccio",
+   "t": "Braccio che pende",
+   "s": 9,
+   "d": 7
+  },
+  {
+   "k": "maglia",
+   "t": "Bracciale sopra la maglia",
+   "s": 10,
+   "d": 5
+  },
+  {
+   "k": "bagno",
+   "t": "Dovrei andare in bagno",
+   "s": 8,
+   "d": 5
+  },
+  {
+   "k": "scale",
+   "t": "Ho appena fatto le scale",
+   "s": 12,
+   "d": 4
+  }
+ ],
+ "linee": [
+  {
+   "k": "mitrale",
+   "t": "Sulla valvola mitrale",
+   "a": -3.5,
+   "n": "La mitrale si apre due volte",
+   "d": "Il lembo disegna due punte a ogni battito: il sangue entra da solo, poi l’atrio dà l’ultima spinta. Se le punte cambiano, il cuore si sta riempiendo con fatica."
+  },
+  {
+   "k": "ventricolo",
+   "t": "Sul ventricolo sinistro",
+   "a": -21,
+   "n": "Quanto si stringe il ventricolo",
+   "d": "In alto il setto, in basso la parete dietro. A ogni battito si avvicinano. Misuro la distanza da rilasciato e da contratto: dice quanta forza ha il cuore."
+  },
+  {
+   "k": "aorta",
+   "t": "Sull’aorta",
+   "a": 17,
+   "n": "Dove comincia l’aorta",
+   "d": "La radice dell’aorta sale e scende tutta insieme, tirata dal cuore che si contrae. Qui ne misuro il diametro e guardo come si apre la valvola."
+  }
+ ],
+ "chi": [
+  {
+   "k": "scuola",
+   "t": "Attività sportive a scuola",
+   "c": 1,
+   "r": "Serve il certificato non agonistico",
+   "d": "Per le attività parascolastiche organizzate dalla scuola, fuori dall’orario di lezione, e per le fasi dei Giochi studenteschi precedenti a quella nazionale. Porti il modulo che Le ha dato la scuola."
+  },
+  {
+   "k": "societa",
+   "t": "Tesserato, senza gare agonistiche",
+   "c": 1,
+   "r": "Serve il certificato non agonistico",
+   "d": "Riguarda chi è tesserato con una federazione o un ente sportivo e non è considerato agonista. La società Le dice se il Suo tesseramento lo richiede."
+  },
+  {
+   "k": "palestra",
+   "t": "In palestra, per conto mio",
+   "c": 0,
+   "r": "Per legge non è obbligatorio",
+   "d": "Dal 2013 chi si allena per conto proprio non deve più presentarlo, ma la palestra può chiederlo. Una visita ha comunque senso se riparte da fermo, se ha più di 40 anni o se in famiglia ci sono problemi di cuore."
+  },
+  {
+   "k": "agonista",
+   "t": "Faccio gare agonistiche",
+   "c": 2,
+   "r": "Serve l’altro certificato",
+   "d": "L’idoneità agonistica è una visita diversa, con esami stabiliti per ogni sport, e si fa nei centri autorizzati. Io rilascio quella non agonistica. Se ha un dubbio sul cuore, però, possiamo guardarlo qui."
+  }
+ ],
+ "aree": [
+  {
+   "n": "Visita cardiologica",
+   "t": "Per un disturbo, per la pressione, o per un controllo quando in famiglia ci sono stati problemi di cuore.",
+   "m": "Visita cardiologica",
+   "img": "/bonadiman-54g9/img/cuore.webp",
+   "a": "blog/palpitazioni",
+   "l": "Palpitazioni: quando controllarle"
+  },
+  {
+   "n": "Elettrocardiogramma",
+   "t": "Pochi minuti, da sdraiato. Lo leggo subito e glielo spiego.",
+   "m": "Elettrocardiogramma",
+   "img": "/bonadiman-54g9/img/t-0.webp"
+  },
+  {
+   "n": "Ecocardiogramma Color Doppler",
+   "t": "Vedo il cuore muoversi: pareti, valvole e la direzione del sangue. Usa gli ultrasuoni, non i raggi X.",
+   "m": "Ecocardiogramma Color Doppler",
+   "img": "/bonadiman-54g9/img/schermo.webp"
+  },
+  {
+   "n": "Prova da sforzo al cicloergometro",
+   "t": "Lei pedala, io guardo il tracciato e la pressione salire un gradino alla volta.",
+   "m": "Prova da sforzo in bicicletta",
+   "img": "/bonadiman-54g9/img/sforzo.webp",
+   "a": "blog/prova-da-sforzo",
+   "l": "Come prepararsi alla prova"
+  },
+  {
+   "n": "Certificato non agonistico",
+   "t": "Visita medico-sportiva per scuola, società e palestra.",
+   "m": "Certificato non agonistico",
+   "img": "/bonadiman-54g9/img/cyclette.webp"
+  }
+ ],
+ "bio": {
+  "titolo": "Uno studio solo, da più di vent’anni",
+  "paragrafi": [
+   "Sono specialista in cardiologia e in medicina dello sport. Dirigo questo studio privato a Verona da più di vent’anni e mi occupo di cardiologia in tutte le sue forme.",
+   "Con me lavora uno staff preparato. Visita ed esami si fanno qui: elettrocardiogramma, ecocardiogramma e prova da sforzo."
+  ]
+ },
+ "servizi": [],
+ "instagram": {
+  "handle": "Dott. Claudio Bonadiman",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "immagine": "/bonadiman-54g9/img/t-3.webp",
+    "titolo": "Il ritmo qui non c’è più.",
+    "didascalia": "Fibrillazione atriale. Si può avere senza sentirla. Due dita sul polso per trenta secondi: se è irregolare, faccia un elettrocardiogramma.",
+    "hashtag": "#cardiologia #verona #fibrillazioneatriale"
+   },
+   {
+    "stile": "foto",
+    "immagine": "/bonadiman-54g9/img/bracciale.webp",
+    "titolo": "Mentre misura la pressione, stia in silenzio.",
+    "didascalia": "Parlare può alzare la massima di 10 punti. Schiena appoggiata, piedi a terra, braccio sul tavolo.",
+    "hashtag": "#pressionealta #prevenzione"
+   },
+   {
+    "stile": "numero",
+    "numero": "135/85",
+    "titolo": "La soglia, quando la misura è fatta a casa.",
+    "didascalia": "È la media di una settimana, non un valore solo. Se la supera, ne parliamo.",
+    "hashtag": "#ipertensione #cardiologo #verona"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Via Molise 4, Verona",
+  "altreLabel": "",
+  "email": "",
+  "luoghi": [
+   {
+    "id": "verona",
+    "nome": "Studio di Verona",
+    "tipo": "Studio medico",
+    "zona": "Verona",
+    "indirizzo": "Via Molise 4",
+    "cap": "37138",
+    "comune": "Verona",
+    "citta": "Verona",
+    "frase": "lo studio di Via Molise",
+    "scelta": "Verona, Via Molise 4",
+    "telefono": "+39045562400",
+    "telefonoLabel": "045 562400",
+    "orari": ""
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Una telefonata, e fissiamo la visita.",
+  "testo": "Se ha già fatto degli esami, li tenga vicino al telefono.",
+  "whatsapp": null,
+  "leggi": true,
+  "telefono": "+39045562400",
+  "telefonoLabel": "045 562400",
+  "chiamaLabel": "lo studio",
+  "saluto": "Buongiorno",
+  "oggettoMail": "Richiesta di visita",
+  "notaRichieste": "",
+  "calendario": {
+   "titolo": "Prepari la telefonata",
+   "intro": "Scelga l’esame e il giorno. Esce una frase pronta da leggere quando chiama lo studio.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+   ],
+   "pomeriggio": [
+    "15:00",
+    "16:00",
+    "17:00",
+    "18:00"
+   ],
+   "settimane": 6,
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita cardiologica",
+    "Elettrocardiogramma",
+    "Ecocardiogramma Color Doppler",
+    "Prova da sforzo in bicicletta",
+    "Certificato non agonistico",
+    "Pressione alta",
+    "Palpitazioni",
+    "Dolore al petto o affanno",
+    "Altro"
+   ],
+   "motiviFrase": {
+    "Visita cardiologica": "un controllo cardiologico",
+    "Elettrocardiogramma": "un elettrocardiogramma",
+    "Ecocardiogramma Color Doppler": "un ecocardiogramma Color Doppler",
+    "Prova da sforzo in bicicletta": "una prova da sforzo al cicloergometro",
+    "Certificato non agonistico": "il certificato non agonistico",
+    "Pressione alta": "la pressione alta",
+    "Palpitazioni": "le palpitazioni",
+    "Dolore al petto o affanno": "un dolore al petto o un affanno sotto sforzo",
+    "Altro": "un altro problema"
+   },
+   "luoghi": [
+    {
+     "nome": "Verona, Via Molise 4",
+     "frase": "lo studio di Via Molise"
+    }
+   ],
+   "notaOrari": "Giorni e orari sono una proposta: quelli veri li conferma lo studio al telefono.",
+   "notePlaceholder": "Per esempio da quando ha il disturbo, che medicine prende, che esami ha già fatto",
+   "privacy": "",
+   "privacyTesto": "In questa anteprima i dati restano sul Suo dispositivo: servono solo a comporre il testo da leggere al telefono."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E4EEF5",
+   "ink": "#101A2B",
+   "muted": "#4A5A70",
+   "line": "#C6D5E1",
+   "brand": "#00699F",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#00699F",
+   "deep": "#0C1626",
+   "deep-ink": "#C5D4E2",
+   "urgenza": "#D5122A"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Signika:wght@400;500;600;700&family=Merriweather+Sans:wght@400;500;600;700&display=swap",
+  "fontTitoli": "Signika",
+  "fontTesti": "Merriweather Sans",
+  "fontUi": "Merriweather Sans",
+  "favicon": "/bonadiman-54g9/img/favicon.svg"
+ },
+ "repertorio": "Alcune immagini sono foto di repertorio inserite per questa anteprima. Il cuore dell’ecocardiogramma interattivo deriva da BodyParts3D 4.0, © The Database Center for Life Science, CC BY 4.0. I tracciati sono generati e non sono di pazienti.",
+ "articolo": {
+  "id": "pressione-a-casa",
+  "categoria": "Pressione",
+  "titolo": "Come misurare la pressione a casa senza sbagliare",
+  "img": "/bonadiman-54g9/img/bracciale.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+  "intro": "La pressione misurata bene a casa mi dice più di quella presa in fretta una volta sola in ambulatorio. Il problema è il «bene». Bastano le gambe accavallate o due parole durante la misura per spostare il numero e, a volte, per far sembrare malato chi non lo è. Ecco come fare, e che cosa portarmi in visita.",
+  "sezioni": [
+   {
+    "titolo": "Perché misurarla a casa",
+    "paragrafi": [
+     "La pressione cambia in ogni momento della giornata. Sale quando si fanno le scale, quando si discute, quando si ha freddo. Scende quando si dorme. Un solo valore è una fotografia: può essere venuta mossa.",
+     "C’è poi chi ha la pressione alta soltanto davanti al medico, per l’emozione. E c’è chi fa il contrario: normale in ambulatorio e alta nella vita di tutti i giorni. Questa seconda situazione è la più insidiosa, perché nessuno la vede. Le misure fatte a casa, per qualche giorno di fila, servono a riconoscere tutte e due."
+    ]
+   },
+   {
+    "titolo": "Quale apparecchio scegliere",
+    "paragrafi": [
+     "Scelga un misuratore automatico con il bracciale che si mette intorno al braccio, sopra il gomito. Quelli da polso sono comodi ma molto più sensibili alla posizione, e basta tenere la mano un po’ bassa perché il valore cambi.",
+     "Il bracciale deve essere della misura giusta. Se è troppo stretto per il Suo braccio, la pressione risulta più alta di quella vera. Sulla confezione trova la circonferenza in centimetri: la misuri con un metro da sarta a metà del braccio. Se ha già un apparecchio, lo porti alla visita. Lo confrontiamo con il mio in due minuti."
+    ]
+   },
+   {
+    "titolo": "Prima di cominciare",
+    "paragrafi": [
+     "Mezz’ora prima niente caffè, niente sigarette e niente sforzi. Vada in bagno: la vescica piena alza la pressione. Poi si sieda e aspetti cinque minuti, tranquillo, senza guardare il telefono."
+    ],
+    "elenco": [
+     "Schiena appoggiata allo schienale",
+     "Piedi a terra, gambe non accavallate",
+     "Braccio appoggiato sul tavolo, con il bracciale all’altezza del cuore",
+     "Bracciale sulla pelle, non sopra la maglia",
+     "In silenzio: né Lei né chi Le sta vicino"
+    ],
+    "chiusura": "La prima volta misuri tutte e due le braccia. Se un braccio dà sempre valori più alti, usi quello. Se la differenza è grande, più di 15 punti, me lo dica: va controllata."
+   },
+   {
+    "titolo": "Quante volte e per quanti giorni",
+    "paragrafi": [
+     "Il metodo che chiedo di seguire è semplice. Per sette giorni, due misure al mattino e due alla sera, a un minuto di distanza l’una dall’altra. Al mattino prima di prendere le medicine e prima di colazione. Alla sera prima di cena o prima di andare a letto, sempre alla stessa ora.",
+     "Scriva tutto, anche i valori che non Le piacciono. Molti pazienti rifanno la misura finché non esce un numero buono e segnano solo quello. Così il foglio diventa inutile. Quando facciamo la media, il primo giorno di solito si scarta, perché si è ancora poco abituati."
+    ]
+   },
+   {
+    "titolo": "Come leggere il numero",
+    "paragrafi": [
+     "A casa la soglia è un po’ più bassa che in ambulatorio. Una media di 135 su 85 o più, misurata per una settimana, è considerata alta e merita una visita. Sotto questo valore si è di solito tranquilli, ma chi ha il diabete, una malattia dei reni o ha già avuto un problema di cuore può avere un obiettivo diverso. Quello lo decidiamo insieme.",
+     "Non si spaventi per un singolo valore alto. Capita a tutti dopo una brutta notte o una giornata pesante. Conta la media. E non cambi da solo la dose delle medicine perché un giorno il numero è più basso o più alto del solito."
+    ]
+   },
+   {
+    "titolo": "Gli errori che vedo più spesso",
+    "paragrafi": [
+     "Il primo è misurarla solo quando ci si sente male. In quel momento la pressione è quasi sempre alta, perché il malessere e la paura la fanno salire. Il numero spaventa, e lo spavento la alza ancora. Meglio misurarla nei giorni tranquilli, alla stessa ora.",
+     "Il secondo è misurarla troppo: dieci, venti volte al giorno. Non aggiunge niente e mette ansia. Se si accorge che il misuratore è diventato un pensiero fisso, lo chiuda in un cassetto e ne parliamo in visita.",
+     "Il terzo è fidarsi del braccio di un altro. L’apparecchio della vicina va bene, il suo bracciale forse no: se avete braccia molto diverse, il valore non è quello giusto."
+    ]
+   },
+   {
+    "titolo": "Che cosa portarmi in visita",
+    "paragrafi": [
+     "Porti il foglio con le misure, o il telefono se le ha segnate lì. Vanno bene anche scritte a mano, purché ci siano la data, l’ora e i due numeri. Porti anche l’elenco di tutte le medicine, comprese quelle che prende ogni tanto: alcuni antinfiammatori e alcuni spray per il naso possono alzare la pressione.",
+     "Con una settimana di valori presi bene, la prima visita comincia già a metà strada. Invece di chiederci se la pressione è alta davvero, possiamo parlare subito di che cosa fare."
+    ]
+   },
+   {
+    "titolo": "Quando invece non bisogna aspettare",
+    "paragrafi": [
+     "C’è un caso in cui il numero conta subito. Se la massima arriva a 180 o la minima a 120, si sieda, aspetti cinque minuti e misuri di nuovo. Se il valore resta così e ha dolore al petto, fatica a respirare, un forte mal di testa improvviso, la vista che si annebbia, difficoltà a parlare o a muovere un braccio, chiami il 112. Se non ha alcun disturbo, chiami il Suo medico in giornata."
+    ]
+   }
+  ],
+  "tempoLettura": "6 minuti"
+ },
+ "blog": [
+  {
+   "id": "prova-da-sforzo",
+   "categoria": "Esami",
+   "titolo": "La prova da sforzo in bicicletta: come si svolge e come prepararsi",
+   "img": "/bonadiman-54g9/img/cyclette.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "A riposo il cuore lavora poco, e un elettrocardiogramma fatto da sdraiati può essere del tutto normale anche in chi, salendo le scale, sente un peso al petto. Per questo esiste la prova da sforzo: si pedala, e intanto si guarda che cosa succede. Ecco come funziona, passo per passo.",
+   "sezioni": [
+    {
+     "titolo": "A che cosa serve",
+     "paragrafi": [
+      "La prova da sforzo al cicloergometro è un elettrocardiogramma registrato mentre si pedala su una bicicletta ferma. Serve a vedere come si comporta il cuore quando deve lavorare di più: se il ritmo resta regolare, se il sangue arriva bene al muscolo, come sale la pressione, e quanta fatica riesce a fare la persona prima di stancarsi.",
+      "Si chiede per capire un dolore al petto che viene con lo sforzo, un affanno che prima non c’era, delle palpitazioni durante l’attività fisica. Si usa anche per controllare chi ha già una malattia del cuore, o per decidere quanto sport può fare una persona che riparte dopo anni di ufficio."
+     ]
+    },
+    {
+     "titolo": "Prima di venire",
+     "paragrafi": [
+      "Mangi qualcosa di leggero almeno due ore prima. Niente caffè, tè o bibite con caffeina nelle ore precedenti, e niente sigarette. Si vesta comodo: pantaloncini o pantaloni della tuta, scarpe da ginnastica, una maglia che si toglie con facilità. Porti un asciugamano piccolo.",
+      "Se prende medicine per il cuore o per la pressione, chieda quando prenota se deve continuarle. Alcune rallentano il battito e possono rendere la prova meno leggibile. Ma non le sospenda mai di Sua iniziativa: dipende dal motivo per cui facciamo l’esame."
+     ],
+     "elenco": [
+      "Gli elettrocardiogrammi precedenti, anche vecchi",
+      "L’elenco delle medicine con le dosi",
+      "I referti di ecocardiogrammi, ricoveri o visite cardiologiche"
+     ]
+    },
+    {
+     "titolo": "Che cosa succede in studio",
+     "paragrafi": [
+      "Prima parliamo. Le chiedo che disturbi ha, da quanto tempo, che cosa Le fa paura. Poi si applicano gli elettrodi sul petto: sono adesivi e non danno scosse, perché non mandano corrente, la ascoltano soltanto. Se c’è molto pelo può servire raderne un po’ in alcuni punti. Al braccio si mette il bracciale della pressione.",
+      "Si comincia a pedalare quasi senza resistenza. Poi, a intervalli regolari, i pedali diventano più duri. Il ritmo della pedalata resta sempre lo stesso, intorno ai sessanta giri al minuto. Per tutto il tempo sullo schermo scorre il Suo elettrocardiogramma, e la pressione si misura a ogni gradino.",
+      "La parte in bicicletta dura in genere tra gli otto e i dodici minuti. Dopo si continua a pedalare piano, e si resta collegati ancora qualche minuto, perché anche il recupero dà informazioni."
+     ]
+    },
+    {
+     "titolo": "Quando ci si ferma",
+     "paragrafi": [
+      "Ci si ferma quando il cuore ha raggiunto la frequenza che serve per leggere bene l’esame. Di solito è l’ottantacinque per cento di quella massima prevista per l’età, che si calcola, in modo approssimativo, togliendo gli anni a 220. Ci si ferma anche prima, se le gambe non ce la fanno più, se compare un disturbo, se la pressione sale troppo o se vedo qualcosa sul tracciato che non mi piace.",
+      "Lei può chiedere di smettere in qualsiasi momento. Non è una gara e nessuno Le dà un voto. Mi dica subito se sente un peso al petto, un capogiro o un affanno che non riconosce."
+     ]
+    },
+    {
+     "titolo": "È sicura?",
+     "paragrafi": [
+      "È un esame che si fa da molti decenni. Le complicazioni serie sono rare, ma non impossibili, perché si chiede uno sforzo a un cuore che stiamo studiando proprio per capire se ha un problema. Per questo si esegue sempre con il medico presente e con tutto quello che serve a portata di mano. Prima di cominciare, visita ed elettrocardiogramma a riposo servono anche a riconoscere chi la prova non la deve fare."
+     ]
+    },
+    {
+     "titolo": "Se non riesco a pedalare?",
+     "paragrafi": [
+      "Un ginocchio che fa male, un’anca operata, un equilibrio incerto: capita spesso, e va detto quando si prenota. La cosa importante è che lo sforzo sia sufficiente. Una prova interrotta dopo due minuti perché le gambe cedono dice poco sul cuore, anche se il tracciato è normale.",
+      "In questi casi si può scegliere un esame diverso, che valuta il cuore senza chiedere alle gambe di lavorare. Meglio saperlo prima, così non si perde una mattina."
+     ]
+    },
+    {
+     "titolo": "Chi va in bicicletta tutti i giorni",
+     "paragrafi": [
+      "Chi è allenato arriva più in alto e recupera più in fretta. Non è un problema: i gradini continuano a salire e la prova può durare di più. Porti pure i dati del Suo cardiofrequenzimetro, se lo usa. Confrontare la frequenza che vede quando si allena con quella registrata in studio può servire a impostare meglio gli allenamenti, e a capire se la fascia sta contando giusto."
+     ]
+    },
+    {
+     "titolo": "E dopo?",
+     "paragrafi": [
+      "Il risultato va letto insieme al resto: i disturbi, l’età, la pressione, il colesterolo, la storia della famiglia. Una prova normale è una buona notizia ma non è una garanzia per tutta la vita. Una prova dubbia non vuol dire essere malati: a volte serve un esame in più, come un ecocardiogramma o un esame che faccia vedere le coronarie.",
+      "Finita la prova può tornare alle Sue cose. Beva, si riposi un quarto d’ora e per quel giorno eviti altri sforzi intensi."
+     ]
+    }
+   ],
+   "tempoLettura": "6 minuti"
+  },
+  {
+   "id": "palpitazioni",
+   "categoria": "Ritmo",
+   "titolo": "Palpitazioni: quando sono innocue e quando vanno controllate",
+   "img": "/bonadiman-54g9/img/t-2.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita né le indicazioni del Suo medico.",
+   "intro": "Un colpo in gola. Un battito che manca, poi uno più forte. Oppure il cuore che parte veloce senza motivo, magari a letto, quando tutto è in silenzio. Le palpitazioni sono tra i motivi più comuni per cui si va dal cardiologo. Nella maggior parte dei casi non sono pericolose. Vediamo come distinguerle, e che cosa può fare Lei per aiutarmi a capire.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa si sente davvero",
+     "paragrafi": [
+      "La parola «palpitazioni» vuol dire solo che si avverte il proprio battito. Di solito non ce ne accorgiamo. Lo sentiamo quando è più forte, più veloce o fuori tempo. E queste tre cose hanno cause diverse, per cui la prima domanda che faccio è sempre la stessa: me lo batta con la mano sul tavolo.",
+      "Un tonfo isolato, seguito da una pausa, è quasi sempre un’extrasistole. Un battito veloce ma regolare, che sale piano e scende piano, è spesso la risposta normale a un’emozione, alla febbre o a uno sforzo. Un battito veloce che comincia e finisce di colpo, come un interruttore, fa pensare a un piccolo cortocircuito. Un battito del tutto irregolare, senza nessuno schema, va controllato presto: può essere fibrillazione atriale."
+     ]
+    },
+    {
+     "titolo": "Le extrasistoli",
+     "paragrafi": [
+      "Sono battiti che arrivano in anticipo. Dopo, il cuore fa una pausa un po’ più lunga, si riempie di più, e il battito seguente è più forte: quello che si sente è spesso proprio lui. Le hanno quasi tutti, anche chi non se ne accorge. In un cuore sano, di solito, danno fastidio e basta.",
+      "Aumentano con la stanchezza, il poco sonno, l’alcol, il fumo, il caffè in chi vi è sensibile, e con i periodi di preoccupazione. Vanno però studiate se sono molte, se compaiono durante lo sforzo, se in famiglia ci sono stati problemi di cuore in giovane età, o se il cuore ha già una malattia."
+     ]
+    },
+    {
+     "titolo": "La fibrillazione atriale",
+     "paragrafi": [
+      "È l’aritmia che conta di più riconoscere, soprattutto dopo i 65 anni. Le camere superiori del cuore non si contraggono più in modo ordinato: tremano. Il sangue può ristagnare e formare un coagulo, che se parte può arrivare al cervello. Per questo, quando la troviamo, la prima cosa che valutiamo è se serve un farmaco che renda il sangue meno pronto a coagulare.",
+      "Non sempre si sente. A volte dà solo stanchezza, o affanno sulle scale. Provi a sentire il polso: due dita sul lato del pollice, trenta secondi. Se il ritmo è irregolare e non trova uno schema, faccia un elettrocardiogramma. Anche molti misuratori di pressione segnalano un battito irregolare. È un avviso, non una diagnosi, ma vale la pena di seguirlo."
+     ]
+    },
+    {
+     "titolo": "Il cuore che accelera a riposo",
+     "paragrafi": [
+      "A volte il ritmo è regolare ma troppo veloce per quello che si sta facendo. Prima di pensare al cuore si guarda il resto: febbre, disidratazione, anemia, tiroide che lavora troppo, una medicina nuova. Per questo, insieme all’elettrocardiogramma, posso chiederle alcuni esami del sangue.",
+      "C’è poi chi sente il battito soltanto quando si mette a letto sul fianco sinistro. In quella posizione il cuore è più vicino alle costole e lo si avverte di più. Di solito basta girarsi. Se però quello che sente è irregolare, o La sveglia di notte, lo segni e me lo racconti."
+     ]
+    },
+    {
+     "titolo": "Quando chiamare subito il 112",
+     "paragrafi": [
+      "Le palpitazioni da sole raramente sono un’urgenza. Lo diventano quando non sono sole."
+     ],
+     "elenco": [
+      "Svenimento, o la sensazione di stare per svenire",
+      "Dolore o peso al petto",
+      "Fatica a respirare a riposo",
+      "Bocca storta, un braccio debole, difficoltà a parlare",
+      "Battito molto veloce che non passa, con malessere"
+     ],
+     "chiusura": "In questi casi non guidi e non aspetti la visita."
+    },
+    {
+     "titolo": "Come aiutarmi a capire",
+     "paragrafi": [
+      "Le palpitazioni hanno un difetto: quando arriva dal cardiologo, di solito sono passate. Per questo le informazioni che mi porta valgono molto. Scriva il giorno, l’ora, che cosa stava facendo, quanto è durato, se è cominciato e finito di colpo. Se ha un orologio che registra il tracciato, lo faccia partire mentre le sente e salvi il file.",
+      "In visita facciamo l’elettrocardiogramma. Se serve, l’ecocardiogramma per vedere come è fatto e come si muove il cuore, e la prova da sforzo se i disturbi vengono facendo fatica. Quando gli episodi sono rari può essere utile una registrazione più lunga, per un giorno o più."
+     ]
+    },
+    {
+     "titolo": "L’ansia c’entra?",
+     "paragrafi": [
+      "Spesso sì, e non vuol dire che il disturbo sia inventato. L’adrenalina accelera il battito e lo rende più forte, e più lo si ascolta più lo si sente. Ma l’ansia è una conclusione a cui si arriva dopo aver guardato il cuore, non prima. Facciamo l’elettrocardiogramma, lo leggiamo insieme, e spesso vedere un tracciato regolare è già metà della cura."
+     ]
+    },
+    {
+     "titolo": "Intanto, a casa",
+     "paragrafi": [
+      "Dorma a sufficienza, beva acqua, riduca l’alcol. Provi due settimane senza caffè: se non cambia niente, può riprenderlo. Controlli con il Suo medico le medicine che prende, compresi gli spray per il naso chiuso e gli integratori «energetici», che possono accelerare il battito. E non smetta di muoversi per paura, prima di averne parlato: nella maggior parte dei casi camminare fa bene al cuore anche quando salta un colpo."
+     ]
+    }
+   ],
+   "tempoLettura": "7 minuti"
+  }
+ ]
+}
