@@ -1,0 +1,847 @@
+{
+ "slug": "vieira-5age",
+ "layout": "grembo",
+ "sitoOrigine": "https://www.dottoressavieira.it/",
+ "titolo": "Dott.ssa",
+ "nome": "Clarice Maria Vieira",
+ "specialita": "Ginecologia e Ostetricia",
+ "firma": "Ginecologa e ostetrica",
+ "citta": "Piacenza",
+ "meta": {
+  "title": "Dott.ssa Clarice Maria Vieira · Ginecologa a Piacenza",
+  "description": "Ginecologa e ostetrica a Piacenza: gravidanza, ecografie 2D, 3D e 4D, translucenza nucale, morfologica, Pap test, colposcopia, contraccezione e menopausa."
+ },
+ "brand": {
+  "header": "testo",
+  "logo": null,
+  "logoChiaro": null,
+  "logoAlt": "Dott.ssa Clarice Maria Vieira, ginecologa e ostetrica"
+ },
+ "foto": {
+  "ritratto": "/vieira-5age/img/dottoressa.webp",
+  "volto": "/vieira-5age/img/volto.webp",
+  "ritrattoAlt": "La Dott.ssa Clarice Maria Vieira alla scrivania del suo studio"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Settimana dopo settimana",
+  "testo": "Sono ginecologa e ostetrica a Piacenza. Seguo la gravidanza dall’ottava settimana alla nascita, e prima e dopo tutto il resto. Scorra: il bambino cresce sotto i Suoi occhi.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "passi": [
+  {
+   "sett": 8,
+   "titolo": "Sul monitor c’è già un cuore che batte",
+   "fermo": "Settimana 8. Circa 1,6 cm.",
+   "testo": "La prima visita la faccio entro la dodicesima settimana. Con l’ecografia vedo se è nell’utero, se è uno solo e quando nascerà. Intanto, acido folico.",
+   "mot": "Prima visita in gravidanza",
+   "link": "Prenoti la prima visita"
+  },
+  {
+   "sett": 12,
+   "titolo": "Una misura dietro la nuca",
+   "fermo": "Settimana 12. Circa 5,5 cm.",
+   "testo": "Tra 11 e 13 settimane si fa il test combinato: la translucenza nucale e un prelievo di sangue. Dà una stima della probabilità, non una diagnosi. Per questa misura sono accreditata dalla Fetal Medicine Foundation.",
+   "mot": "Translucenza nucale e test combinato",
+   "link": "Prenoti il test combinato"
+  },
+  {
+   "sett": 21,
+   "titolo": "Adesso si guarda tutto, un organo alla volta",
+   "fermo": "Settimana 21. Circa 27 cm.",
+   "testo": "È la morfologica, tra 20 e 23 settimane: cuore, cervello, colonna, mani, piedi, placenta. È la più lunga. Se vuole sapere se è maschio o femmina, si vede qui.",
+   "mot": "Ecografia morfologica",
+   "link": "Prenoti la morfologica"
+  },
+  {
+   "sett": 28,
+   "titolo": "Da qui ci vediamo due volte al mese",
+   "fermo": "Settimana 28. Circa 1 kg.",
+   "testo": "Fino a oggi bastava una visita al mese. Pesa circa un chilo e ha le guance piene: per le immagini in 3D e 4D è un buon momento.",
+   "mot": "Ecografia in 3D e 4D",
+   "link": "Prenoti l’ecografia 3D"
+  },
+  {
+   "sett": 32,
+   "titolo": "Si gira, e si controlla quanto cresce",
+   "fermo": "Settimana 32. Circa 1,7 kg.",
+   "testo": "Tra 29 e 33 settimane c’è la biometrica: testa, pancia, femore e peso stimato. Molti sono già a testa in giù. Quando serve, con il Doppler guardo il sangue che passa nel cordone.",
+   "mot": "Ecografia della crescita e Doppler",
+   "link": "Prenoti la biometrica"
+  },
+  {
+   "sett": 38,
+   "titolo": "Ci siamo quasi",
+   "fermo": "Settimana 38. Circa 3 kg.",
+   "testo": "Dalla trentaseiesima settimana La vedo ogni settimana, fino alla nascita. Se lo sente muoversi meno del solito non aspetti l’appuntamento: vada subito al pronto soccorso ostetrico.",
+   "mot": "Controllo in gravidanza",
+   "link": "Prenoti il controllo"
+  }
+ ],
+ "referti": [
+  {
+   "nome": "Negativo",
+   "img": "norm",
+   "alt": 0,
+   "coil": 0,
+   "quante": 0,
+   "titolo": "Va tutto bene",
+   "vede": "Cellule larghe, con un nucleo piccolo e regolare.",
+   "testo": "Il laboratorio non ha visto cellule alterate. Se ci sono scritte come «infiammazione» o «flora mista», di solito non sono un problema.",
+   "poi": "Ci vediamo al prossimo controllo. Se intanto ha perdite di sangue dopo i rapporti, venga prima.",
+   "mot": "Pap test o HPV test",
+   "bottone": "Prenoti il prossimo"
+  },
+  {
+   "nome": "HPV positivo, Pap test negativo",
+   "img": "norm",
+   "alt": 0,
+   "coil": 0,
+   "quante": 0,
+   "titolo": "Il virus c’è, le cellule stanno bene",
+   "vede": "Le cellule sono normali: il virus al microscopio non si vede.",
+   "testo": "L’HPV è molto comune e quasi sempre il corpo lo elimina da solo, in uno o due anni.",
+   "poi": "Di solito si ripete il controllo dopo un anno. Non servono cure per il virus.",
+   "mot": "Risultato del Pap test da valutare",
+   "bottone": "Ne parliamo in visita"
+  },
+  {
+   "nome": "ASC-US",
+   "img": "asc",
+   "alt": 0.24,
+   "coil": 0,
+   "quante": 0,
+   "titolo": "Un risultato incerto",
+   "vede": "Una cellula ha il nucleo un po’ più grande delle altre. Troppo poco per dire che cos’è.",
+   "testo": "È il risultato dubbio più frequente. Può dipendere dall’HPV, da un’irritazione, dal calo degli ormoni.",
+   "poi": "Il passo dopo è un HPV test, oppure un altro Pap test a distanza di mesi.",
+   "mot": "Risultato del Pap test da valutare",
+   "bottone": "Porti il referto in visita"
+  },
+  {
+   "nome": "L-SIL",
+   "img": "lsil",
+   "alt": 0.55,
+   "coil": 1,
+   "quante": 0.4,
+   "titolo": "Un’alterazione lieve",
+   "vede": "Attorno al nucleo c’è un alone chiaro: è il segno tipico dell’HPV.",
+   "testo": "Non è un tumore. Nella maggior parte dei casi regredisce da sola.",
+   "poi": "Si fa una colposcopia: guardo il collo dell’utero ingrandito, e Lei lo vede con me sul monitor.",
+   "mot": "Colposcopia",
+   "bottone": "Prenoti la colposcopia"
+  },
+  {
+   "nome": "H-SIL",
+   "img": "hsil",
+   "alt": 1,
+   "coil": 0,
+   "quante": 0.7,
+   "titolo": "Un’alterazione da studiare presto",
+   "vede": "Nuclei grandi, scuri e irregolari, in cellule piccole.",
+   "testo": "Non è un tumore, ma è il risultato che non va lasciato in un cassetto.",
+   "poi": "La colposcopia va fatta in tempi brevi, spesso con una piccola biopsia. Se conferma, la zona si toglie in ambulatorio con l’anestesia locale.",
+   "mot": "Colposcopia",
+   "bottone": "Prenoti la colposcopia"
+  }
+ ],
+ "misure": [
+  {
+   "mm": 16,
+   "testo": "Come un fagiolo. Braccia e gambe sono appena spuntate."
+  },
+  {
+   "mm": 23,
+   "testo": "Come un’oliva. Si muove già, ma Lei non lo sente."
+  },
+  {
+   "mm": 31,
+   "testo": "Come una fragola. Le dita non sono più unite."
+  },
+  {
+   "mm": 41,
+   "testo": "Come un fico. La testa è lunga quasi quanto il resto."
+  },
+  {
+   "mm": 54,
+   "testo": "Come un lime. È la settimana buona per la translucenza."
+  },
+  {
+   "mm": 74,
+   "testo": "Come un baccello di piselli. Ha già le sue impronte digitali."
+  },
+  {
+   "mm": 87,
+   "testo": "Come un limone. Comincia a fare smorfie."
+  },
+  {
+   "mm": 101,
+   "testo": "Come una mela. Sente i primi suoni ovattati."
+  },
+  {
+   "mm": 116,
+   "testo": "Come un avocado. Tra poco potrebbe sentirlo muoversi."
+  },
+  {
+   "mm": 130,
+   "testo": "Come una pera. Comincia a mettere su un po’ di grasso."
+  },
+  {
+   "mm": 142,
+   "testo": "Come un peperone. Mancano due settimane alla morfologica."
+  }
+ ],
+ "oggetti": [
+  {
+   "id": "spirale-5",
+   "breve": "spirale",
+   "mesi": 60,
+   "fem": 1,
+   "mot": "Spirale: inserimento o cambio",
+   "nota": "Si toglie e si rimette nella stessa visita, meglio nei primi sei giorni del ciclo.",
+   "tardi": "Non si spaventi, ma non faccia più conto sulla spirale: usi un altro metodo e venga a cambiarla."
+  },
+  {
+   "id": "spirale-3",
+   "breve": "spirale",
+   "mesi": 36,
+   "fem": 1,
+   "mot": "Spirale: inserimento o cambio",
+   "nota": "Si toglie e si rimette nella stessa visita, meglio nei primi sei giorni del ciclo.",
+   "tardi": "Non si spaventi, ma non faccia più conto sulla spirale: usi un altro metodo e venga a cambiarla."
+  },
+  {
+   "id": "impianto",
+   "breve": "impianto contraccettivo",
+   "mesi": 36,
+   "fem": 0,
+   "mot": "Impianto contraccettivo: inserimento o cambio",
+   "nota": "È un bastoncino di 4 cm sotto la pelle del braccio. Si cambia in ambulatorio.",
+   "tardi": "Non faccia più conto sull’impianto: usi un altro metodo e venga a cambiarlo."
+  },
+  {
+   "id": "pessario",
+   "breve": "pessario",
+   "mesi": 6,
+   "fem": 0,
+   "mot": "Pessario: controllo o cambio",
+   "nota": "Il cambio regolare evita irritazioni e infezioni. Se perde sangue o sente male, venga prima.",
+   "tardi": "Tenuto troppo a lungo può irritare i tessuti. Prenda appuntamento in questi giorni."
+  }
+ ],
+ "visita": [
+  {
+   "img": "arrivo",
+   "w": 1600,
+   "h": 1067,
+   "pos": "42% 50%",
+   "titolo": "Arriva in studio",
+   "alt": "La segreteria dello studio accoglie una paziente",
+   "testo": "In segreteria La aspettano. Porti gli esami già fatti, l’elenco delle medicine che prende e la data dell’ultima mestruazione."
+  },
+  {
+   "img": "pressione",
+   "w": 1000,
+   "h": 1140,
+   "pos": "40% 8%",
+   "titolo": "Peso e pressione",
+   "alt": "Una collaboratrice misura la pressione",
+   "testo": "Due misure veloci che ripetiamo a ogni visita. Contano più di quanto sembri: è dal confronto che si vede se qualcosa cambia."
+  },
+  {
+   "img": "parliamo",
+   "w": 1600,
+   "h": 1067,
+   "pos": "50% 40%",
+   "titolo": "Ci sediamo e parliamo",
+   "alt": "La Dott.ssa Vieira alla scrivania con una coppia, vista di spalle",
+   "testo": "Le malattie in famiglia, le gravidanze di prima, che lavoro fa. Se solleva pesi o usa sostanze, va detto adesso. Venga con chi vuole."
+  },
+  {
+   "img": "ecografia",
+   "w": 1600,
+   "h": 1067,
+   "pos": "40% 50%",
+   "titolo": "L’ecografia",
+   "alt": "La Dott.ssa Vieira all’ecografo, con le immagini anche sullo schermo a parete",
+   "testo": "L’immagine arriva anche sullo schermo a parete. Dal lettino vedete tutti e due quello che vedo io, nello stesso momento."
+  },
+  {
+   "img": "monitor",
+   "w": 1600,
+   "h": 1067,
+   "pos": "60% 60%",
+   "titolo": "Esce con le date",
+   "alt": "I monitor dell’ecografo con le immagini della visita",
+   "testo": "Le immagini, la data prevista del parto e il calendario dei prossimi controlli. Per il resto della gravidanza sa già che cosa succede e quando."
+  }
+ ],
+ "trattamenti": [
+  {
+   "nome": "Laser CO₂ frazionato",
+   "testo": "MonnaLisa Touch. Lavora sulla mucosa assottigliata dal calo degli estrogeni, in menopausa o dopo il parto.",
+   "per": "secchezza, bruciore, dolore nei rapporti."
+  },
+  {
+   "nome": "Radiofrequenza ed elettroporazione",
+   "testo": "Vagy Combi. Scalda i tessuti in modo controllato e fa assorbire un principio attivo senza aghi.",
+   "per": "tessuti assottigliati, cicatrici dell’episiotomia, tensione del pavimento pelvico."
+  },
+  {
+   "nome": "Stimolazione magnetica",
+   "testo": "Poltrona Dr. Arnold. Ci si siede vestite e i muscoli del pavimento pelvico si contraggono da soli.",
+   "per": "perdite di urina, muscoli indeboliti dopo il parto."
+  }
+ ],
+ "bio": {
+  "titolo": "Seguo le donne prima, durante e dopo",
+  "paragrafi": [
+   "Sono specialista in ginecologia e ostetricia e lavoro nel mio studio di Piacenza. Qui faccio le visite, le ecografie, la colposcopia e i piccoli interventi che non hanno bisogno dell’ospedale.",
+   "Per le ecografie del primo trimestre sono accreditata presso la Fetal Medicine Foundation. Seguo le gravidanze che filano lisce e quelle che chiedono più controlli.",
+   "Uso gli schermi perché anche Lei veda. In colposcopia e in ecografia le immagini arrivano su un monitor che può seguire dal lettino, e intanto Le spiego che cosa sto guardando."
+  ],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "servizi": [
+  {
+   "nome": "Gravidanza",
+   "voci": "Prima visita, controlli, ecografie 2D, 3D e 4D, translucenza nucale, morfologica, crescita e Doppler.",
+   "mot": "Prima visita in gravidanza",
+   "href": "articolo",
+   "link": "Le ecografie, una per una"
+  },
+  {
+   "nome": "Prima della gravidanza",
+   "voci": "Monitoraggio dell’ovulazione, controllo delle tube e dell’utero con l’ecografia, cariotipo, test per la fibrosi cistica.",
+   "mot": "Prima di una gravidanza",
+   "href": "blog/prima-di-una-gravidanza",
+   "link": "I controlli utili"
+  },
+  {
+   "nome": "Prevenzione",
+   "voci": "Visita, Pap test, HPV test, tampone vaginale, ecografia ginecologica.",
+   "mot": "Pap test o HPV test",
+   "href": "#referto",
+   "link": "Che cosa dice il referto"
+  },
+  {
+   "nome": "Colposcopia",
+   "voci": "Videocolposcopia e vulvoscopia, anche con biopsia. Può seguire l’esame sul monitor.",
+   "mot": "Colposcopia",
+   "href": "blog/pap-test-alterato",
+   "link": "Dopo un Pap test alterato"
+  },
+  {
+   "nome": "Piccoli interventi",
+   "voci": "LEEP, condilomi, polipi del collo dell’utero, cisti di Bartolini, prelievo dall’endometrio. In ambulatorio, con l’anestesia locale quando serve.",
+   "mot": "Un piccolo intervento in ambulatorio",
+   "href": "",
+   "link": ""
+  },
+  {
+   "nome": "Contraccezione",
+   "voci": "Spirale e impianto sotto la pelle: inserimento, controllo e rimozione.",
+   "mot": "Spirale: inserimento o cambio",
+   "href": "#scadenze",
+   "link": "Quando va cambiata"
+  },
+  {
+   "nome": "Menopausa",
+   "voci": "Vampate, secchezza, dolore nei rapporti, terapia ormonale quando è indicata.",
+   "mot": "Menopausa",
+   "href": "blog/secchezza-in-menopausa",
+   "link": "Secchezza e dolore"
+  },
+  {
+   "nome": "Prolasso e perdite",
+   "voci": "Pessario, stimolazione magnetica del pavimento pelvico, radiofrequenza.",
+   "mot": "Secchezza, dolore o perdite di urina",
+   "href": "#trattamenti",
+   "link": "I tre strumenti"
+  }
+ ],
+ "instagram": {
+  "handle": "dott.ssa.claricevieira",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "A 12 settimane è lungo come il Suo pollice.",
+    "immagine": "/vieira-5age/img/t-12.webp",
+    "didascalia": "E ha già tutte le dita. È il momento della translucenza nucale: tra 11 e 13 settimane, non dopo.",
+    "hashtag": "#gravidanza #ginecologa #piacenza"
+   },
+   {
+    "stile": "numero",
+    "numero": "400",
+    "titolo": "microgrammi di acido folico al giorno. Da un mese prima, non da quando il test è positivo.",
+    "didascalia": "Il tubo neurale si chiude quando spesso non si sa ancora di essere incinta.",
+    "hashtag": "#acidofolico #preconcezionale #piacenza"
+   },
+   {
+    "stile": "foto",
+    "titolo": "ASC-US non è una brutta parola.",
+    "immagine": "/vieira-5age/img/v-asc.webp",
+    "didascalia": "Vuol dire «non siamo sicuri». Si fa un test in più, e quasi sempre finisce lì.",
+    "hashtag": "#paptest #hpv #prevenzione"
+   }
+  ]
+ },
+ "orari": [
+  [
+   "Lunedì – giovedì",
+   "8:30 – 12:30 e 14:00 – 17:30"
+  ],
+  [
+   "Venerdì",
+   "8:30 – 14:00"
+  ],
+  [
+   "Sabato e domenica",
+   "chiuso"
+  ]
+ ],
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": "ambulatoriovieira@gmail.com",
+  "luoghi": [
+   {
+    "id": "piacenza",
+    "citta": "Piacenza",
+    "nome": "Studio di Piacenza",
+    "tipo": "Studio",
+    "indirizzo": "Via Martiri della Resistenza 8",
+    "cap": "29122",
+    "dettaglio": "Galleria San Giuseppe",
+    "prenota": "",
+    "telefono": "+393488580032",
+    "telefonoLabel": "348 8580032",
+    "maps": "Via Martiri della Resistenza 8, 29122 Piacenza",
+    "frase": "lo studio di Piacenza"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Se è incinta, il momento giusto è adesso.",
+  "testo": "La prima visita va fatta entro la dodicesima settimana. Se ha perdite o dolore forte non aspetti: chiami, o vada al pronto soccorso.",
+  "whatsapp": null,
+  "telefono": "+393488580032",
+  "telefonoLabel": "348 8580032",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottoressa",
+  "oggettoMail": "Richiesta di visita ginecologica",
+  "calendario": {
+   "titolo": "Scelga il giorno",
+   "intro": "La richiesta parte con una mail già scritta. Riceve una risposta con il primo posto libero.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "08:30",
+    "09:30",
+    "10:30",
+    "11:30"
+   ],
+   "pomeriggio": [
+    "14:00",
+    "15:00",
+    "16:00",
+    "17:00"
+   ],
+   "soloMattina": [
+    5
+   ],
+   "settimane": 6,
+   "notaOrari": "Gli orari sono quelli dello studio. Vale il giorno che Le confermiamo.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita ginecologica",
+    "Prima visita in gravidanza",
+    "Translucenza nucale e test combinato",
+    "Ecografia morfologica",
+    "Ecografia in 3D e 4D",
+    "Ecografia della crescita e Doppler",
+    "Controllo in gravidanza",
+    "Prima di una gravidanza",
+    "Pap test o HPV test",
+    "Risultato del Pap test da valutare",
+    "Colposcopia",
+    "Un piccolo intervento in ambulatorio",
+    "Spirale: inserimento o cambio",
+    "Impianto contraccettivo: inserimento o cambio",
+    "Pessario: controllo o cambio",
+    "Menopausa",
+    "Secchezza, dolore o perdite di urina"
+   ],
+   "motiviFrase": {
+    "Visita ginecologica": "un controllo ginecologico",
+    "Prima visita in gravidanza": "l’inizio di una gravidanza",
+    "Translucenza nucale e test combinato": "la translucenza nucale e il test combinato",
+    "Ecografia morfologica": "l’ecografia morfologica",
+    "Ecografia in 3D e 4D": "un’ecografia in 3D e 4D",
+    "Ecografia della crescita e Doppler": "l’ecografia della crescita",
+    "Controllo in gravidanza": "un controllo in gravidanza",
+    "Prima di una gravidanza": "i controlli prima di una gravidanza",
+    "Pap test o HPV test": "il Pap test o l’HPV test",
+    "Risultato del Pap test da valutare": "valutare il risultato del Pap test",
+    "Colposcopia": "la colposcopia",
+    "Un piccolo intervento in ambulatorio": "un piccolo intervento in ambulatorio",
+    "Spirale: inserimento o cambio": "la spirale",
+    "Impianto contraccettivo: inserimento o cambio": "l’impianto contraccettivo",
+    "Pessario: controllo o cambio": "il pessario",
+    "Menopausa": "i disturbi della menopausa",
+    "Secchezza, dolore o perdite di urina": "secchezza, dolore o perdite di urina"
+   },
+   "luoghi": [
+    {
+     "nome": "Piacenza, Via Martiri della Resistenza 8",
+     "frase": "lo studio di Piacenza"
+    }
+   ],
+   "notePlaceholder": "Es. ultima mestruazione il 3 novembre, è la mia seconda gravidanza",
+   "privacy": null,
+   "privacyTesto": "I dati servono solo a rispondere alla Sua richiesta di appuntamento."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#F2F2F4",
+   "ink": "#20110B",
+   "muted": "#6B5951",
+   "line": "#DDD6D3",
+   "brand": "#8B3000",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#F0A070",
+   "deep": "#1B0D08",
+   "deep-ink": "#E3D2CA",
+   "urgenza": "#B3261E"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600&family=PT+Sans:wght@400;700&display=swap",
+  "fontTitoli": "Readex Pro",
+  "fontTesti": "PT Sans",
+  "fontUi": "PT Sans",
+  "favicon": "/vieira-5age/img/favicon.png"
+ },
+ "repertorio": "Le ricostruzioni del bambino e delle cellule sono generate al computer per questa anteprima.",
+ "fonti": [
+  "https://www.dottoressavieira.it/"
+ ],
+ "articolo": {
+  "id": "ecografie-in-gravidanza",
+  "categoria": "Gravidanza",
+  "titolo": "Le ecografie in gravidanza: quando si fanno e che cosa si guarda",
+  "img": "/vieira-5age/img/t-volto.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+  "intro": "Appena il test è positivo la domanda arriva subito: quando lo vedo? La risposta è presto, ma non troppo. Ogni ecografia ha un suo momento, perché ogni settimana permette di vedere cose diverse. Qui trova l’ordine degli appuntamenti, che cosa guardo in ciascuno e che cosa un’ecografia non può dire.",
+  "sezioni": [
+   {
+    "titolo": "La prima: confermare che va tutto al posto giusto",
+    "paragrafi": [
+     "Nelle prime settimane l’ecografia risponde a domande semplici e importanti. L’embrione è nell’utero? È uno solo o sono due? Il cuore batte? Di solito si fa per via vaginale, perché così piccolo dall’addome si vede male.",
+     "In questo momento si misura la lunghezza dell’embrione e si calcola la data del parto. È la stima più precisa di tutta la gravidanza: più avanti i bambini crescono ciascuno a modo suo, e la misura dice meno sull’età.",
+     "Se la prima ecografia è molto anticipata può capitare di non vedere ancora il battito. Non significa per forza che qualcosa non va: spesso è solo presto, e si ripete dopo una o due settimane."
+    ]
+   },
+   {
+    "titolo": "Tra 11 e 13 settimane: la translucenza nucale",
+    "paragrafi": [
+     "Dietro la nuca del bambino, in queste settimane, c’è un sottile strato di liquido che si può misurare. Insieme all’età della mamma e a un prelievo di sangue, questa misura entra nel test combinato e dà una stima della probabilità di alcune anomalie dei cromosomi, come la sindrome di Down.",
+     "È importante capire che cosa vuol dire. Il test combinato non fa una diagnosi: dice se la probabilità è bassa o alta. Con una probabilità alta si parla insieme degli esami successivi. La maggior parte delle donne con un risultato alto ha poi un bambino senza quelle anomalie.",
+     "Per misurare la translucenza servono una tecnica precisa e un accreditamento. Io sono accreditata presso la Fetal Medicine Foundation, l’ente che ha definito il metodo."
+    ]
+   },
+   {
+    "titolo": "Tra 20 e 23 settimane: la morfologica",
+    "paragrafi": [
+     "È l’ecografia più lunga, e quella che i genitori aspettano di più. Il bambino misura circa 25 centimetri e gli organi sono abbastanza grandi da essere guardati uno per uno.",
+     "Si controllano, in ordine:"
+    ],
+    "elenco": [
+     "la testa e il cervello, il viso e le labbra",
+     "il cuore, con le sue quattro camere e i grandi vasi",
+     "la colonna vertebrale",
+     "stomaco, reni e vescica",
+     "braccia, gambe, mani e piedi",
+     "la placenta, il cordone e la quantità di liquido"
+    ],
+    "chiusura": "Se lo desidera, in questa occasione si può sapere anche il sesso. Mi dica prima se non vuole saperlo: basta una parola e giro lo schermo al momento giusto."
+   },
+   {
+    "titolo": "Tra 29 e 33 settimane: la crescita",
+    "paragrafi": [
+     "Nel terzo trimestre si misura come sta crescendo. Testa, addome e femore danno una stima del peso, che si confronta con le curve di riferimento. Una differenza piccola è normale: i bambini non sono tutti uguali. Se la distanza dalla media è grande, si ripete l’ecografia dopo un paio di settimane, perché conta più l’andamento della singola misura.",
+     "Si guarda anche come è girato. A 32 settimane molti sono già a testa in giù, altri si gireranno dopo. Quando serve, con il Doppler si studia il flusso del sangue nel cordone, che racconta se la placenta sta lavorando bene."
+    ]
+   },
+   {
+    "titolo": "2D, 3D, 4D: che differenza c’è",
+    "paragrafi": [
+     "L’ecografia in bianco e nero, quella che sembra una fotografia mossa, è la 2D. È lei che serve per la diagnosi: taglia il bambino a fette sottili e fa vedere gli organi. La 3D ricostruisce la superficie, quindi il viso, le mani, i piedi. La 4D è la stessa cosa in movimento.",
+     "Le immagini in tre dimensioni aiutano in casi particolari, per esempio per guardare il labbro. Per il resto sono soprattutto un bel ricordo. Il momento migliore è tra 26 e 30 settimane, quando le guance si sono riempite e c’è ancora liquido davanti al viso. Se il bambino tiene le mani sulla faccia, si aspetta un po’ o si riprova."
+    ]
+   },
+   {
+    "titolo": "Che cosa un’ecografia non può promettere",
+    "paragrafi": [
+     "Una morfologica fatta bene vede molto, ma non tutto. Alcuni problemi non hanno segni visibili, altri compaiono dopo. Anche la posizione del bambino, il peso della mamma e la quantità di liquido cambiano la qualità delle immagini. Un’ecografia normale è una buona notizia, non una garanzia.",
+     "Vale anche il contrario: un particolare fuori dalla media spesso non è una malattia. Quando trovo qualcosa che voglio rivedere glielo dico subito, spiego perché e fissiamo il controllo."
+    ]
+   },
+   {
+    "titolo": "Come prepararsi",
+    "paragrafi": [
+     "Non serve il digiuno. Per la prima ecografia non occorre la vescica piena, se si fa per via vaginale. Per quelle dall’addome eviti la crema sulla pancia nelle ore precedenti. Porti le ecografie già fatte, il gruppo sanguigno e gli esami recenti.",
+     "Può venire con chi vuole. L’immagine arriva anche sullo schermo a parete, così dal lettino vedete tutti e due quello che vedo io.",
+     "Un’ultima cosa. Se tra un appuntamento e l’altro ha perdite di sangue, dolore forte, o se nel terzo trimestre sente il bambino muoversi meno del solito, non aspetti l’ecografia in calendario: chiami, o vada al pronto soccorso ostetrico."
+    ]
+   }
+  ],
+  "tempoLettura": "5 minuti"
+ },
+ "blog": [
+  {
+   "id": "pap-test-alterato",
+   "categoria": "Prevenzione",
+   "titolo": "Pap test alterato: che cosa significa e che cosa si fa dopo",
+   "img": "/vieira-5age/img/v-lsil.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+   "intro": "Arriva una busta, o una mail, con una sigla che non si è mai vista. La prima cosa che si pensa è la peggiore, e quasi sempre è sbagliata. Un Pap test alterato non è una diagnosi di tumore. È un avviso: alcune cellule sono diverse dal solito e vale la pena di guardare meglio.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa guarda il Pap test",
+     "paragrafi": [
+      "Con una spatolina e uno spazzolino si raccolgono alcune cellule dal collo dell’utero. In laboratorio vengono colorate e osservate al microscopio. Una cellula normale è larga, con un nucleo piccolo e regolare. Quando qualcosa la disturba, il nucleo si ingrossa, si scurisce, cambia forma.",
+      "Nella maggior parte dei casi la causa è il papillomavirus, l’HPV. È un virus molto comune: gran parte delle persone che hanno rapporti lo incontra almeno una volta nella vita, e di solito il corpo lo elimina da solo in uno o due anni."
+     ]
+    },
+    {
+     "titolo": "HPV test e Pap test non sono la stessa cosa",
+     "paragrafi": [
+      "Il Pap test guarda le cellule. L’HPV test cerca il virus. Il prelievo è uguale, cambia quello che fa il laboratorio. Nei programmi di screening italiani il Pap test si usa in genere ogni tre anni tra i 25 e i 29 anni, l’HPV test ogni cinque anni dai 30 ai 64. Se ha avuto un risultato alterato o fa terapie particolari, i tempi li decidiamo insieme.",
+      "Un HPV test positivo con un Pap test normale vuol dire che il virus c’è, ma le cellule stanno bene. Di solito si ripete il controllo dopo un anno: nel frattempo, molto spesso, il virus è sparito."
+     ]
+    },
+    {
+     "titolo": "Le sigle, una per una",
+     "paragrafi": [
+      "Sul referto trova una di queste parole. Ecco che cosa vogliono dire:"
+     ],
+     "elenco": [
+      "Negativo: nessuna alterazione. Ci si rivede al prossimo controllo.",
+      "ASC-US: cellule un po’ diverse, di significato incerto. È il risultato dubbio più frequente. Si fa un HPV test o si ripete il Pap test.",
+      "L-SIL: alterazione lieve, quasi sempre legata all’HPV. Si fa una colposcopia. Spesso regredisce da sola.",
+      "H-SIL: alterazione più marcata. Non è un tumore, ma va studiata in tempi brevi con la colposcopia.",
+      "ASC-H o AGC: risultati meno comuni che richiedono comunque una colposcopia."
+     ]
+    },
+    {
+     "titolo": "La colposcopia, passo per passo",
+     "paragrafi": [
+      "La colposcopia è un esame in cui guardo il collo dell’utero con un microscopio. Lei è sul lettino, come per una visita, e può seguire tutto sul monitor. Applico due liquidi, uno alla volta: le zone alterate cambiano colore e si vedono bene. Dura in genere una decina di minuti.",
+      "Se trovo un’area da studiare faccio una biopsia, cioè prelevo un frammento molto piccolo di tessuto. Si può sentire un pizzico o un crampo, come quello delle mestruazioni. Nei giorni dopo sono possibili piccole perdite. Il risultato arriva dal laboratorio ed è quello che conta davvero per decidere."
+     ]
+    },
+    {
+     "titolo": "Quando si cura e quando si aspetta",
+     "paragrafi": [
+      "Le lesioni lievi, nella maggior parte dei casi, si controllano senza toccarle, perché spesso spariscono da sole. Quelle più importanti si tolgono. Il metodo che uso più spesso è la LEEP: un filo sottile percorso da corrente asporta la parte alterata del collo dell’utero, con l’anestesia locale.",
+      "Il pezzo tolto va poi analizzato, e questo permette di sapere se è stato tolto tutto. Dopo si torna ai controlli, perché chi ha avuto una lesione deve essere seguita più a lungo delle altre.",
+      "Se desidera una gravidanza me lo dica prima: cambia il modo di valutare quanto togliere e quando farlo."
+     ]
+    },
+    {
+     "titolo": "Le domande che mi fanno più spesso",
+     "paragrafi": [
+      "L’ho preso da poco? Non si può sapere. Il virus può restare silenzioso per anni, quindi un test positivo non racconta quando è avvenuto il contagio, e non è la prova di un tradimento.",
+      "Devo avvisare il mio compagno? Parlarne è utile, ma per lui non c’è un test di routine. Il preservativo riduce il rischio, senza annullarlo.",
+      "Il vaccino serve ancora, se ho già avuto una lesione? In alcuni casi viene consigliato anche dopo il trattamento. Ne parliamo in visita, guardando la Sua età e la Sua storia.",
+      "Fumo: c’entra? Sì. Chi fuma elimina il virus con più fatica. Se cercava un motivo in più per smettere, è questo."
+     ]
+    },
+    {
+     "titolo": "E se sono incinta?",
+     "paragrafi": [
+      "Il Pap test si può fare anche in gravidanza, e così la colposcopia: non fanno male al bambino. Se si trova una lesione, nella maggior parte dei casi si controlla e si rimanda la cura a dopo il parto. L’importante è che chi La segue sappia del risultato, anche se è di qualche anno fa."
+     ]
+    },
+    {
+     "titolo": "Prima di venire",
+     "paragrafi": [
+      "Porti il referto, anche quelli vecchi: il confronto aiuta. Prenda l’appuntamento lontano dalle mestruazioni ed eviti rapporti, ovuli e lavande nei due giorni precedenti. Se prende farmaci che fluidificano il sangue, o se potrebbe essere incinta, me lo scriva già nella richiesta.",
+      "E non rimandi per paura. Il Pap test è nato proprio per questo: trovare un cambiamento quando è ancora piccolo e c’è tutto il tempo per occuparsene."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "prima-di-una-gravidanza",
+   "categoria": "Prima della gravidanza",
+   "titolo": "State pensando a un figlio? I controlli utili prima di iniziare",
+   "img": "/vieira-5age/img/parliamo.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+   "intro": "Molte coppie arrivano in studio quando la gravidanza è già iniziata, o quando dopo mesi non arriva. C’è un momento migliore, ed è prima. Una visita preconcezionale serve a mettere in ordine poche cose semplici, e a scoprire in anticipo quelle meno semplici.",
+   "sezioni": [
+    {
+     "titolo": "Quando ha senso venire",
+     "paragrafi": [
+      "Bastano due o tre mesi prima di cominciare. È il tempo che serve per fare gli esami, un eventuale vaccino, e per iniziare l’acido folico. Se avete già una malattia da tenere sotto controllo, come il diabete, la pressione alta, l’epilessia o un problema di tiroide, venite prima: alcune terapie vanno cambiate, e mai da soli.",
+      "La visita è più importante in alcune situazioni:"
+     ],
+     "elenco": [
+      "due o più aborti",
+      "una malattia ereditaria in una delle due famiglie",
+      "cicli molto irregolari o assenti",
+      "un intervento all’utero o alle ovaie",
+      "più di 35 anni e nessuna gravidanza dopo sei mesi di tentativi",
+      "meno di 35 anni e nessuna gravidanza dopo un anno"
+     ]
+    },
+    {
+     "titolo": "L’acido folico, da subito",
+     "paragrafi": [
+      "È la cosa più semplice e una delle più utili. L’acido folico riduce il rischio di alcuni difetti della colonna vertebrale e del cervello del bambino. Si formano nelle primissime settimane, quando spesso non si sa ancora di essere incinta. Per questo va preso prima.",
+      "La dose abituale è di 400 microgrammi al giorno, da almeno un mese prima del concepimento fino alla fine del terzo mese. In alcuni casi, per esempio con il diabete o con una gravidanza precedente complicata, la dose è più alta e la decide il medico."
+     ]
+    },
+    {
+     "titolo": "Gli esami del sangue",
+     "paragrafi": [
+      "Si controllano il gruppo sanguigno, l’emocromo, la glicemia, la tiroide. Si guarda se ha già gli anticorpi contro la rosolia e la varicella: se mancano, il vaccino si fa prima della gravidanza e poi si aspetta un mese. Per la toxoplasmosi il vaccino non c’è, ma saperlo cambia le regole a tavola.",
+      "Si cercano anche infezioni che spesso non danno disturbi, come l’HIV, la sifilide e le epatiti. Questi esami li fa anche il partner."
+     ]
+    },
+    {
+     "titolo": "I test genetici: a chi servono",
+     "paragrafi": [
+      "Il cariotipo è un esame del sangue che guarda numero e forma dei cromosomi. Si propone soprattutto alle coppie che hanno avuto più aborti o che cercano una gravidanza da tempo.",
+      "Il test per la fibrosi cistica cerca le mutazioni più frequenti di un gene. Una persona può portarne una senza saperlo e senza avere nessun disturbo. Il problema si presenta quando la portano tutti e due: in quel caso c’è una possibilità su quattro, a ogni gravidanza, che il bambino abbia la malattia. Saperlo prima permette di parlarne con calma, con un genetista."
+     ]
+    },
+    {
+     "titolo": "L’ovulazione, guardata con l’ecografia",
+     "paragrafi": [
+      "Se il ciclo è irregolare, o se dopo mesi non succede niente, si può seguire l’ovulazione. Si fanno alcune ecografie in giorni precisi e si guarda crescere il follicolo, la piccola sfera che contiene l’ovulo. Quando sta per rompersi, quello è il momento giusto.",
+      "Le applicazioni sul telefono fanno un calcolo su una media. Vanno bene per chi ha cicli regolari come un orologio, molto meno per tutte le altre."
+     ]
+    },
+    {
+     "titolo": "Le tube sono aperte?",
+     "paragrafi": [
+      "L’ovulo e gli spermatozoi si incontrano nelle tube. Se sono chiuse, non succede. Per saperlo si fa la sonoisterosalpingografia: con un sottile catetere si fanno passare nell’utero acqua fisiologica e aria, e con l’ecografia si guarda se attraversano le tube. Si vede anche la forma dell’utero, con eventuali polipi o setti.",
+      "Si fa entro il dodicesimo giorno del ciclo, e in quel ciclo bisogna evitare rapporti. Può dare un dolore simile a quello delle mestruazioni, che di solito passa in poco tempo. Non è un esame da fare per primo a tutte: si chiede quando c’è un motivo."
+     ]
+    },
+    {
+     "titolo": "Il peso, il fumo, l’età",
+     "paragrafi": [
+      "Un peso molto alto o molto basso può disturbare l’ovulazione. A volte bastano pochi chili perché il ciclo torni regolare. Il fumo riduce la fertilità in tutti e due e aumenta il rischio di aborto: smettere prima è molto più facile che smettere dopo il test.",
+      "L’età conta, inutile girarci intorno. La fertilità cala lentamente dopo i trenta e più in fretta dopo i trentacinque. Non è un motivo per avere paura. È un motivo per non aspettare anni prima di chiedere."
+     ]
+    },
+    {
+     "titolo": "E il partner?",
+     "paragrafi": [
+      "In circa metà delle coppie che faticano ad avere un figlio c’è anche una causa maschile. Lo spermiogramma è un esame semplice, e farlo presto evita alla donna mesi di accertamenti inutili. Anche per lui valgono le regole di sempre: niente fumo, poco alcol, peso sotto controllo, attenzione al calore e ad alcuni integratori da palestra."
+     ]
+    },
+    {
+     "titolo": "Che cosa portare alla visita",
+     "paragrafi": [
+      "Gli esami fatti negli ultimi due anni, il libretto delle vaccinazioni se lo trova, l’elenco delle medicine che prendete, integratori compresi. Segni per due o tre mesi il primo giorno delle mestruazioni: mi dice più di molti esami.",
+      "Se potete, venite in due. È una visita in cui si parla molto e si esce con un programma, non con una lista di paure."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  },
+  {
+   "id": "secchezza-in-menopausa",
+   "categoria": "Menopausa",
+   "titolo": "Secchezza e dolore in menopausa: da dove vengono e che cosa si può fare",
+   "img": "/vieira-5age/img/manipolo.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita ginecologica né le indicazioni del Suo medico.",
+   "intro": "Bruciore, prurito, rapporti che fanno male, la sensazione di dover correre in bagno. Sono disturbi molto frequenti dopo la menopausa, e tra i meno raccontati. Molte donne aspettano anni prima di dirlo, convinte che faccia parte dell’età. L’età c’entra, ma non significa che non si possa fare niente.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa succede ai tessuti",
+     "paragrafi": [
+      "Gli estrogeni tengono la mucosa della vagina spessa, elastica e umida. Quando calano, la mucosa si assottiglia, si irrita più facilmente e si difende meno bene dai batteri. Cambia anche quella dell’uretra e della vescica, che le sta accanto: per questo spesso arrivano insieme la secchezza e le cistiti.",
+      "A differenza delle vampate, che con gli anni di solito passano, questi disturbi tendono a restare e a peggiorare lentamente se non si fa nulla. Può succedere anche dopo un parto, durante l’allattamento, o con alcune terapie per il tumore al seno."
+     ]
+    },
+    {
+     "titolo": "I segnali da riferire",
+     "paragrafi": [
+      "Durante la visita dica tutto, anche quello che sembra poco importante:"
+     ],
+     "elenco": [
+      "secchezza, bruciore o prurito",
+      "dolore durante o dopo i rapporti",
+      "piccole perdite di sangue dopo un rapporto",
+      "cistiti che tornano spesso",
+      "bisogno urgente di urinare o piccole perdite sotto sforzo"
+     ],
+     "chiusura": "Una cosa è diversa dalle altre. Se la menopausa è già arrivata e compare una perdita di sangue, anche una sola volta, anche minima, serve una visita in tempi brevi. Nella maggior parte dei casi la causa è benigna, ma va cercata."
+    },
+    {
+     "titolo": "Prima la diagnosi",
+     "paragrafi": [
+      "Bruciore e prurito non sono sempre menopausa. Possono dipendere da un’infezione, da una dermatite, da un detergente sbagliato o da una malattia della pelle della vulva come il lichen, che ha una cura sua. Per questo prima si guarda, poi si cura. A volte serve una vulvoscopia, cioè un esame con l’ingrandimento, e in qualche caso una piccola biopsia."
+     ]
+    },
+    {
+     "titolo": "Le cure di partenza",
+     "paragrafi": [
+      "Si comincia quasi sempre dalle cose più semplici. Gli idratanti vaginali si usano con regolarità, due o tre volte alla settimana, e migliorano la mucosa con il tempo. I lubrificanti servono al momento del rapporto. Sono due prodotti diversi e si possono usare insieme.",
+      "Se non basta, ci sono gli estrogeni locali: creme, ovuli o compresse vaginali a basso dosaggio. Agiscono dove servono e nel sangue ne passa pochissimo. Non vanno bene per tutte, e chi ha avuto un tumore al seno deve parlarne prima con l’oncologo.",
+      "La terapia ormonale in cerotto, gel o compresse si valuta quando oltre alla secchezza ci sono vampate, insonnia, sbalzi d’umore. Anche i cosiddetti ormoni bioidentici sono farmaci: hanno la stessa struttura di quelli prodotti dal corpo, ma questo non li rende privi di effetti collaterali o controindicazioni."
+     ]
+    },
+    {
+     "titolo": "Laser e radiofrequenza: che cosa sapere",
+     "paragrafi": [
+      "Il laser CO₂ frazionato e la radiofrequenza scaldano la mucosa in modo controllato, con l’obiettivo di stimolare la produzione di nuovo collagene. Si fanno in ambulatorio, in più sedute, e si torna a casa subito dopo.",
+      "Alcune donne riferiscono un miglioramento. È giusto dire anche il resto: gli studi disponibili non sono tutti d’accordo, i risultati cambiano da persona a persona e l’effetto non è permanente. Per questo non è la prima cosa che propongo. Ne parliamo quando le cure di partenza non sono bastate o non si possono usare."
+     ]
+    },
+    {
+     "titolo": "Il pavimento pelvico conta",
+     "paragrafi": [
+      "Quando i rapporti fanno male, i muscoli si contraggono per difendersi, e il dolore aumenta. È un circolo che si può interrompere con esercizi mirati e con l’aiuto di chi si occupa di riabilitazione. Anche le piccole perdite di urina quando si tossisce o si ride spesso migliorano così.",
+      "Per chi fatica a trovare i muscoli giusti esiste la stimolazione magnetica: ci si siede su una poltrona, vestite, e i muscoli si contraggono da soli. È un aiuto in più, non sostituisce gli esercizi."
+     ]
+    },
+    {
+     "titolo": "Quando rivedersi",
+     "paragrafi": [
+      "Una cura locale non funziona in tre giorni. Di solito ci si rivede dopo due o tre mesi, per capire che cosa è cambiato e che cosa no. Se la crema brucia, se non riesce a usarla o se si dimentica, me lo dica: si cambia formato, non si smette e basta. Anche quando va meglio conviene continuare, perché i disturbi tornano se la mucosa resta senza aiuto.",
+      "E la visita di controllo va fatta ogni tanto anche dopo la menopausa, pure quando non c’è nessun disturbo da raccontare. L’ecografia, l’HPV test fino all’età prevista dallo screening e un’occhiata alla pelle della vulva servono a questa età come a trenta."
+     ]
+    },
+    {
+     "titolo": "Che cosa può fare da oggi",
+     "paragrafi": [
+      "Lavi la zona con acqua o con un detergente delicato, una volta al giorno. Eviti salviette profumate, lavande e salvaslip sempre addosso. Preferisca il cotone. Se fuma, sappia che il fumo peggiora la secchezza.",
+      "E ne parli. Con chi vive con Lei e con chi La visita. Se in visita non glielo chiedo io, me lo dica Lei: bastano tre parole, e da lì partiamo insieme."
+     ]
+    }
+   ],
+   "tempoLettura": "5 minuti"
+  }
+ ]
+}

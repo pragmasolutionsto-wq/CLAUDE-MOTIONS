@@ -1,0 +1,139 @@
+---
+// Layout "grembo" (prima demo: Dott.ssa Clarice Maria Vieira, ginecologa e ostetrica, Piacenza).
+// Il suo marchio è il simbolo femminile con dentro un bambino, e il suo monitor è una griglia di ecografie: la hero è quella griglia, allo scroll un riquadro si apre e il bambino cresce dalla settimana 8 alla 38 (scripts/grembo.ts).
+// Readex Pro + PT Sans, ruggine del marchio. Prefisso CSS gr-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[]; const L = x.sedi.luoghi[0];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['Settimana per settimana', '#come-lavoro'], ['Il Pap test', '#referto'], ['La prima visita', '#visita'], ['Chi sono', '#chi-sono'], ['Dove ricevo', '#sedi']]; const h2 = 'gr-h2 font-head';
+const vai = (h: string) => (h.startsWith('#') ? h : `/${m.slug}/${h}`); const mail = `mailto:${x.sedi.email}`;
+const mesi = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
+const tess = [['t-volto', '24'], ['t-12', '12'], ['t-mano', '30'], ['', '8'], ['t-piede', '32']];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="gr-head sticky z-40 h-16" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="gr-nome font-head shrink-0" aria-label="Dott.ssa Clarice Maria Vieira, inizio pagina"><img src={`${I}marchio.png`} alt="" width="115" height="125" /><span>Clarice Maria Vieira<small>Ginecologa e ostetrica</small></span></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16.5px] xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn btn-primary !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="gr">
+    <section class="gr-scena" data-scena id="come-lavoro"><div class="gr-palco" data-palco>
+      <div class="gr-mos" data-mosaico>
+        <div class="gr-mos__f"><img src={foto.ritratto} alt={foto.ritrattoAlt} width="1500" height="1315" fetchpriority="high" /></div>
+        {tess.map(([f, s]) => <div class="gr-mos__t" data-cella={f ? undefined : ''}><img src={`${I}${f || 't-8'}.webp`} alt="" width="800" height="800" /><i>{s} sett.</i></div>)}
+      </div>
+      <canvas class="gr-tela" data-c-scena role="img" aria-label="Un bambino nella pancia che cresce dalla settimana 8 alla settimana 38"></canvas>
+      <div class="gr-hero" data-hero-section data-pannello>
+        <h1 class="gr-h1 font-head"><span class="gr-riga"><span data-riga>Settimana</span></span> <span class="gr-riga"><span data-riga>dopo settimana</span></span></h1>
+        <p class="gr-hero__p" data-entra>{x.hero.testo}</p>
+        <div class="gr-az" data-entra><a class="btn btn-primary" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="gr-link" href={telHref(P.telefono)}>{P.telefonoLabel}</a></div></div>
+      <div class="gr-carta" data-carta>
+        <p class="gr-conta" aria-hidden="true"><b class="font-head" data-sett>8</b><span>settimane<em data-mis></em></span></p>
+        <ol class="gr-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.sett}.webp`} alt="" width="800" height="800" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p class="gr-solo">{t.fermo}</p><p>{t.testo}</p><a class="gr-link" href="#prenota" data-motivo={t.mot}>{t.link}</a></li>)}</ol>
+        <div class="gr-linea">{passi.map((t, i) => <button type="button" data-vai={i} aria-label={`Settimana ${t.sett}`}><span>{t.sett}</span></button>)}</div>
+      </div>
+      <p class="gr-et" data-et aria-hidden="true">8 sett.</p>
+      <p class="gr-luce" data-luce aria-hidden="true">Muova il mouse: sposta la luce</p>
+    </div></section>
+
+    <!-- GRANDEZZA VERA -->
+    <section class="gr-mis" id="misura" aria-labelledby="t-mis"><div class="gr-largo gr-mis__g">
+      <div class="gr-mis__a"><h2 id="t-mis" class={h2}>Quanto è grande davvero</h2><p class="gr-p">Questo non è un ingrandimento. È la sua misura, dalla testa al sederino, sul Suo schermo. Muova il cursore e guardi quanto cambia in dieci settimane.</p></div>
+      <div class="gr-mis__v" data-mis-box><div class="gr-sfera" data-sfera><canvas data-c-mis role="img" aria-label="Il bambino a grandezza naturale"></canvas><img data-mis-img hidden src={`${I}t-12.webp`} alt="Il bambino a grandezza naturale" width="800" height="800" loading="lazy" /></div><p class="gr-quota" data-quota aria-hidden="true"><i></i><span data-mm></span></p></div>
+      <div class="gr-mis__c">
+        <p class="gr-set font-head"><span data-ms-s></span></p>
+        <label class="gr-rng"><span class="sr-only">Settimana</span><input type="range" min="8" max="18" value="12" step="1" data-ms aria-label="Settimana di gravidanza" /></label>
+        <p class="gr-p" data-ms-t aria-live="polite"></p>
+        <p class="gr-p gr-tara">Per la misura esatta appoggi allo schermo il bancomat o la tessera sanitaria, e allarghi il riquadro finché combacia.</p>
+        <div class="gr-tess" data-tessera><span data-tess-t></span></div>
+        <label class="gr-rng">Larghezza del riquadro<input type="range" min="180" max="620" value="430" data-cal aria-label="Larghezza della tessera sullo schermo" /></label>
+      </div>
+    </div></section>
+
+    <!-- REFERTO -->
+    <section class="gr-ref" id="referto" aria-labelledby="t-ref"><div class="gr-largo gr-ref__g">
+      <div class="gr-ref__a"><h2 id="t-ref" class={h2}>Che cosa c’è scritto sul Suo Pap test?</h2><p class="gr-p">Scelga la parola che legge sul referto. Al microscopio vede quello che ha visto il laboratorio, sotto trova che cosa significa.</p>
+        <div class="gr-esiti" role="group" aria-label="Il risultato scritto sul referto">{(x.referti as any[]).map((r, i) => <button type="button" data-esi={i} aria-pressed={i === 0 ? 'true' : 'false'}>{r.nome}</button>)}</div>
+      </div>
+      <div class="gr-ref__v" data-ref-box><div class="gr-oculare" data-oculare><canvas data-c-ref role="img" tabindex="0" aria-label="Cellule del collo dell’utero al microscopio. Si trascina con il mouse o con le frecce."></canvas><img data-ref-img hidden src={`${I}v-norm.webp`} alt="Cellule del collo dell’utero al microscopio" width="700" height="700" loading="lazy" /><i data-mira></i></div>
+        <div class="gr-ob" role="group" aria-label="Ingrandimento">{[['10', '10×'], ['20', '20×'], ['40', '40×']].map(([v, t]) => <button type="button" data-ob={v} aria-pressed={v === '20' ? 'true' : 'false'}>{t}</button>)}<button type="button" data-trova>Mi porti alla cellula diversa</button></div></div>
+      <div class="gr-ref__c">
+        <div aria-live="polite" class="gr-ref__t"><p class="gr-h3 font-head" data-re-t></p><p data-re-v class="gr-vede"></p><p data-re-d></p><p data-re-p></p></div>
+        <div class="gr-az"><a class="btn btn-primary" href="#prenota" data-re-b data-motivo="">Prenoti</a><a class="gr-link" href={`/${m.slug}/blog/pap-test-alterato`}>Il risultato, spiegato con calma</a></div>
+      </div></div></section>
+
+    <!-- VISITA -->
+    <section class="gr-vis" id="visita" aria-labelledby="t-vis"><h2 id="t-vis" class="sr-only">La prima visita, dalla porta all’ecografia</h2>
+      <div class="gr-vis__f" data-foto-vis>{(x.visita as any[]).map((v, i) => <img src={`${I}${v.img}.webp`} alt={v.alt} width={v.w} height={v.h} loading="lazy" data-fv={i} data-on={i === 0 ? 'si' : 'no'} style={`object-position:${v.pos}`} />)}</div>
+      <div class="gr-vis__t"><p class="gr-vis__h font-head" aria-hidden="true">La prima visita, dalla porta all’ecografia</p>
+        <ol>{(x.visita as any[]).map((v, i) => <li data-on={i === 0 ? 'si' : 'no'} data-lv={i}><button type="button" data-vis={i} aria-expanded={i === 0 ? 'true' : 'false'}><b class="font-head">{v.titolo}</b></button><div><p>{v.testo}</p></div></li>)}</ol>
+        <a class="btn btn-primary" href="#prenota" data-motivo="Prima visita in gravidanza">Prenoti la prima visita</a></div>
+    </section>
+
+    <!-- CHI SONO -->
+    <section class="gr-chi" id="chi-sono" aria-labelledby="t-chi"><div class="gr-largo gr-chi__g">
+      <figure><img src={`${I}insieme.webp`} alt="La Dott.ssa Clarice Maria Vieira, al centro, con due collaboratrici in studio" width="1600" height="1067" loading="lazy" /></figure>
+      <div><h2 id="t-chi" class={h2}>{x.bio.titolo}</h2>{x.bio.paragrafi.map((p: string) => <p>{p}</p>)}</div>
+    </div></section>
+
+    <!-- SCADENZE -->
+    <section class="gr-sca" id="scadenze" aria-labelledby="t-sca"><div class="gr-largo">
+      <div class="gr-testa"><h2 id="t-sca" class={h2}>Quando va cambiato?</h2><p>Spirale, impianto e pessario hanno una data di fine, e dopo qualche anno nessuno se la ricorda. Mi dica quando l’ha messo.</p></div>
+      <div class="gr-sca__g">
+        <div class="gr-ogg" role="group" aria-label="Che cosa ha messo">
+          <button type="button" data-ogg="0" aria-pressed="true"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M24 26c8 14 26 8 36 8s28 6 36-8M60 34v44" /><path class="f" d="M55 42h10v26H55z" /><path d="M60 78c0 12-6 16-4 32M60 78c0 12 8 18 6 32" class="s" /></svg><b class="font-head">Spirale, 5 anni</b></button>
+          <button type="button" data-ogg="1" aria-pressed="false"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M28 30c6 10 22 7 32 7s26 3 32-7M60 37v36" /><path class="f" d="M56 44h8v18h-8z" /><path d="M60 73c0 12-5 16-3 34M60 73c0 12 7 18 5 34" class="s" /></svg><b class="font-head">Spirale, 3 anni</b></button>
+          <button type="button" data-ogg="2" aria-pressed="false"><svg viewBox="0 0 120 120" aria-hidden="true"><path class="b" d="M26 82 94 38" /><path class="s" d="M8 96c30-6 64-26 104-66" /></svg><b class="font-head">Impianto nel braccio</b></button>
+          <button type="button" data-ogg="3" aria-pressed="false"><svg viewBox="0 0 120 120" aria-hidden="true"><ellipse class="a" cx="60" cy="62" rx="38" ry="25" /></svg><b class="font-head">Pessario</b></button></div>
+        <div class="gr-sca__c"><div class="gr-data"><label>Mese<select data-sm>{mesi.map((t, i) => <option value={i}>{t}</option>)}</select></label><label>Anno<select data-sa></select></label></div>
+          <div class="gr-riglo" data-riglo aria-hidden="true"></div>
+          <div aria-live="polite"><p class="gr-h3 font-head" data-sc-t></p><p class="gr-p" data-sc-d></p></div>
+          <div class="gr-az"><a class="btn btn-primary" href="#prenota" data-sc-p data-motivo="">Prenoti la sostituzione</a><button type="button" class="gr-link" data-sc-i>Lo metta nel mio calendario</button></div></div>
+      </div></div></section>
+
+    <!-- TRATTAMENTI -->
+    <section class="gr-tra" id="trattamenti" aria-labelledby="t-tra"><div class="gr-largo gr-tra__g">
+      <div><h2 id="t-tra" class={h2} data-reveal>Secchezza, dolore, piccole perdite</h2><p class="gr-p">Dopo un parto o in menopausa sono comuni, e in visita se ne parla come di tutto il resto. Prima cerco la causa. Poi, se servono, in studio ho questi tre strumenti.</p>
+        <dl>{(x.trattamenti as any[]).map((t) => <div><dt class="font-head">{t.nome}</dt><dd>{t.testo}</dd><dd><b>Se ne parla per</b> {t.per}</dd></div>)}</dl>
+        <p class="gr-nota">Non sono indicati per tutte e i risultati cambiano da persona a persona. Se le perdite di urina sono nuove, prima serve una diagnosi.</p>
+        <a class="gr-link" href="#prenota" data-motivo="Secchezza, dolore o perdite di urina">Ne parli in visita</a></div>
+      <figure><img src={`${I}manipolo.webp`} alt="Il manipolo di un’apparecchiatura per i trattamenti, in studio" width="1300" height="867" loading="lazy" /></figure></div></section>
+
+    <!-- AREE -->
+    <section class="gr-aree" id="aree" aria-labelledby="t-aree"><div class="gr-largo"><h2 id="t-aree" class={h2} data-reveal>Di che cosa mi occupo</h2>
+      <ul>{(x.servizi as any[]).map((s) => <li><h3 class="font-head">{s.nome}</h3><p>{s.voci}</p><p class="gr-aree__l"><a href="#prenota" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={vai(s.href)}>{s.link}</a>}</p></li>)}</ul></div></section>
+
+    <!-- SEDE -->
+    <section class="gr-sedi" id="sedi" aria-labelledby="t-sedi"><figure><img src={`${I}sala.webp`} alt="L’ingresso e la sala d’attesa dello studio di Piacenza" width="1400" height="933" loading="lazy" /></figure>
+      <div><h2 id="t-sedi" class={h2}>Lo studio è a Piacenza</h2><p class="gr-ind">{L.indirizzo}<br />{L.dettaglio}, {L.cap} Piacenza</p>
+        <table><caption class="sr-only">Orari dello studio</caption><tbody>{(x.orari as string[][]).map(([g, o]) => <tr><th scope="row">{g}</th><td>{o}</td></tr>)}</tbody></table>
+        <p class="gr-apre" data-apre></p>
+        <div class="gr-az"><a class="btn btn-primary" href={telHref(P.telefono)}><Icona nome="tel" /> {P.telefonoLabel}</a><a class="gr-link" href={mapsHref(L.maps, '')} target="_blank" rel="noopener">Come arrivare</a><a class="gr-link" href={mail}>{x.sedi.email}</a></div></div></section>
+
+    <div class="stile-gr"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="gr-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere con calma</h2>
+      <div class="gr-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="800" height="600" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="gr-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="gr-ig"><div><img src={p.immagine} alt="" width="800" height="800" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="gr-ig gr-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="gr-fine" data-cta-finale><div class="gr-largo"><img src={`${I}marchio-chiaro.png`} alt="" width="115" height="125" loading="lazy" /><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="gr-az mt-7"><a href={telHref(P.telefono)} class="btn gr-chiaro"><Icona nome="tel" /> {P.telefonoLabel}</a><a href="#prenota" class="gr-link">Scelga il giorno</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="gr-dati" set:html={JSON.stringify({ I, passi: passi.map((t) => ({ sett: t.sett })), referti: x.referti, misure: x.misure, oggetti: x.oggetti })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/vieira.ts';</script>
+</Base>

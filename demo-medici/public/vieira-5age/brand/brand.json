@@ -1,0 +1,18 @@
+{
+ "medico": "Dott.ssa Clarice Maria Vieira",
+ "sito": "https://www.dottoressavieira.it/",
+ "specialita": "Ginecologia e Ostetricia (Piacenza)",
+ "logo": "simbolo femminile con un bambino nel cerchio, solo 115x125 px",
+ "colori": {
+  "ruggine": "#8B3000",
+  "bianco": "#FFFFFF"
+ },
+ "foto_vere": "servizio in studio a 1920 px; escluse _MG_0362 (nome di una paziente sullo schermo) e _MG_0294 (viso della paziente)",
+ "repertorio": "nessuna usata",
+ "dati": {
+  "telefono": "+39 348 8580032",
+  "email": "ambulatoriovieira@gmail.com",
+  "indirizzo": "Via Martiri della Resistenza 8, Galleria San Giuseppe, 29122 Piacenza",
+  "orari": "lun-gio 8:30-12:30 e 14:00-17:30, ven 8:30-14:00"
+ }
+}
