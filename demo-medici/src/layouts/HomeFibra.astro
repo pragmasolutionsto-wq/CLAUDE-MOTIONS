@@ -1,0 +1,116 @@
+---
+// Layout "fibra" (prima demo: Dott. Antonio Calabrese, chirurgo oculista, Roma e Rieti).
+// Nella sua foto vera in sala operatoria c'è un punto illuminato sul telo: allo scroll la sala si spegne, si entra lì e dentro l'occhio la luce la muove chi guarda (scripts/vitreo.ts).
+// Spline Sans + Geist, nero e azzurro del suo marchio. Prefisso CSS fb-.
+import Base from './Base.astro';
+import Icona from '../components/Icona.astro';
+import PrenotaCalendario from '../components/PrenotaCalendario.astro';
+import Footer from '../components/Footer.astro';
+import CtaMobile from '../components/CtaMobile.astro';
+import { telHref, mapsHref, type Medico } from '../lib/medici';
+interface Props { m: Medico }
+const { m } = Astro.props;
+const x = m as any; const P = x.prenota; const ig = x.instagram; const foto = x.foto; const I = `/${m.slug}/img/`; const passi = x.passi as any[];
+const blog = [{ ...m.articolo, href: `/${m.slug}/articolo` }, ...(x.blog as any[]).map((b) => ({ ...b, href: `/${m.slug}/blog/${b.id}` }))];
+const nav = [['In sala', '#come-lavoro'], ['Che cosa vede', '#sintomi'], ['Iniezioni', '#iniezioni'], ['Dopo l’intervento', '#gas'], ['Visite', '#aree'], ['Dove ricevo', '#sedi']]; const h2 = 'fb-h2 font-head';
+const vai = (h: string) => (h.startsWith('#') ? h : `/${m.slug}/${h}`);
+const pose = [['dritto', 'Seduto'], ['giu', 'Viso in giù'], ['supino', 'A pancia in su'], ['destro', 'Sul fianco destro'], ['sinistro', 'Sul fianco sinistro']];
+---
+<Base title={m.meta.title} description={m.meta.description} tema={m.tema}>
+  <header class="fb-head sticky z-40 h-16" style="top:var(--banner-h)"><div class="flex h-full items-center justify-between gap-4 px-4 sm:px-8">
+    <a href={`/${m.slug}`} class="block shrink-0" aria-label="Dott. Antonio Calabrese, inizio pagina"><img src={`${I}logo-chiaro.webp`} alt="Dott. Antonio Calabrese" width="851" height="96" class="h-[22px] w-auto sm:h-[28px]" /></a>
+    <nav class="hidden items-center gap-7 whitespace-nowrap text-[16.5px] font-medium xl:flex" aria-label="Sezioni">{nav.map(([t, h]) => <a href={h} class="hover:underline hover:underline-offset-4">{t}</a>)}</nav>
+    <a href="#prenota" class="btn fb-azz !min-h-[42px] !px-5 text-[16px]">Prenoti</a>
+  </div></header>
+
+  <main class="fb">
+    <section class="fb-scena" data-scena id="come-lavoro"><div class="fb-palco" data-palco>
+      <div class="fb-foto" data-foto><div data-camera><img src={`${I}sala.webp`} alt="Il Dott. Antonio Calabrese in sala operatoria, seduto accanto al microscopio" width="2400" height="1350" fetchpriority="high" /><img data-buia src={`${I}sala-buia.webp`} alt="" width="2400" height="1350" /></div></div>
+      <canvas class="fb-tela" data-c-scena role="img" aria-label="L’interno dell’occhio illuminato da una fibra ottica"></canvas>
+      <div class="fb-hero" data-hero-section data-pannello>
+        <h1 class="fb-h1 font-head"><span class="fb-riga"><span data-riga>Dentro l’occhio</span></span> <span class="fb-riga"><span data-riga>è buio</span></span></h1>
+        <p class="fb-hero__p" data-entra>{x.hero.testo}</p>
+        <div class="fb-az" data-entra><a class="btn fb-azz" href="#prenota"><Icona nome="calendario" /> Prenoti la visita</a><a class="fb-link" href={telHref(P.telefono)}>{P.telefonoLabel}</a></div></div>
+      <p class="fb-mano" data-mano><span class="fb-mano__pc">Muova il mouse: la luce La segue</span><span class="fb-mano__mob">Tocchi o trascini: la luce La segue</span></p>
+      <div class="fb-carta" data-carta>
+        <ol class="fb-passi">{passi.map((t, i) => <li data-tappa={i}><img src={`${I}t-${t.id}.webp`} alt="" width="900" height="620" loading="lazy" /><h2 class="font-head">{t.titolo}</h2><p>{t.testo}</p></li>)}</ol>
+        <div class="fb-torre">{passi.map((t, i) => <button type="button" data-vai={i}><span>{t.nome}</span></button>)}</div>
+      </div>
+    </div></section>
+
+    <!-- SINTOMI -->
+    <section class="fb-sin" id="sintomi" aria-labelledby="t-sin"><div class="fb-largo">
+      <div class="fb-testa"><h2 id="t-sin" class={h2}>Che cosa vede, e quanto può aspettare</h2><p>Scelga quello che assomiglia di più al Suo disturbo. La strada qui sotto cambia come cambierebbe per Lei.</p></div>
+      <div class="fb-sin__g">
+        <div class="fb-vista" data-vista><img data-vista-img src={`${I}strada.webp`} alt="Una strada di Roma al tramonto" width="1500" height="917" /><canvas data-c-vista aria-hidden="true"></canvas><canvas data-c-sopra aria-hidden="true"></canvas></div>
+        <div class="fb-sin__b" role="group" aria-label="Che cosa vede">{(x.sintomi as any[]).map((s, i) => <button type="button" data-sint={i} aria-pressed={i === 0 ? 'true' : 'false'}>{s.bottone}</button>)}</div>
+        <div class="fb-sin__t" aria-live="polite"><div><p class="fb-h3 font-head" data-si-t></p><p data-si-d></p></div>
+          <div><p class="fb-quando"><small>Quando chiamarmi</small><b class="font-head" data-si-q></b></p>
+          <div class="fb-az"><a class="btn fb-rosso" data-si-u hidden href={telHref(P.emergenze)}><Icona nome="tel" /> Emergenze {P.emergenzeLabel}</a><a class="btn btn-primary" data-si-p href="#prenota" data-motivo="">Prenoti la visita</a></div></div></div>
+      </div>
+      <p class="fb-nota">Se non riesce a parlare con me e il disturbo è comparso all’improvviso, vada al pronto soccorso oculistico più vicino. Copra un occhio alla volta: con tutti e due aperti un problema può restare nascosto.</p></div></section>
+
+    <!-- INIEZIONI -->
+    <section class="fb-ini" id="iniezioni" aria-labelledby="t-ini"><div class="fb-largo fb-ini__g">
+      <div class="fb-ini__a"><h2 id="t-ini" class={h2}>Un’altra iniezione? Lo dice la macula</h2><p class="fb-p">Dopo le prime tre non c’è un calendario uguale per tutti. Si guarda la scansione e si decide. Provi Lei, con tre occhi che rispondono in modo diverso.</p>
+        <div class="fb-tre" role="group" aria-label="Quale occhio">{['Primo occhio', 'Secondo', 'Terzo'].map((t, i) => <button type="button" data-occhio={i} aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}</div></div>
+      <div class="fb-ini__v" data-inie><div class="fb-oct"><canvas data-c-oct role="img" aria-label="La macula in sezione, vista con l’OCT"></canvas><img data-oct-img hidden src={`${I}oct-asciutta.webp`} alt="La macula in sezione" width="1100" height="520" loading="lazy" /></div>
+        <div class="fb-ini__r" aria-live="polite"><p><small data-in-d></small><b class="font-head" data-in-t></b><span data-in-i></span></p><p data-in-p></p></div>
+        <div class="fb-scelte" role="group" aria-label="La prossima iniezione"><button type="button" data-scelta="-2">Due settimane prima</button><button type="button" data-scelta="0">Stesso intervallo</button><button type="button" data-scelta="2">Due settimane dopo</button></div>
+        <div class="fb-anno"><p><b class="font-head" data-in-n></b> <span data-in-u></span></p><div class="fb-anno__r" data-riga-anno aria-hidden="true"></div><button type="button" class="fb-link" data-in-via>Ricominci</button></div></div>
+      <div class="fb-ini__f"><p class="fb-num"><b class="font-head" data-conta="10000">10.000</b><span>e più iniezioni intravitreali, eseguite da me come primo operatore</span></p><div><p>È una simulazione semplificata: serve a capire il ragionamento, non a decidere da soli. Quello che vede è un’OCT ricostruita al computer.</p><div class="fb-az"><a href="#prenota" class="btn btn-primary" data-motivo="Macula e iniezioni">Prenoti per la macula</a><a class="fb-link" href={`/${m.slug}/blog/iniezioni-intravitreali`}>Che cosa si sente</a></div></div></div>
+    </div></section>
+
+    <!-- GAS -->
+    <section class="fb-gas" id="gas" aria-labelledby="t-gas"><div class="fb-largo">
+      <div class="fb-testa"><h2 id="t-gas" class={h2}>Perché Le chiedo di stare con il viso in giù</h2><p>Dopo un distacco si può lasciare nell’occhio una bolla di gas. La bolla va sempre in alto, e deve appoggiare dove la retina si è rotta. Giri la testa finché ci arriva.</p></div>
+      <div class="fb-gas__g">
+        <div class="fb-gas__w"><div class="fb-gas__v" data-gas-box><canvas data-c-gas role="img" aria-label="L’occhio destro con la bolla di gas"></canvas><img data-gas-img hidden src={`${I}gas-dritto.webp`} alt="L’occhio con la bolla di gas" width="900" height="900" loading="lazy" /><p class="fb-esito" data-ga-e aria-live="polite"></p></div>
+        <div class="fb-gas__c">
+          <div><h3>La rottura è</h3><div class="fb-chip" role="group" aria-label="Dove è la rottura">{['In alto', 'Di lato', 'In basso', 'Al centro'].map((t, i) => <button type="button" data-rott={i} aria-pressed={i === 3 ? 'true' : 'false'}>{t}</button>)}</div></div>
+          <div><h3>La testa è</h3><div class="fb-chip" role="group" aria-label="Posizione della testa">{pose.map(([k, t], i) => <button type="button" data-posa={k} aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}</div></div>
+          <div><h3>Nell’occhio c’è</h3><div class="fb-chip" role="group" aria-label="Tipo di gas">{(x.gas.tipi as any[]).map((t, i) => <button type="button" data-gas={i} aria-pressed={i === 1 ? 'true' : 'false'}>{t.nome}</button>)}</div><p class="fb-dura" data-ga-d></p></div>
+          <label class="fb-rng"><b class="font-head" data-ga-g></b><input type="range" min="0" max="16" step="1" value="3" data-giorno aria-label="Giorni dall’intervento" /></label>
+          <p class="fb-gas__t" data-ga-t aria-live="polite"></p>
+        </div></div>
+        <figure class="fb-gv"><div data-ga-vista><img src={`${I}strada.webp`} alt="" width="1500" height="917" loading="lazy" /><img src={`${I}strada.webp`} alt="" width="1500" height="917" loading="lazy" /><i></i></div><figcaption><b>Come ci vede, da seduto</b><span data-ga-v></span></figcaption></figure>
+      </div>
+      <ul class="fb-mai"><li><b class="font-head">Niente aereo e niente alta montagna</b><span>Il gas si espande e la pressione dell’occhio sale.</span></li><li><b class="font-head">Attenzione alle anestesie</b><span>Se deve farne un’altra, dica subito che ha del gas nell’occhio.</span></li><li><b class="font-head">La posizione la decido io</b><span>Dipende dalla Sua retina. Qui ha visto solo il principio.</span></li></ul></div></section>
+
+    <!-- CHI SONO -->
+    <section class="fb-chi" id="chi-sono" aria-labelledby="t-chi">
+      <figure><img src={foto.ritratto} alt={foto.ritrattoAlt} width="2400" height="1350" loading="lazy" /></figure>
+      <div class="fb-largo fb-chi__g"><div><h2 id="t-chi" class={h2} data-reveal>{x.bio.titolo}</h2>{x.bio.paragrafi.map((p: string) => <p>{p}</p>)}
+          <p class="fb-num"><b class="font-head" data-conta="4000">4.000</b><span>e più interventi di chirurgia oculare maggiore: cataratta, glaucoma, distacco di retina</span></p></div>
+        <dl data-stagger>{(x.anni as string[][]).map(([a, t]) => <div><dt class="font-head">{a}</dt><dd>{t}</dd></div>)}</dl></div></section>
+
+    <!-- AREE -->
+    <section class="fb-aree" id="aree" aria-labelledby="t-aree"><div class="fb-largo"><h2 id="t-aree" class={h2} data-reveal>Di che cosa mi occupo</h2>
+      <div class="fb-aree__g"><figure><img src={`${I}cataratta.webp`} alt="Un occhio con la cataratta illuminato dalla lampada a fessura" width="1500" height="844" loading="lazy" /></figure>
+      <ul>{(x.servizi as any[]).map((s) => <li><h3 class="font-head">{s.nome}</h3><p>{s.voci}</p><p class="fb-aree__l"><a href="#prenota" data-motivo={s.mot}>Prenoti</a>{s.href && <a href={vai(s.href)}>{s.link}</a>}</p></li>)}</ul></div></div></section>
+
+    <!-- SEDI -->
+    <section class="fb-sedi" id="sedi" aria-labelledby="t-sedi"><div class="fb-largo fb-sedi__g"><figure><img src={`${I}studio.webp`} alt="Il Dott. Antonio Calabrese nel suo studio" width="1040" height="1032" loading="lazy" /></figure>
+      <div><h2 id="t-sedi" class={h2}>Roma e Rieti</h2>
+      <div class="fb-luoghi">{(x.sedi.luoghi as any[]).map((l, i) => <div><h3 class="font-head">{l.citta}</h3><p>{l.id === 'rieti' ? 'Studio Oculistico Centro Perseo' : 'Piazza Quadrata, tra i Parioli e il quartiere Trieste'}</p><p>{l.indirizzo}</p><p class="fb-aree__l"><a href="#prenota" data-sede-vai={i}>Prenoti qui</a><a href={mapsHref(l.maps, '')} target="_blank" rel="noopener">Come arrivare</a></p></div>)}</div>
+      <p class="fb-tel"><a href={telHref(P.telefono)}><small>Appuntamenti</small><b class="font-head">{P.telefonoLabel}</b></a><a href={telHref(P.emergenze)}><small>Emergenze</small><b class="font-head">{P.emergenzeLabel}</b></a></p></div></div></section>
+
+    <div class="stile-fb bg-surface"><PrenotaCalendario m={m} /></div>
+
+    <section class="py-16 sm:py-24" aria-labelledby="t-art"><div class="fb-largo">
+      <h2 id="t-art" class={h2} data-reveal>Da leggere prima della visita</h2>
+      <div class="fb-art mt-9">{blog.map((b) => <a href={b.href}><span><img src={b.img} alt="" width="900" height="620" loading="lazy" /></span><b class="font-head">{b.titolo}</b><small>{b.categoria}, {b.tempoLettura} di lettura</small></a>)}</div>
+      <div class="mt-20 flex flex-wrap items-end justify-between gap-4"><h2 class="fb-h3 font-head" data-reveal>Su Instagram</h2><p class="inline-flex items-center gap-2 bg-surface px-4 py-2 text-[13px] text-muted"><img src="/pragma-logo-sm.png" alt="" width="14" height="14" class="h-3.5 w-3.5" /> Proposta Pragma: {ig.nota}</p></div>
+      <div class="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible" data-stagger>{ig.post.map((p: any) => (
+        <article class="w-[84%] shrink-0 snap-center overflow-hidden rounded-md border border-line bg-white sm:w-[60%] lg:w-auto"><header class="flex items-center gap-3 px-4 py-3"><img src={foto.volto} alt="" width="36" height="36" class="h-9 w-9 rounded-full object-cover" /><span class="text-[15.5px] font-semibold">{ig.handle}</span></header>
+          {p.stile === 'foto' && <div class="fb-ig"><div><img src={p.immagine} alt="" width="900" height="620" loading="lazy" /></div><p class="font-head">{p.titolo}</p></div>}
+          {p.stile === 'numero' && <div class="fb-ig fb-ig--n"><p class="font-head">{p.numero}</p><p class="font-head">{p.titolo}</p></div>}
+          <p class="px-4 py-4 text-[16px] leading-relaxed text-ink/80">{p.didascalia} <span class="text-brand">{p.hashtag}</span></p></article>))}</div>
+    </div></section>
+
+    <section class="fb-fine" data-cta-finale><div class="fb-largo"><h2 class={h2}>{P.titolo}</h2><div><p>{P.testo}</p><div class="fb-az mt-7"><a href={telHref(P.emergenze)} class="btn fb-azz"><Icona nome="tel" /> Emergenze {P.emergenzeLabel}</a><a href={telHref(P.telefono)} class="fb-link">Appuntamenti {P.telefonoLabel}</a></div></div></div></section>
+  </main>
+  <script type="application/json" id="fb-dati" set:html={JSON.stringify({ I, sintomi: x.sintomi, inie: x.inie, gas: x.gas })} />
+  <Footer m={m} /><CtaMobile m={m} />
+  <script>import '../scripts/motion.ts'; import '../scripts/calabrese.ts';</script>
+</Base>

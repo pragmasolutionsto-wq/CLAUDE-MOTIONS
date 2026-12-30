@@ -1,0 +1,730 @@
+{
+ "slug": "calabrese-tz5d",
+ "layout": "fibra",
+ "sitoOrigine": "https://www.chirurgooculista.it/",
+ "titolo": "Dott.",
+ "nome": "Antonio Calabrese",
+ "specialita": "Oculistica",
+ "firma": "Chirurgo oculista",
+ "citta": "Roma",
+ "meta": {
+  "title": "Dott. Antonio Calabrese · Chirurgo oculista a Roma e Rieti",
+  "description": "Chirurgo oculista a Roma e Rieti: retina, vitrectomia, iniezioni intravitreali, cataratta, glaucoma, cheratocono e chirurgia refrattiva."
+ },
+ "brand": {
+  "header": "logo",
+  "logo": "/calabrese-tz5d/img/logo.webp",
+  "logoChiaro": "/calabrese-tz5d/img/logo-chiaro.webp",
+  "logoAlt": "Dott. Antonio Calabrese, chirurgo oculista"
+ },
+ "foto": {
+  "ritratto": "/calabrese-tz5d/img/laser.webp",
+  "volto": "/calabrese-tz5d/img/volto.webp",
+  "ritrattoAlt": "Il Dott. Antonio Calabrese in divisa chirurgica accanto al laser"
+ },
+ "hero": {
+  "eyebrow": "",
+  "titolo": "Dentro l’occhio è buio",
+  "testo": "Sono chirurgo oculista a Roma e a Rieti. La retina si opera a sala spenta, con una luce più sottile di un millimetro. Scorra: la luce la tiene Lei.",
+  "ctaPrenota": "Prenoti la visita",
+  "ctaContatta": "Chiami"
+ },
+ "passi": [
+  {
+   "id": "luce",
+   "nome": "Luce",
+   "titolo": "La luce la tiene Lei",
+   "testo": "È una fibra ottica, entra dal bianco dell’occhio. La muova: il disco chiaro è il nervo ottico, la zona scura è la macula, con cui sta leggendo queste righe."
+  },
+  {
+   "id": "vitreo",
+   "nome": "Vitreo",
+   "titolo": "Prima si toglie la gelatina",
+   "testo": "L’occhio è pieno di vitreo. Uno strumento da mezzo millimetro lo taglia e lo aspira. Non ricresce, e l’occhio ne fa a meno."
+  },
+  {
+   "id": "membrana",
+   "nome": "Pucker",
+   "titolo": "Una pellicola da sfilare",
+   "testo": "Sulla macula può crescere una membrana che la raggrinza: è il pucker. Si colora di blu per vederla, poi si solleva un bordo e si sfila."
+  },
+  {
+   "id": "distacco",
+   "nome": "Distacco",
+   "titolo": "Quando la retina si stacca",
+   "testo": "Da una rottura il liquido passa sotto e la solleva. Dove è staccata diventa pallida e smette di vedere. Qui i giorni contano."
+  },
+  {
+   "id": "aria",
+   "nome": "Aria",
+   "titolo": "L’aria la rimette a posto",
+   "testo": "Si aspira il liquido e si riempie l’occhio d’aria. La linea chiara è la superficie dell’aria che scende: dietro di lei la retina è di nuovo appoggiata."
+  },
+  {
+   "id": "laser",
+   "nome": "Laser",
+   "titolo": "Il laser la fissa",
+   "testo": "Due giri di punti intorno alla rottura. In un paio di settimane diventano una cicatrice che tiene. Alla fine si può lasciare una bolla di gas."
+  }
+ ],
+ "sintomi": [
+  {
+   "id": "storte",
+   "bottone": "Righe storte",
+   "titolo": "Le righe dritte si piegano",
+   "testo": "La macula è tirata da una pellicola o gonfia di liquido. Se ne accorge guardando una porta o le piastrelle, con un occhio alla volta.",
+   "quando": "Mi chiami in questi giorni",
+   "liv": 1,
+   "mot": "Righe storte o pucker"
+  },
+  {
+   "id": "mosche",
+   "bottone": "Tante mosche nuove",
+   "titolo": "Una pioggia di puntini scuri",
+   "testo": "Due o tre mosche che ha da anni non preoccupano. Tante, nuove e tutte insieme possono essere sangue o una retina che si è appena rotta.",
+   "quando": "Oggi stesso",
+   "liv": 2,
+   "mot": "Retina o distacco"
+  },
+  {
+   "id": "lampi",
+   "bottone": "Lampi di lato",
+   "titolo": "Un arco di luce, anche al buio",
+   "testo": "È il vitreo che tira sulla retina. Spesso si stacca senza danni, ma a volte la strappa. Lo si capisce solo guardando con la pupilla dilatata.",
+   "quando": "Oggi stesso",
+   "liv": 2,
+   "mot": "Retina o distacco"
+  },
+  {
+   "id": "tenda",
+   "bottone": "Una tenda scura",
+   "titolo": "Un’ombra che avanza da un lato",
+   "testo": "È la parte di retina che si è già staccata. Finché il centro è salvo c’è più da recuperare: per questo non si aspetta nemmeno domani.",
+   "quando": "Subito, anche se non fa male",
+   "liv": 3,
+   "mot": "Retina o distacco"
+  },
+  {
+   "id": "macchia",
+   "bottone": "Macchia al centro",
+   "titolo": "Sparisce proprio quello che guarda",
+   "testo": "Può essere una maculopatia. Se è arrivata piano, si fa un’OCT in pochi giorni. Se è comparsa di colpo, è un’urgenza.",
+   "quando": "In questi giorni. Se è improvvisa, subito",
+   "liv": 1,
+   "mot": "Macula e iniezioni"
+  },
+  {
+   "id": "velo",
+   "bottone": "Vista velata",
+   "titolo": "Tutto più giallo e più spento",
+   "testo": "Se cala piano, in mesi o anni, di solito è la cataratta. C’è tempo per scegliere con calma quando operarsi e con quale lente.",
+   "quando": "Una visita programmata",
+   "liv": 0,
+   "mot": "Cataratta"
+  }
+ ],
+ "inie": {
+  "asciutta": "La macula è asciutta",
+  "bagnata": "C’è di nuovo liquido",
+  "avvio": "Le prime tre iniezioni sono fatte, una al mese. Adesso decida Lei: tra quanto rifacciamo la prossima?",
+  "errore": "Ha allungato con la macula ancora bagnata: il liquido è rimasto. In questo caso si accorcia.",
+  "giusto": "Giusto: con il liquido si torna indietro di due settimane.",
+  "troppo": "Si può fare, ma con la macula asciutta è un’iniezione in più che forse non serviva.",
+  "tenuto": "Resta asciutta. Con questo occhio si può provare ad allungare.",
+  "fermo": "Con il liquido presente, lo stesso intervallo non basta: si accorcia.",
+  "calmo": "Resta asciutta anche così: l’intervallo regge.",
+  "limite": "Ecco il limite di questo occhio: a questo intervallo il liquido torna.",
+  "fine": "Il primo anno è finito"
+ },
+ "gas": {
+  "nomi": {
+   "dritto": "a stare seduto",
+   "giu": "con il viso in giù",
+   "supino": "a pancia in su",
+   "destro": "sul fianco destro",
+   "sinistro": "sul fianco sinistro"
+  },
+  "bene0": "Così va bene. I primi giorni sono quelli che contano di più: resti in questa posizione per il tempo che Le è stato detto.",
+  "bene": "Così va bene. Intanto il laser sta diventando cicatrice.",
+  "piccola": "Ormai la bolla è troppo piccola per arrivarci. A questo punto la cicatrice di solito è già fatta.",
+  "finita": "L’occhio l’ha sostituita con il suo liquido. Da qui in poi si può tornare a volare, dopo il mio controllo.",
+  "vedo": [
+   "Vede solo luce e ombre, come sott’acqua.",
+   "Sopra la linea ci vede, sotto no. Ogni giorno la linea scende.",
+   "La linea è sparita."
+  ],
+  "tipi": [
+   {
+    "nome": "Aria",
+    "dura": "Dura circa una settimana."
+   },
+   {
+    "nome": "SF₆",
+    "dura": "Dura circa due settimane."
+   },
+   {
+    "nome": "C₃F₈",
+    "dura": "Dura quasi due mesi."
+   }
+  ]
+ },
+ "bio": {
+  "titolo": "La retina è il mio lavoro di tutti i giorni",
+  "paragrafi": [
+   "Mi sono laureato in Medicina alla Sapienza nel 2005 e specializzato in Oftalmologia a Tor Vergata nel 2009, con lode in entrambi i casi. Al Policlinico Tor Vergata ho lavorato sulla retina e partecipato a studi clinici internazionali sui farmaci per la macula.",
+   "Mi sono formato anche in India, al Dr. Agarwal’s Eye Hospital, sulla tecnica per fissare una lente quando il suo sostegno naturale non c’è più."
+  ],
+  "tappe": [],
+  "societaLabel": "",
+  "societa": []
+ },
+ "anni": [
+  [
+   "2005",
+   "Laurea in Medicina e Chirurgia, La Sapienza di Roma, 110 e lode"
+  ],
+  [
+   "2009",
+   "Specializzazione in Oftalmologia, Tor Vergata, 50 e lode"
+  ],
+  [
+   "Studi",
+   "Studi clinici di fase 2 e 3 sulla retina, tra cui View 2, Galileo, Vivid e Retain"
+  ],
+  [
+   "India",
+   "Corso di vitrectomia e certificazione «Glued IOL», Dr. Agarwal’s Eye Hospital"
+  ],
+  [
+   "Ospedale",
+   "Dirigente medico, Azienda Ospedaliera San Camillo"
+  ]
+ ],
+ "servizi": [
+  {
+   "nome": "Cataratta",
+   "voci": "Microincisione da circa 2 millimetri, anche con laser a femtosecondi. Lenti monofocali, toriche, a fuoco esteso e trifocali.",
+   "mot": "Cataratta",
+   "img": "cataratta",
+   "href": null,
+   "link": null
+  },
+  {
+   "nome": "Glaucoma",
+   "voci": "Pressione, OCT del nervo, campo visivo. Poi gocce, laser SLT o YAG, XEN 45, trabeculectomia.",
+   "mot": "Glaucoma",
+   "img": null,
+   "href": "blog/glaucoma-xen-slt",
+   "link": "Quando le gocce non bastano"
+  },
+  {
+   "nome": "Retina e vitreo",
+   "voci": "Distacco, pucker, sangue nel vitreo. Vitrectomia con strumenti da 23 e 25 gauge.",
+   "mot": "Retina o distacco",
+   "img": null,
+   "href": "articolo",
+   "link": "Vitrectomia, prima e dopo"
+  },
+  {
+   "nome": "Macula",
+   "voci": "Degenerazione maculare ed edema: OCT, angio-OCT, fluorangiografia, iniezioni.",
+   "mot": "Macula e iniezioni",
+   "img": null,
+   "href": "blog/iniezioni-intravitreali",
+   "link": "Quante iniezioni servono"
+  },
+  {
+   "nome": "Cheratocono",
+   "voci": "La cornea che si assottiglia e si deforma. Cross-linking, iontoforesi, anelli intracorneali.",
+   "mot": "Cheratocono",
+   "img": null,
+   "href": null,
+   "link": null
+  },
+  {
+   "nome": "Miopia, astigmatismo, ipermetropia",
+   "voci": "PRK e FemtoLASIK, dopo aver misurato se la cornea è adatta.",
+   "mot": "Togliere gli occhiali",
+   "img": null,
+   "href": null,
+   "link": null
+  }
+ ],
+ "instagram": {
+  "handle": "dott.antoniocalabrese",
+  "nota": "esempi di post realizzati per questa anteprima.",
+  "post": [
+   {
+    "stile": "foto",
+    "titolo": "Una pellicola da sfilare.",
+    "immagine": "/calabrese-tz5d/img/t-membrana.webp",
+    "didascalia": "Il pucker raggrinza il centro della retina e piega le righe. Si colora di blu per vederlo, poi si toglie con una pinza sottilissima.",
+    "hashtag": "#retina #pucker #oculistaroma"
+   },
+   {
+    "stile": "numero",
+    "numero": "1",
+    "titolo": "occhio alla volta. È così che si controllano le righe.",
+    "didascalia": "Con tutti e due aperti, quello sano copre quello malato. Provi con le piastrelle del bagno.",
+    "hashtag": "#maculopatia #roma #rieti"
+   },
+   {
+    "stile": "foto",
+    "titolo": "Un’ombra che avanza? Non aspetti domani.",
+    "immagine": "/calabrese-tz5d/img/t-distacco.webp",
+    "didascalia": "La retina che si stacca non fa male. Se vede una tenda scura da un lato, chiami subito.",
+    "hashtag": "#distaccodiretina #oculista #roma"
+   }
+  ]
+ },
+ "sedi": {
+  "titolo": "Dove ricevo",
+  "altreLabel": "",
+  "email": null,
+  "luoghi": [
+   {
+    "id": "roma",
+    "citta": "Roma",
+    "nome": "Studio di Roma",
+    "tipo": "Studio",
+    "indirizzo": "Piazza Buenos Aires 20",
+    "cap": "",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+393404062588",
+    "telefonoLabel": "340 406 2588",
+    "maps": "Piazza Buenos Aires 20, 00198 Roma",
+    "frase": "lo studio di Roma"
+   },
+   {
+    "id": "rieti",
+    "citta": "Rieti",
+    "nome": "Studio Oculistico Centro Perseo",
+    "tipo": "Studio",
+    "indirizzo": "Largo Florenzo Spadoni 4, palazzina C, terzo piano",
+    "cap": "",
+    "dettaglio": "",
+    "prenota": "",
+    "telefono": "+393404062588",
+    "telefonoLabel": "340 406 2588",
+    "maps": "Largo Florenzo Spadoni 4, Rieti",
+    "frase": "lo studio di Rieti"
+   }
+  ],
+  "struttureLabel": "",
+  "strutture": []
+ },
+ "prenota": {
+  "titolo": "Se qualcosa è cambiato in fretta, non aspetti.",
+  "testo": "Per un controllo scelga il giorno qui sopra. Se vede lampi, tante mosche nuove o un’ombra, telefoni subito al numero per le emergenze.",
+  "whatsapp": null,
+  "sms": "393404062588",
+  "telefono": "+393404062588",
+  "telefonoLabel": "340 406 2588",
+  "chiamaLabel": "lo studio",
+  "saluto": "Dottore",
+  "oggettoMail": "Richiesta di visita oculistica",
+  "emergenze": "+393384521774",
+  "emergenzeLabel": "338 452 1774",
+  "calendario": {
+   "titolo": "Scelga il giorno",
+   "intro": "Dal telefono si apre un SMS già scritto, da inviare al numero per gli appuntamenti. Riceve una risposta con l’orario libero.",
+   "giorni": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mattina": [
+    "09:30",
+    "10:30",
+    "11:30"
+   ],
+   "pomeriggio": [
+    "14:30",
+    "15:30",
+    "16:30",
+    "17:30",
+    "18:30"
+   ],
+   "settimane": 6,
+   "notaOrari": "Giorni e orari sono indicativi: l’appuntamento vale dopo la conferma. Per lo studio di Rieti si telefona dalle 14 alle 19.",
+   "tipi": [
+    "Prima visita",
+    "Controllo"
+   ],
+   "motivi": [
+    "Visita oculistica completa",
+    "Retina o distacco",
+    "Macula e iniezioni",
+    "Righe storte o pucker",
+    "Cataratta",
+    "Glaucoma",
+    "Cheratocono",
+    "Togliere gli occhiali"
+   ],
+   "motiviFrase": {
+    "Visita oculistica completa": "una valutazione completa degli occhi",
+    "Retina o distacco": "un problema alla retina",
+    "Macula e iniezioni": "la macula e le iniezioni",
+    "Righe storte o pucker": "un controllo della macula, perché vedo le righe storte",
+    "Cataratta": "la cataratta",
+    "Glaucoma": "il glaucoma",
+    "Cheratocono": "il cheratocono",
+    "Togliere gli occhiali": "la chirurgia refrattiva"
+   },
+   "luoghi": [
+    {
+     "nome": "Roma, Piazza Buenos Aires 20",
+     "frase": "lo studio di Roma"
+    },
+    {
+     "nome": "Rieti, Largo Spadoni 4",
+     "frase": "lo studio di Rieti"
+    }
+   ],
+   "notePlaceholder": "Es. vedo le righe storte con l’occhio destro da un mese",
+   "privacy": null,
+   "privacyTesto": "I dati servono solo a rispondere alla Sua richiesta di appuntamento."
+  }
+ },
+ "tema": {
+  "palette": {
+   "bg": "#FFFFFF",
+   "surface": "#E6F3F8",
+   "ink": "#0B1216",
+   "muted": "#4B5C65",
+   "line": "#C6D8E0",
+   "brand": "#00719F",
+   "brand-ink": "#FFFFFF",
+   "brand2": "#2BC4E3",
+   "deep": "#070504",
+   "deep-ink": "#C9D4D9",
+   "urgenza": "#C2331F"
+  },
+  "fontUrl": "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Spline+Sans:wght@400;500;600&display=swap",
+  "fontTitoli": "Spline Sans",
+  "fontTesti": "Geist",
+  "fontUi": "Geist",
+  "favicon": "/calabrese-tz5d/img/favicon.png"
+ },
+ "repertorio": "Le ricostruzioni dell’occhio sono generate al computer per questa anteprima. Alcune immagini sono foto di repertorio.",
+ "fonti": [
+  "https://www.chirurgooculista.it/"
+ ],
+ "articolo": {
+  "id": "vitrectomia",
+  "categoria": "Retina",
+  "titolo": "Vitrectomia: che cosa succede prima, durante e dopo",
+  "img": "/calabrese-tz5d/img/t-vitreo.webp",
+  "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+  "tempoLettura": "6 minuti",
+  "intro": "La parola spaventa, e quasi nessuno la conosce prima di sentirla dire in visita. Qui trova come si svolge l’intervento, che cosa si sente e che cosa si può fare nei giorni dopo. Così arriva in sala sapendo che cosa La aspetta.",
+  "sezioni": [
+   {
+    "titolo": "Che cos’è, in breve",
+    "paragrafi": [
+     "L’occhio è pieno di una gelatina trasparente, il vitreo. Per arrivare alla retina bisogna passare di lì. La vitrectomia è l’intervento con cui si toglie questa gelatina e si lavora sulla retina da vicino, con strumenti molto sottili.",
+     "Il vitreo non ricresce, e l’occhio può farne a meno. Al suo posto resta un liquido che il corpo produce da solo. Se serve, alla fine dell’intervento si lascia dentro una bolla d’aria o di gas, che poi si riassorbe."
+    ]
+   },
+   {
+    "titolo": "Quando serve",
+    "paragrafi": [
+     "Non è un intervento che si fa per le comuni mosche volanti. Si propone quando il problema sta sulla retina o nel vitreo e non si può curare con il laser o con le iniezioni. I casi più frequenti sono questi."
+    ],
+    "elenco": [
+     "Il distacco di retina, quando la retina si solleva dalla parete dell’occhio.",
+     "Il pucker maculare, una pellicola che raggrinza il centro della vista.",
+     "Il foro maculare, una piccola apertura proprio al centro.",
+     "Il sangue nel vitreo che non si riassorbe, per esempio nel diabete.",
+     "Un pezzo di cristallino rimasto dentro dopo un intervento di cataratta difficile."
+    ],
+    "chiusura": "Il distacco è un’urgenza e si opera in tempi brevi. Per il pucker di solito c’è tempo per ragionare insieme."
+   },
+   {
+    "titolo": "Prima dell’intervento",
+    "paragrafi": [
+     "In visita guardo la retina con la pupilla dilatata e faccio una scansione OCT della macula. Se c’è sangue e non si vede il fondo, si usa l’ecografia. Con questi esami si capisce che cosa va fatto e che cosa ci si può ragionevolmente aspettare.",
+     "Mi porti l’elenco dei farmaci, soprattutto gli anticoagulanti. Non li sospenda da solo: si decide con il medico che glieli ha prescritti. Mi dica anche se ha allergie, se russa molto o se non riesce a stare sdraiato fermo.",
+     "Se ha più di cinquant’anni, è possibile che si parli anche della cataratta. Dopo una vitrectomia il cristallino tende a diventare opaco più in fretta, e a volte conviene fare le due cose nella stessa seduta."
+    ]
+   },
+   {
+    "titolo": "In sala",
+    "paragrafi": [
+     "Nella maggior parte dei casi basta l’anestesia locale, con una sedazione leggera. L’occhio non si muove e non sente dolore. Lei è sveglio ma tranquillo, e può parlare se ha bisogno di qualcosa.",
+     "Si entra dal bianco dell’occhio con tre accessi piccolissimi, da mezzo millimetro o poco più. Le sigle 23 e 25 gauge indicano proprio la misura degli strumenti: più alto è il numero, più sono sottili. Spesso non servono punti.",
+     "Da un accesso entra il liquido che tiene l’occhio in forma. Da un altro la luce, perché la sala è buia e dentro l’occhio non arriva altro. Dal terzo gli strumenti: quello che taglia e aspira il vitreo, le pinze, il laser. Si guarda tutto al microscopio.",
+     "La durata dipende da che cosa c’è da fare. Per un pucker spesso si sta sotto l’ora, per un distacco complicato ci vuole di più."
+    ]
+   },
+   {
+    "titolo": "La bolla di gas e la testa",
+    "paragrafi": [
+     "Se la retina era rotta o c’era un foro, alla fine può servire una bolla. Il gas è leggero e va verso l’alto, quindi appoggia sulla parte dell’occhio che in quel momento sta più in alto. Per questo a volte Le chiedo di stare con il viso in giù, oppure su un fianco.",
+     "Finché c’è la bolla ci vede poco: è normale, è come guardare attraverso l’acqua. Poi vede una linea che ogni giorno scende un po’. L’aria sparisce in circa una settimana, i gas in due settimane o due mesi, secondo il tipo."
+    ],
+    "elenco": [
+     "Con il gas nell’occhio non si vola e non si va in alta montagna.",
+     "Se Le serve un’altra anestesia, avvisi subito che ha del gas nell’occhio.",
+     "Non si guida finché la vista non è tornata sufficiente."
+    ],
+    "chiusura": "Tenga con sé il foglio con la data dell’intervento e il tipo di gas."
+   },
+   {
+    "titolo": "I giorni dopo",
+    "paragrafi": [
+     "Il giorno dopo ci vediamo per togliere la medicazione e misurare la pressione dell’occhio. Per qualche settimana si mettono gocce antibiotiche e antinfiammatorie. Un po’ di rossore, di lacrimazione e la sensazione di un granello sono frequenti.",
+     "Il recupero non è immediato. Dopo un pucker la vista migliora in settimane e mesi, e le linee possono restare un po’ ondulate. Dopo un distacco molto dipende da quanto è durato e se il centro era coinvolto."
+    ]
+   },
+   {
+    "titolo": "I rischi",
+    "paragrafi": [
+     "È un intervento delicato, e come tutti ha delle possibili complicazioni: una nuova rottura della retina, un rialzo della pressione, un sanguinamento, raramente un’infezione. A volte serve un secondo intervento. Ne parliamo prima, con calma, guardando il Suo caso.",
+     "Mi chiami subito se dopo l’intervento il dolore aumenta, se la vista cala invece di migliorare o se compare un’ombra nuova. In questi casi non aspetti il controllo già fissato."
+    ]
+   }
+  ]
+ },
+ "blog": [
+  {
+   "id": "iniezioni-intravitreali",
+   "categoria": "Macula",
+   "titolo": "Iniezioni nell’occhio: quante ne servono e che cosa si sente",
+   "img": "/calabrese-tz5d/img/oct-bagnata.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "tempoLettura": "6 minuti",
+   "intro": "«Un’iniezione nell’occhio?» È la reazione di quasi tutti. Poi si scopre che dura pochi secondi e che la parte più lunga è la preparazione. Qui spiego a che cosa serve, come si svolge e perché non basta farne una.",
+   "sezioni": [
+    {
+     "titolo": "A che cosa servono",
+     "paragrafi": [
+      "Al centro della retina c’è la macula, la parte con cui si legge e si riconoscono i volti. In alcune malattie i vasi vicini perdono liquido, e la macula si gonfia come una spugna. La vista cala, le righe si piegano.",
+      "I farmaci che si iniettano bloccano la sostanza che fa crescere e perdere questi vasi. Si chiamano anti-VEGF. In altri casi si usa un cortisone a rilascio lento, che lavora per mesi. Vanno messi dentro l’occhio perché con le gocce o le pastiglie ne arriverebbe troppo poco."
+     ]
+    },
+    {
+     "titolo": "In quali malattie",
+     "paragrafi": [
+      "Le situazioni in cui si usano più spesso sono tre. Hanno cause diverse, ma il liquido nella macula è lo stesso problema."
+     ],
+     "elenco": [
+      "La degenerazione maculare legata all’età nella forma umida, detta anche essudativa.",
+      "L’edema maculare del diabete.",
+      "L’edema dopo una trombosi di una vena della retina."
+     ],
+     "chiusura": "Nella forma secca della degenerazione maculare gli anti-VEGF non servono. Per questo la prima cosa è capire con gli esami di quale forma si tratta."
+    },
+    {
+     "titolo": "Come si svolge",
+     "paragrafi": [
+      "Si mettono le gocce che addormentano l’occhio, poi un disinfettante. Le palpebre restano aperte con un piccolo divaricatore, così non deve preoccuparsi di sbattere gli occhi. Le chiedo di guardare in una direzione e l’iniezione si fa nel bianco, lontano dalla parte che vede.",
+      "L’ago è sottilissimo. La maggior parte delle persone sente una pressione, qualcuna una puntura leggera. L’iniezione vera dura pochi secondi, tutta la procedura una decina di minuti.",
+      "Subito dopo può vedere delle bollicine o delle ombre che galleggiano: è il farmaco, e in un giorno o due spariscono. È meglio farsi accompagnare, perché per qualche ora la vista è annebbiata."
+     ]
+    },
+    {
+     "titolo": "Quante ne servono",
+     "paragrafi": [
+      "È la domanda più importante, e la risposta onesta è: dipende da come risponde la Sua retina. Di solito si parte con tre iniezioni, una al mese. Poi si guarda l’OCT, la scansione che mostra la macula in sezione, e si decide.",
+      "Se la macula è asciutta, si prova ad allungare l’intervallo di due settimane alla volta. Se il liquido torna, si accorcia. Così ognuno trova il proprio ritmo: c’è chi arriva a tre o quattro mesi, chi ha bisogno di un’iniezione ogni quattro o sei settimane.",
+      "L’errore più comune è smettere quando ci si vede meglio. La vista è migliorata perché il farmaco sta lavorando. Se si interrompe senza controlli, il liquido spesso torna, e quello che si perde non sempre si recupera."
+     ]
+    },
+    {
+     "titolo": "Che cosa ci si può aspettare",
+     "paragrafi": [
+      "Lo scopo principale è fermare il peggioramento. In molti casi la vista migliora anche, soprattutto se si comincia presto. Se invece sulla macula c’è già una cicatrice, il margine è più piccolo.",
+      "Per questo i tempi contano. Se le righe del giornale o le fughe delle piastrelle Le sembrano storte, non aspetti la visita dell’anno prossimo: mi chiami in questi giorni. Provi a guardarle con un occhio alla volta, perché l’occhio sano copre quello malato."
+     ]
+    },
+    {
+     "titolo": "I rischi",
+     "paragrafi": [
+      "La complicazione più seria è un’infezione dentro l’occhio. È rara, ma va riconosciuta subito. Per questo si lavora in ambiente sterile e Le lascio un numero da chiamare."
+     ],
+     "elenco": [
+      "Dolore che aumenta nelle ore o nei giorni dopo.",
+      "Vista che cala di nuovo, soprattutto se in fretta.",
+      "Occhio molto rosso, con fastidio alla luce."
+     ],
+     "chiusura": "Una macchia rossa sul bianco dell’occhio, senza dolore, è invece solo un piccolo capillare rotto: sparisce da sola in una o due settimane."
+    },
+    {
+     "titolo": "La visita di controllo",
+     "paragrafi": [
+      "Ogni controllo ha due parti. Prima si misura quanto legge, sempre con la stessa tabella e la stessa luce, perché il confronto abbia senso. Poi si fa l’OCT, che vede il liquido prima che se ne accorga Lei. Non fa male, non usa raggi e dura un minuto per occhio.",
+      "A volte serve qualcosa in più. L’angio-OCT mostra i vasi anomali senza iniettare niente. La fluorangiografia usa un colorante in vena e si fa quando bisogna capire da dove viene la perdita, di solito all’inizio o se la cura non risponde come dovrebbe.",
+      "Se dopo qualche iniezione la macula resta bagnata, non vuol dire che non c’è più niente da fare. Si può accorciare l’intervallo, cambiare farmaco oppure passare a quello a rilascio lento. Nella pagina principale trova anche una prova: decida Lei quando fare la prossima, e guardi che cosa succede alla scansione."
+     ]
+    },
+    {
+     "titolo": "Prima di venire",
+     "paragrafi": [
+      "Mi dica se ha avuto un ictus o un infarto negli ultimi mesi, se è in gravidanza o se ha un’infezione agli occhi in corso. Di solito gli anticoagulanti si continuano, ma non prenda decisioni da solo.",
+      "Il giorno dell’iniezione venga senza trucco e senza lenti a contatto. Nei giorni dopo non strofini l’occhio, eviti piscina e mare per qualche giorno e usi le gocce se Le sono state date. Per il resto può fare la vita di sempre."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pucker-maculare",
+   "categoria": "Macula",
+   "titolo": "Pucker maculare: quando le righe diventano storte",
+   "img": "/calabrese-tz5d/img/t-membrana.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "tempoLettura": "5 minuti",
+   "intro": "Se ne accorge spesso per caso: chiude un occhio e lo stipite della porta non è più dritto. Può essere un pucker, una pellicola sottile che si è formata sul centro della retina. Non sempre va operato, ma va guardato.",
+   "sezioni": [
+    {
+     "titolo": "Che cos’è",
+     "paragrafi": [
+      "Pucker in inglese vuol dire grinza. Sulla superficie della macula cresce una membrana trasparente, spessa pochi millesimi di millimetro. Con il tempo si contrae e raggrinza la retina che ha sotto, come una pellicola da cucina tirata da una parte.",
+      "Il nome medico è membrana epiretinica. È frequente dopo i sessant’anni e nella maggior parte dei casi arriva senza una causa precisa: il vitreo si stacca dalla retina, com’è normale con l’età, e lascia lì qualche cellula che poi cresce. Altre volte viene dopo un’infiammazione, una rottura della retina, un intervento o nel diabete."
+     ]
+    },
+    {
+     "titolo": "Che cosa si nota",
+     "paragrafi": [
+      "All’inizio niente. Molti pucker si scoprono durante una visita fatta per altri motivi. Quando dà fastidio, i segni sono questi."
+     ],
+     "elenco": [
+      "Le linee dritte sembrano ondulate: porte, piastrelle, righe del giornale.",
+      "Gli oggetti appaiono un po’ più grandi o più piccoli rispetto all’altro occhio.",
+      "Leggere stanca, e viene da chiudere un occhio.",
+      "La vista centrale è meno nitida, e gli occhiali nuovi non la migliorano."
+     ],
+     "chiusura": "Non fa male, non arrossa l’occhio e non porta alla cecità: la vista di lato resta."
+    },
+    {
+     "titolo": "Come si controlla a casa",
+     "paragrafi": [
+      "Basta un foglio a quadretti. Si metta gli occhiali che usa per leggere, copra un occhio e guardi un punto al centro del foglio. Poi ripeta con l’altro. Se le linee intorno al punto si piegano o mancano dei pezzi, lo segni e mi chiami.",
+      "Conti un dettaglio: lo faccia sempre con un occhio alla volta. Con tutti e due aperti il cervello usa quello migliore, e il problema può restare nascosto per mesi.",
+      "Una distorsione comparsa in pochi giorni merita una visita in fretta. Potrebbe non essere un pucker ma una forma umida di degenerazione maculare, che si cura in modo diverso e non può aspettare."
+     ]
+    },
+    {
+     "titolo": "Gli esami",
+     "paragrafi": [
+      "Con la pupilla dilatata si vede un riflesso irregolare sulla macula, come carta stagnola stropicciata. L’esame che decide è l’OCT: in pochi secondi, senza toccare l’occhio, mostra la membrana, quanto tira e se la retina sotto si è gonfiata.",
+      "Ripetendolo nel tempo si capisce se la situazione è ferma o peggiora. È il confronto tra due scansioni, più della singola immagine, a dirci se è il momento di fare qualcosa."
+     ]
+    },
+    {
+     "titolo": "Quando si opera e quando no",
+     "paragrafi": [
+      "Se ci vede bene e le linee sono appena mosse, si aspetta e si controlla ogni sei o dodici mesi. Molti pucker restano così per anni. Non ci sono gocce, vitamine o esercizi che li facciano sparire.",
+      "L’intervento si valuta quando la distorsione dà fastidio nella vita di tutti i giorni, nella lettura, al lavoro, alla guida, oppure quando la vista continua a scendere. Aspettare troppo non conviene: se la retina resta tirata per anni, recupera meno."
+     ]
+    },
+    {
+     "titolo": "L’intervento",
+     "paragrafi": [
+      "Si fa una vitrectomia: si toglie la gelatina che riempie l’occhio e si arriva alla macula. La membrana si colora di blu per vederla bene, perché da sola è trasparente. Poi si solleva un bordo con una pinza sottilissima e la si sfila con calma. Lo può vedere nella ricostruzione in questo sito.",
+      "Di solito è in anestesia locale. Se c’è già un po’ di cataratta, si può fare tutto nella stessa seduta. A volte alla fine si lascia dell’aria, che sparisce in circa una settimana."
+     ]
+    },
+    {
+     "titolo": "Pucker, foro o maculopatia?",
+     "paragrafi": [
+      "Sono tre problemi diversi che danno disturbi simili, e la differenza conta. Nel pucker la pellicola tira la retina ma non la apre. Nel foro maculare c’è una piccola apertura proprio al centro: si vede un punto che manca, e di solito va operato in tempi più brevi. Nella maculopatia umida sotto la retina crescono vasi che perdono, e la cura sono le iniezioni.",
+      "A occhio nudo non si distinguono, e nemmeno dal racconto. Per questo non mi fido di una diagnosi fatta al telefono: con l’OCT si vede la differenza in un minuto."
+     ]
+    },
+    {
+     "titolo": "I rischi dell’intervento",
+     "paragrafi": [
+      "Il più comune è che la cataratta arrivi prima del previsto, se il cristallino è ancora il Suo. Più rari sono una rottura della retina, un rialzo della pressione, un’infezione. In pochi casi la membrana si riforma. Per questo si opera quando il fastidio è reale, non perché la scansione è brutta."
+     ]
+    },
+    {
+     "titolo": "Il recupero",
+     "paragrafi": [
+      "Le linee si raddrizzano piano. Nelle prime settimane la vista è annebbiata, poi migliora per mesi, anche fino a un anno. In molti casi la distorsione si riduce parecchio. Che sparisca del tutto non lo si può promettere: dipende da quanto era tirata la retina e da quanto tempo.",
+      "Se il Suo caso è dubbio, mi porti le vecchie OCT, anche quelle fatte da altri. Con due immagini a distanza di un anno si ragiona molto meglio che con una sola."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "glaucoma-xen-slt",
+   "categoria": "Glaucoma",
+   "titolo": "Glaucoma: laser, XEN e chirurgia, quando le gocce non bastano",
+   "img": "/calabrese-tz5d/img/occhio.webp",
+   "nota": "Questo articolo ha scopo informativo e non sostituisce la visita oculistica né le indicazioni del Suo medico.",
+   "tempoLettura": "6 minuti",
+   "intro": "Si comincia quasi sempre con le gocce, e per molti bastano. Ma se la pressione resta alta, se bruciano o se è difficile ricordarsele, esistono altre strade. Le metto in ordine, dalla più semplice alla più impegnativa.",
+   "sezioni": [
+    {
+     "titolo": "Che cosa si vuole ottenere",
+     "paragrafi": [
+      "Nel glaucoma si rovina il nervo ottico, il cavo che porta le immagini al cervello. Quello che si perde non torna, e si perde senza accorgersene, partendo dai lati. L’unica cosa su cui possiamo agire con efficacia è la pressione dentro l’occhio.",
+      "L’occhio produce di continuo un liquido, che esce da un filtro nell’angolo tra cornea e iride. Se il filtro lavora male, la pressione sale. Tutte le cure fanno una di queste due cose: ridurre il liquido prodotto o farlo uscire meglio.",
+      "Non esiste un numero buono per tutti. C’è chi sta bene a 20 e chi peggiora a 16. La pressione da raggiungere si decide guardando il nervo, il campo visivo, lo spessore della cornea e l’età."
+     ]
+    },
+    {
+     "titolo": "Gli esami prima di scegliere",
+     "paragrafi": [
+      "Prima di cambiare strada bisogna sapere a che punto siamo. Questi sono gli esami che servono."
+     ],
+     "elenco": [
+      "Tonometria: misura la pressione.",
+      "Pachimetria: misura lo spessore della cornea, che può falsare la pressione.",
+      "Gonioscopia: guarda se l’angolo è aperto o chiuso.",
+      "OCT del nervo: conta le fibre rimaste.",
+      "Campo visivo: dice quanto di quel danno si traduce in vista persa."
+     ],
+     "chiusura": "Se ha esami vecchi, li porti. Nel glaucoma il confronto nel tempo vale più di qualunque valore isolato."
+    },
+    {
+     "titolo": "Il laser SLT",
+     "paragrafi": [
+      "È un laser delicato che si fa in ambulatorio, seduti alla lampada, con una goccia di anestetico. Stimola il filtro a lavorare meglio. Dura pochi minuti e non taglia niente.",
+      "L’effetto non è immediato: si valuta dopo qualche settimana. Non funziona in tutti e con gli anni può ridursi, ma in molti casi si può ripetere. Si usa quando l’angolo è aperto, a volte anche come prima scelta al posto delle gocce."
+     ]
+    },
+    {
+     "titolo": "Il laser YAG per l’angolo chiuso",
+     "paragrafi": [
+      "Se l’angolo è stretto il problema è un altro: il liquido non riesce proprio ad arrivare al filtro, e la pressione può salire di colpo. Qui si fa un forellino nell’iride con il laser YAG, che apre una seconda via di passaggio.",
+      "Se ha un dolore forte all’occhio, con nausea, vista annebbiata e aloni intorno alle luci, può essere un attacco acuto. Non aspetti: vada al pronto soccorso."
+     ]
+    },
+    {
+     "titolo": "XEN, il tubicino morbido",
+     "paragrafi": [
+      "Lo XEN 45 è un tubicino di gelatina lungo pochi millimetri e sottile come un capello, con un canale interno di 45 millesimi di millimetro. Si mette dall’interno dell’occhio e crea un’uscita per il liquido, che si raccoglie sotto la membrana trasparente che copre il bianco.",
+      "È una chirurgia meno invasiva di quella tradizionale, con incisioni piccole e un recupero di solito più rapido. Si può fare da solo o insieme alla cataratta. Nelle settimane dopo servono controlli ravvicinati, perché la zona può cicatrizzare e va riaperta con un piccolo gesto in ambulatorio."
+     ]
+    },
+    {
+     "titolo": "La trabeculectomia",
+     "paragrafi": [
+      "È l’intervento più collaudato: si crea a mano una nuova via d’uscita per il liquido. Resta la scelta quando il glaucoma è avanzato e serve una pressione molto bassa. Chiede più tempo, più controlli e più attenzione nei mesi dopo.",
+      "Non è una sconfitta arrivarci. A volte operare prima, con il nervo ancora in buone condizioni, è più prudente che aggiungere un quarto flacone."
+     ]
+    },
+    {
+     "titolo": "Le gocce, prima di dire che non funzionano",
+     "paragrafi": [
+      "Prima di passare al laser o alla chirurgia controllo sempre una cosa: se le gocce arrivano davvero nell’occhio. Molte finiscono sulla guancia, altre si mettono una dopo l’altra e la seconda porta via la prima. Tra due flaconi diversi servono almeno cinque o dieci minuti.",
+      "Dopo la goccia chiuda l’occhio e prema con un dito l’angolo vicino al naso per un paio di minuti. Così ne passa meno nel sangue e ne resta di più dove serve. Se bruciano o arrossano l’occhio, me lo dica: ne esistono senza conservanti, e spesso basta cambiare quelle.",
+      "Se nonostante tutto se ne dimentica una su tre, è un buon motivo per parlare di laser. Non è una colpa, è un’informazione utile. Un trucco che aiuta molti: leghi la goccia a un gesto che fa comunque tutti i giorni, come lavarsi i denti, e tenga il flacone lì accanto."
+     ]
+    },
+    {
+     "titolo": "Come si sceglie insieme",
+     "paragrafi": [
+      "Contano l’angolo, lo stadio, la pressione da raggiungere e anche la Sua vita: se riesce a mettere le gocce, se vive da solo, se può venire ai controlli. Le chiedo di dirmi la verità su questo, senza imbarazzo.",
+      "Nessuna di queste cure ridà la vista già persa. Servono a conservare quella che ha. Per questo dopo un laser o un intervento i controlli continuano, e in alcuni casi anche qualche goccia. In famiglia avvisi fratelli e figli: il glaucoma ha una componente ereditaria, e una visita fatta presto cambia molto."
+     ]
+    }
+   ]
+  }
+ ]
+}

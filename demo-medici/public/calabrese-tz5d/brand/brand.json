@@ -1,0 +1,33 @@
+{
+ "medico": "Dott. Antonio Calabrese",
+ "sito": "https://www.chirurgooculista.it/",
+ "specialita": "Oculistica (Roma, Rieti)",
+ "logo": "logo.jpg (600x322, dal sito)",
+ "colori": {
+  "nero del logo": "#000000",
+  "azzurro": "#2BC4E3",
+  "blu": "#008ABF"
+ },
+ "foto_vere": [
+  "sala-operatoria.jpg (1200x675)",
+  "laser.jpg (1200x675, schermo sfocato e marchio di una lente tolto dalla cuffia)",
+  "studio.jpg (1024x576)",
+  "lampada-cataratta.jpg (1200x675)"
+ ],
+ "contatti": {
+  "appuntamenti": "340 406 2588",
+  "emergenze": "338 452 1774",
+  "email": null,
+  "whatsapp": null
+ },
+ "da_confermare": [
+  "quale numero per le emergenze",
+  "giorni e orari per sede",
+  "email",
+  "WhatsApp",
+  "convenzioni",
+  "incarico al San Camillo in corso?",
+  "numeri di interventi e iniezioni aggiornati"
+ ],
+ "repertorio": "occhio-macro.jpg e bambino-lampada.jpg dal suo sito; strada di Roma da Unsplash, licenza gratuita"
+}
