@@ -18,7 +18,7 @@ os.makedirs(OUT, exist_ok=True)
 FPS = 30
 END_HOLD = 3.6
 VOICE_LUFS = -16
-MUSIC_LUFS = -27.5
+MUSIC_LUFS = -24.5
 
 # riprese buone (inizio, fine) nel girato unito (parte 1 + parte 2): i confini vengono agganciati ai minimi di energia,
 # poi le pause interne oltre 0,45 s sono asciugate
@@ -285,7 +285,7 @@ sh('ffmpeg', '-loglevel', 'error', '-y', *ins, '-filter_complex', ';'.join(fl), 
 mix = os.path.join(OUT, 'zu_mix.wav')
 sh('ffmpeg', '-loglevel', 'error', '-y', '-i', voice, '-i', music, '-i', sfx, '-filter_complex',
    '[0:a]aformat=channel_layouts=stereo,asplit=2[vo][sc];'
-   '[1:a][sc]sidechaincompress=threshold=0.05:ratio=2.5:attack=80:release=500[mu];'
+   '[1:a][sc]sidechaincompress=threshold=0.08:ratio=2:attack=80:release=500[mu];'
    f'[vo][mu][2:a]amix=inputs=3:normalize=0:duration=longest,atrim=0:{total},alimiter=limit=0.9[out]',
    '-map', '[out]', '-ar', '48000', '-ac', '2', mix)
 
